@@ -1,0 +1,128 @@
+---
+title: "default"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Built-in Sites · Providers"
+description: "Defined in: packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts:8"
+displayPath: "Providers/AppleTv/Plugins/Storefront/Plugin"
+section: "builtin-sites"
+sourceRef: "8d72d56"
+sourcePath: "packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin/classes/default.md"
+symbolKind: "Class"
+---
+Optional page enhancement, independently managed by App.
+
+## Extends
+
+- [`AbstractPlugin`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/)
+
+## Constructors
+
+### Constructor
+
+> **new default**(`context`): `StorefrontPlugin`
+
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:113](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L113)
+
+Creates an instance of AbstractPlugin.
+
+#### Parameters
+
+##### context
+
+[`PluginContext`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PluginContext/)
+
+The context value.
+
+#### Returns
+
+`StorefrontPlugin`
+
+#### Inherited from
+
+[`AbstractPlugin`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/).[`constructor`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/#constructor)
+
+## Properties
+
+### context
+
+> `protected` `readonly` **context**: [`PluginContext`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PluginContext/)
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PluginContext/"><code>PluginContext</code></a></span>
+
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:109](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L109)
+
+The context value.
+
+#### Inherited from
+
+[`AbstractPlugin`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/).[`context`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/#context)
+
+### subscriptions
+
+> `protected` `readonly` **subscriptions**: [`DisposableStore`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/)
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/"><code>DisposableStore</code></a></span>
+
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:111](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L111)
+
+The subscriptions value.
+
+#### Inherited from
+
+[`AbstractPlugin`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/).[`subscriptions`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/#subscriptions)
+
+## Methods
+
+### activate()
+
+> **activate**(): `void`
+
+Defined in: [packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts:10](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/AppleTv/Plugins/Storefront/Plugin.ts#L10)
+
+Host disposal fences later reinjection.
+
+#### Returns
+
+`void`
+
+#### Overrides
+
+[`AbstractPlugin`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/).[`activate`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/#activate)
+
+***
+
+### deactivate()
+
+> **deactivate**(): `Promise`\<`void`\>
+
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:121](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L121)
+
+Performs the deactivate operation.
+
+#### Returns
+
+`Promise`\<`void`\>
+
+#### Inherited from
+
+[`AbstractPlugin`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/).[`deactivate`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/#deactivate)
+
+***
+
+### requirePage()
+
+> `protected` **requirePage**(): [`PluginPageAPI`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/PluginPageAPI/)
+
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:119](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L119)
+
+Fail clearly when a Plugin requires a capability its Provider did not request.
+
+#### Returns
+
+[`PluginPageAPI`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/PluginPageAPI/)
+
+#### Inherited from
+
+[`AbstractPlugin`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/).[`requirePage`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/#requirepage)

@@ -1,0 +1,32 @@
+---
+title: "selectLocalizedReleaseNotes()"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Common"
+description: "Defined in: src/Common/ReleaseNotes.ts:9"
+displayPath: "Common/ReleaseNotes"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Common/ReleaseNotes/functions/selectLocalizedReleaseNotes.md"
+symbolKind: "Function"
+---
+> **selectLocalizedReleaseNotes**(`value`, `locale`): `string`
+
+Defined in: [src/Common/ReleaseNotes.ts:9](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ReleaseNotes.ts#L9)
+
+Selects one release language; untranslated releases fall back to English.
+
+## Parameters
+
+### value
+
+`string` \| `undefined`
+
+### locale
+
+`string`
+
+## Returns
+
+`string`

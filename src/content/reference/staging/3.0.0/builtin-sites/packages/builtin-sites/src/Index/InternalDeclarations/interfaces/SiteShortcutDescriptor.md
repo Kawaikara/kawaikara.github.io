@@ -1,0 +1,36 @@
+---
+title: "SiteShortcutDescriptor"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Built-in Sites · Index"
+description: "Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:47"
+displayPath: "Index/InternalDeclarations"
+section: "builtin-sites"
+sourceRef: "8d72d56"
+sourcePath: "packages/builtin-sites/src/Index/InternalDeclarations/interfaces/SiteShortcutDescriptor.md"
+symbolKind: "Interface"
+---
+Describes the site shortcut descriptor contract.
+
+## Properties
+
+### actions?
+
+> `readonly` `optional` **actions?**: readonly [`SiteActionShortcutDescriptor`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/SiteActionShortcutDescriptor/)[]
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/SiteActionShortcutDescriptor/"><code>readonly SiteActionShortcutDescriptor[]</code></a></span>
+
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:51](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L51)
+
+Provider-local actions added to the shared Shortcut preference page.
+
+### defaultKey?
+
+> `readonly` `optional` **defaultKey?**: [`string`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html)
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
+
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:49](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L49)
+
+Electron accelerator used until the user supplies an override.

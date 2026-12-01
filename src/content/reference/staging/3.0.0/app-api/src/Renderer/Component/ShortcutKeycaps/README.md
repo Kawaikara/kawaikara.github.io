@@ -1,0 +1,16 @@
+---
+title: "ShortcutKeycaps"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Renderer"
+description: "Declarations and symbol index for the Renderer/Component/ShortcutKeycaps module."
+displayPath: "Renderer/Component/ShortcutKeycaps"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Renderer/Component/ShortcutKeycaps/README.md"
+symbolKind: "Module"
+---
+## Functions
+
+- [ShortcutKeycaps](/api/staging/3.0.0/app/Renderer/Component/ShortcutKeycaps/functions/ShortcutKeycaps/)

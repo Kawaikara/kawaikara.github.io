@@ -1,0 +1,32 @@
+---
+title: "openBrowser()"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Main"
+description: "Defined in: src/Main/Platform/Linux/Browsers.ts:20"
+displayPath: "Main/Platform/Linux/Browsers"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Main/Platform/Linux/Browsers/functions/openBrowser.md"
+symbolKind: "Function"
+---
+> **openBrowser**(`executable`, `url`): `Promise`\<`void`\>
+
+Defined in: [src/Main/Platform/Linux/Browsers.ts:20](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Linux/Browsers.ts#L20)
+
+Starts the known executable without invoking a command shell.
+
+## Parameters
+
+### executable
+
+`string`
+
+### url
+
+`string`
+
+## Returns
+
+`Promise`\<`void`\>

@@ -1,0 +1,20 @@
+---
+title: "RightArrowIcon"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Renderer"
+description: "Declarations and symbol index for the Renderer/Component/RightArrowIcon module."
+displayPath: "Renderer/Component/RightArrowIcon"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Renderer/Component/RightArrowIcon/README.md"
+symbolKind: "Module"
+---
+## Interfaces
+
+- [RightArrowIconProps](/api/staging/3.0.0/app/Renderer/Component/RightArrowIcon/interfaces/RightArrowIconProps/)
+
+## Functions
+
+- [RightArrowIcon](/api/staging/3.0.0/app/Renderer/Component/RightArrowIcon/functions/RightArrowIcon/)

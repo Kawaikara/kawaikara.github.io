@@ -1,0 +1,26 @@
+---
+title: "SiteIconCacheProps"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Renderer"
+description: "Defined in: src/Renderer/Component/SiteIcon.tsx:11"
+displayPath: "Renderer/Component/SiteIcon"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Renderer/Component/SiteIcon/interfaces/SiteIconCacheProps.md"
+symbolKind: "Interface"
+---
+Describes the site icon cache props contract.
+
+## Properties
+
+### sites
+
+> `readonly` **sites**: readonly `Pick`\<[`SiteMenuItem`](/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/), `"id"` \| `"icon"` \| `"title"`\>[]
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/"><code>readonly Pick&lt;SiteMenuItem, &quot;id&quot; | &quot;icon&quot; | &quot;title&quot;&gt;[]</code></a></span>
+
+Defined in: [src/Renderer/Component/SiteIcon.tsx:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/Component/SiteIcon.tsx#L13)
+
+The sites value.

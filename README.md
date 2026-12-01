@@ -79,7 +79,12 @@ Artifact 구조, 번역 Sidecar, 무결성 및 Action 전달 규칙은
 Importer는 APP 설계 문서, 전체 내부 API, 같은 App Checkout의 Site API, Bundle
 계약과 Built-in Sites를 한 번에 가져옵니다. `stable`은 Git 태그를, `staging`은
 로컬 작업 트리를 사용할 수 있습니다. 공개 Snapshot은 선택한 App Commit에 포함된
-모든 Section을 원자적으로 생성해야 합니다.
+모든 Section을 원자적으로 생성해야 합니다. 원본 앱 checkout에 의존성을 먼저 설치하세요.
+Git ref를 가져올 때는 임시 checkout에서 `build:packages`가 있으면 실행하여
+타입 분석에 필요한 생성 소스를 준비합니다. `working-tree` 모드에서는 앱에서
+`pnpm build:packages`를 먼저 실행해야 합니다. TypeDoc과 Markdown 플러그인은 이 사이트의 동일한 설치본을 사용하되,
+TypeScript는 앱 checkout에서 로드합니다. 이렇게 해야 앱과 같은 DOM 타입으로
+검사하면서 TypeDoc의 reflection 인스턴스도 중복되지 않습니다.
 
 ```sh
 pnpm docs:import --source ../kawaikara/dev3 --ref v2.3.1 --channel stable
@@ -102,3 +107,17 @@ pnpm docs:import --source ../kawaikara/dev3 --ref working-tree --channel staging
 현재 `stable/2.3.1`은 태그 기반 스냅샷이고 `staging/3.0.0`의 Dev Preview는 가져오기 당시 로컬 작업 트리 스냅샷입니다. 앱의 코드·주석만 수정해 push해도 웹 문서가 자동으로 갱신되지는 않습니다. 문서 갱신에는 importer 재실행과 생성 결과의 push가 필요합니다.
 
 배포 시 최근 성공한 두 배포의 `_astro` 파일도 유지합니다. 캐시된 HTML이나 이미 열린 문서가 이전 CSS·JavaScript를 요청할 때 404로 화면이 깨지는 것을 줄입니다. 현재 빌드 자산 목록을 별도로 기록하여 이전 자산이 무한히 누적되지 않게 합니다. 이 보존 범위보다 오래된 탭은 새로고침이 필요할 수 있습니다.
+
+### Bundle 개발자 가이드
+
+Site API 사용법의 원본은 앱 저장소 `docs/Developer/BundleAuthoring/`이며,
+한국어 번역은 `docs/Developer/i18n/ko/BundleAuthoring/`에 있습니다. 앱에서
+`pnpm docs:bundles:check`로 예제를 검사한 뒤 위 `docs:import` 명령으로 해당 앱
+스냅샷 전체를 가져옵니다. 생성된 가이드만 수동으로 복사하지 않습니다.
+
+가이드가 포함된 기본 스냅샷에서는 문서 홈에 **번들 개발자 가이드** 카드가
+표시됩니다. Staging 3.0.0의 시작 경로는
+`/docs/staging/3.0.0/app/BundleAuthoring/`이며 한국어는
+`/docs/staging/3.0.0/app/i18n/ko/BundleAuthoring/`입니다. 앱 버전·언어 선택과
+검색은 기존 문서 경로를 사용합니다. 가이드가 없는 이전 스냅샷에는 새 경로를
+억지로 만들지 않습니다. 배포 전 `pnpm check`, `pnpm build`를 실행하세요.

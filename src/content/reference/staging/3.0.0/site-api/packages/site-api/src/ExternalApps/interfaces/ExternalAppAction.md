@@ -1,0 +1,36 @@
+---
+title: "ExternalAppAction"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Site API · ExternalApps"
+description: "Defined in: packages/site-api/src/ExternalApps.ts:15"
+displayPath: "ExternalApps"
+section: "site-api"
+sourceRef: "8d72d56"
+sourcePath: "packages/site-api/src/ExternalApps/interfaces/ExternalAppAction.md"
+symbolKind: "Interface"
+---
+An adapter-owned function, with no built-in media/download semantics.
+
+## Properties
+
+### id
+
+> `readonly` **id**: [`string`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html)
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
+
+Defined in: [packages/site-api/src/ExternalApps.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L17)
+
+Function name chosen by the external app.
+
+### permissions
+
+> `readonly` **permissions**: readonly `string`[]
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
+
+Defined in: [packages/site-api/src/ExternalApps.ts:19](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L19)
+
+Grants required to enable this action; other declared permissions remain optional.

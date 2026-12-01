@@ -1,0 +1,22 @@
+---
+title: "listFileSystemRoots()"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Main"
+description: "Defined in: src/Main/Platform/StorageDefaults.ts:49"
+displayPath: "Main/Platform/Darwin/Storage"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Main/Platform/Darwin/Storage/functions/listFileSystemRoots.md"
+symbolKind: "Function"
+---
+> **listFileSystemRoots**(): `Promise`\<`string`[]\>
+
+Defined in: [src/Main/Platform/StorageDefaults.ts:49](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/StorageDefaults.ts#L49)
+
+Enumerate accessible filesystem roots; Linux mount discovery is not implemented.
+
+## Returns
+
+`Promise`\<`string`[]\>

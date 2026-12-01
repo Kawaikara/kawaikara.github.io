@@ -7,7 +7,7 @@ category: "Built-in Sites"
 description: "Reference for bundled Site Providers, page injections, and bundle entry points shipped with Kawaikara."
 displayPath: ""
 section: "builtin-sites"
-sourceRef: "working-tree"
+sourceRef: "8d72d56"
 sourcePath: "README.md"
 symbolKind: "Overview"
 ---
@@ -17,17 +17,17 @@ symbolKind: "Overview"
 <a class="api-category-card" href="/api/staging/3.0.0/builtin-sites/categories/providers/">
   <strong>Providers</strong>
   <span data-doc-i18n>Site-specific navigation, login, playback, shortcut, and compatibility policies.</span>
-  <small data-api-counts>Class 18 · Interface 1 · Function 1 · Module 20 · Reference 1</small>
+  <small data-api-counts>Class 25 · Interface 1 · Function 1 · Variable 1 · Module 28 · Reference 1</small>
 </a>
 <a class="api-category-card" href="/api/staging/3.0.0/builtin-sites/categories/injection/">
   <strong>Injection</strong>
   <span data-doc-i18n>Scripts executed inside supported service pages.</span>
-  <small data-api-counts>Interface 4 · Function 7 · Type Alias 2 · Variable 3 · Module 7</small>
+  <small data-api-counts>Interface 4 · Function 10 · Type Alias 2 · Variable 3 · Module 9</small>
 </a>
 <a class="api-category-card" href="/api/staging/3.0.0/builtin-sites/categories/bundle-core/">
   <strong>Bundle Core</strong>
   <span data-doc-i18n>Built-in bundle manifest, registration, icons, and update entry points.</span>
-  <small data-api-counts>Class 1 · Interface 45 · Type Alias 18 · Variable 4 · Module 3 · Reference 2</small>
+  <small data-api-counts>Class 1 · Interface 81 · Function 2 · Type Alias 23 · Variable 5 · Module 6 · Reference 2</small>
 </a>
 </div>
 

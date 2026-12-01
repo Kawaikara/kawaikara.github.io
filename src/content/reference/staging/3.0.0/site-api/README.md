@@ -7,7 +7,7 @@ category: "Site API"
 description: "Reference for the Site API contracts used to implement Providers and Plugins."
 displayPath: ""
 section: "site-api"
-sourceRef: "working-tree"
+sourceRef: "8d72d56"
 sourcePath: "README.md"
 symbolKind: "Overview"
 ---
@@ -22,27 +22,27 @@ symbolKind: "Overview"
 <a class="api-category-card" href="/api/staging/3.0.0/site-api/categories/interfaces/">
   <strong>Interfaces</strong>
   <span data-doc-i18n>Provider, Plugin, viewer, context, and contribution contracts.</span>
-  <small data-api-counts>Interface 52</small>
+  <small data-api-counts>Interface 89</small>
 </a>
 <a class="api-category-card" href="/api/staging/3.0.0/site-api/categories/functions/">
   <strong>Functions</strong>
   <span data-doc-i18n>Factories, guards, serializers, decorators, and shared helpers.</span>
-  <small data-api-counts>Function 26</small>
+  <small data-api-counts>Function 43</small>
 </a>
 <a class="api-category-card" href="/api/staging/3.0.0/site-api/categories/type-aliases/">
   <strong>Type Aliases</strong>
   <span data-doc-i18n>Union types and callable contracts used across the Site API.</span>
-  <small data-api-counts>Type Alias 22</small>
+  <small data-api-counts>Type Alias 27</small>
 </a>
 <a class="api-category-card" href="/api/staging/3.0.0/site-api/categories/variables/">
   <strong>Variables</strong>
   <span data-doc-i18n>Published constants and supported action lists.</span>
-  <small data-api-counts>Variable 5</small>
+  <small data-api-counts>Variable 8</small>
 </a>
 <a class="api-category-card" href="/api/staging/3.0.0/site-api/categories/modules/">
   <strong>Modules</strong>
   <span data-doc-i18n>Module-level exports grouped by source file.</span>
-  <small data-api-counts>Module 11</small>
+  <small data-api-counts>Module 18</small>
 </a>
 <a class="api-category-card" href="/api/staging/3.0.0/site-api/categories/references/">
   <strong>References</strong>

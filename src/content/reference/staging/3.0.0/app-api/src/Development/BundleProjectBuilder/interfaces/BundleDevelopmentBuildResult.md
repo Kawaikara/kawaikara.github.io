@@ -1,0 +1,48 @@
+---
+title: "BundleDevelopmentBuildResult"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Development"
+description: "Defined in: src/Development/BundleProjectBuilder.ts:22"
+displayPath: "Development/BundleProjectBuilder"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Development/BundleProjectBuilder/interfaces/BundleDevelopmentBuildResult.md"
+symbolKind: "Interface"
+---
+Describes the bundle development build result contract.
+
+## Properties
+
+### builtAt
+
+> `readonly` **builtAt**: [`string`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html)
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
+
+Defined in: [src/Development/BundleProjectBuilder.ts:28](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectBuilder.ts#L28)
+
+The built at value.
+
+### revision
+
+> `readonly` **revision**: [`string`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html)
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
+
+Defined in: [src/Development/BundleProjectBuilder.ts:24](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectBuilder.ts#L24)
+
+The revision value.
+
+***
+
+### rootPath
+
+> `readonly` **rootPath**: [`string`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html)
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
+
+Defined in: [src/Development/BundleProjectBuilder.ts:26](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectBuilder.ts#L26)
+
+The root path value.

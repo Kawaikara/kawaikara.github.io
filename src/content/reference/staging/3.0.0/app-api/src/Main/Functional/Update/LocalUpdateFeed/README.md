@@ -1,0 +1,16 @@
+---
+title: "LocalUpdateFeed"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Main"
+description: "Declarations and symbol index for the Main/Functional/Update/LocalUpdateFeed module."
+displayPath: "Main/Functional/Update/LocalUpdateFeed"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Main/Functional/Update/LocalUpdateFeed/README.md"
+symbolKind: "Module"
+---
+## Functions
+
+- [resolveLocalUpdateFeed](/api/staging/3.0.0/app/Main/Functional/Update/LocalUpdateFeed/functions/resolveLocalUpdateFeed/)

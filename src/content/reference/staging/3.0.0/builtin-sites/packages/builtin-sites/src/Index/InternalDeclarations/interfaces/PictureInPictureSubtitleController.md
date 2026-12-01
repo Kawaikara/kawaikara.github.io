@@ -1,0 +1,46 @@
+---
+title: "PictureInPictureSubtitleController"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Built-in Sites · Index"
+description: "Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PictureInPictureSubtitles.d.ts:2"
+displayPath: "Index/InternalDeclarations"
+section: "builtin-sites"
+sourceRef: "8d72d56"
+sourcePath: "packages/builtin-sites/src/Index/InternalDeclarations/interfaces/PictureInPictureSubtitleController.md"
+symbolKind: "Interface"
+---
+A Provider-owned adapter, created once per active PiP player frame.
+
+## Methods
+
+### dispose()
+
+> **dispose**(): `void` \| `Promise`\<`void`\>
+
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PictureInPictureSubtitles.d.ts:6](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PictureInPictureSubtitles.d.ts#L6)
+
+Restore changed styles and release observers/listeners. Must be idempotent.
+
+#### Returns
+
+`void` \| `Promise`\<`void`\>
+
+### setScale()
+
+> **setScale**(`scale`): `void` \| `Promise`\<`void`\>
+
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PictureInPictureSubtitles.d.ts:4](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PictureInPictureSubtitles.d.ts#L4)
+
+Apply an absolute multiplier (1 = the player's original subtitle size).
+
+#### Parameters
+
+##### scale
+
+`number`
+
+#### Returns
+
+`void` \| `Promise`\<`void`\>

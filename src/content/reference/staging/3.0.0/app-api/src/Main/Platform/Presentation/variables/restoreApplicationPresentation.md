@@ -1,0 +1,24 @@
+---
+title: "restoreApplicationPresentation"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Main"
+description: "Defined in: src/Main/Platform/Presentation.ts:17"
+displayPath: "Main/Platform/Presentation"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Main/Platform/Presentation/variables/restoreApplicationPresentation.md"
+symbolKind: "Variable"
+---
+> `const` **restoreApplicationPresentation**: () => `Promise`\<`void`\> = `implementation.restoreApplicationPresentation`
+
+Defined in: [src/Main/Platform/Presentation.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Presentation.ts#L17)
+
+Restore the application to normal task switching and Dock presentation.
+
+Restore the application to normal task switching and Dock presentation.
+
+## Returns
+
+`Promise`\<`void`\>

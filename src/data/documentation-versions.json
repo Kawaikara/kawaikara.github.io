@@ -134,6 +134,31 @@
             ]
           },
           {
+            "title": "BundleAuthoring",
+            "items": [
+              {
+                "href": "/docs/staging/3.0.0/app/BundleAuthoring/FirstBundle/",
+                "title": "Your First Bundle"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/BundleAuthoring/PageAndSettings/",
+                "title": "Page Scripts and Settings"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/BundleAuthoring/PluginsAndPlayback/",
+                "title": "Plugins and Playback"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/BundleAuthoring/TestingAndRelease/",
+                "title": "Testing and Releasing a Bundle"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/BundleAuthoring/",
+                "title": "Site API for Bundle Authors"
+              }
+            ]
+          },
+          {
             "title": "Architecture",
             "items": [
               {
@@ -155,6 +180,26 @@
               {
                 "href": "/docs/staging/3.0.0/app/Architecture/Bundle/",
                 "title": "Bundle, Provider, and Plugin"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/Architecture/DragDrop/",
+                "title": "Provider-registered drag and drop"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/Architecture/Platform/",
+                "title": "Platform and Native Integration"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/Architecture/ExternalApps/",
+                "title": "External Apps: Discovery and Communication"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/Architecture/ProviderWebExtension/",
+                "title": "Provider WebExtension adapter contract"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/Architecture/WindowOwnership/",
+                "title": "Window Ownership and Application Coordination"
               }
             ]
           },
@@ -164,6 +209,10 @@
               {
                 "href": "/docs/staging/3.0.0/app/Documentation/ExportAndLocalization/",
                 "title": "Documentation Snapshot and Localization"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/Documentation/SourceComments/",
+                "title": "Source Comment Contracts"
               }
             ]
           },
@@ -188,12 +237,20 @@
                 "title": "Overlay and Preferences"
               },
               {
+                "href": "/docs/staging/3.0.0/app/Features/1.MacOSPictureInPicture/",
+                "title": "macOS Picture in Picture presentation"
+              },
+              {
                 "href": "/docs/staging/3.0.0/app/Features/PictureInPicture/",
                 "title": "Unified Picture in Picture"
               },
               {
                 "href": "/docs/staging/3.0.0/app/Features/VideoAndDownloads/",
                 "title": "Video View and External Downloader"
+              },
+              {
+                "href": "/docs/staging/3.0.0/app/Features/UpdateTesting/",
+                "title": "Local Nightly update testing"
               }
             ]
           },
@@ -224,6 +281,15 @@
               {
                 "href": "/docs/staging/3.0.0/app/build/BuildAndRelease/",
                 "title": "Build and Release Guide"
+              }
+            ]
+          },
+          {
+            "title": "ExternalApps",
+            "items": [
+              {
+                "href": "/docs/staging/3.0.0/app/ExternalApps/",
+                "title": "External app developer guide"
               }
             ]
           }
@@ -327,10 +393,10 @@
         ]
       },
       "sections": {
-        "app-api": 646,
-        "app-design": 22,
-        "builtin-sites": 144,
-        "site-api": 129
+        "app-api": 1961,
+        "app-design": 46,
+        "builtin-sites": 213,
+        "site-api": 198
       },
       "bundles": [
         {
@@ -340,9 +406,9 @@
         }
       ],
       "siteApiVersion": "1.0.0",
-      "sourceCommit": "08438577c78669aaff7aa0382add023bc1a47971",
-      "sourceDirty": true,
-      "sourceRef": "working-tree",
+      "sourceCommit": "8d72d56f8b0293f6e8e89811a12cf01bf840ca30",
+      "sourceDirty": false,
+      "sourceRef": "8d72d56",
       "version": "3.0.0"
     }
   ]

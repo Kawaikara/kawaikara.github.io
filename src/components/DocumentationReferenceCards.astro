@@ -6,7 +6,17 @@ import {
 } from '../data/documentation';
 
 const version = defaultDocumentationVersion;
+const bundleGuide = version?.navigation?.['app-design']
+  ?.flatMap((group) => group.items)
+  .find((item) => item.href.endsWith('/BundleAuthoring/'));
 const cards = version ? [
+  ...(bundleGuide ? [{
+    description: '첫 Bundle부터 페이지 주입, 설정, Plugin과 배포까지',
+    descriptionKey: 'docs.home.reference.bundleGuide.description',
+    href: bundleGuide.href,
+    title: '번들 개발자 가이드',
+    titleKey: 'docs.home.reference.bundleGuide.title',
+  }] : []),
   {
     description: `Kawaikara ${version.version}의 구조와 런타임 설계`,
     descriptionKey: 'docs.home.reference.design.description',

@@ -1,0 +1,40 @@
+---
+title: "resolveDataRootSelection()"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Main"
+description: "Defined in: src/Main/Platform/StorageDefaults.ts:13"
+displayPath: "Main/Platform/Linux/Storage"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Main/Platform/Linux/Storage/functions/resolveDataRootSelection.md"
+symbolKind: "Function"
+---
+> **resolveDataRootSelection**(`input`, `productName`, `executablePath`, `activeRoot`): `string`
+
+Defined in: [src/Main/Platform/StorageDefaults.ts:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/StorageDefaults.ts#L13)
+
+Reject relocation when no native data-locator integration is available.
+
+## Parameters
+
+### input
+
+`string`
+
+### productName
+
+`string`
+
+### executablePath
+
+`string`
+
+### activeRoot
+
+`string`
+
+## Returns
+
+`string`

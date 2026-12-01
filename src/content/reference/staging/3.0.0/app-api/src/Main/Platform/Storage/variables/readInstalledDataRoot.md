@@ -1,0 +1,42 @@
+---
+title: "readInstalledDataRoot"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Main"
+description: "Defined in: src/Main/Platform/Storage.ts:17"
+displayPath: "Main/Platform/Storage"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Main/Platform/Storage/variables/readInstalledDataRoot.md"
+symbolKind: "Variable"
+---
+> `const` **readInstalledDataRoot**: (`appData`, `appId`, `productName`, `executablePath`) => `string` \| `undefined` = `implementation.readInstalledDataRoot`
+
+Defined in: [src/Main/Platform/Storage.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Storage.ts#L17)
+
+Read an installed application data locator.
+
+Standard profile locations do not use an installer-owned data locator.
+
+## Parameters
+
+### appData
+
+`string`
+
+### appId
+
+`string`
+
+### productName
+
+`string`
+
+### executablePath
+
+`string`
+
+## Returns
+
+`string` \| `undefined`

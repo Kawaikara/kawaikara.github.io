@@ -1,4 +1,5 @@
 import { spawnSync } from 'node:child_process';
+import { createRequire } from 'node:module';
 import {
   access,
   cp,
@@ -20,7 +21,8 @@ import { fileURLToPath } from 'node:url';
 const siteRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentRoot = path.join(siteRoot, 'src/content/reference');
 const manifestPath = path.join(siteRoot, 'src/data/documentation-versions.json');
-const typedocBin = path.join(siteRoot, 'node_modules/.bin/typedoc');
+const typedocRunner = path.join(siteRoot, 'scripts/run-typedoc.mjs');
+const siteRequire = createRequire(import.meta.url);
 const typedocInternalSegment = '-internal-';
 const internalDeclarationsSegment = 'InternalDeclarations';
 
@@ -775,6 +777,7 @@ async function createDesignNavigation({ appVersion, channel, sectionRoot }) {
 
   const preferredGroups = [
     'Overview',
+    'BundleAuthoring',
     'Architecture',
     'Documentation',
     'General',
@@ -898,12 +901,14 @@ function runTypeDoc({ entryPoints, output, repositoryUrl, sourceRef, sourceRoot,
         '--gitRevision', sourceRef,
         '--sourceLinkTemplate', `${repositoryUrl}/blob/{gitRevision}/${sourcePathPrefix}{path}#L{line}`,
       ];
-  run(typedocBin, [
+  run(process.execPath, [
+    typedocRunner,
+    sourceRoot,
     ...entryPoints,
     '--entryPointStrategy', 'expand',
     '--tsconfig', tsconfig,
-    '--plugin', 'typedoc-plugin-markdown',
-    '--plugin', 'typedoc-plugin-missing-exports',
+    '--plugin', siteRequire.resolve('typedoc-plugin-markdown'),
+    '--plugin', siteRequire.resolve('typedoc-plugin-missing-exports'),
     '--out', output,
     '--readme', 'none',
     '--excludePrivate', 'false',
@@ -942,6 +947,10 @@ async function main() {
 
   try {
     const packageJson = await readJson(path.join(preparedSource.root, 'package.json'));
+    // Git archives omit generated sources required by the App's type graph.
+    if (options.ref !== 'working-tree' && packageJson.scripts?.['build:packages']) {
+      run('pnpm', ['build:packages'], { cwd: preparedSource.root });
+    }
     const repositoryUrl = normalizeRepositoryUrl(run(
       'git',
       ['config', '--get', 'remote.origin.url'],

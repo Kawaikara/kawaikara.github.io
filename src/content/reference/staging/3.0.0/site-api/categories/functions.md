@@ -7,35 +7,52 @@ category: "Site API · categories"
 description: "Modules and symbols in the Functions area of Site API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/functions"
 section: "site-api"
-sourceRef: "working-tree"
+sourceRef: "8d72d56"
 sourcePath: "categories/functions.md"
 symbolKind: "Reference"
 ---
 ## Functions
 
-- [createChromiumClientHints()](/api/staging/3.0.0/site-api/SiteUtilities/functions/createChromiumClientHints/) — Creates the chromium client hints.
-- [createChromiumUserAgent()](/api/staging/3.0.0/site-api/SiteUtilities/functions/createChromiumUserAgent/) — Creates the chromium user agent.
-- [createExternalLoginFlow()](/api/staging/3.0.0/site-api/ExternalLoginFlow/functions/createExternalLoginFlow/) — Registers a standard login-button bridge and owns pending-state, external browser cleanup, reinjection, and diagnostics for its lifetime.
-- [createGitHubReleaseBundleUpdateResolver()](/api/staging/3.0.0/site-api/BundleUpdates/functions/createGitHubReleaseBundleUpdateResolver/) — Create a credential-free GitHub Releases Bundle update resolver.
-- [createLoginControlInjection()](/api/staging/3.0.0/site-api/SiteUtilities/functions/createLoginControlInjection/) — Builds the standard external-login control bridge used by remote pages. createExternalLoginFlow() in site-api/ExternalLoginFlow.ts is the only runtime caller: it registers the result with the active Provider's SitePagePipeline. Built-in Netflix and CoupangPlay Providers construct that flow, but do not execute installLoginControl() directly.
-- [defineBundle()](/api/staging/3.0.0/site-api/Plugin/functions/defineBundle/) — Performs the define bundle operation.
-- [definePlugin()](/api/staging/3.0.0/site-api/Plugin/functions/definePlugin/) — Performs the define plugin operation.
-- [defineProvider()](/api/staging/3.0.0/site-api/Plugin/functions/defineProvider/) — Performs the define provider operation.
-- [defineProviderLocale()](/api/staging/3.0.0/site-api/Locale/functions/defineProviderLocale/) — Defines a typed Provider locale resource loaded from locale.json.
-- [getPluginMetadata()](/api/staging/3.0.0/site-api/Decorators/functions/getPluginMetadata/) — Returns the plugin metadata.
-- [getProviderMetadata()](/api/staging/3.0.0/site-api/Decorators/functions/getProviderMetadata/) — Returns the provider metadata.
-- [isBundleDefinition()](/api/staging/3.0.0/site-api/Plugin/functions/isBundleDefinition/) — Determines whether the bundle definition condition applies.
-- [isSiteLoginNavigation()](/api/staging/3.0.0/site-api/SiteUtilities/functions/isSiteLoginNavigation/) — Determines whether the site login navigation condition applies.
-- [matchesSiteUrlHost()](/api/staging/3.0.0/site-api/SiteUtilities/functions/matchesSiteUrlHost/) — Performs the matches site URL host operation.
-- [normalizeShortFormVideoPublisher()](/api/staging/3.0.0/site-api/ShortFormVideo/functions/normalizeShortFormVideoPublisher/) — Normalizes the short form video publisher.
-- [plugin()](/api/staging/3.0.0/site-api/Decorators/functions/plugin/) — Performs the plugin operation.
-- [provider()](/api/staging/3.0.0/site-api/Decorators/functions/provider/) — Performs the provider operation.
-- [readShortFormVideoAutoAdvance()](/api/staging/3.0.0/site-api/ShortFormVideo/functions/readShortFormVideoAutoAdvance/) — Reads the short form video auto advance.
-- [readShortFormVideoBannedPublishers()](/api/staging/3.0.0/site-api/ShortFormVideo/functions/readShortFormVideoBannedPublishers/) — Reads the short form video banned publishers.
-- [resolveLocaleVariant()](/api/staging/3.0.0/site-api/SiteUtilities/functions/resolveLocaleVariant/) — Resolves the locale variant.
-- [resolveShortFormVideoCommand()](/api/staging/3.0.0/site-api/ShortFormVideo/functions/resolveShortFormVideoCommand/) — Resolves the short form video command.
-- [serializePageInjection()](/api/staging/3.0.0/site-api/SiteUtilities/functions/serializePageInjection/) — Serialize a self-contained page-world entry point.
-- [serializePageInjectionWithOptions()](/api/staging/3.0.0/site-api/SiteUtilities/functions/serializePageInjectionWithOptions/) — Serialize a self-contained page-world entry point and JSON-safe options.
-- [setRequestHeader()](/api/staging/3.0.0/site-api/SiteUtilities/functions/setRequestHeader/) — Sets the request header.
-- [webAuthenticationPolicy()](/api/staging/3.0.0/site-api/SiteUtilities/functions/webAuthenticationPolicy/) — Keep web OAuth in a child window that shares the Provider Session. Sending these URLs to the main viewer breaks opener/callback flows, while opening the system browser loses the Electron Session that must receive the result.
-- [webPopupPolicy()](/api/staging/3.0.0/site-api/SiteUtilities/functions/webPopupPolicy/) — Performs the web popup policy operation.
+- [createChromiumClientHints()](/api/staging/3.0.0/site-api/SiteUtilities/functions/createChromiumClientHints/) — Defined in: packages/site-api/src/SiteUtilities.ts:101
+- [createChromiumUserAgent()](/api/staging/3.0.0/site-api/SiteUtilities/functions/createChromiumUserAgent/) — Defined in: packages/site-api/src/SiteUtilities.ts:96
+- [createExternalLoginFlow()](/api/staging/3.0.0/site-api/ExternalLoginFlow/functions/createExternalLoginFlow/) — Defined in: packages/site-api/src/ExternalLoginFlow.ts:31
+- [createGitHubReleaseBundleUpdateResolver()](/api/staging/3.0.0/site-api/BundleUpdates/functions/createGitHubReleaseBundleUpdateResolver/) — Defined in: packages/site-api/src/BundleUpdates.ts:30
+- [createLoginControlInjection()](/api/staging/3.0.0/site-api/SiteUtilities/functions/createLoginControlInjection/) — Defined in: packages/site-api/src/SiteUtilities.ts:162
+- [defineBundle()](/api/staging/3.0.0/site-api/Plugin/functions/defineBundle/) — Defined in: packages/site-api/src/Plugin.ts:381
+- [defineCapability()](/api/staging/3.0.0/site-api/PluginAPI/functions/defineCapability/) — Defined in: packages/site-api/src/PluginAPI.ts:26
+- [definePlugin()](/api/staging/3.0.0/site-api/Plugin/functions/definePlugin/) — Defined in: packages/site-api/src/Plugin.ts:325
+- [defineProvider()](/api/staging/3.0.0/site-api/Plugin/functions/defineProvider/) — Defined in: packages/site-api/src/Plugin.ts:340
+- [defineProviderLocale()](/api/staging/3.0.0/site-api/Locale/functions/defineProviderLocale/) — Defined in: packages/site-api/src/Locale.ts:29
+- [getPluginMetadata()](/api/staging/3.0.0/site-api/Decorators/functions/getPluginMetadata/) — Defined in: packages/site-api/src/Decorators.ts:63
+- [getProviderMetadata()](/api/staging/3.0.0/site-api/Decorators/functions/getProviderMetadata/) — Defined in: packages/site-api/src/Decorators.ts:28
+- [hasHttpScheme()](/api/staging/3.0.0/site-api/TextValidation/functions/hasHttpScheme/) — Defined in: packages/site-api/src/TextValidation.ts:12
+- [hasSupportedProviderIconSource()](/api/staging/3.0.0/site-api/TextValidation/functions/hasSupportedProviderIconSource/) — Defined in: packages/site-api/src/TextValidation.ts:37
+- [isBlankPopupUrl()](/api/staging/3.0.0/site-api/TextValidation/functions/isBlankPopupUrl/) — Defined in: packages/site-api/src/TextValidation.ts:7
+- [isBrowserClassList()](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserClassList/) — Defined in: packages/site-api/src/TextValidation.ts:22
+- [isBrowserLocaleKey()](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserLocaleKey/) — Defined in: packages/site-api/src/TextValidation.ts:17
+- [isBrowserProviderHost()](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserProviderHost/) — Defined in: packages/site-api/src/TextValidation.ts:32
+- [isBrowserProviderId()](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserProviderId/) — Defined in: packages/site-api/src/TextValidation.ts:27
+- [isBundleDefinition()](/api/staging/3.0.0/site-api/Plugin/functions/isBundleDefinition/) — Defined in: packages/site-api/src/Plugin.ts:412
+- [isGitHubRepositoryPath()](/api/staging/3.0.0/site-api/TextValidation/functions/isGitHubRepositoryPath/) — Defined in: packages/site-api/src/TextValidation.ts:2
+- [isProviderIcon()](/api/staging/3.0.0/site-api/TextValidation/functions/isProviderIcon/) — Defined in: packages/site-api/src/TextValidation.ts:44
+- [isSiteLoginNavigation()](/api/staging/3.0.0/site-api/SiteUtilities/functions/isSiteLoginNavigation/) — Defined in: packages/site-api/src/SiteUtilities.ts:55
+- [matchesSiteUrlHost()](/api/staging/3.0.0/site-api/SiteUtilities/functions/matchesSiteUrlHost/) — Defined in: packages/site-api/src/SiteUtilities.ts:42
+- [normalizeShortFormVideoPublisher()](/api/staging/3.0.0/site-api/ShortFormVideo/functions/normalizeShortFormVideoPublisher/) — Defined in: packages/site-api/src/ShortFormVideo.ts:103
+- [plugin()](/api/staging/3.0.0/site-api/Decorators/functions/plugin/) — Defined in: packages/site-api/src/Decorators.ts:37
+- [provider()](/api/staging/3.0.0/site-api/Decorators/functions/provider/) — Defined in: packages/site-api/src/Decorators.ts:14
+- [readShortFormVideoAutoAdvance()](/api/staging/3.0.0/site-api/ShortFormVideo/functions/readShortFormVideoAutoAdvance/) — Defined in: packages/site-api/src/ShortFormVideo.ts:84
+- [readShortFormVideoBannedPublishers()](/api/staging/3.0.0/site-api/ShortFormVideo/functions/readShortFormVideoBannedPublishers/) — Defined in: packages/site-api/src/ShortFormVideo.ts:93
+- [resolveLocaleVariant()](/api/staging/3.0.0/site-api/SiteUtilities/functions/resolveLocaleVariant/) — Defined in: packages/site-api/src/SiteUtilities.ts:113
+- [resolveShortFormVideoCommand()](/api/staging/3.0.0/site-api/ShortFormVideo/functions/resolveShortFormVideoCommand/) — Defined in: packages/site-api/src/ShortFormVideo.ts:72
+- [resolveWebExtensionProvider()](/api/staging/3.0.0/site-api/WebExtension/functions/resolveWebExtensionProvider/) — Defined in: packages/site-api/src/WebExtension.ts:475
+- [serializePageInjection()](/api/staging/3.0.0/site-api/SiteUtilities/functions/serializePageInjection/) — Defined in: packages/site-api/src/SiteUtilities.ts:131
+- [serializePageInjectionWithOptions()](/api/staging/3.0.0/site-api/SiteUtilities/functions/serializePageInjectionWithOptions/) — Defined in: packages/site-api/src/SiteUtilities.ts:136
+- [setRequestHeader()](/api/staging/3.0.0/site-api/SiteUtilities/functions/setRequestHeader/) — Defined in: packages/site-api/src/SiteUtilities.ts:84
+- [validateWebExtensionBrowserResult()](/api/staging/3.0.0/site-api/WebExtension/functions/validateWebExtensionBrowserResult/) — Defined in: packages/site-api/src/WebExtension.ts:534
+- [validateWebExtensionDescriptor()](/api/staging/3.0.0/site-api/WebExtension/functions/validateWebExtensionDescriptor/) — Defined in: packages/site-api/src/WebExtension.ts:275
+- [validateWebExtensionProviders()](/api/staging/3.0.0/site-api/WebExtension/functions/validateWebExtensionProviders/) — Defined in: packages/site-api/src/WebExtension.ts:422
+- [webAuthenticationPolicy()](/api/staging/3.0.0/site-api/SiteUtilities/functions/webAuthenticationPolicy/) — Defined in: packages/site-api/src/SiteUtilities.ts:31
+- [webExtensionItemTitle()](/api/staging/3.0.0/site-api/WebExtension/functions/webExtensionItemTitle/) — Defined in: packages/site-api/src/WebExtension.ts:146
+- [webExtensionPermissionKey()](/api/staging/3.0.0/site-api/WebExtension/functions/webExtensionPermissionKey/) — Defined in: packages/site-api/src/WebExtension.ts:514
+- [webExtensionSettings()](/api/staging/3.0.0/site-api/WebExtension/functions/webExtensionSettings/) — Defined in: packages/site-api/src/WebExtension.ts:454
+- [webPopupPolicy()](/api/staging/3.0.0/site-api/SiteUtilities/functions/webPopupPolicy/) — Defined in: packages/site-api/src/SiteUtilities.ts:16

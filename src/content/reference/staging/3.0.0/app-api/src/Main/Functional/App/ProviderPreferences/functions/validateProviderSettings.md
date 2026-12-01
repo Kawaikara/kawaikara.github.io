@@ -1,0 +1,28 @@
+---
+title: "validateProviderSettings()"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Main"
+description: "Defined in: src/Main/Functional/App/ProviderPreferences.ts:12"
+displayPath: "Main/Functional/App/ProviderPreferences"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Main/Functional/App/ProviderPreferences/functions/validateProviderSettings.md"
+symbolKind: "Function"
+---
+> **validateProviderSettings**(`value`): `Readonly`\<`Record`\<`string`, `Readonly`\<`Record`\<`string`, [`ProviderSettingValue`](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/InternalDeclarations/type-aliases/ProviderSettingValue/)\>\>\>\>
+
+Defined in: [src/Main/Functional/App/ProviderPreferences.ts:12](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/App/ProviderPreferences.ts#L12)
+
+Restores bounded Provider settings, discarding invalid values and empty providers.
+
+## Parameters
+
+### value
+
+`unknown`
+
+## Returns
+
+`Readonly`\<`Record`\<`string`, `Readonly`\<`Record`\<`string`, [`ProviderSettingValue`](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/InternalDeclarations/type-aliases/ProviderSettingValue/)\>\>\>\>

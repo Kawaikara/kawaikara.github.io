@@ -1,0 +1,22 @@
+---
+title: "shouldInstallUpdateSilently()"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Main"
+description: "Defined in: src/Main/Platform/Darwin/Updates.ts:14"
+displayPath: "Main/Platform/Darwin/Updates"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Main/Platform/Darwin/Updates/functions/shouldInstallUpdateSilently.md"
+symbolKind: "Function"
+---
+> **shouldInstallUpdateSilently**(): `boolean`
+
+Defined in: [src/Main/Platform/Darwin/Updates.ts:14](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Darwin/Updates.ts#L14)
+
+In-app consent replaces the NSIS wizard; other updaters retain their native behavior.
+
+## Returns
+
+`boolean`

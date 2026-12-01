@@ -38,6 +38,12 @@ const pluralKindLabels: Record<Locale, Record<string, string>> = {
 
 const exactTranslations: Record<Exclude<Locale, 'en'>, Record<string, string>> = {
   ko: {
+    BundleAuthoring: '번들 개발',
+    'Site API for Bundle Authors': '번들 개발자를 위한 Site API',
+    'Your First Bundle': '첫 Bundle 만들기',
+    'Page Scripts and Settings': '페이지 스크립트와 설정',
+    'Plugins and Playback': 'Plugin과 재생 제어',
+    'Testing and Releasing a Bundle': 'Bundle 테스트와 배포',
     'Architecture Overview': '아키텍처 개요',
     'Logging and Diagnostics': '로깅과 진단',
     'Runtime and Lifecycle': '런타임과 생명주기',
@@ -74,6 +80,12 @@ const exactTranslations: Record<Exclude<Locale, 'en'>, Record<string, string>> =
     'Internal declarations': '내부 선언',
   },
   ja: {
+    BundleAuthoring: 'Bundle 開発',
+    'Site API for Bundle Authors': 'Bundle 開発者向け Site API',
+    'Your First Bundle': '初めての Bundle',
+    'Page Scripts and Settings': 'ページスクリプトと設定',
+    'Plugins and Playback': 'Plugin と再生制御',
+    'Testing and Releasing a Bundle': 'Bundle のテストと配布',
     'Architecture Overview': 'アーキテクチャ概要',
     'Logging and Diagnostics': 'ログと診断',
     'Runtime and Lifecycle': 'ランタイムとライフサイクル',

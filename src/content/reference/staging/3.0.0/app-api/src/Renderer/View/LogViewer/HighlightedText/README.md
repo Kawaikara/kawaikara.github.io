@@ -1,0 +1,20 @@
+---
+title: "HighlightedText"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Renderer"
+description: "Declarations and symbol index for the Renderer/View/LogViewer/HighlightedText module."
+displayPath: "Renderer/View/LogViewer/HighlightedText"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Renderer/View/LogViewer/HighlightedText/README.md"
+symbolKind: "Module"
+---
+## Interfaces
+
+- [HighlightedTextProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/HighlightedText/interfaces/HighlightedTextProps/)
+
+## Functions
+
+- [HighlightedText](/api/staging/3.0.0/app/Renderer/View/LogViewer/HighlightedText/functions/HighlightedText/)

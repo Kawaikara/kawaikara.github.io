@@ -1,0 +1,22 @@
+---
+title: "DisposeIpc"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Source API · Main"
+description: "Defined in: src/Main/Functional/IPC/IpcBindings.ts:5"
+displayPath: "Main/Functional/IPC/IpcBindings"
+section: "app-api"
+sourceRef: "8d72d56"
+sourcePath: "src/Main/Functional/IPC/IpcBindings/type-aliases/DisposeIpc.md"
+symbolKind: "Type Alias"
+---
+> **DisposeIpc** = () => `void`
+
+Defined in: [src/Main/Functional/IPC/IpcBindings.ts:5](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/IPC/IpcBindings.ts#L5)
+
+Releases one group of IPC handlers, events, and subscriptions.
+
+## Returns
+
+`void`

@@ -1,0 +1,24 @@
+---
+title: "TextValidation"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Site API · TextValidation"
+description: "Declarations and symbol index for the TextValidation module."
+displayPath: "TextValidation"
+section: "site-api"
+sourceRef: "8d72d56"
+sourcePath: "packages/site-api/src/TextValidation/README.md"
+symbolKind: "Module"
+---
+## Functions
+
+- [hasHttpScheme](/api/staging/3.0.0/site-api/TextValidation/functions/hasHttpScheme/)
+- [hasSupportedProviderIconSource](/api/staging/3.0.0/site-api/TextValidation/functions/hasSupportedProviderIconSource/)
+- [isBlankPopupUrl](/api/staging/3.0.0/site-api/TextValidation/functions/isBlankPopupUrl/)
+- [isBrowserClassList](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserClassList/)
+- [isBrowserLocaleKey](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserLocaleKey/)
+- [isBrowserProviderHost](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserProviderHost/)
+- [isBrowserProviderId](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserProviderId/)
+- [isGitHubRepositoryPath](/api/staging/3.0.0/site-api/TextValidation/functions/isGitHubRepositoryPath/)
+- [isProviderIcon](/api/staging/3.0.0/site-api/TextValidation/functions/isProviderIcon/)
