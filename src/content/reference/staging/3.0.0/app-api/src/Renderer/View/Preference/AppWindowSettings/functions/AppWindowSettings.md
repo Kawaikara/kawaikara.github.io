@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/AppWindowSettings.tsx:19"
+description: "Startup-only app window controls above the independent PiP settings."
 displayPath: "Renderer/View/Preference/AppWindowSettings"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/AppWindowSettings/functions/AppWindowSettings.md"
 symbolKind: "Function"
 ---
 > **AppWindowSettings**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/AppWindowSettings.tsx:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/AppWindowSettings.tsx#L19)
+Defined in: [src/Renderer/View/Preference/AppWindowSettings.tsx:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/AppWindowSettings.tsx#L19)
 
 Startup-only app window controls above the independent PiP settings.
 

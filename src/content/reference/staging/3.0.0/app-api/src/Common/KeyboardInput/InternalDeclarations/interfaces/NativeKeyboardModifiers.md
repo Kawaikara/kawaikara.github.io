@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/KeyboardInput.ts:13"
+description: "Native modifier flags without a dependency on the Electron runtime or its global types."
 displayPath: "Common/KeyboardInput/InternalDeclarations"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/KeyboardInput/InternalDeclarations/interfaces/NativeKeyboardModifiers.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/KeyboardInput.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KeyboardInput.ts#L13)
+
 Native modifier flags without a dependency on the Electron runtime or its global types.
 
 ## Properties
@@ -21,7 +23,7 @@ Native modifier flags without a dependency on the Electron runtime or its global
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/KeyboardInput.ts:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/KeyboardInput.ts#L19)
+Defined in: [src/Common/KeyboardInput.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KeyboardInput.ts#L19)
 
 Alt/Option modifier state.
 
@@ -31,7 +33,7 @@ Alt/Option modifier state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/KeyboardInput.ts:15](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/KeyboardInput.ts#L15)
+Defined in: [src/Common/KeyboardInput.ts:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KeyboardInput.ts#L15)
 
 Control modifier state.
 
@@ -43,7 +45,7 @@ Control modifier state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/KeyboardInput.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/KeyboardInput.ts#L17)
+Defined in: [src/Common/KeyboardInput.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KeyboardInput.ts#L17)
 
 Command/Windows modifier state.
 
@@ -55,6 +57,6 @@ Command/Windows modifier state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/KeyboardInput.ts:21](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/KeyboardInput.ts#L21)
+Defined in: [src/Common/KeyboardInput.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KeyboardInput.ts#L21)
 
 Shift modifier state.

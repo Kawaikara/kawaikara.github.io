@@ -8,6 +8,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
+    "test": "node --test tests/*.test.mjs",
     "docs:links": "node scripts/check-site-api-links.mjs",
     "docs:diagrams": "node scripts/check-mermaid.mjs",
     "docs:import": "node scripts/import-documentation.mjs"

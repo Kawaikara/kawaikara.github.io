@@ -7,7 +7,7 @@ category: "APP Design · BundleAuthoring"
 description: "공개 계약인 @kawaikara/site-api로 설치 가능한 .kawai Bundle을 만듭니다. Kawaikara 앱 내부 코드를 수정할 필요는 없습니다."
 displayPath: "BundleAuthoring"
 section: "app-design"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "i18n/ko/BundleAuthoring/README.md"
 symbolKind: "Guide"
 ---
@@ -21,6 +21,8 @@ symbolKind: "Guide"
 2. [페이지 스크립트와 설정](/docs/staging/3.0.0/app/i18n/ko/BundleAuthoring/PageAndSettings/): 실행 환경, 주입, 설정과 자원 정리.
 3. [Plugin과 재생 제어](/docs/staging/3.0.0/app/i18n/ko/BundleAuthoring/PluginsAndPlayback/): 선택 기능, action, TAB, Space와 PiP.
 4. [테스트와 배포](/docs/staging/3.0.0/app/i18n/ko/BundleAuthoring/TestingAndRelease/): 디버깅, 검증, 배포와 웹 문서 게시.
+
+5. [Provider와 페이지 생명주기](/docs/staging/3.0.0/app/i18n/ko/BundleAuthoring/Lifecycle/): 호출 순서, 반복 실행, 실패와 자원 정리.
 
 ## 어떤 단위로 만들까?
 

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogArchive.ts:75"
+description: "Describes one safely validated log read from an archive."
 displayPath: "Main/Functional/Logging/LogArchive"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveLog.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:75](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L75)
+
 Describes one safely validated log read from an archive.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes one safely validated log read from an archive.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Buffer</code></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:79](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L79)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:79](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L79)
 
 The validated log contents value.
 
@@ -31,6 +33,6 @@ The validated log contents value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:77](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L77)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:77](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L77)
 
 The original file name value.

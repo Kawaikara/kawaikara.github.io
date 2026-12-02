@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/ExternalAppDistribution.ts:15"
+description: "Connection information is advisory; adapters and permissions remain locally registered."
 displayPath: "Common/ExternalAppDistribution"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/ExternalAppDistribution/interfaces/DistributionConnection.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/ExternalAppDistribution.ts:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalAppDistribution.ts#L15)
+
 Connection information is advisory; adapters and permissions remain locally registered.
 
 ## Properties
@@ -21,7 +23,7 @@ Connection information is advisory; adapters and permissions remain locally regi
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/ExternalAppDistribution.ts:23](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalAppDistribution.ts#L23)
+Defined in: [src/Common/ExternalAppDistribution.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalAppDistribution.ts#L23)
 
 Public instructions for starting or connecting this application.
 
@@ -31,7 +33,7 @@ Public instructions for starting or connecting this application.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/ExternalAppDistribution.ts:21](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalAppDistribution.ts#L21)
+Defined in: [src/Common/ExternalAppDistribution.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalAppDistribution.ts#L21)
 
 Optional OS-registered application scheme; never executed from metadata.
 
@@ -43,7 +45,7 @@ Optional OS-registered application scheme; never executed from metadata.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/ExternalAppDistribution.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalAppDistribution.ts#L17)
+Defined in: [src/Common/ExternalAppDistribution.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalAppDistribution.ts#L17)
 
 Version of the existing Kawaikara handshake.
 
@@ -55,6 +57,6 @@ Version of the existing Kawaikara handshake.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;loopback&quot;</code></span>
 
-Defined in: [src/Common/ExternalAppDistribution.ts:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalAppDistribution.ts#L19)
+Defined in: [src/Common/ExternalAppDistribution.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalAppDistribution.ts#L19)
 
 Declared transport, not a remote endpoint or credential.

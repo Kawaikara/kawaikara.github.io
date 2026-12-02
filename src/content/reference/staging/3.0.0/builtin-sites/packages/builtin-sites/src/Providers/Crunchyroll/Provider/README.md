@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Crunchyroll/Provider module."
 displayPath: "Providers/Crunchyroll/Provider"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/Crunchyroll/Provider/README.md"
 symbolKind: "Module"
 ---

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/ExternalApps/ExternalAppSetupPanel.tsx:15"
+description: "Centered requirement dialog shared independently of any adapter or installer."
 displayPath: "Renderer/View/ExternalApps/ExternalAppSetupPanel"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/ExternalApps/ExternalAppSetupPanel/functions/ExternalAppSetupPanel.md"
 symbolKind: "Function"
 ---
 > **ExternalAppSetupPanel**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/ExternalApps/ExternalAppSetupPanel.tsx:15](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/ExternalApps/ExternalAppSetupPanel.tsx#L15)
+Defined in: [src/Renderer/View/ExternalApps/ExternalAppSetupPanel.tsx:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/ExternalApps/ExternalAppSetupPanel.tsx#L15)
 
 Centered requirement dialog shared independently of any adapter or installer.
 

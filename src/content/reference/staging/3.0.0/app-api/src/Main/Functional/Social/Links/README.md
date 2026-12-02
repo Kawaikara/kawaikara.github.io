@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Social/Links module."
 displayPath: "Main/Functional/Social/Links"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Social/Links/README.md"
 symbolKind: "Module"
 ---

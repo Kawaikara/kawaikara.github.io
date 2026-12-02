@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Menu/PictureInPictureButton.tsx:4"
+description: "Describes the picture in picture button props contract."
 displayPath: "Renderer/View/Menu/PictureInPictureButton"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Menu/PictureInPictureButton/interfaces/PictureInPictureButtonProps.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/PictureInPictureButton.tsx#L4)
+
 Describes the picture in picture button props contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the picture in picture button props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:6](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Menu/PictureInPictureButton.tsx#L6)
+Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/PictureInPictureButton.tsx#L6)
 
 Whether the active option is enabled.
 
@@ -31,7 +33,7 @@ Whether the active option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:8](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Menu/PictureInPictureButton.tsx#L8)
+Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/PictureInPictureButton.tsx#L8)
 
 The failure key value.
 
@@ -43,7 +45,7 @@ The failure key value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:10](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Menu/PictureInPictureButton.tsx#L10)
+Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/PictureInPictureButton.tsx#L10)
 
 Whether the loading option is enabled.
 
@@ -55,7 +57,7 @@ Whether the loading option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:12](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Menu/PictureInPictureButton.tsx#L12)
+Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/PictureInPictureButton.tsx#L12)
 
 The label value.
 
@@ -67,7 +69,7 @@ The label value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:14](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Menu/PictureInPictureButton.tsx#L14)
+Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/PictureInPictureButton.tsx#L14)
 
 Callback used to handle on press.
 
@@ -83,6 +85,6 @@ Callback used to handle on press.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Menu/PictureInPictureButton.tsx#L16)
+Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/PictureInPictureButton.tsx#L16)
 
 The short label value.

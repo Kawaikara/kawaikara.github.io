@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Built-in Sites · Providers"
-description: "Defined in: packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:22"
+description: "Optional Shorts navigation, auto-advance and publisher filtering."
 displayPath: "Providers/YouTube/Plugins/Shorts/Plugin"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin/classes/default.md"
 symbolKind: "Class"
 ---
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts#L22)
+
 Optional Shorts navigation, auto-advance and publisher filtering.
 
 ## Extends
@@ -23,7 +25,7 @@ Optional Shorts navigation, auto-advance and publisher filtering.
 
 > **new default**(`context`): `YouTubeShortsPlugin`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:113](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L113)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:117](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L117)
 
 Creates an instance of AbstractPlugin.
 
@@ -51,7 +53,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:24](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Plugins/Shorts/Plugin.ts#L24)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts#L24)
 
 Effective automatic playback preference.
 
@@ -61,7 +63,7 @@ Effective automatic playback preference.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/ProviderSettingListItem/"><code>readonly ProviderSettingListItem[]</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:26](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Plugins/Shorts/Plugin.ts#L26)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts#L26)
 
 Effective publisher filter.
 
@@ -73,7 +75,7 @@ Effective publisher filter.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PluginContext/"><code>PluginContext</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:109](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L109)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:113](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L113)
 
 The context value.
 
@@ -89,7 +91,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/"><code>DisposableStore</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:111](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L111)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:115](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L115)
 
 The subscriptions value.
 
@@ -103,7 +105,7 @@ The subscriptions value.
 
 > **activate**(): `void`
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:28](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Plugins/Shorts/Plugin.ts#L28)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts#L28)
 
 Register actions and a typed publisher service through the App-owned runtime.
 
@@ -121,9 +123,12 @@ Register actions and a typed publisher service through the App-owned runtime.
 
 > **deactivate**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:121](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L121)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:135](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L135)
 
-Performs the deactivate operation.
+Dispose registrations stored in subscriptions. Kawaikara has already revoked
+Plugin authority when cleanup begins, so do not initiate new privileged work
+here. Overrides must preserve super.deactivate() and release their own
+resources.
 
 #### Returns
 
@@ -139,7 +144,7 @@ Performs the deactivate operation.
 
 > **getShortFormVideoPublisher**(): `Promise`\<[`ShortFormVideoPublisher`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/ShortFormVideoPublisher/) \| `undefined`\>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:50](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Plugins/Shorts/Plugin.ts#L50)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts#L50)
 
 Returns the short form video publisher.
 
@@ -153,7 +158,7 @@ Returns the short form video publisher.
 
 > `protected` **requirePage**(): [`PluginPageAPI`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/PluginPageAPI/)
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:119](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L119)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L128)
 
 Fail clearly when a Plugin requires a capability its Provider did not request.
 
@@ -171,7 +176,7 @@ Fail clearly when a Plugin requires a capability its Provider did not request.
 
 > `private` **runShortsCommand**(`command`): `Promise`\<`void`\>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:60](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Plugins/Shorts/Plugin.ts#L60)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts#L60)
 
 Runs the shorts command.
 
@@ -191,7 +196,7 @@ Runs the shorts command.
 
 > `private` **shortsOptions**(`announce`): [`YouTubeShortsInjectionOptions`](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/interfaces/YouTubeShortsInjectionOptions/)
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:74](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Plugins/Shorts/Plugin.ts#L74)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts:74](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Plugins/Shorts/Plugin.ts#L74)
 
 Performs the shorts options operation.
 

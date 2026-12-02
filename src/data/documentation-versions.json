@@ -153,6 +153,10 @@
                 "title": "Testing and Releasing a Bundle"
               },
               {
+                "href": "/docs/staging/3.0.0/app/BundleAuthoring/Lifecycle/",
+                "title": "Provider and Page Lifecycle"
+              },
+              {
                 "href": "/docs/staging/3.0.0/app/BundleAuthoring/",
                 "title": "Site API for Bundle Authors"
               }
@@ -390,9 +394,9 @@
       },
       "sections": {
         "app-api": 1961,
-        "app-design": 46,
+        "app-design": 48,
         "builtin-sites": 213,
-        "site-api": 197
+        "site-api": 394
       },
       "bundles": [
         {
@@ -402,9 +406,9 @@
         }
       ],
       "siteApiVersion": "1.0.0",
-      "sourceCommit": "8d72d56f8b0293f6e8e89811a12cf01bf840ca30",
+      "sourceCommit": "5170c4dd8bec14e85fabf7d818ccf239547f0977",
       "sourceDirty": false,
-      "sourceRef": "8d72d56",
+      "sourceRef": "5170c4d",
       "version": "3.0.0"
     }
   ]

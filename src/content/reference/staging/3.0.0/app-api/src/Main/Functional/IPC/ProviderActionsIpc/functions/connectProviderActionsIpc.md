@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/IPC/ProviderActionsIpc.ts:10"
+description: "Routes source actions to their owning Provider without selecting an external app."
 displayPath: "Main/Functional/IPC/ProviderActionsIpc"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/IPC/ProviderActionsIpc/functions/connectProviderActionsIpc.md"
 symbolKind: "Function"
 ---
 > **connectProviderActionsIpc**(`__namedParameters`): [`DisposeIpc`](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/type-aliases/DisposeIpc/)
 
-Defined in: [src/Main/Functional/IPC/ProviderActionsIpc.ts:10](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/IPC/ProviderActionsIpc.ts#L10)
+Defined in: [src/Main/Functional/IPC/ProviderActionsIpc.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/ProviderActionsIpc.ts#L10)
 
 Routes source actions to their owning Provider without selecting an external app.
 

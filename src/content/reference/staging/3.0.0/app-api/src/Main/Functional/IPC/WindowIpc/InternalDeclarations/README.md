@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/IPC/WindowIpc/InternalDeclarations module."
 displayPath: "Main/Functional/IPC/WindowIpc/InternalDeclarations"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/IPC/WindowIpc/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

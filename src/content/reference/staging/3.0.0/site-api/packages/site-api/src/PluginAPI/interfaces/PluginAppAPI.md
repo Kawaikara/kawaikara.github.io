@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · PluginAPI"
-description: "Defined in: packages/site-api/src/PluginAPI.ts:87"
+description: "Narrow services; not an Electron BrowserWindow or App attachment target."
 displayPath: "PluginAPI"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/PluginAPI/interfaces/PluginAppAPI.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/PluginAPI.ts:87](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L87)
+
 Narrow services; not an Electron BrowserWindow or App attachment target.
 
 ## Properties
@@ -21,7 +23,7 @@ Narrow services; not an Electron BrowserWindow or App attachment target.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteLocaleContext/"><code>SiteLocaleContext</code></a></span>
 
-Defined in: [packages/site-api/src/PluginAPI.ts:93](https://github.com/fabyday/kawaikara/blob/8d72d56/PluginAPI.ts#L93)
+Defined in: [packages/site-api/src/PluginAPI.ts:93](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L93)
 
 Main resolves locale; translation resources remain Bundle-owned.
 
@@ -31,7 +33,7 @@ Main resolves locale; translation resources remain Bundle-owned.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteLogger/"><code>SiteLogger</code></a></span>
 
-Defined in: [packages/site-api/src/PluginAPI.ts:91](https://github.com/fabyday/kawaikara/blob/8d72d56/PluginAPI.ts#L91)
+Defined in: [packages/site-api/src/PluginAPI.ts:91](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L91)
 
 App tags the logger with the Plugin id.
 
@@ -43,6 +45,6 @@ App tags the logger with the Plugin id.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/VideoEffects/interfaces/VideoEffectsAPI/"><code>VideoEffectsAPI</code></a></span>
 
-Defined in: [packages/site-api/src/PluginAPI.ts:89](https://github.com/fabyday/kawaikara/blob/8d72d56/PluginAPI.ts#L89)
+Defined in: [packages/site-api/src/PluginAPI.ts:89](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L89)
 
 Permission-filtered and lifetime-scoped video processing service.

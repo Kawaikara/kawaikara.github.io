@@ -7,7 +7,7 @@ category: "Site API · PictureInPictureSubtitles"
 description: "Declarations and symbol index for the PictureInPictureSubtitles module."
 displayPath: "PictureInPictureSubtitles"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/PictureInPictureSubtitles/README.md"
 symbolKind: "Module"
 ---

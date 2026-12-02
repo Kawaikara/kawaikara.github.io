@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:20"
+description: "Maps Provider metadata to selection and active-Provider action handlers."
 displayPath: "Main/Functional/Bundle/Provider/ProviderShortcuts"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderShortcuts/functions/createProviderShortcutBindings.md"
 symbolKind: "Function"
 ---
 > **createProviderShortcutBindings**(`sites`, `hideOverlay`): [`ProviderShortcutBindings`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderShortcuts/interfaces/ProviderShortcutBindings/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:20](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderShortcuts.ts#L20)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts#L20)
 
 Maps Provider metadata to selection and active-Provider action handlers.
 

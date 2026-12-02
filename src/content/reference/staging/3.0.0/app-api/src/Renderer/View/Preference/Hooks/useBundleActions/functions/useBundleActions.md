@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Hooks/useBundleActions.ts:18"
+description: "Coordinates bundle actions behavior for this View."
 displayPath: "Renderer/View/Preference/Hooks/useBundleActions"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Hooks/useBundleActions/functions/useBundleActions.md"
 symbolKind: "Function"
 ---
 > **useBundleActions**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Preference/Hooks/useBundleActions.ts:18](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Hooks/useBundleActions.ts#L18)
+Defined in: [src/Renderer/View/Preference/Hooks/useBundleActions.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Hooks/useBundleActions.ts#L18)
 
 Coordinates bundle actions behavior for this View.
 

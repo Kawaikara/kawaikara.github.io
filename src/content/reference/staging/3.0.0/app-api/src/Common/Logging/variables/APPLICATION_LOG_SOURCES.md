@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/Logging.ts:14"
+description: "Every application-owned source that can be selected in logging preferences."
 displayPath: "Common/Logging"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/Logging/variables/APPLICATION_LOG_SOURCES.md"
 symbolKind: "Variable"
 ---
 > `const` **APPLICATION\_LOG\_SOURCES**: `object`
 
-Defined in: [src/Common/Logging.ts:14](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/Logging.ts#L14)
+Defined in: [src/Common/Logging.ts:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/Logging.ts#L14)
 
 Every application-owned source that can be selected in logging preferences.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/ConnectionMode.ts:8"
+description: "Selects the companion transport at process startup; never falls back between permission stores."
 displayPath: "Main/Functional/ExternalApps/ConnectionMode"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/ConnectionMode/functions/useDevelopmentExternalApps.md"
 symbolKind: "Function"
 ---
 > **useDevelopmentExternalApps**(`packaged`, `requested?`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ConnectionMode.ts:8](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ConnectionMode.ts#L8)
+Defined in: [src/Main/Functional/ExternalApps/ConnectionMode.ts:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ConnectionMode.ts#L8)
 
 Selects the companion transport at process startup; never falls back between permission stores.
 

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/ApplicationDataManager module."
 displayPath: "Main/Manager/ApplicationDataManager"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Manager/ApplicationDataManager/README.md"
 symbolKind: "Module"
 ---

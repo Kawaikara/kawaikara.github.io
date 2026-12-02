@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/IPC/VideoIpc module."
 displayPath: "Main/Functional/IPC/VideoIpc"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/IPC/VideoIpc/README.md"
 symbolKind: "Module"
 ---

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · ExternalLoginFlow"
-description: "Defined in: packages/site-api/src/ExternalLoginFlow.ts:20"
+description: "Describes the site external login flow contract."
 displayPath: "ExternalLoginFlow"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/ExternalLoginFlow/interfaces/SiteExternalLoginFlow.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/ExternalLoginFlow.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalLoginFlow.ts#L20)
+
 Describes the site external login flow contract.
 
 ## Extends
@@ -23,9 +25,10 @@ Describes the site external login flow contract.
 
 > **dispose**(): `void`
 
-Defined in: [packages/site-api/src/Disposable.ts:4](https://github.com/fabyday/kawaikara/blob/8d72d56/Disposable.ts#L4)
+Defined in: [packages/site-api/src/Disposable.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Disposable.ts#L10)
 
-Releases the operation.
+Release resources owned by this registration. The concrete registration defines
+whether release is synchronous and whether errors propagate.
 
 #### Returns
 
@@ -39,9 +42,12 @@ Releases the operation.
 
 > **handleAction**(`action`): `Promise`\<`boolean`\>
 
-Defined in: [packages/site-api/src/ExternalLoginFlow.ts:22](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalLoginFlow.ts#L22)
+Defined in: [packages/site-api/src/ExternalLoginFlow.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalLoginFlow.ts#L27)
 
-Handles the action.
+Return false for unrelated action ids. For the configured login action, start
+external login and refresh its page bridge afterward; a repeated action while
+login is pending is treated as handled without opening another browser. Login
+failures propagate and always clear the pending flag.
 
 #### Parameters
 
@@ -59,9 +65,11 @@ Handles the action.
 
 > **refresh**(): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/ExternalLoginFlow.ts:24](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalLoginFlow.ts#L24)
+Defined in: [packages/site-api/src/ExternalLoginFlow.ts:33](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalLoginFlow.ts#L33)
 
-Performs the refresh operation.
+Reapply the registered login-button bridge to the current document. The flow
+must still be registered; do not call after disposal. Uses the page pipeline’s
+refresh error semantics.
 
 #### Returns
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:27"
+description: "Determines whether the suppress page picture in picture condition applies."
 displayPath: "Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/functions/shouldSuppressPagePictureInPicture.md"
 symbolKind: "Function"
 ---
 > **shouldSuppressPagePictureInPicture**(`descriptor`): `boolean`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:27](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L27)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L27)
 
 Determines whether the suppress page picture in picture condition applies.
 

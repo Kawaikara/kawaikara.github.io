@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · WebExtension"
-description: "Defined in: packages/site-api/src/WebExtension.ts:25"
+description: "Metadata describing an action implemented by the desktop."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/WebExtension/interfaces/WebExtensionActionDefinition.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/WebExtension.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L25)
+
 Metadata describing an action implemented by the desktop.
 
 ## Extends
@@ -25,7 +27,7 @@ Metadata describing an action implemented by the desktop.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:29](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L29)
+Defined in: [packages/site-api/src/WebExtension.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L29)
 
 Authorizes a text clipboard effect returned by this action.
 
@@ -35,7 +37,7 @@ Authorizes a text clipboard effect returned by this action.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;open&quot; | &quot;download&quot; | &quot;provider&quot; | &quot;share-link&quot;</code></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:27](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L27)
+Defined in: [packages/site-api/src/WebExtension.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L27)
 
 Desktop routing only; the browser adapter does not interpret these handlers.
 
@@ -47,7 +49,7 @@ Desktop routing only; the browser adapter does not interpret these handlers.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:19](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L19)
+Defined in: [packages/site-api/src/WebExtension.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L19)
 
 Fallback text, or a locale reference resolved by Kawaikara before publication.
 
@@ -63,7 +65,7 @@ Fallback text, or a locale reference resolved by Kawaikara before publication.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:21](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L21)
+Defined in: [packages/site-api/src/WebExtension.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L21)
 
 Optional inline translations; built-in Providers keep these in locale.json.
 

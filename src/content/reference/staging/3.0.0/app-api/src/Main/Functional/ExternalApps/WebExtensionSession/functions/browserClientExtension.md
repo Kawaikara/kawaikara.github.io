@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/WebExtensionSession.ts:66"
+description: "Sanitizes optional extension presentation fields without granting authority."
 displayPath: "Main/Functional/ExternalApps/WebExtensionSession"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/WebExtensionSession/functions/browserClientExtension.md"
 symbolKind: "Function"
 ---
 > **browserClientExtension**(`value`, `client`): `object`
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:66](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/WebExtensionSession.ts#L66)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:66](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L66)
 
 Sanitizes optional extension presentation fields without granting authority.
 

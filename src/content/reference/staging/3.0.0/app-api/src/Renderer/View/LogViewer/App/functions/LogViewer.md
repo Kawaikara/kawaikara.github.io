@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/App.tsx:33"
+description: "Renders the layered application log viewer."
 displayPath: "Renderer/View/LogViewer/App"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/App/functions/LogViewer.md"
 symbolKind: "Function"
 ---
 > **LogViewer**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/LogViewer/App.tsx:33](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/App.tsx#L33)
+Defined in: [src/Renderer/View/LogViewer/App.tsx:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/App.tsx#L33)
 
 Renders the layered application log viewer.
 

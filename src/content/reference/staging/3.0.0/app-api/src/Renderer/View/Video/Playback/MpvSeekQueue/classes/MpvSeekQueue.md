@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/Playback/MpvSeekQueue.ts:76"
+description: "Latest-target-wins seeks with silent previews and one final playback restart."
 displayPath: "Renderer/View/Video/Playback/MpvSeekQueue"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/Playback/MpvSeekQueue/classes/MpvSeekQueue.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:76](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L76)
+
 Latest-target-wins seeks with silent previews and one final playback restart.
 
 ## Constructors
@@ -19,7 +21,7 @@ Latest-target-wins seeks with silent previews and one final playback restart.
 
 > **new MpvSeekQueue**(`getPlayer`, `isPlaying`, `canResume`, `onError`): `MpvSeekQueue`
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:81](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L81)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:81](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L81)
 
 Uses live refs to prevent an outgoing source from resuming after navigation.
 
@@ -61,7 +63,7 @@ Reports actual native failure rather than silently restarting.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/InternalDeclarations/interfaces/SeekBatch/"><code>SeekBatch</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:78](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L78)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:78](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L78)
 
 Captured batch, or undefined after cancellation/completion.
 
@@ -71,7 +73,7 @@ Captured batch, or undefined after cancellation/completion.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:87](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L87)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:87](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L87)
 
 View/source lifetime fence for playback restoration.
 
@@ -87,7 +89,7 @@ View/source lifetime fence for playback restoration.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/interfaces/SeekPlayer/"><code>() =&gt; SeekPlayer | null</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:83](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L83)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:83](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L83)
 
 Current native element.
 
@@ -103,7 +105,7 @@ Current native element.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:85](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L85)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:85](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L85)
 
 Playback intent before entering temporary seek pause.
 
@@ -119,7 +121,7 @@ Playback intent before entering temporary seek pause.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(error) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:89](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L89)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:89](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L89)
 
 Reports actual native failure rather than silently restarting.
 
@@ -139,7 +141,7 @@ Reports actual native failure rather than silently restarting.
 
 > **cancel**(): `void`
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:118](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L118)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:118](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L118)
 
 Never resumes a retired source or disposed player.
 
@@ -153,7 +155,7 @@ Never resumes a retired source or disposed player.
 
 > `private` **drain**(`batch`): `Promise`\<`void`\>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:125](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L125)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:125](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L125)
 
 Waits for decoded frames and coalesces targets while a native seek is busy.
 
@@ -173,7 +175,7 @@ Waits for decoded frames and coalesces targets while a native seek is busy.
 
 > **finish**(): `void`
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:111](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L111)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:111](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L111)
 
 A canceled gesture releases its temporary pause without another seek.
 
@@ -187,7 +189,7 @@ A canceled gesture releases its temporary pause without another seek.
 
 > **request**(`seconds`, `preview`): `void`
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:93](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/MpvSeekQueue.ts#L93)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:93](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L93)
 
 Starts or replaces a seek; previews remain paused until final commit.
 

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteContext"
-description: "Defined in: packages/site-api/src/SiteContext.ts:136"
+description: "Describes the site viewer contract."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteContext/interfaces/SiteViewer.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/SiteContext.ts:152](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L152)
+
 Describes the site viewer contract.
 
 ## Methods
@@ -19,9 +21,10 @@ Describes the site viewer contract.
 
 > **loadInternalView**(`viewId`): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:140](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L140)
+Defined in: [packages/site-api/src/SiteContext.ts:164](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L164)
 
-Loads the internal view.
+Open an App-owned internal view by its registered id. Requires internal-view
+permission; this is not a filesystem path or an arbitrary remote URL.
 
 #### Parameters
 
@@ -37,9 +40,12 @@ Loads the internal view.
 
 > **loadURL**(`url`): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:138](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L138)
+Defined in: [packages/site-api/src/SiteContext.ts:159](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L159)
 
-Loads the URL.
+Navigate the Provider viewer to a URL using the host navigation service.
+Requires navigation permission. Resolves after the host load operation; a
+rejected navigation must be handled by the caller. This does not guarantee that
+asynchronous site content or a player is ready.
 
 #### Parameters
 

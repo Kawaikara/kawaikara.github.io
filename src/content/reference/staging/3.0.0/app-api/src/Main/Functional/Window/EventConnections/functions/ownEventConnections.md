@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/EventConnections.ts:15"
+description: "Captures synchronous registrations on one emitter and owns only those listeners."
 displayPath: "Main/Functional/Window/EventConnections"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/EventConnections/functions/ownEventConnections.md"
 symbolKind: "Function"
 ---
 > **ownEventConnections**(`emitter`, `ended`, `connect`): () => `void`
 
-Defined in: [src/Main/Functional/Window/EventConnections.ts:15](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/EventConnections.ts#L15)
+Defined in: [src/Main/Functional/Window/EventConnections.ts:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/EventConnections.ts#L15)
 
 Captures synchronous registrations on one emitter and owns only those listeners.
 

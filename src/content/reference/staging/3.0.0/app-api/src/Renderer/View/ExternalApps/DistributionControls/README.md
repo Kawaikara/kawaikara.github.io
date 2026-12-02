@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/ExternalApps/DistributionControls module."
 displayPath: "Renderer/View/ExternalApps/DistributionControls"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/ExternalApps/DistributionControls/README.md"
 symbolKind: "Module"
 ---

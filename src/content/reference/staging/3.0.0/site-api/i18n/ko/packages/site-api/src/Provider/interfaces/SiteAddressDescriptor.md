@@ -1,0 +1,28 @@
+---
+title: "SiteAddressDescriptor"
+channel: "staging"
+appVersion: "3.0.0"
+siteApiVersion: "1.0.0"
+category: "Site API · Provider"
+description: "공용 주소 표시줄에서 이 Provider로 연결할 호스트 범위를 선언합니다."
+displayPath: "Provider"
+section: "site-api"
+sourceRef: "5170c4d"
+sourcePath: "packages/site-api/src/Provider/interfaces/SiteAddressDescriptor.md"
+symbolKind: "Interface"
+---
+정의 위치: [packages/site-api/src/Provider.ts:243](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L243)
+
+공용 주소 표시줄에서 이 Provider로 연결할 호스트 범위를 선언합니다.
+
+## Properties
+
+### hosts
+
+> `readonly` **hosts**: readonly `string`[]
+>
+> <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
+
+정의 위치: [packages/site-api/src/Provider.ts:245](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L245)
+
+공용 주소 표시줄에서 이 Provider로 연결할 호스트 이름입니다. 하위 도메인도 일치합니다.

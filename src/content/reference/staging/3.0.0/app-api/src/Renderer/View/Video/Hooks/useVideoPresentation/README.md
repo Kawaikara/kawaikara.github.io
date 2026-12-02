@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Video/Hooks/useVideoPresentation module."
 displayPath: "Renderer/View/Video/Hooks/useVideoPresentation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoPresentation/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Files/JsonFile module."
 displayPath: "Main/Functional/Files/JsonFile"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Files/JsonFile/README.md"
 symbolKind: "Module"
 ---

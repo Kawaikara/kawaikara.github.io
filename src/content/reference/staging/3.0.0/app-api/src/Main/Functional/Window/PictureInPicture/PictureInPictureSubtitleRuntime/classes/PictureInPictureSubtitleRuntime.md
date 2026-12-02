@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:58"
+description: "Serialize Provider creation, live settings changes, and restoration on exit."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/classes/PictureInPictureSubtitleRuntime.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:58](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L58)
+
 Serialize Provider creation, live settings changes, and restoration on exit.
 
 ## Constructors
@@ -19,7 +21,7 @@ Serialize Provider creation, live settings changes, and restoration on exit.
 
 > **new PictureInPictureSubtitleRuntime**(`getLegacySelectors`, `onError`): `PictureInPictureSubtitleRuntime`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:71](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L71)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:71](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L71)
 
 Supply error reporting and legacy selectors without coupling to managers.
 
@@ -49,7 +51,7 @@ Controller errors must not break PiP or preference saves.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/InternalDeclarations/interfaces/ActiveSubtitles/"><code>ActiveSubtitles</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:66](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L66)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:66](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L66)
 
 Active frame adapter.
 
@@ -59,7 +61,7 @@ Active frame adapter.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/type-aliases/PictureInPictureSubtitleFactory/"><code>PictureInPictureSubtitleFactory</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:68](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L68)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:68](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L68)
 
 Provider implementation supplied by ProviderManager.
 
@@ -71,7 +73,7 @@ Provider implementation supplied by ProviderManager.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; readonly string[]</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:73](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L73)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:73](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L73)
 
 Site-specific legacy overlay declarations.
 
@@ -87,7 +89,7 @@ readonly `string`[]
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(error) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:75](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L75)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:75](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L75)
 
 Controller errors must not break PiP or preference saves.
 
@@ -109,7 +111,7 @@ Controller errors must not break PiP or preference saves.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:64](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L64)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:64](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L64)
 
 Lifecycle ordering, independent from native PiP window transitions.
 
@@ -121,7 +123,7 @@ Lifecycle ordering, independent from native PiP window transitions.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:62](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L62)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L62)
 
 Cancellation revision for pending async factories.
 
@@ -133,7 +135,7 @@ Cancellation revision for pending async factories.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:60](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L60)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L60)
 
 Current preference, also used by the next session.
 
@@ -143,7 +145,7 @@ Current preference, also used by the next session.
 
 > **bind**(`frame`, `isCurrent`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:92](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L92)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:92](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L92)
 
 Bind a new player frame; exit/navigation cancels late factory completions.
 
@@ -167,7 +169,7 @@ Bind a new player frame; exit/navigation cancels late factory completions.
 
 > **dispose**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:203](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L203)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:203](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L203)
 
 Cancel pending factories and restore captions before the viewer returns.
 
@@ -181,7 +183,7 @@ Cancel pending factories and restore captions before the viewer returns.
 
 > `private` **enqueue**(`operation`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:216](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L216)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:216](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L216)
 
 Keep a rejected Provider operation from poisoning future lifecycle work.
 
@@ -201,7 +203,7 @@ Keep a rejected Provider operation from poisoning future lifecycle work.
 
 > `private` **releaseActive**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:209](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L209)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:209](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L209)
 
 Remove the adapter before invoking Provider cleanup.
 
@@ -215,7 +217,7 @@ Remove the adapter before invoking Provider cleanup.
 
 > **setFactory**(`factory`): `void`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:79](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L79)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:79](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L79)
 
 Install the current ProviderManager factory.
 
@@ -235,7 +237,7 @@ Install the current ProviderManager factory.
 
 > **setScale**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:84](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L84)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:84](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L84)
 
 Remember and apply an absolute scale without reconstructing the controller.
 

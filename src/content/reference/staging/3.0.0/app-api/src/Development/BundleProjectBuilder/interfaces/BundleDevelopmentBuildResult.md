@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Development"
-description: "Defined in: src/Development/BundleProjectBuilder.ts:22"
+description: "Describes the bundle development build result contract."
 displayPath: "Development/BundleProjectBuilder"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Development/BundleProjectBuilder/interfaces/BundleDevelopmentBuildResult.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Development/BundleProjectBuilder.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectBuilder.ts#L22)
+
 Describes the bundle development build result contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the bundle development build result contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Development/BundleProjectBuilder.ts:28](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectBuilder.ts#L28)
+Defined in: [src/Development/BundleProjectBuilder.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectBuilder.ts#L28)
 
 The built at value.
 
@@ -31,7 +33,7 @@ The built at value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Development/BundleProjectBuilder.ts:24](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectBuilder.ts#L24)
+Defined in: [src/Development/BundleProjectBuilder.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectBuilder.ts#L24)
 
 The revision value.
 
@@ -43,6 +45,6 @@ The revision value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Development/BundleProjectBuilder.ts:26](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectBuilder.ts#L26)
+Defined in: [src/Development/BundleProjectBuilder.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectBuilder.ts#L26)
 
 The root path value.

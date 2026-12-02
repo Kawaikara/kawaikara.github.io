@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Localization/Locale.ts:32"
+description: "Resolves the app locale."
 displayPath: "Main/Functional/Localization/Locale"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Localization/Locale/functions/resolveAppLocale.md"
 symbolKind: "Function"
 ---
 > **resolveAppLocale**(`locale`, `systemLocale`): `string`
 
-Defined in: [src/Main/Functional/Localization/Locale.ts:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/Locale.ts#L32)
+Defined in: [src/Main/Functional/Localization/Locale.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/Locale.ts#L32)
 
 Resolves the app locale.
 

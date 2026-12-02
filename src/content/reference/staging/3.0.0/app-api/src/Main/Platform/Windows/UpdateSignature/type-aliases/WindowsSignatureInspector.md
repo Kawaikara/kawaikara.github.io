@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/Windows/UpdateSignature.ts:38"
+description: "Reads Authenticode identities for the current executable and downloaded installer."
 displayPath: "Main/Platform/Windows/UpdateSignature"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Windows/UpdateSignature/type-aliases/WindowsSignatureInspector.md"
 symbolKind: "Type Alias"
 ---
 > **WindowsSignatureInspector** = (`currentExecutablePath`, `updateInstallerPath`) => `Promise`\<[`WindowsSignatureInspection`](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/interfaces/WindowsSignatureInspection/)\>
 
-Defined in: [src/Main/Platform/Windows/UpdateSignature.ts:38](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Windows/UpdateSignature.ts#L38)
+Defined in: [src/Main/Platform/Windows/UpdateSignature.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Windows/UpdateSignature.ts#L38)
 
 Reads Authenticode identities for the current executable and downloaded installer.
 

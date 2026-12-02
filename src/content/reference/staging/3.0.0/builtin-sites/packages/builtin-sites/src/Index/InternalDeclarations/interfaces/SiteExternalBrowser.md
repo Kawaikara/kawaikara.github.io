@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Built-in Sites · Index"
-description: "Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:67"
+description: "Describes the site external browser contract."
 displayPath: "Index/InternalDeclarations"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Index/InternalDeclarations/interfaces/SiteExternalBrowser.md"
 symbolKind: "Interface"
 ---
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:67](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts#L67)
+
 Describes the site external browser contract.
 
 ## Methods
@@ -19,9 +21,10 @@ Describes the site external browser contract.
 
 > **close**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:71](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts#L71)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:79](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts#L79)
 
-Closes the operation.
+Ask the host to close the current temporary external-login browser and await its
+close operation. This is cleanup, not a way to report login success.
 
 #### Returns
 
@@ -31,9 +34,12 @@ Closes the operation.
 
 > **login**(`options`): `Promise`\<[`ExternalLoginResult`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/ExternalLoginResult/)\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:69](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts#L69)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:74](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts#L74)
 
-Performs the login operation.
+Open the temporary external-login browser and synchronize its completed cookies
+according to options. Resolves to completed or cancelled; setup, required-cookie
+and strict synchronization failures may reject. Cancellation is not proof of
+successful authentication.
 
 #### Parameters
 

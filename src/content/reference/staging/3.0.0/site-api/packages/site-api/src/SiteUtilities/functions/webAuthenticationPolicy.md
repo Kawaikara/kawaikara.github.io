@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteUtilities"
-description: "Defined in: packages/site-api/src/SiteUtilities.ts:31"
+description: "Keep web OAuth in a child window that shares the Provider Session. Sending these URLs to the main viewer breaks opener/callback flows, while opening the system browser loses the Electron Session that must receive the result."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteUtilities/functions/webAuthenticationPolicy.md"
 symbolKind: "Function"
 ---
 > **webAuthenticationPolicy**(`url`, `fallback?`): [`NewWindowPolicy`](/api/staging/3.0.0/site-api/SiteContext/type-aliases/NewWindowPolicy/)
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:31](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteUtilities.ts#L31)
+Defined in: [packages/site-api/src/SiteUtilities.ts:35](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteUtilities.ts#L35)
 
 Keep web OAuth in a child window that shares the Provider Session. Sending
 these URLs to the main viewer breaks opener/callback flows, while opening the

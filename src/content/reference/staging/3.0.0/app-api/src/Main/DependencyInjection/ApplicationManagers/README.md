@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/DependencyInjection/ApplicationManagers module."
 displayPath: "Main/DependencyInjection/ApplicationManagers"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/DependencyInjection/ApplicationManagers/README.md"
 symbolKind: "Module"
 ---

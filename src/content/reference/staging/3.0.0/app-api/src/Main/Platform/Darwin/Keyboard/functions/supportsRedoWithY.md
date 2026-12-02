@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/Darwin/Keyboard.ts:6"
+description: "Whether the native editing convention supports Control+Y for redo."
 displayPath: "Main/Platform/Darwin/Keyboard"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Darwin/Keyboard/functions/supportsRedoWithY.md"
 symbolKind: "Function"
 ---
 > **supportsRedoWithY**(): `boolean`
 
-Defined in: [src/Main/Platform/Darwin/Keyboard.ts:6](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Darwin/Keyboard.ts#L6)
+Defined in: [src/Main/Platform/Darwin/Keyboard.ts:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Darwin/Keyboard.ts#L6)
 
 Whether the native editing convention supports Control+Y for redo.
 

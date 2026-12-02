@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Viewer/ViewerDiagnostics.ts:20"
+description: "Capabilities used by ViewerDiagnostics; values are resolved from their owner at dispatch time."
 displayPath: "Main/Functional/Viewer/ViewerDiagnostics"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Viewer/ViewerDiagnostics/interfaces/ViewerDiagnosticsHost.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L20)
+
 Capabilities used by ViewerDiagnostics; values are resolved from their owner at dispatch time.
 
 ## Properties
@@ -21,7 +23,7 @@ Capabilities used by ViewerDiagnostics; values are resolved from their owner at 
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/"><code>AppLocale</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:28](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerDiagnostics.ts#L28)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L28)
 
 Reads appLocale from its owner.
 
@@ -31,7 +33,7 @@ Reads appLocale from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppTheme/"><code>AppTheme</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:26](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerDiagnostics.ts#L26)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L26)
 
 Reads appTheme from its owner.
 
@@ -43,7 +45,7 @@ Reads appTheme from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(contents, surface) =&gt; () =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:34](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerDiagnostics.ts#L34)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L34)
 
 Requests connectWindowInput from its owner.
 
@@ -69,7 +71,7 @@ Requests connectWindowInput from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:24](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerDiagnostics.ts#L24)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L24)
 
 Requests focusUnderlyingLogViewer from its owner.
 
@@ -85,7 +87,7 @@ Requests focusUnderlyingLogViewer from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; WebContents | undefined</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerDiagnostics.ts#L32)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L32)
 
 Requests getActiveViewerWebContents from its owner.
 
@@ -101,7 +103,7 @@ Requests getActiveViewerWebContents from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebContentsView | undefined</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:30](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerDiagnostics.ts#L30)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L30)
 
 Reads overlaySurface from its owner.
 
@@ -113,6 +115,6 @@ Reads overlaySurface from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>BrowserWindow | undefined</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:22](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerDiagnostics.ts#L22)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L22)
 
 Reads viewerWindow from its owner.

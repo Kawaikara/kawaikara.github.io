@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Hooks/useShortcutItems.ts:23"
+description: "Coordinates shortcut items behavior for this View."
 displayPath: "Renderer/View/Preference/Hooks/useShortcutItems"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Hooks/useShortcutItems/functions/useShortcutItems.md"
 symbolKind: "Function"
 ---
 > **useShortcutItems**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Preference/Hooks/useShortcutItems.ts:23](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Hooks/useShortcutItems.ts#L23)
+Defined in: [src/Renderer/View/Preference/Hooks/useShortcutItems.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Hooks/useShortcutItems.ts#L23)
 
 Coordinates shortcut items behavior for this View.
 

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:1564"
+description: "Describes the Kawaikara video API contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/KawaikaraVideoApi.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:1564](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1564)
+
 Describes the Kawaikara video API contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the Kawaikara video API contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1566](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1566)
+Defined in: [src/Common/IPC.ts:1566](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1566)
 
 The application value.
 
@@ -193,7 +195,7 @@ Toggles the picture in picture.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1620](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1620)
+Defined in: [src/Common/IPC.ts:1620](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1620)
 
 The preferences value.
 
@@ -231,7 +233,7 @@ Sets the video volume.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1627](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1627)
+Defined in: [src/Common/IPC.ts:1627](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1627)
 
 The presentation value.
 
@@ -259,7 +261,7 @@ Updates the operation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1599](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1599)
+Defined in: [src/Common/IPC.ts:1599](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1599)
 
 The source value.
 
@@ -333,6 +335,6 @@ Selects the local file.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryApi/"><code>VideoLibraryApi</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1632](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1632)
+Defined in: [src/Common/IPC.ts:1632](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1632)
 
 The video library value.

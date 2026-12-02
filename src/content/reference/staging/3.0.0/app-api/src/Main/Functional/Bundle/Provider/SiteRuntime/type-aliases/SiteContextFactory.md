@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:86"
+description: "Defines the site context factory type."
 displayPath: "Main/Functional/Bundle/Provider/SiteRuntime"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/SiteRuntime/type-aliases/SiteContextFactory.md"
 symbolKind: "Type Alias"
 ---
 > **SiteContextFactory** = (`runtime`, `permissions`) => `Promise`\<[`SiteContext`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteContext/)\>
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:86](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/SiteRuntime.ts#L86)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:86](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L86)
 
 Defines the site context factory type.
 

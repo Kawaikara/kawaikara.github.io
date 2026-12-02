@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogRepository.ts:41"
+description: "Describes an external log group metadata document."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogRepository/interfaces/ExternalLogGroupMetadata.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L41)
+
 Describes an external log group metadata document.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes an external log group metadata document.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:47](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogRepository.ts#L47)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:47](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L47)
 
 The user-assigned alias value.
 
@@ -31,7 +33,7 @@ The user-assigned alias value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:45](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogRepository.ts#L45)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:45](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L45)
 
 The stable readable group ID value.
 
@@ -43,7 +45,7 @@ The stable readable group ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:51](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogRepository.ts#L51)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:51](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L51)
 
 The import timestamp value.
 
@@ -55,7 +57,7 @@ The import timestamp value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>1</code></span>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:43](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogRepository.ts#L43)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:43](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L43)
 
 The metadata schema version value.
 
@@ -67,6 +69,6 @@ The metadata schema version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:49](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogRepository.ts#L49)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L49)
 
 The source installation ID values.

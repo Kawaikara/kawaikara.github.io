@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Chzzk/Plugins/Upscaling/Plugin module."
 displayPath: "Providers/Chzzk/Plugins/Upscaling/Plugin"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin/README.md"
 symbolKind: "Module"
 ---

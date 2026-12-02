@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Provider"
-description: "Defined in: packages/site-api/src/Provider.ts:569"
+description: "Services supplied to static download handlers without activating a viewer."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Provider/interfaces/ProviderDownloadContext.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/Provider.ts:613](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L613)
+
 Services supplied to static download handlers without activating a viewer.
 
 ## Properties
@@ -21,6 +23,6 @@ Services supplied to static download handlers without activating a viewer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/ExternalApps/interfaces/ExternalApps/"><code>ExternalApps</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:571](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L571)
+Defined in: [packages/site-api/src/Provider.ts:615](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L615)
 
 Application discovery and action dispatch only.

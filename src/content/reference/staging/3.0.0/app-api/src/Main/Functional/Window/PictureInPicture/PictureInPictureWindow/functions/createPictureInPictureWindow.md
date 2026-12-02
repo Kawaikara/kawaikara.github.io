@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureWindow.ts:23"
+description: "Creates and configures a hidden native host for a unified PiP session."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureWindow"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureWindow/functions/createPictureInPictureWindow.md"
 symbolKind: "Function"
 ---
 > **createPictureInPictureWindow**(`bounds`, `aspectRatio`, `locale`, `logging`): `BrowserWindow`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureWindow.ts:23](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureWindow.ts#L23)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureWindow.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureWindow.ts#L23)
 
 Creates and configures a hidden native host for a unified PiP session.
 

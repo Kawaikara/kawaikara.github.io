@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:819"
+description: "Defines the site address open result type."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/type-aliases/SiteAddressOpenResult.md"
 symbolKind: "Type Alias"
 ---
 > **SiteAddressOpenResult** = \{ `siteId`: `string`; `status`: `"opened"`; \} \| \{ `status`: `"unsupported"`; \}
 
-Defined in: [src/Common/IPC.ts:819](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L819)
+Defined in: [src/Common/IPC.ts:819](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L819)
 
 Defines the site address open result type.
 

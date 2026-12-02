@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/VideoBrowser.tsx:11"
+description: "Performs the video browser operation."
 displayPath: "Renderer/View/Video/VideoBrowser"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/VideoBrowser/functions/VideoBrowser.md"
 symbolKind: "Function"
 ---
 > **VideoBrowser**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Video/VideoBrowser.tsx:11](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/VideoBrowser.tsx#L11)
+Defined in: [src/Renderer/View/Video/VideoBrowser.tsx:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/VideoBrowser.tsx#L11)
 
 Performs the video browser operation.
 

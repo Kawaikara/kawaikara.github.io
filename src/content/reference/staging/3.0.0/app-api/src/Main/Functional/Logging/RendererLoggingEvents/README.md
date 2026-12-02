@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Logging/RendererLoggingEvents module."
 displayPath: "Main/Functional/Logging/RendererLoggingEvents"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/RendererLoggingEvents/README.md"
 symbolKind: "Module"
 ---

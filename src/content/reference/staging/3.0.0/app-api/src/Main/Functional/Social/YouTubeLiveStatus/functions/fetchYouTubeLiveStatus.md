@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Social/YouTubeLiveStatus.ts:44"
+description: "Fetches a channel's live page without retaining state between calls."
 displayPath: "Main/Functional/Social/YouTubeLiveStatus"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Social/YouTubeLiveStatus/functions/fetchYouTubeLiveStatus.md"
 symbolKind: "Function"
 ---
 > **fetchYouTubeLiveStatus**(`url`): `Promise`\<[`DeveloperYouTubeStatus`](/api/staging/3.0.0/app/Common/IPC/interfaces/DeveloperYouTubeStatus/)\>
 
-Defined in: [src/Main/Functional/Social/YouTubeLiveStatus.ts:44](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Social/YouTubeLiveStatus.ts#L44)
+Defined in: [src/Main/Functional/Social/YouTubeLiveStatus.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Social/YouTubeLiveStatus.ts#L44)
 
 Fetches a channel's live page without retaining state between calls.
 

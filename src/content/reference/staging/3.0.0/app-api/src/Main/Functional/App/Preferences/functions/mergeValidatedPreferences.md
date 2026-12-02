@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/App/Preferences.ts:108"
+description: "Merges the validated preferences."
 displayPath: "Main/Functional/App/Preferences"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/App/Preferences/functions/mergeValidatedPreferences.md"
 symbolKind: "Function"
 ---
 > **mergeValidatedPreferences**(`value`): [`PreferenceState`](/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceState/)
 
-Defined in: [src/Main/Functional/App/Preferences.ts:108](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/App/Preferences.ts#L108)
+Defined in: [src/Main/Functional/App/Preferences.ts:108](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/App/Preferences.ts#L108)
 
 Merges the validated preferences.
 

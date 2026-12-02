@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/Windows/DefaultVideoApp.ts:15"
+description: "Opens the OS-owned consent UI for this channel, not whichever channel owns the URL protocol."
 displayPath: "Main/Platform/Windows/DefaultVideoApp"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Windows/DefaultVideoApp/functions/openDefaultVideoAppSettings.md"
 symbolKind: "Function"
 ---
 > **openDefaultVideoAppSettings**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Windows/DefaultVideoApp.ts:15](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Windows/DefaultVideoApp.ts#L15)
+Defined in: [src/Main/Platform/Windows/DefaultVideoApp.ts:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Windows/DefaultVideoApp.ts#L15)
 
 Opens the OS-owned consent UI for this channel, not whichever channel owns the URL protocol.
 

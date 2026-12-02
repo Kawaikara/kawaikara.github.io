@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteUtilities"
-description: "Defined in: packages/site-api/src/SiteUtilities.ts:16"
+description: "Preserve popup/opener login flows: empty URLs, about:blank and HTTP(S) URLs return popup; other schemes return deny. This checks a scheme prefix, not a trusted-host allowlist."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteUtilities/functions/webPopupPolicy.md"
 symbolKind: "Function"
 ---
 > **webPopupPolicy**(`url`): [`NewWindowPolicy`](/api/staging/3.0.0/site-api/SiteContext/type-aliases/NewWindowPolicy/)
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:16](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteUtilities.ts#L16)
+Defined in: [packages/site-api/src/SiteUtilities.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteUtilities.ts#L20)
 
-Performs the web popup policy operation.
+Preserve popup/opener login flows: empty URLs, about:blank and HTTP(S) URLs
+return popup; other schemes return deny. This checks a scheme prefix, not a
+trusted-host allowlist.
 
 ## Parameters
 

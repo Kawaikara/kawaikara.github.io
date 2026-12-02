@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Window/WindowSurfaceHost module."
 displayPath: "Main/Functional/Window/WindowSurfaceHost"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/WindowSurfaceHost/README.md"
 symbolKind: "Module"
 ---

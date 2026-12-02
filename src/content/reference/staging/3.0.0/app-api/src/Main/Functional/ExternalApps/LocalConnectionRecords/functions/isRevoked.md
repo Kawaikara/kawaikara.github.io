@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:77"
+description: "Determines whether the revoked condition applies."
 displayPath: "Main/Functional/ExternalApps/LocalConnectionRecords"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/LocalConnectionRecords/functions/isRevoked.md"
 symbolKind: "Function"
 ---
 > **isRevoked**(`directory`, `hostId`, `clientId`, `key`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:77](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/LocalConnectionRecords.ts#L77)
+Defined in: [src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:77](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/LocalConnectionRecords.ts#L77)
 
 Determines whether the revoked condition applies.
 

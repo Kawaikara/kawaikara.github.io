@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/WindowInput.ts:138"
+description: "Supplies state and actions without exposing ViewerRuntime to the adapter."
 displayPath: "Main/Functional/Window/WindowInput"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/WindowInput/interfaces/WindowInputBindings.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Window/WindowInput.ts:138](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/WindowInput.ts#L138)
+
 Supplies state and actions without exposing ViewerRuntime to the adapter.
 
 ## Methods
@@ -19,7 +21,7 @@ Supplies state and actions without exposing ViewerRuntime to the adapter.
 
 > **dispatch**(`action`): `void`
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:142](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/WindowInput.ts#L142)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:142](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/WindowInput.ts#L142)
 
 Applies an interpreted window action.
 
@@ -37,7 +39,7 @@ Applies an interpreted window action.
 
 > **getState**(): [`WindowInputState`](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/interfaces/WindowInputState/)
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:140](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/WindowInput.ts#L140)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:140](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/WindowInput.ts#L140)
 
 Reads state for each event, including editor focus changes.
 
@@ -51,7 +53,7 @@ Reads state for each event, including editor focus changes.
 
 > **shortcut**(`input`, `editing`): `boolean`
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:144](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/WindowInput.ts#L144)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:144](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/WindowInput.ts#L144)
 
 Delegates configurable keys to ShortcutManager's existing handler.
 

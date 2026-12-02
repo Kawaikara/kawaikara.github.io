@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1149"
+description: "Returns the bundle action copy."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/getBundleActionCopy.md"
 symbolKind: "Function"
 ---
 > **getBundleActionCopy**(`locale`): `object`
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1149](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/BundleRuntime.ts#L1149)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1149](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L1149)
 
 Returns the bundle action copy.
 

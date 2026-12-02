@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Viewer/ViewerController.ts:114"
+description: "Owns viewer state and lifecycle independently of application composition."
 displayPath: "Main/Functional/Viewer/ViewerController"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Viewer/ViewerController/classes/ViewerController.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:114](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L114)
+
 Owns viewer state and lifecycle independently of application composition.
 
 ## Constructors
@@ -19,7 +21,7 @@ Owns viewer state and lifecycle independently of application composition.
 
 > **new ViewerController**(`host`, `logging`): `ViewerController`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:118](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L118)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:118](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L118)
 
 Connects only the capabilities used by this owner.
 
@@ -49,7 +51,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/"><code>AppLocale</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:129](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L129)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:129](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L129)
 
 The app locale value.
 
@@ -59,7 +61,7 @@ The app locale value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppTheme/"><code>AppTheme</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:132](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L132)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:132](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L132)
 
 The app theme value.
 
@@ -71,7 +73,7 @@ The app theme value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:126](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L126)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:126](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L126)
 
 The app title value.
 
@@ -83,7 +85,7 @@ The app title value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:165](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L165)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:165](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L165)
 
 The close menu on escape value.
 
@@ -95,7 +97,7 @@ The close menu on escape value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:168](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L168)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:168](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L168)
 
 The close menu on outside click value.
 
@@ -107,7 +109,7 @@ The close menu on outside click value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerController/interfaces/ViewerControllerHost/"><code>ViewerControllerHost</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:119](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L119)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:119](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L119)
 
 Cross-feature capabilities.
 
@@ -119,7 +121,7 @@ Cross-feature capabilities.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:153](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L153)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:153](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L153)
 
 The internal video visible value.
 
@@ -131,7 +133,7 @@ The internal video visible value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:116](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L116)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:116](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L116)
 
 Feature logger.
 
@@ -143,7 +145,7 @@ Feature logger.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:120](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L120)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:120](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L120)
 
 Renderer logging service.
 
@@ -155,7 +157,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Timeout</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:171](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L171)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:171](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L171)
 
 The overlay reveal timer value.
 
@@ -167,7 +169,7 @@ The overlay reveal timer value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebContentsView</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:138](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L138)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:138](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L138)
 
 The retained Menu, Preferences, and Update renderer.
 
@@ -179,7 +181,7 @@ The retained Menu, Preferences, and Update renderer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/OverlayView/"><code>OverlayView</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:159](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L159)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:159](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L159)
 
 The overlay view value.
 
@@ -191,7 +193,7 @@ The overlay view value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:156](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L156)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:156](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L156)
 
 The overlay visible value.
 
@@ -203,7 +205,7 @@ The overlay visible value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:162](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L162)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:162](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L162)
 
 The restore menu after picture in picture value.
 
@@ -215,7 +217,7 @@ The restore menu after picture in picture value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:150](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L150)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:150](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L150)
 
 Start time used to diagnose blank-surface latency without logging URLs.
 
@@ -227,7 +229,7 @@ Start time used to diagnose blank-surface latency without logging URLs.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/SiteTransition/interfaces/SiteTransitionState/"><code>SiteTransitionState</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:141](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L141)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:141](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L141)
 
 Latest queued Provider lifecycle feedback.
 
@@ -239,7 +241,7 @@ Latest queued Provider lifecycle feedback.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;boolean&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:144](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L144)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:144](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L144)
 
 Initial app-owned backing-page navigation, independent of remote sites.
 
@@ -251,7 +253,7 @@ Initial app-owned backing-page navigation, independent of remote sites.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:147](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L147)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:147](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L147)
 
 Rejects stale asynchronous backing-page updates.
 
@@ -263,7 +265,7 @@ Rejects stale asynchronous backing-page updates.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:135](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L135)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:135](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L135)
 
 The system locale value.
 
@@ -273,7 +275,7 @@ The system locale value.
 
 > **clearOverlayRevealTimer**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:696](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L696)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:696](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L696)
 
 Clears the overlay reveal timer.
 
@@ -287,7 +289,7 @@ Clears the overlay reveal timer.
 
 > **createWindows**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:174](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L174)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:174](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L174)
 
 Creates the Windows.
 
@@ -301,7 +303,7 @@ Creates the Windows.
 
 > **focusUnderlyingLogViewer**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:555](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L555)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:555](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L555)
 
 Closing a log viewer must not create menu/preferences or focus a hidden surface.
 
@@ -315,7 +317,7 @@ Closing a log viewer must not create menu/preferences or focus a hidden surface.
 
 > **focusViewer**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:592](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L592)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:592](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L592)
 
 Performs the focus viewer operation.
 
@@ -329,7 +331,7 @@ Performs the focus viewer operation.
 
 > **getActiveViewerWebContents**(): `WebContents` \| `undefined`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:703](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L703)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:703](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L703)
 
 Returns the active viewer web contents.
 
@@ -343,7 +345,7 @@ Returns the active viewer web contents.
 
 > **getViewerSurfaceColor**(): `string`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:363](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L363)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:363](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L363)
 
 Returns the native backing color shown between Provider documents.
 
@@ -357,7 +359,7 @@ Returns the native backing color shown between Provider documents.
 
 > **hideOverlay**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:540](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L540)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:540](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L540)
 
 Performs the hide overlay operation.
 
@@ -371,7 +373,7 @@ Performs the hide overlay operation.
 
 > **isAppFullScreen**(): `boolean`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:459](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L459)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:459](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L459)
 
 Determines whether the app full screen condition applies.
 
@@ -385,7 +387,7 @@ Determines whether the app full screen condition applies.
 
 > **listDisplays**(): [`DisplayInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/DisplayInfo/)[]
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:311](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L311)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:311](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L311)
 
 Lists the displays.
 
@@ -399,7 +401,7 @@ Lists the displays.
 
 > **loadOverlay**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:294](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L294)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:294](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L294)
 
 Loads the overlay.
 
@@ -413,7 +415,7 @@ Loads the overlay.
 
 > **notifyDevelopmentStateChanged**(`state`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:467](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L467)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:467](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L467)
 
 Notifies the development state changed.
 
@@ -433,7 +435,7 @@ Notifies the development state changed.
 
 > **notifySiteTransition**(`state`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:368](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L368)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:368](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L368)
 
 Tracks handoff timing, retaining the outgoing view until native replacement.
 
@@ -453,7 +455,7 @@ Tracks handoff timing, retaining the outgoing view until native replacement.
 
 > **prepareForSiteActivation**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:731](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L731)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:731](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L731)
 
 Suspends the outgoing content before a Provider activates a site surface.
 
@@ -467,7 +469,7 @@ Suspends the outgoing content before a Provider activates a site surface.
 
 > **prepareOverlayForPictureInPicture**(): `boolean`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:563](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L563)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:563](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L563)
 
 Prepares the overlay for picture in picture.
 
@@ -481,7 +483,7 @@ Prepares the overlay for picture in picture.
 
 > **refreshActiveContentSurface**(`reason`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:610](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L610)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:610](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L610)
 
 Re-presents the active Chromium surface after native window activation.
 
@@ -501,7 +503,7 @@ Re-presents the active Chromium surface after native window activation.
 
 > **reloadViewer**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:342](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L342)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:342](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L342)
 
 Performs the reload viewer operation.
 
@@ -515,7 +517,7 @@ Performs the reload viewer operation.
 
 > **renderSiteTransitionSurface**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:389](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L389)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:389](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L389)
 
 Updates only the persistent app-owned viewer document, without another load.
 
@@ -529,7 +531,7 @@ Updates only the persistent app-owned viewer document, without another load.
 
 > **requireActiveViewerWebContents**(): `WebContents`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:709](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L709)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:709](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L709)
 
 Performs the require active viewer web contents operation.
 
@@ -543,7 +545,7 @@ Performs the require active viewer web contents operation.
 
 > **requireOverlaySurface**(): `WebContentsView`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:720](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L720)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:720](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L720)
 
 Returns the retained app-owned overlay view.
 
@@ -557,7 +559,7 @@ Returns the retained app-owned overlay view.
 
 > **restoreOverlayAfterPictureInPicture**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:572](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L572)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:572](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L572)
 
 Restores the overlay after picture in picture.
 
@@ -571,7 +573,7 @@ Restores the overlay after picture in picture.
 
 > **revealActiveSiteView**(`contents`, `reason`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:426](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L426)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:426](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L426)
 
 Presents the active document at DOM readiness, not after slow subresources finish.
 
@@ -595,7 +597,7 @@ Presents the active document at DOM readiness, not after slow subresources finis
 
 > **revealOverlay**(`overlay`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:672](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L672)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:672](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L672)
 
 Performs the reveal overlay operation.
 
@@ -615,7 +617,7 @@ Performs the reveal overlay operation.
 
 > **setAppLocale**(`locale`, `systemLocale`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:332](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L332)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:332](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L332)
 
 Sets the app locale.
 
@@ -639,7 +641,7 @@ Sets the app locale.
 
 > **setAppTheme**(`theme`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:347](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L347)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:347](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L347)
 
 Sets the app theme.
 
@@ -659,7 +661,7 @@ Sets the app theme.
 
 > **setMenuDismissBehavior**(`closeOnEscape`, `closeOnOutsideClick`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:302](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L302)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:302](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L302)
 
 Sets the menu dismiss behavior.
 
@@ -683,7 +685,7 @@ Sets the menu dismiss behavior.
 
 > **showExternalAppApproval**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:510](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L510)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:510](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L510)
 
 Presents permission consent without opening the menu or preferences.
 
@@ -697,7 +699,7 @@ Presents permission consent without opening the menu or preferences.
 
 > **showExternalAppOverlay**(`request`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:520](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L520)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:520](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L520)
 
 Presents setup without switching, reloading or replacing the active Provider surface.
 
@@ -717,7 +719,7 @@ Presents setup without switching, reloading or replacing the active Provider sur
 
 > **showOverlay**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:478](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L478)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:478](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L478)
 
 Performs the show overlay operation.
 
@@ -731,7 +733,7 @@ Performs the show overlay operation.
 
 > **showPreferencesOverlay**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:488](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L488)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:488](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L488)
 
 Performs the show preferences overlay operation.
 
@@ -745,7 +747,7 @@ Performs the show preferences overlay operation.
 
 > **showUpdateOverlay**(`state`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:500](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L500)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:500](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L500)
 
 Performs the show update overlay operation.
 
@@ -765,7 +767,7 @@ Performs the show update overlay operation.
 
 > **syncOverlayBounds**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:650](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L650)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:650](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L650)
 
 Performs the sync overlay bounds operation.
 
@@ -779,7 +781,7 @@ Performs the sync overlay bounds operation.
 
 > **toggleOverlay**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:579](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L579)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:579](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L579)
 
 Toggles the overlay.
 
@@ -793,7 +795,7 @@ Toggles the overlay.
 
 > **updateUpdateOverlay**(`state`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:530](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerController.ts#L530)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:530](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerController.ts#L530)
 
 Updates the update overlay.
 

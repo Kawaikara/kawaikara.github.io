@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/Component/ApplicationInfoControl.tsx:31"
+description: "Renders the metadata trigger and its dismissible context panel."
 displayPath: "Renderer/Component/ApplicationInfoControl"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/Component/ApplicationInfoControl/functions/ApplicationInfoControl.md"
 symbolKind: "Function"
 ---
 > **ApplicationInfoControl**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/Component/ApplicationInfoControl.tsx:31](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/Component/ApplicationInfoControl.tsx#L31)
+Defined in: [src/Renderer/Component/ApplicationInfoControl.tsx:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/ApplicationInfoControl.tsx#L31)
 
 Renders the metadata trigger and its dismissible context panel.
 

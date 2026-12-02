@@ -4,15 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Inject/SiteTransitionSurface.ts:7"
+description: "Failure copy needed by the lightweight app-owned viewer backing page."
 displayPath: "Main/Inject/SiteTransitionSurface"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Inject/SiteTransitionSurface/type-aliases/SiteTransitionMessages.md"
 symbolKind: "Type Alias"
 ---
 > **SiteTransitionMessages** = `Pick`\<[`AppMessages`](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/AppMessages/), `"siteTransitionFailed"` \| `"siteTransitionRecovery"`\>
 
-Defined in: [src/Main/Inject/SiteTransitionSurface.ts:7](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Inject/SiteTransitionSurface.ts#L7)
+Defined in: [src/Main/Inject/SiteTransitionSurface.ts:7](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Inject/SiteTransitionSurface.ts#L7)
 
 Failure copy needed by the lightweight app-owned viewer backing page.

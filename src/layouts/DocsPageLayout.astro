@@ -71,6 +71,13 @@ const referenceDescriptionKey = isReferenceOverview
         : undefined
   : undefined;
 const navigation = documentationVersion?.navigation ?? {};
+const lifecycleGuide = navigation['app-design']?.flatMap((group) => group.items)
+  .find((item) => item.href.endsWith('/BundleAuthoring/Lifecycle/'));
+const lifecycleHref = lifecycleGuide && documentationLocale === 'ko'
+  ? lifecycleGuide.href.replace('/app/', '/app/i18n/ko/')
+  : lifecycleGuide?.href;
+const showLifecycleGuide = documentationSection === 'site-api'
+  && ['Provider', 'Plugin', 'SiteContext', 'PluginAPI', 'Disposable'].includes(referencePath ?? '');
 const builtinBundle = documentationVersion?.bundles?.find(({ builtin }) => builtin);
 
 const sectionRoots = documentationVersion ? {
@@ -211,6 +218,7 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
         </section>
       </nav>
 
+        {showLifecycleGuide && lifecycleHref && <p><a href={lifecycleHref} data-i18n="docs.api.lifecycle">생명주기: 호출 순서·반복 실행·실패·자원 정리</a></p>}
         <aside class="translation-fallback" data-translation-fallback hidden></aside>
 
         {referenceTitle && (

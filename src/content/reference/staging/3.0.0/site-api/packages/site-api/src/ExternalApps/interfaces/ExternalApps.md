@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · ExternalApps"
-description: "Defined in: packages/site-api/src/ExternalApps.ts:83"
+description: "Narrow Provider-facing facade, with no registration, installer or executable authority."
 displayPath: "ExternalApps"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/ExternalApps/interfaces/ExternalApps.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/ExternalApps.ts:83](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L83)
+
 Narrow Provider-facing facade, with no registration, installer or executable authority.
 
 ## Methods
@@ -19,7 +21,7 @@ Narrow Provider-facing facade, with no registration, installer or executable aut
 
 > **find**(`appId`): `Promise`\<[`ExternalAppInfo`](/api/staging/3.0.0/site-api/ExternalApps/interfaces/ExternalAppInfo/) \| `undefined`\>
 
-Defined in: [packages/site-api/src/ExternalApps.ts:90](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L90)
+Defined in: [packages/site-api/src/ExternalApps.ts:90](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L90)
 
 Discovers an application again on every call.
 
@@ -45,7 +47,7 @@ If discovery fails unexpectedly.
 
 > **request**(`appId`, `request`): `Promise`\<[`ExternalAppResult`](/api/staging/3.0.0/site-api/ExternalApps/type-aliases/ExternalAppResult/)\>
 
-Defined in: [packages/site-api/src/ExternalApps.ts:98](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L98)
+Defined in: [packages/site-api/src/ExternalApps.ts:98](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L98)
 
 Revalidates availability and dispatches a versioned adapter action.
 

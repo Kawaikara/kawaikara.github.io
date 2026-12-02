@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/VideoDirectoryHistory module."
 displayPath: "Common/VideoDirectoryHistory"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/VideoDirectoryHistory/README.md"
 symbolKind: "Module"
 ---

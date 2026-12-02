@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/SocialManager module."
 displayPath: "Main/Manager/SocialManager"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Manager/SocialManager/README.md"
 symbolKind: "Module"
 ---

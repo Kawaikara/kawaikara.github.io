@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:988"
+description: "Describes the video playback capabilities contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/VideoPlaybackCapabilities.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:988](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L988)
+
 Describes the video playback capabilities contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the video playback capabilities contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:992](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L992)
+Defined in: [src/Common/IPC.ts:992](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L992)
 
 The arch value.
 
@@ -31,7 +33,7 @@ The arch value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:996](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L996)
+Defined in: [src/Common/IPC.ts:996](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L996)
 
 False when app.disableHardwareAcceleration() selected software presentation.
 
@@ -43,7 +45,7 @@ False when app.disableHardwareAcceleration() selected software presentation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:998](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L998)
+Defined in: [src/Common/IPC.ts:998](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L998)
 
 True only when MPV_HWDEC explicitly disables native hardware decoding.
 
@@ -55,7 +57,7 @@ True only when MPV_HWDEC explicitly disables native hardware decoding.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:994](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L994)
+Defined in: [src/Common/IPC.ts:994](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L994)
 
 Whether the native backend available option is enabled.
 
@@ -67,7 +69,7 @@ Whether the native backend available option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;software&quot; | &quot;shared-texture&quot;</code></span>
 
-Defined in: [src/Common/IPC.ts:1000](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1000)
+Defined in: [src/Common/IPC.ts:1000](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1000)
 
 The libmpv presentation pipeline selected for this Video window.
 
@@ -79,6 +81,6 @@ The libmpv presentation pipeline selected for this Video window.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Platform</code></span>
 
-Defined in: [src/Common/IPC.ts:990](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L990)
+Defined in: [src/Common/IPC.ts:990](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L990)
 
 The platform value.

@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Wavve/Inject/ResponsiveViewport module."
 displayPath: "Providers/Wavve/Inject/ResponsiveViewport"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/Wavve/Inject/ResponsiveViewport/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Site API · Disposable"
 description: "Declarations and symbol index for the Disposable module."
 displayPath: "Disposable"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Disposable/README.md"
 symbolKind: "Module"
 ---

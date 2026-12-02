@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Localization/Locale module."
 displayPath: "Main/Functional/Localization/Locale"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Localization/Locale/README.md"
 symbolKind: "Module"
 ---

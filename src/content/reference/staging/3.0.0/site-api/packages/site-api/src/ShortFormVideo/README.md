@@ -7,7 +7,7 @@ category: "Site API · ShortFormVideo"
 description: "Declarations and symbol index for the ShortFormVideo module."
 displayPath: "ShortFormVideo"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/ShortFormVideo/README.md"
 symbolKind: "Module"
 ---

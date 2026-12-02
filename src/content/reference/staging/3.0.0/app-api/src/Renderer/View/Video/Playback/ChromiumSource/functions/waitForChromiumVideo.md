@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/Playback/ChromiumSource.ts:105"
+description: "Waits until Chromium has decoded video metadata for the selected source."
 displayPath: "Renderer/View/Video/Playback/ChromiumSource"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/Playback/ChromiumSource/functions/waitForChromiumVideo.md"
 symbolKind: "Function"
 ---
 > **waitForChromiumVideo**(`video`, `labels`): [`PlaybackSourceValidation`](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/PlaybackSourceValidation/)
 
-Defined in: [src/Renderer/View/Video/Playback/ChromiumSource.ts:105](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/ChromiumSource.ts#L105)
+Defined in: [src/Renderer/View/Video/Playback/ChromiumSource.ts:105](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/ChromiumSource.ts#L105)
 
 Waits until Chromium has decoded video metadata for the selected source.
 

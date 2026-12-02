@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:357"
+description: "Describes the user browser profile contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/UserBrowserProfile.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:357](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L357)
+
 Describes the user browser profile contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the user browser profile contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:359](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L359)
+Defined in: [src/Common/IPC.ts:359](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L359)
 
 Stable user profile id. The visible name may be changed independently.
 
@@ -31,7 +33,7 @@ Stable user profile id. The visible name may be changed independently.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:361](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L361)
+Defined in: [src/Common/IPC.ts:361](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L361)
 
 The name value.
 
@@ -43,6 +45,6 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:363](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L363)
+Defined in: [src/Common/IPC.ts:363](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L363)
 
 Whether the persistent option is enabled.

@@ -7,7 +7,7 @@ category: "Built-in Sites · Icons"
 description: "Declarations and symbol index for the Icons module."
 displayPath: "Icons"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Icons/README.md"
 symbolKind: "Module"
 ---

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:44"
+description: "Describes the unified picture in picture state contract."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureRuntime"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/UnifiedPictureInPictureState.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L44)
+
 Describes the unified picture in picture state contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the unified picture in picture state contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:50](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L50)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L50)
 
 Deferred snap while an aspect ratio transition owns the window bounds.
 
@@ -31,7 +33,7 @@ Deferred snap while an aspect ratio transition owns the window bounds.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/classes/PictureInPictureAlignment/"><code>PictureInPictureAlignment</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:48](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L48)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:48](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L48)
 
 Shared drag-release alignment controller.
 
@@ -43,7 +45,7 @@ Shared drag-release alignment controller.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:52](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L52)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:52](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L52)
 
 The currently applied video aspect ratio value.
 
@@ -55,7 +57,7 @@ The currently applied video aspect ratio value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:54](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L54)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L54)
 
 Whether the closing option is enabled.
 
@@ -67,7 +69,7 @@ Whether the closing option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(details) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:78](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L78)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:78](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L78)
 
 Callback used to handle console listener.
 
@@ -89,7 +91,7 @@ Callback used to handle console listener.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/interfaces/PictureInPictureVisibilityTracker/"><code>PictureInPictureVisibilityTracker</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:116](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L116)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:116](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L116)
 
 App-level native hover subscription shared with internal Video PiP.
 
@@ -101,7 +103,7 @@ App-level native hover subscription shared with internal Video PiP.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:56](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L56)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L56)
 
 Whether the controls visible option is enabled.
 
@@ -113,7 +115,7 @@ Whether the controls visible option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:46](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L46)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:46](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L46)
 
 Releases native window and native-host input subscriptions.
 
@@ -129,7 +131,7 @@ Releases native window and native-host input subscriptions.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:65](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L65)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:65](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L65)
 
 The drag state value.
 
@@ -173,7 +175,7 @@ The window y value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebFrameMain</code></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:82](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L82)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:82](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L82)
 
 The frame value.
 
@@ -185,7 +187,7 @@ The frame value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;Timeout&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:103](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L103)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:103](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L103)
 
 The fullscreen reassert timers value.
 
@@ -197,7 +199,7 @@ The fullscreen reassert timers value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>readonly WebFrameMain[]</code></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:86](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L86)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:86](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L86)
 
 The host frames value.
 
@@ -209,7 +211,7 @@ The host frames value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(event, input) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:84](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L84)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:84](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L84)
 
 Callback used to handle input listener.
 
@@ -233,7 +235,7 @@ Callback used to handle input listener.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:58](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L58)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:58](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L58)
 
 The last control action value.
 
@@ -261,7 +263,7 @@ The at value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:88](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L88)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:88](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L88)
 
 Callback used to handle media started listener.
 
@@ -277,7 +279,7 @@ Callback used to handle media started listener.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:90](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L90)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:90](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L90)
 
 Callback used to handle navigation listener.
 
@@ -293,7 +295,7 @@ Callback used to handle navigation listener.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:76](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L76)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:76](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L76)
 
 The aspect ratio waiting for an active drag to finish.
 
@@ -305,7 +307,7 @@ The aspect ratio waiting for an active drag to finish.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>BrowserWindow</code></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:97](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L97)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:97](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L97)
 
 The PiP window value.
 
@@ -317,7 +319,7 @@ The PiP window value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(event, input) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:92](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L92)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:92](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L92)
 
 Callback used to handle pointer input listener.
 
@@ -341,7 +343,7 @@ Callback used to handle pointer input listener.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:107](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L107)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:107](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L107)
 
 Whether the refreshing video option is enabled.
 
@@ -353,7 +355,7 @@ Whether the refreshing video option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:109](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L109)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:109](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L109)
 
 The active smooth resize animation value.
 
@@ -381,7 +383,7 @@ The scheduled animation timer value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebContentsView</code></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:99](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L99)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:99](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L99)
 
 The site view value.
 
@@ -393,7 +395,7 @@ The site view value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;Timeout&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:105](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L105)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:105](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L105)
 
 The video refresh timers value.
 
@@ -405,6 +407,6 @@ The video refresh timers value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>BrowserWindow</code></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:101](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L101)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:101](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L101)
 
 The viewer window value.

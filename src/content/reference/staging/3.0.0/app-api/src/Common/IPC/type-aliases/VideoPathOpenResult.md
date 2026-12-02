@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:939"
+description: "Defines the video path open result type."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/type-aliases/VideoPathOpenResult.md"
 symbolKind: "Type Alias"
 ---
 > **VideoPathOpenResult** = \{ `kind`: `"directory"`; `listing`: [`VideoDirectoryListing`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryListing/); \} \| \{ `directory`: `string`; `kind`: `"video"`; `request`: `Extract`\<[`VideoOpenRequest`](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoOpenRequest/), \{ `kind`: `"local"`; \}\>; \}
 
-Defined in: [src/Common/IPC.ts:939](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L939)
+Defined in: [src/Common/IPC.ts:939](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L939)
 
 Defines the video path open result type.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/Updates.ts:19"
+description: "Configure native downloaded-code verification and installation."
 displayPath: "Main/Platform/Updates"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Updates/variables/configureUpdateInstaller.md"
 symbolKind: "Variable"
 ---
 > `const` **configureUpdateInstaller**: (`updater`, `executable`, `logger`) => `void` = `implementation.configureUpdateInstaller`
 
-Defined in: [src/Main/Platform/Updates.ts:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Updates.ts#L19)
+Defined in: [src/Main/Platform/Updates.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Updates.ts#L19)
 
 Configure native downloaded-code verification and installation.
 

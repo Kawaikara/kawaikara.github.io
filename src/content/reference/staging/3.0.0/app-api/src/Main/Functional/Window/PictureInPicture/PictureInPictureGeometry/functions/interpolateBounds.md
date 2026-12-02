@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts:38"
+description: "Interpolates integer native window bounds for one animation frame."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureGeometry"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry/functions/interpolateBounds.md"
 symbolKind: "Function"
 ---
 > **interpolateBounds**(`from`, `to`, `progress`): `Rectangle`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts:38](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts#L38)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts#L38)
 
 Interpolates integer native window bounds for one animation frame.
 

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogArchive.ts:47"
+description: "Describes metadata identifying the application that creates an archive."
 displayPath: "Main/Functional/Logging/LogArchive"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveCreator.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:47](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L47)
+
 Describes metadata identifying the application that creates an archive.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes metadata identifying the application that creates an archive.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:49](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L49)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L49)
 
 The application name value.
 
@@ -31,7 +33,7 @@ The application name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:57](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L57)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:57](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L57)
 
 The processor architecture value.
 
@@ -43,7 +45,7 @@ The processor architecture value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/BuildConfig/type-aliases/ReleaseChannel/"><code>ReleaseChannel</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:53](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L53)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:53](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L53)
 
 The release channel value.
 
@@ -55,7 +57,7 @@ The release channel value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:63](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L63)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:63](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L63)
 
 The readable installation ID value.
 
@@ -67,7 +69,7 @@ The readable installation ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:55](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L55)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:55](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L55)
 
 The operating system label value.
 
@@ -79,7 +81,7 @@ The operating system label value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogRuntimeMetadata/"><code>ApplicationLogRuntimeMetadata</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:61](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L61)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:61](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L61)
 
 The runtime version values.
 
@@ -91,7 +93,7 @@ The runtime version values.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:59](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L59)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:59](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L59)
 
 The Site API version value.
 
@@ -103,6 +105,6 @@ The Site API version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:51](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogArchive.ts#L51)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:51](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L51)
 
 The application version value.

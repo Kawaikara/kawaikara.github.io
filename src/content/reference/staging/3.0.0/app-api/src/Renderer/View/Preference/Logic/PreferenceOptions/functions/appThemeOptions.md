@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Logic/PreferenceOptions.ts:26"
+description: "Performs the app theme options operation."
 displayPath: "Renderer/View/Preference/Logic/PreferenceOptions"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Logic/PreferenceOptions/functions/appThemeOptions.md"
 symbolKind: "Function"
 ---
 > **appThemeOptions**(`messages`): `object`[]
 
-Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:26](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Logic/PreferenceOptions.ts#L26)
+Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Logic/PreferenceOptions.ts#L26)
 
 Performs the app theme options operation.
 

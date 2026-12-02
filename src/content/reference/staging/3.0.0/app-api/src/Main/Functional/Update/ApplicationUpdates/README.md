@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Update/ApplicationUpdates module."
 displayPath: "Main/Functional/Update/ApplicationUpdates"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Update/ApplicationUpdates/README.md"
 symbolKind: "Module"
 ---

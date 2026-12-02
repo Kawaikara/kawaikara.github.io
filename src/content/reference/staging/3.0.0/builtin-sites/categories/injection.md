@@ -7,40 +7,40 @@ category: "Built-in Sites · categories"
 description: "Modules and symbols in the Injection area of Built-in Sites. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/injection"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "categories/injection.md"
 symbolKind: "Reference"
 ---
 ## Interfaces
 
-- [ChzzkClipsInjectionOptions](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Clips/interfaces/ChzzkClipsInjectionOptions/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:10
-- [ChzzkQualityInjectionOptions](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/PlaybackCompatibility/interfaces/ChzzkQualityInjectionOptions/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:243
-- [ChzzkQualityInjectionOptions](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Quality/interfaces/ChzzkQualityInjectionOptions/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/Quality.ts:10
-- [YouTubeShortsInjectionOptions](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/interfaces/YouTubeShortsInjectionOptions/) — Defined in: packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:11
+- [ChzzkClipsInjectionOptions](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Clips/interfaces/ChzzkClipsInjectionOptions/) — CHZZK Clips page-world implementation. ChzzkProvider.load() registers createChzzkClipsInjectionScript() in every frame, while ChzzkProvider.runClipsCommand() uses createChzzkClipsCommandScript(). The Provider file is the sole caller of both serialized factories.
+- [ChzzkQualityInjectionOptions](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/PlaybackCompatibility/interfaces/ChzzkQualityInjectionOptions/) — Describes the CHZZK quality injection options contract.
+- [ChzzkQualityInjectionOptions](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Quality/interfaces/ChzzkQualityInjectionOptions/) — CHZZK quality-menu page-world implementation. ChzzkProvider.beforeLoad() in Providers/Chzzk/Provider.ts constructs the action URLs and registers createChzzkQualityEnhancementScript() with SitePagePipeline. No Main-process Manager or other Provider executes this injection.
+- [YouTubeShortsInjectionOptions](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/interfaces/YouTubeShortsInjectionOptions/) — YouTube Shorts page-world implementation used only by YouTubeProvider in Providers/YouTube/Provider.ts. beforeLoad() registers installation, runShortsCommand() executes navigation/status commands, and getShortFormVideoPublisher() executes the publisher reader. The three exported factories below are the only serialization boundary.
 
 ## Functions
 
-- [createAppleStorefrontPersistenceScript()](/api/staging/3.0.0/builtin-sites/Providers/AppleTv/Inject/StorefrontPersistence/functions/createAppleStorefrontPersistenceScript/) — Defined in: packages/builtin-sites/src/Providers/AppleTv/Inject/StorefrontPersistence.ts:130
-- [createChzzkClipsCommandScript()](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Clips/functions/createChzzkClipsCommandScript/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:800
-- [createChzzkClipsInjectionScript()](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Clips/functions/createChzzkClipsInjectionScript/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:793
-- [createChzzkQualityEnhancementScript()](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Quality/functions/createChzzkQualityEnhancementScript/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/Quality.ts:665
-- [createYouTubeShortsCleanupScript()](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/functions/createYouTubeShortsCleanupScript/) — Defined in: packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:914
-- [createYouTubeShortsCommandScript()](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/functions/createYouTubeShortsCommandScript/) — Defined in: packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:899
-- [createYouTubeShortsInjectionScript()](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/functions/createYouTubeShortsInjectionScript/) — Defined in: packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:892
-- [createYouTubeShortsPublisherScript()](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/functions/createYouTubeShortsPublisherScript/) — Defined in: packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:909
-- [resolveChzzkVideoContent()](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/VideoContent/functions/resolveChzzkVideoContent/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/VideoContent.ts:2
-- [toggleNetflixPlayback()](/api/staging/3.0.0/builtin-sites/Providers/Netflix/Inject/Playback/functions/toggleNetflixPlayback/) — Defined in: packages/builtin-sites/src/Providers/Netflix/Inject/Playback.ts:5
+- [createAppleStorefrontPersistenceScript()](/api/staging/3.0.0/builtin-sites/Providers/AppleTv/Inject/StorefrontPersistence/functions/createAppleStorefrontPersistenceScript/) — Creates the apple storefront persistence script.
+- [createChzzkClipsCommandScript()](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Clips/functions/createChzzkClipsCommandScript/) — Creates the CHZZK clips command script.
+- [createChzzkClipsInjectionScript()](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Clips/functions/createChzzkClipsInjectionScript/) — Creates the CHZZK clips injection script.
+- [createChzzkQualityEnhancementScript()](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Quality/functions/createChzzkQualityEnhancementScript/) — Creates the CHZZK quality enhancement script.
+- [createYouTubeShortsCleanupScript()](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/functions/createYouTubeShortsCleanupScript/) — Removes only the Shorts Plugin runtime from the current document.
+- [createYouTubeShortsCommandScript()](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/functions/createYouTubeShortsCommandScript/) — Creates the you tube shorts command script.
+- [createYouTubeShortsInjectionScript()](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/functions/createYouTubeShortsInjectionScript/) — Creates the you tube shorts injection script.
+- [createYouTubeShortsPublisherScript()](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/functions/createYouTubeShortsPublisherScript/) — Creates the you tube shorts publisher script.
+- [resolveChzzkVideoContent()](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/VideoContent/functions/resolveChzzkVideoContent/) — Provider-owned classification and main-video selection, consumed by optional Plugins.
+- [toggleNetflixPlayback()](/api/staging/3.0.0/builtin-sites/Providers/Netflix/Inject/Playback/functions/toggleNetflixPlayback/) — Toggles the current Netflix media element without activating the focused seek/return button. Executed in the page world: all dependencies must stay inside this function. Resolve the player anew on every action because PiP and navigation can replace it.
 
 ## Type Aliases
 
-- [ChzzkClipsCommand](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Clips/type-aliases/ChzzkClipsCommand/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:33
-- [YouTubeShortsCommand](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/type-aliases/YouTubeShortsCommand/) — Defined in: packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:39
+- [ChzzkClipsCommand](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Clips/type-aliases/ChzzkClipsCommand/) — Defines the CHZZK clips command type.
+- [YouTubeShortsCommand](/api/staging/3.0.0/builtin-sites/Providers/YouTube/Inject/Shorts/type-aliases/YouTubeShortsCommand/) — Defines the you tube shorts command type.
 
 ## Variables
 
-- [CHZZK_AD_RESPONSE_BLOCKER_SCRIPT](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/PlaybackCompatibility/variables/CHZZK_AD_RESPONSE_BLOCKER_SCRIPT/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:2827
-- [CHZZK_AD_SKIPPER_SCRIPT](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/PlaybackCompatibility/variables/CHZZK_AD_SKIPPER_SCRIPT/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:2832
-- [WAVVE_RESPONSIVE_VIEWPORT_SCRIPT](/api/staging/3.0.0/builtin-sites/Providers/Wavve/Inject/ResponsiveViewport/variables/WAVVE_RESPONSIVE_VIEWPORT_SCRIPT/) — Defined in: packages/builtin-sites/src/Providers/Wavve/Inject/ResponsiveViewport.ts:69
+- [CHZZK_AD_RESPONSE_BLOCKER_SCRIPT](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/PlaybackCompatibility/variables/CHZZK_AD_RESPONSE_BLOCKER_SCRIPT/) — Defines the shared CHZZK ad response blocker script constant.
+- [CHZZK_AD_SKIPPER_SCRIPT](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/PlaybackCompatibility/variables/CHZZK_AD_SKIPPER_SCRIPT/) — Defines the shared CHZZK ad skipper script constant.
+- [WAVVE_RESPONSIVE_VIEWPORT_SCRIPT](/api/staging/3.0.0/builtin-sites/Providers/Wavve/Inject/ResponsiveViewport/variables/WAVVE_RESPONSIVE_VIEWPORT_SCRIPT/) — Defines the shared wavve responsive viewport script constant.
 
 ## Modules
 

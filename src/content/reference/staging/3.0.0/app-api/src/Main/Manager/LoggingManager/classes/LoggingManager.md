@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Manager/LoggingManager.ts:52"
+description: "Owns logging session, source preferences and pending picker tokens; functional modules perform I/O and event wiring."
 displayPath: "Main/Manager/LoggingManager"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Manager/LoggingManager/classes/LoggingManager.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Manager/LoggingManager.ts:52](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L52)
+
 Owns logging session, source preferences and pending picker tokens; functional modules perform I/O and event wiring.
 
 ## Constructors
@@ -31,7 +33,7 @@ Owns logging session, source preferences and pending picker tokens; functional m
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:58](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L58)
+Defined in: [src/Main/Manager/LoggingManager.ts:58](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L58)
 
 The persistent readable installation ID value.
 
@@ -41,7 +43,7 @@ The persistent readable installation ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>ReadonlySet&lt;string&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:69](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L69)
+Defined in: [src/Main/Manager/LoggingManager.ts:69](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L69)
 
 Source IDs enabled for file logging; undefined means every source.
 
@@ -53,7 +55,7 @@ Source IDs enabled for file logging; undefined means every source.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:54](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L54)
+Defined in: [src/Main/Manager/LoggingManager.ts:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L54)
 
 The initialized value.
 
@@ -65,7 +67,7 @@ The initialized value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:65](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L65)
+Defined in: [src/Main/Manager/LoggingManager.ts:65](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L65)
 
 The active session log file name value.
 
@@ -77,7 +79,7 @@ The active session log file name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogMetadata/"><code>ApplicationLogMetadata</code></a></span>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:60](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L60)
+Defined in: [src/Main/Manager/LoggingManager.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L60)
 
 The trusted session metadata value.
 
@@ -89,7 +91,7 @@ The trusted session metadata value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Logging/LogTypes/interfaces/PendingLogImport/"><code>Map&lt;string, PendingLogImport&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:67](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L67)
+Defined in: [src/Main/Manager/LoggingManager.ts:67](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L67)
 
 The pending native import selections keyed by opaque token.
 
@@ -101,7 +103,7 @@ The pending native import selections keyed by opaque token.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/interfaces/LogRepositoryState/"><code>LogRepositoryState</code></a></span>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:71](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L71)
+Defined in: [src/Main/Manager/LoggingManager.ts:71](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L71)
 
 Filesystem root and parsed-document cache for this session.
 
@@ -113,7 +115,7 @@ Filesystem root and parsed-document cache for this session.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>${string}-${string}-${string}-${string}-${string}</code></a></span>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:56](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L56)
+Defined in: [src/Main/Manager/LoggingManager.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L56)
 
 The session ID value.
 
@@ -125,7 +127,7 @@ The session ID value.
 
 > **get** **updaterLogger**(): `LogFunctions`
 
-Defined in: [src/Main/Manager/LoggingManager.ts:96](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L96)
+Defined in: [src/Main/Manager/LoggingManager.ts:96](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L96)
 
 Returns the updater logger.
 
@@ -139,7 +141,7 @@ Returns the updater logger.
 
 > **attachRenderer**(`webContents`, `source`, `includeMessage?`, `location?`): () => `void`
 
-Defined in: [src/Main/Manager/LoggingManager.ts:204](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L204)
+Defined in: [src/Main/Manager/LoggingManager.ts:204](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L204)
 
 Connects renderer diagnostics and returns an explicit, idempotent unsubscription callback.
 
@@ -171,7 +173,7 @@ Connects renderer diagnostics and returns an explicit, idempotent unsubscription
 
 > **cancelImport**(`token`): `void`
 
-Defined in: [src/Main/Manager/LoggingManager.ts:181](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L181)
+Defined in: [src/Main/Manager/LoggingManager.ts:181](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L181)
 
 Cancels and forgets one staged external import.
 
@@ -191,7 +193,7 @@ Cancels and forgets one staged external import.
 
 > **configure**(`level`, `sources`): `void`
 
-Defined in: [src/Main/Manager/LoggingManager.ts:100](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L100)
+Defined in: [src/Main/Manager/LoggingManager.ts:100](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L100)
 
 Updates dynamic file-source filtering and the preference/environment severity threshold.
 
@@ -215,7 +217,7 @@ Updates dynamic file-source filtering and the preference/environment severity th
 
 > **deleteFiles**(`references`): `Promise`\<[`ApplicationLogDeleteResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogDeleteResult/)\>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:153](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L153)
+Defined in: [src/Main/Manager/LoggingManager.ts:153](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L153)
 
 Deletes selected inactive logs and removes resulting empty external groups.
 
@@ -235,7 +237,7 @@ readonly [`ApplicationLogFileReference`](/api/staging/3.0.0/app/Common/IPC/inter
 
 > **exportFiles**(`references`, `locale?`): `Promise`\<[`ApplicationLogExportResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogExportResult/)\>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:140](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L140)
+Defined in: [src/Main/Manager/LoggingManager.ts:140](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L140)
 
 Exports selected validated logs through the native save dialog.
 
@@ -259,7 +261,7 @@ readonly [`ApplicationLogFileReference`](/api/staging/3.0.0/app/Common/IPC/inter
 
 > **finish**(): `void`
 
-Defined in: [src/Main/Manager/LoggingManager.ts:219](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L219)
+Defined in: [src/Main/Manager/LoggingManager.ts:219](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L219)
 
 Performs the finish operation.
 
@@ -273,7 +275,7 @@ Performs the finish operation.
 
 > **getLogFilePath**(): `string`
 
-Defined in: [src/Main/Manager/LoggingManager.ts:106](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L106)
+Defined in: [src/Main/Manager/LoggingManager.ts:106](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L106)
 
 Returns the log file path.
 
@@ -287,7 +289,7 @@ Returns the log file path.
 
 > **getLogger**(`source`, `location?`): `LogFunctions`
 
-Defined in: [src/Main/Manager/LoggingManager.ts:92](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L92)
+Defined in: [src/Main/Manager/LoggingManager.ts:92](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L92)
 
 Returns a scoped source logger; location is normalized by the transport module.
 
@@ -311,7 +313,7 @@ Returns a scoped source logger; location is normalized by the transport module.
 
 > **getMetadata**(): [`ApplicationLogMetadata`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogMetadata/)
 
-Defined in: [src/Main/Manager/LoggingManager.ts:76](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L76)
+Defined in: [src/Main/Manager/LoggingManager.ts:76](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L76)
 
 Returns trusted current-session metadata without reading a log file.
 
@@ -325,7 +327,7 @@ Returns trusted current-session metadata without reading a log file.
 
 > **importFiles**(`token`, `alias`): `Promise`\<[`ApplicationLogImportResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportResult/)\>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:185](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L185)
+Defined in: [src/Main/Manager/LoggingManager.ts:185](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L185)
 
 Consumes a picker token once before handing its trusted paths to the import pipeline.
 
@@ -349,7 +351,7 @@ Consumes a picker token once before handing its trusted paths to the import pipe
 
 > **initialize**(): `void`
 
-Defined in: [src/Main/Manager/LoggingManager.ts:80](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L80)
+Defined in: [src/Main/Manager/LoggingManager.ts:80](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L80)
 
 Initializes the process transport once and records successful setup.
 
@@ -363,7 +365,7 @@ Initializes the process transport once and records successful setup.
 
 > **listFiles**(`repository`, `groupId?`): `Promise`\<[`ApplicationLogFileSummary`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileSummary/)[]\>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:118](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L118)
+Defined in: [src/Main/Manager/LoggingManager.ts:118](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L118)
 
 Lists summaries for an application repository or one validated external group.
 
@@ -387,7 +389,7 @@ Lists summaries for an application repository or one validated external group.
 
 > **listGroups**(): `Promise`\<[`ApplicationLogGroupSummary`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogGroupSummary/)[]\>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:114](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L114)
+Defined in: [src/Main/Manager/LoggingManager.ts:114](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L114)
 
 Lists validated external groups without parsing their log contents.
 
@@ -401,7 +403,7 @@ Lists validated external groups without parsing their log contents.
 
 > **openDirectory**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:110](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L110)
+Defined in: [src/Main/Manager/LoggingManager.ts:110](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L110)
 
 Opens the application log repository in the OS file browser.
 
@@ -415,7 +417,7 @@ Opens the application log repository in the OS file browser.
 
 > **openRepositoryDirectory**(`repository`, `groupId?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:133](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L133)
+Defined in: [src/Main/Manager/LoggingManager.ts:133](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L133)
 
 Opens a validated repository/group in the OS file browser.
 
@@ -439,7 +441,7 @@ Opens a validated repository/group in the OS file browser.
 
 > **readFile**(`repository`, `fileName`, `groupId?`): `Promise`\<[`ApplicationLogDocument`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogDocument/)\>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:125](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L125)
+Defined in: [src/Main/Manager/LoggingManager.ts:125](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L125)
 
 Reads one validated file; repeated reads reuse the repository's fingerprinted document.
 
@@ -467,7 +469,7 @@ Reads one validated file; repeated reads reuse the repository's fingerprinted do
 
 > `private` **removeExpiredPendingImports**(): `void`
 
-Defined in: [src/Main/Manager/LoggingManager.ts:196](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L196)
+Defined in: [src/Main/Manager/LoggingManager.ts:196](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L196)
 
 Removes expired native file-picker tokens.
 
@@ -481,7 +483,7 @@ Removes expired native file-picker tokens.
 
 > **selectImportFiles**(`locale?`): `Promise`\<[`ApplicationLogImportSelection`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportSelection/)\>
 
-Defined in: [src/Main/Manager/LoggingManager.ts:159](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/LoggingManager.ts#L159)
+Defined in: [src/Main/Manager/LoggingManager.ts:159](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/LoggingManager.ts#L159)
 
 Opens the native picker and stages a bounded external import.
 

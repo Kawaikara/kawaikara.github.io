@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/App/ApplicationPostInitialization.ts:42"
+description: "Load the first UI/site and start services that depend on initialized managers."
 displayPath: "Main/Functional/App/ApplicationPostInitialization"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/App/ApplicationPostInitialization/functions/postInitializeApplication.md"
 symbolKind: "Function"
 ---
 > **postInitializeApplication**(`application`, `lifecycle`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/App/ApplicationPostInitialization.ts:42](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/App/ApplicationPostInitialization.ts#L42)
+Defined in: [src/Main/Functional/App/ApplicationPostInitialization.ts:42](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/App/ApplicationPostInitialization.ts#L42)
 
 Load the first UI/site and start services that depend on initialized managers.
 

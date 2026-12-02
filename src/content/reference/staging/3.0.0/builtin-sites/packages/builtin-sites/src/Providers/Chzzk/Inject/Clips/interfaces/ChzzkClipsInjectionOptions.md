@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Built-in Sites · Providers"
-description: "Defined in: packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:10"
+description: "CHZZK Clips page-world implementation. ChzzkProvider.load() registers createChzzkClipsInjectionScript() in every frame, while ChzzkProvider.runClipsCommand() uses createChzzkClipsCommandScript(). The Provider file is the sole caller of both serialized factories."
 displayPath: "Providers/Chzzk/Inject/Clips"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Inject/Clips/interfaces/ChzzkClipsInjectionOptions.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts#L10)
+
 CHZZK Clips page-world implementation. ChzzkProvider.load() registers
 createChzzkClipsInjectionScript() in every frame, while
 ChzzkProvider.runClipsCommand() uses createChzzkClipsCommandScript(). The
@@ -24,7 +26,7 @@ Provider file is the sole caller of both serialized factories.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Inject/Clips.ts#L16)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts#L16)
 
 Whether the announce option is enabled.
 
@@ -34,7 +36,7 @@ Whether the announce option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:12](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Inject/Clips.ts#L12)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts#L12)
 
 Whether the auto advance option is enabled.
 
@@ -46,7 +48,7 @@ Whether the auto advance option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:20](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Inject/Clips.ts#L20)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts#L20)
 
 The labels value.
 
@@ -90,7 +92,7 @@ The previous value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:18](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Inject/Clips.ts#L18)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts#L18)
 
 The skip advertisement action URL value.
 
@@ -102,6 +104,6 @@ The skip advertisement action URL value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:14](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Inject/Clips.ts#L14)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:14](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts#L14)
 
 Whether NAVER-labelled advertising clips may be skipped (default: true).

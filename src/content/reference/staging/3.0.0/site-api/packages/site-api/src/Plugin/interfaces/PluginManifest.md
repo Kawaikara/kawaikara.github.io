@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Plugin"
-description: "Defined in: packages/site-api/src/Plugin.ts:172"
+description: "Filesystem metadata owned by one Plugin directory."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Plugin/interfaces/PluginManifest.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/Plugin.ts:189](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L189)
+
 Filesystem metadata owned by one Plugin directory.
 
 ## Properties
@@ -21,7 +23,7 @@ Filesystem metadata owned by one Plugin directory.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>1</code></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:182](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L182)
+Defined in: [packages/site-api/src/Plugin.ts:199](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L199)
 
 The API version value.
 
@@ -31,7 +33,7 @@ The API version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:176](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L176)
+Defined in: [packages/site-api/src/Plugin.ts:193](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L193)
 
 The ID value.
 
@@ -43,7 +45,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:184](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L184)
+Defined in: [packages/site-api/src/Plugin.ts:201](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L201)
 
 Compiled JavaScript entry relative to the Plugin directory.
 
@@ -55,7 +57,7 @@ Compiled JavaScript entry relative to the Plugin directory.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:178](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L178)
+Defined in: [packages/site-api/src/Plugin.ts:195](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L195)
 
 The name value.
 
@@ -67,7 +69,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:186](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L186)
+Defined in: [packages/site-api/src/Plugin.ts:203](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L203)
 
 Omit for a Bundle-global Plugin.
 
@@ -79,7 +81,7 @@ Omit for a Bundle-global Plugin.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>1</code></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:174](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L174)
+Defined in: [packages/site-api/src/Plugin.ts:191](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L191)
 
 The schema version value.
 
@@ -91,6 +93,6 @@ The schema version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:180](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L180)
+Defined in: [packages/site-api/src/Plugin.ts:197](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L197)
 
 The version value.

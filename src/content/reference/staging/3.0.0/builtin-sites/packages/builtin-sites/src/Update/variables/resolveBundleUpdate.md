@@ -4,15 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Built-in Sites · Update"
-description: "Defined in: packages/builtin-sites/src/Update.ts:20"
+description: "Resolve the newest official Bundle archive for the app's release channel."
 displayPath: "Update"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Update/variables/resolveBundleUpdate.md"
 symbolKind: "Variable"
 ---
 > `const` **resolveBundleUpdate**: [`BundleUpdateResolver`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/BundleUpdateResolver/)
 
-Defined in: [packages/builtin-sites/src/Update.ts:20](https://github.com/fabyday/kawaikara/blob/8d72d56/Update.ts#L20)
+Defined in: [packages/builtin-sites/src/Update.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Update.ts#L20)
 
 Resolve the newest official Bundle archive for the app's release channel.

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · PluginAPI"
-description: "Defined in: packages/site-api/src/PluginAPI.ts:63"
+description: "Explicit namespaced action IDs; duplicate owners are rejected."
 displayPath: "PluginAPI"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/PluginAPI/interfaces/PluginActionsAPI.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/PluginAPI.ts:63](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L63)
+
 Explicit namespaced action IDs; duplicate owners are rejected.
 
 ## Extends
@@ -23,9 +25,11 @@ Explicit namespaced action IDs; duplicate owners are rejected.
 
 > **createUrl**(`action`): `string`
 
-Defined in: [packages/site-api/src/SiteContext.ts:114](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L114)
+Defined in: [packages/site-api/src/SiteContext.ts:130](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L130)
 
-Creates the URL.
+Create a host-routed action URL for a stable action id. Navigating the page to
+it dispatches a registered Plugin action or Provider.onAction; this call only
+creates the URL and does not execute the action.
 
 #### Parameters
 
@@ -45,7 +49,7 @@ Creates the URL.
 
 > **register**(`id`, `handler`): [`Disposable`](/api/staging/3.0.0/site-api/Disposable/interfaces/Disposable/)
 
-Defined in: [packages/site-api/src/PluginAPI.ts:65](https://github.com/fabyday/kawaikara/blob/8d72d56/PluginAPI.ts#L65)
+Defined in: [packages/site-api/src/PluginAPI.ts:65](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L65)
 
 Register a handled action without overriding Provider or Electron methods.
 

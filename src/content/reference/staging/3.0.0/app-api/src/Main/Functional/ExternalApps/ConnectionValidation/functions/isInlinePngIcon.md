@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:31"
+description: "Recognizes the bridge's inline PNG base64 syntax; decoding and size limits are separate."
 displayPath: "Main/Functional/ExternalApps/ConnectionValidation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/ConnectionValidation/functions/isInlinePngIcon.md"
 symbolKind: "Function"
 ---
 > **isInlinePngIcon**(`value`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:31](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ConnectionValidation.ts#L31)
+Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ConnectionValidation.ts#L31)
 
 Recognizes the bridge's inline PNG base64 syntax; decoding and size limits are separate.
 

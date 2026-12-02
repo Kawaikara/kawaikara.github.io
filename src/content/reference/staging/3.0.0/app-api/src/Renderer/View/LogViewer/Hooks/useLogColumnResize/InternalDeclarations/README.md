@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/LogViewer/Hooks/useLogColumnResize/InternalDeclarations module."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogColumnResize/InternalDeclarations"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogColumnResize/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

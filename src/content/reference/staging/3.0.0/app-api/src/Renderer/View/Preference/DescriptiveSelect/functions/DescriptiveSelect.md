@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/DescriptiveSelect.tsx:37"
+description: "Renders the Preference view's descriptive select."
 displayPath: "Renderer/View/Preference/DescriptiveSelect"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/DescriptiveSelect/functions/DescriptiveSelect.md"
 symbolKind: "Function"
 ---
 > **DescriptiveSelect**(`__namedParameters`): `Element` \| `null`
 
-Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:37](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/DescriptiveSelect.tsx#L37)
+Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:37](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/DescriptiveSelect.tsx#L37)
 
 Renders the Preference view's descriptive select.
 

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Re-exports isValidBrowserUserAgent"
 displayPath: "Main/Functional/Bundle/Provider/SiteRuntime"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/SiteRuntime/README.md"
 symbolKind: "Module"
 ---

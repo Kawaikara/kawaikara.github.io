@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/App/Cleanup.ts:12"
+description: "Attempts every cleanup step in order and reports failures after all steps finish."
 displayPath: "Main/Functional/App/Cleanup"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/App/Cleanup/functions/completeCleanup.md"
 symbolKind: "Function"
 ---
 > **completeCleanup**(`steps`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/App/Cleanup.ts:12](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/App/Cleanup.ts#L12)
+Defined in: [src/Main/Functional/App/Cleanup.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/App/Cleanup.ts#L12)
 
 Attempts every cleanup step in order and reports failures after all steps finish.
 

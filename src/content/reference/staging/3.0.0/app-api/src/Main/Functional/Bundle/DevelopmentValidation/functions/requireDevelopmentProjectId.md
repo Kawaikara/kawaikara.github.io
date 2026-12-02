@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/DevelopmentValidation.ts:3"
+description: "Performs the require development project ID operation."
 displayPath: "Main/Functional/Bundle/DevelopmentValidation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/DevelopmentValidation/functions/requireDevelopmentProjectId.md"
 symbolKind: "Function"
 ---
 > **requireDevelopmentProjectId**(`value`): `string`
 
-Defined in: [src/Main/Functional/Bundle/DevelopmentValidation.ts:3](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/DevelopmentValidation.ts#L3)
+Defined in: [src/Main/Functional/Bundle/DevelopmentValidation.ts:3](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/DevelopmentValidation.ts#L3)
 
 Performs the require development project ID operation.
 

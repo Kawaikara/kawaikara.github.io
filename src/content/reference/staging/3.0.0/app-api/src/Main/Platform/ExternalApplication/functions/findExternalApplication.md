@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/ExternalApplication.ts:56"
+description: "Rechecks OS registration using only the Provider-supplied product identity and scheme."
 displayPath: "Main/Platform/ExternalApplication"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/ExternalApplication/functions/findExternalApplication.md"
 symbolKind: "Function"
 ---
 > **findExternalApplication**(`appId`, `protocol`): `Promise`\<[`InstalledExternalApplication`](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/interfaces/InstalledExternalApplication/) \| `undefined`\>
 
-Defined in: [src/Main/Platform/ExternalApplication.ts:56](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/ExternalApplication.ts#L56)
+Defined in: [src/Main/Platform/ExternalApplication.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/ExternalApplication.ts#L56)
 
 Rechecks OS registration using only the Provider-supplied product identity and scheme.
 

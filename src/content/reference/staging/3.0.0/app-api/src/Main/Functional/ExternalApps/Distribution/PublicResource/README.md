@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/ExternalApps/Distribution/PublicResource module."
 displayPath: "Main/Functional/ExternalApps/Distribution/PublicResource"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/PublicResource/README.md"
 symbolKind: "Module"
 ---

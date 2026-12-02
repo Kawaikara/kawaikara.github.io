@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/Darwin/UpdateStaging.ts:4"
+description: "Waits for Squirrel's staging/signature verification without scheduling a quit."
 displayPath: "Main/Platform/Darwin/UpdateStaging"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Darwin/UpdateStaging/functions/waitForNativeUpdate.md"
 symbolKind: "Function"
 ---
 > **waitForNativeUpdate**(`updater`, `start`, `timeoutMs?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Darwin/UpdateStaging.ts:4](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Darwin/UpdateStaging.ts#L4)
+Defined in: [src/Main/Platform/Darwin/UpdateStaging.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Darwin/UpdateStaging.ts#L4)
 
 Waits for Squirrel's staging/signature verification without scheduling a quit.
 

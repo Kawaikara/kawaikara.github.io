@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Built-in Sites · Providers"
-description: "Defined in: packages/builtin-sites/src/Providers/Netflix/Provider.ts:14"
+description: "Implements the Netflix site provider."
 displayPath: "Providers/Netflix/Provider"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/Netflix/Provider/classes/NetflixProvider.md"
 symbolKind: "Class"
 ---
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:14](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L14)
+
 Implements the Netflix site provider.
 
 ## Extends
@@ -23,7 +25,7 @@ Implements the Netflix site provider.
 
 > **new NetflixProvider**(`context`): `NetflixProvider`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:354](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L354)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:374](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L374)
 
 Creates an instance of AbstractUrlProvider.
 
@@ -49,7 +51,7 @@ Creates an instance of AbstractUrlProvider.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/SiteContext/"><code>SiteContext</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:294](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L294)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:301](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L301)
 
 The context value.
 
@@ -63,7 +65,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Providers/Watcha/Provider/InternalDeclarations/interfaces/SiteExternalLoginFlow/"><code>SiteExternalLoginFlow</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L32)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L32)
 
 The login flow value.
 
@@ -75,7 +77,7 @@ The login flow value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:34](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L34)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L34)
 
 Whether Netflix redirected the stored Session to its blocked login page.
 
@@ -87,7 +89,7 @@ Whether Netflix redirected the stored Session to its blocked login page.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/"><code>DisposableStore</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:296](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L296)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:303](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L303)
 
 The subscriptions value.
 
@@ -103,7 +105,7 @@ The subscriptions value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;https://www.netflix.com/&quot;</code></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L16)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L16)
 
 The URL value.
 
@@ -117,13 +119,22 @@ The URL value.
 
 > `protected` **afterLoad**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:360](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L360)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:400](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L400)
 
-Performs the after load operation.
+Reconcile the current document after a page lifecycle signal. With a page
+pipeline, load() registers this hook for both dom-ready and did-finish-load and
+invokes it again after loadURL resolves. It can run several times for one
+navigation; make changes idempotent and avoid accumulating listeners. It is not
+a signal for every SPA route change, nor proof that a player has appeared.
+Without script-injection, this base class does not invoke the hook.
 
 #### Returns
 
 `Promise`\<`void`\>
+
+#### See
+
+AbstractUrlProvider.load
 
 #### Inherited from
 
@@ -135,7 +146,7 @@ Performs the after load operation.
 
 > **allowNavigation**(`url`): `boolean`
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:118](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L118)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:118](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L118)
 
 Performs the allow navigation operation.
 
@@ -159,7 +170,7 @@ Performs the allow navigation operation.
 
 > **allowPictureInPicture**(`value`): `boolean`
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:135](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L135)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:135](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L135)
 
 Allows PiP only on an actual playback route.
 
@@ -183,7 +194,7 @@ Allows PiP only on an actual playback route.
 
 > `protected` **beforeLoad**(): `Promise`\<`void`\>
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:70](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L70)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:70](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L70)
 
 Performs the before load operation.
 
@@ -201,7 +212,7 @@ Performs the before load operation.
 
 > **createPictureInPictureSubtitleController**(`session`): [`PictureInPictureSubtitleController`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PictureInPictureSubtitleController/)
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L19)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L19)
 
 Configure this player's captions through the shared, reversible PiP API.
 
@@ -225,7 +236,7 @@ Configure this player's captions through the shared, reversible PiP API.
 
 > **getShortFormVideoPublisher**(): `Promise`\<[`ShortFormVideoPublisher`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/ShortFormVideoPublisher/) \| `undefined`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:313](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L313)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:324](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L324)
 
 Resolve the active short video's publisher for the standard quick-ban action.
 
@@ -243,7 +254,7 @@ Resolve the active short video's publisher for the standard quick-ban action.
 
 > **getSpaceKeyAction**(`url`): `string` \| `undefined`
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:125](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L125)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:125](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L125)
 
 Space always means playback on watch routes, regardless of the last clicked control.
 
@@ -267,7 +278,7 @@ Space always means playback on watch routes, regardless of the last clicked cont
 
 > **getTabNavigationPolicy**(`url`): `"menu"` \| `"controls"`
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:130](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L130)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:130](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L130)
 
 Player controls yield Tab to the App; login and browsing keep page traversal.
 
@@ -291,7 +302,7 @@ Player controls yield Tab to the App; login and browsing keep page traversal.
 
 > **load**(): `Promise`\<`void`\>
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:37](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L37)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:37](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L37)
 
 Loads Netflix, recovering an expired stored login Session once.
 
@@ -309,7 +320,7 @@ Loads Netflix, recovering an expired stored login Session once.
 
 > **onAction**(`action`): `Promise`\<`boolean`\>
 
-Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:104](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Netflix/Provider.ts#L104)
+Defined in: [packages/builtin-sites/src/Providers/Netflix/Provider.ts:104](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Netflix/Provider.ts#L104)
 
 Handles the action.
 
@@ -333,7 +344,7 @@ Handles the action.
 
 > **onBeforeRequest**(`_details`): [`SiteRequestRedirect`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/SiteRequestRedirect/) \| `undefined`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:317](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L317)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:328](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L328)
 
 Optionally cancel or redirect a network request before it is sent.
 
@@ -357,7 +368,7 @@ Optionally cancel or redirect a network request before it is sent.
 
 > **onBeforeSendHeaders**(`_details`): [`SiteRequestHeaders`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/SiteRequestHeaders/) \| `undefined`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:343](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L343)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:354](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L354)
 
 Optionally replace request headers for the current site.
 
@@ -381,7 +392,7 @@ Optionally replace request headers for the current site.
 
 > **onNewWindow**(`url`): [`NewWindowPolicy`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/NewWindowPolicy/)
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:304](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L304)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:315](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L315)
 
 Decide how a target=_blank/window.open navigation should be handled.
 
@@ -405,7 +416,7 @@ Decide how a target=_blank/window.open navigation should be handled.
 
 > **onSettingsChanged**(`_settings`): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:311](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L311)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:322](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L322)
 
 Receive this Provider's namespaced settings before load and whenever the
 user saves a change. Providers should treat missing keys as defaults.
@@ -430,9 +441,11 @@ user saves a change. Providers should treat missing keys as defaults.
 
 > `protected` **requirePage**(): [`SitePagePipeline`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/SitePagePipeline/)
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:347](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L347)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:367](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L367)
 
-Performs the require page operation.
+Return the permission-filtered page pipeline. Throws when script-injection is
+unavailable; use context.page directly when page enhancement is optional. This
+does not create or load a document.
 
 #### Returns
 
@@ -448,9 +461,12 @@ Performs the require page operation.
 
 > **unload**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:345](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L345)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:361](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L361)
 
-Performs the unload operation.
+Release registrations owned by this Provider instance. The default disposes
+subscriptions; overrides must call super.unload(), preferably in finally so
+custom cleanup failures cannot skip it. Do not retain this context for the next
+activation.
 
 #### Returns
 

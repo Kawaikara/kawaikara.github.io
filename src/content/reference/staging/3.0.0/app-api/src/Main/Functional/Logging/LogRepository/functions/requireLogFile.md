@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogRepository.ts:200"
+description: "Resolves a renderer-provided file name to an existing log summary."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/requireLogFile.md"
 symbolKind: "Function"
 ---
 > **requireLogFile**(`state`, `repository`, `fileName`, `groupId?`): `Promise`\<[`ApplicationLogFileSummary`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileSummary/)\>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:200](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogRepository.ts#L200)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:200](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L200)
 
 Resolves a renderer-provided file name to an existing log summary.
 

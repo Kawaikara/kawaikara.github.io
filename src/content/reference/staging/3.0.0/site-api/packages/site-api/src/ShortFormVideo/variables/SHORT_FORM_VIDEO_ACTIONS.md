@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · ShortFormVideo"
-description: "Defined in: packages/site-api/src/ShortFormVideo.ts:10"
+description: "Provider action contract used by short-form video integrations."
 displayPath: "ShortFormVideo"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/ShortFormVideo/variables/SHORT_FORM_VIDEO_ACTIONS.md"
 symbolKind: "Variable"
 ---
 > `const` **SHORT\_FORM\_VIDEO\_ACTIONS**: `object`
 
-Defined in: [packages/site-api/src/ShortFormVideo.ts:10](https://github.com/fabyday/kawaikara/blob/8d72d56/ShortFormVideo.ts#L10)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ShortFormVideo.ts#L10)
 
 Provider action contract used by short-form video integrations.
 

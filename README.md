@@ -125,3 +125,16 @@ Site API 사용법의 원본은 앱 저장소 `docs/Developer/BundleAuthoring/`�
 `pnpm build && pnpm docs:links`는 생성된 HTML의 Site API 링크가 실제 상세
 페이지를 가리키는지 검사합니다. 가이드의 루트 링크뿐 아니라 카테고리·타입 간
 참조도 확인하므로, importer와 Astro의 경로 정규화가 어긋나면 실패합니다.
+
+### Site API 한국어 번역
+
+앱의 `docs/Developer/Documentation/Translations/site-api.ko.json`은 원문 주석과
+한국어 설명을 연결합니다. 앱에서 `pnpm docs:api:check`로 모든 주석의 번역을
+검사합니다. importer는 같은 소스로 영어·한국어 TypeDoc 페이지를 생성하며,
+번역하지 못한 설명이 있으면 스냅샷 교체 전에 실패합니다. 한국어 API 경로는
+`/api/<channel>/<version>/site-api/i18n/ko/`입니다. 언어 선택은 동일 심볼의
+번역 페이지로 연결하며 코드 식별자·시그니처는 번역하지 않습니다.
+
+Provider·Plugin·페이지 pipeline의 상세 문서에서는 해당 앱 버전의 생명주기
+가이드로 이동할 수 있습니다. 원문 설명 수정 시 번역 key와 내용을 함께 갱신하세요.
+`pnpm test`는 번역 누락·태그 손실 감지와 예제·심볼 참조 보존을 검증합니다.

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogRepository.ts:522"
+description: "Opens one log repository or external group directory."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/openLogDirectory.md"
 symbolKind: "Function"
 ---
 > **openLogDirectory**(`state`, `repository`, `groupId?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:522](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogRepository.ts#L522)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:522](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L522)
 
 Opens one log repository or external group directory.
 

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · PictureInPictureSubtitles"
-description: "Defined in: packages/site-api/src/PictureInPictureSubtitles.ts:42"
+description: "App-owned, frame-scoped capabilities. No Electron or remote-page DOM handles."
 displayPath: "PictureInPictureSubtitles"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/PictureInPictureSubtitles/interfaces/ProviderPictureInPictureSession.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:42](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L42)
+
 App-owned, frame-scoped capabilities. No Electron or remote-page DOM handles.
 
 ## Properties
@@ -21,7 +23,7 @@ App-owned, frame-scoped capabilities. No Electron or remote-page DOM handles.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:50](https://github.com/fabyday/kawaikara/blob/8d72d56/PictureInPictureSubtitles.ts#L50)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L50)
 
 Custom page scripts require the existing script-injection permission.
 
@@ -53,7 +55,7 @@ Execute only in this player frame; unavailable after session disposal.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:44](https://github.com/fabyday/kawaikara/blob/8d72d56/PictureInPictureSubtitles.ts#L44)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L44)
 
 URL of the actual player frame, which may differ from the viewer URL.
 
@@ -63,7 +65,7 @@ URL of the actual player frame, which may differ from the viewer URL.
 
 > **createDomSubtitleController**(`options?`): [`PictureInPictureSubtitleController`](/api/staging/3.0.0/site-api/PictureInPictureSubtitles/interfaces/PictureInPictureSubtitleController/)
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:46](https://github.com/fabyday/kawaikara/blob/8d72d56/PictureInPictureSubtitles.ts#L46)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:46](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L46)
 
 Create the standard reversible DOM/WebVTT adapter.
 

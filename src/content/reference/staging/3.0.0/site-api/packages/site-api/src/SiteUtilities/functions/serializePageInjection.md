@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteUtilities"
-description: "Defined in: packages/site-api/src/SiteUtilities.ts:131"
+description: "Turn a self-contained function into a JavaScript invocation string for page.execute or page.register. Does not execute it. Closures and imports are not captured; all DOM dependencies must be available in the page world."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteUtilities/functions/serializePageInjection.md"
 symbolKind: "Function"
 ---
 > **serializePageInjection**(`entryPoint`): `string`
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:131](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteUtilities.ts#L131)
+Defined in: [packages/site-api/src/SiteUtilities.ts:160](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteUtilities.ts#L160)
 
-Serialize a self-contained page-world entry point.
+Turn a self-contained function into a JavaScript invocation string for
+page.execute or page.register. Does not execute it. Closures and imports are not
+captured; all DOM dependencies must be available in the page world.
 
 ## Parameters
 

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Provider"
-description: "Defined in: packages/site-api/src/Provider.ts:351"
+description: "Describes the site request details contract."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Provider/interfaces/SiteRequestDetails.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/Provider.ts:354](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L354)
+
 Describes the site request details contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the site request details contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:355](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L355)
+Defined in: [packages/site-api/src/Provider.ts:358](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L358)
 
 The method value.
 
@@ -31,7 +33,7 @@ The method value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:357](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L357)
+Defined in: [packages/site-api/src/Provider.ts:360](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L360)
 
 The request headers value.
 
@@ -43,6 +45,6 @@ The request headers value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:353](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L353)
+Defined in: [packages/site-api/src/Provider.ts:356](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L356)
 
 The URL value.

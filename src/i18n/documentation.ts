@@ -40,6 +40,7 @@ const exactTranslations: Record<Exclude<Locale, 'en'>, Record<string, string>> =
   ko: {
     BundleAuthoring: '번들 개발',
     'Site API for Bundle Authors': '번들 개발자를 위한 Site API',
+    'Provider and Page Lifecycle': 'Provider와 페이지 생명주기',
     'Your First Bundle': '첫 Bundle 만들기',
     'Page Scripts and Settings': '페이지 스크립트와 설정',
     'Plugins and Playback': 'Plugin과 재생 제어',
@@ -271,7 +272,7 @@ export function translateDocumentationText(locale: Locale, value: string): strin
   match = text.match(/^Modules and symbols in the (.+) area of (.+)\. Open an item to inspect its declaration path, contract, properties, and signatures\.$/);
   if (match) {
     return locale === 'ko'
-      ? `${match[2]}의 ${match[1]} 영역에 속한 모듈과 심볼입니다. 항목을 열어 선언 경로, 계약, 속성과 시그니처를 확인할 수 있습니다.`
+      ? `${match[2]}의 ${pluralKindLabels[locale][match[1]] ?? match[1]} 영역에 속한 모듈과 심볼입니다. 항목을 열어 선언 경로, 계약, 속성과 시그니처를 확인할 수 있습니다.`
       : `${match[2]} の ${match[1]} 領域に含まれるモジュールとシンボルです。項目を開くと宣言パス、契約、プロパティ、シグネチャを確認できます。`;
   }
 

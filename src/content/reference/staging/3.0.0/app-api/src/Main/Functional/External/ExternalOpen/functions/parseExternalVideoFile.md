@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/External/ExternalOpen.ts:85"
+description: "Accepts absolute video arguments without granting local access to protocol URLs."
 displayPath: "Main/Functional/External/ExternalOpen"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/External/ExternalOpen/functions/parseExternalVideoFile.md"
 symbolKind: "Function"
 ---
 > **parseExternalVideoFile**(`value`): [`ExternalOpenRequest`](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/interfaces/ExternalOpenRequest/) \| `undefined`
 
-Defined in: [src/Main/Functional/External/ExternalOpen.ts:85](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/External/ExternalOpen.ts#L85)
+Defined in: [src/Main/Functional/External/ExternalOpen.ts:85](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/External/ExternalOpen.ts#L85)
 
 Accepts absolute video arguments without granting local access to protocol URLs.
 

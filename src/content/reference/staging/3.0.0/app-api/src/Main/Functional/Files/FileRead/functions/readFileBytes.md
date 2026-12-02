@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Files/FileRead.ts:27"
+description: "Reads a regular file through one descriptor and closes it on success or failure."
 displayPath: "Main/Functional/Files/FileRead"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Files/FileRead/functions/readFileBytes.md"
 symbolKind: "Function"
 ---
 > **readFileBytes**(`filePath`, `options?`): `Promise`\<`Buffer`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/Main/Functional/Files/FileRead.ts:27](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Files/FileRead.ts#L27)
+Defined in: [src/Main/Functional/Files/FileRead.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Files/FileRead.ts#L27)
 
 Reads a regular file through one descriptor and closes it on success or failure.
 

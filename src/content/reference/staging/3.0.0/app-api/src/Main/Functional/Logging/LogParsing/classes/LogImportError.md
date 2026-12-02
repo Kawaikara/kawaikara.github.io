@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogParsing.ts:283"
+description: "Represents a deliberate external log import rejection."
 displayPath: "Main/Functional/Logging/LogParsing"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogParsing/classes/LogImportError.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Functional/Logging/LogParsing.ts:283](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogParsing.ts#L283)
+
 Represents a deliberate external log import rejection.
 
 ## Extends
@@ -23,7 +25,7 @@ Represents a deliberate external log import rejection.
 
 > **new LogImportError**(`reason`): `LogImportError`
 
-Defined in: [src/Main/Functional/Logging/LogParsing.ts:285](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogParsing.ts#L285)
+Defined in: [src/Main/Functional/Logging/LogParsing.ts:285](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogParsing.ts#L285)
 
 Creates an instance of LogImportError.
 
@@ -51,6 +53,6 @@ Stable rejection reason reported to the import UI.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportFailureReason/"><code>ApplicationLogImportFailureReason</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogParsing.ts:287](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogParsing.ts#L287)
+Defined in: [src/Main/Functional/Logging/LogParsing.ts:287](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogParsing.ts#L287)
 
 Stable rejection reason reported to the import UI.

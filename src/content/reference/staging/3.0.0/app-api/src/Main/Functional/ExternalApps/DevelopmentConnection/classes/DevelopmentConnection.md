@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/DevelopmentConnection.ts:88"
+description: "Native development-only rendezvous and authenticated handoff transport. One product is bound to one development environment until explicitly revoked. Registration, resource permissions and executable action implementations remain with the host."
 displayPath: "Main/Functional/ExternalApps/DevelopmentConnection"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/DevelopmentConnection/classes/DevelopmentConnection.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:88](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L88)
+
 Native development-only rendezvous and authenticated handoff transport.
 One product is bound to one development environment until explicitly revoked.
 Registration, resource permissions and executable action implementations remain with the host.
@@ -21,7 +23,7 @@ Registration, resource permissions and executable action implementations remain 
 
 > **new DevelopmentConnection**(`stateFile`, `appIds`, `directory?`, `iconCache?`): `DevelopmentConnection`
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:141](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L141)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:141](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L141)
 
 #### Parameters
 
@@ -61,7 +63,7 @@ The icon cache value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;string&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:152](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L152)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:152](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L152)
 
 Allowed identities are supplied by currently loaded Provider integrations.
 
@@ -71,7 +73,7 @@ Allowed identities are supplied by currently loaded Provider integrations.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/interfaces/DevelopmentConnectionAuthority/"><code>DevelopmentConnectionAuthority</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:92](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L92)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:92](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L92)
 
 The authority value.
 
@@ -83,7 +85,7 @@ The authority value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:106](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L106)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:106](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L106)
 
 The bootstrap value.
 
@@ -95,7 +97,7 @@ The bootstrap value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:130](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L130)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:130](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L130)
 
 The closed value.
 
@@ -107,7 +109,7 @@ The closed value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:124](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L124)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:124](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L124)
 
 The connecting value.
 
@@ -119,7 +121,7 @@ The connecting value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:144](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L144)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:144](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L144)
 
 Discovery override for isolated tests.
 
@@ -131,7 +133,7 @@ Discovery override for isolated tests.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code>Map&lt;string, number&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:126](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L126)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:126](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L126)
 
 The generations value.
 
@@ -143,7 +145,7 @@ The generations value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppIconCache/classes/ExternalAppIconCache/"><code>ExternalAppIconCache</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:146](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L146)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:146](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L146)
 
 The icon cache value.
 
@@ -155,7 +157,7 @@ The icon cache value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code>Map&lt;string, number&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:108](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L108)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:108](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L108)
 
 The live value.
 
@@ -167,7 +169,7 @@ The live value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code>Map&lt;string, { active: () =&gt; boolean; appId: string; deepLink: string; resolve: (accepted) =&gt; void; }&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:110](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L110)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:110](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L110)
 
 The pending value.
 
@@ -179,7 +181,7 @@ The pending value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:134](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L134)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:134](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L134)
 
 The reconciling value.
 
@@ -191,7 +193,7 @@ The reconciling value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Server&lt;*typeof* IncomingMessage, *typeof* ServerResponse&gt;</code></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:90](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L90)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:90](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L90)
 
 The server value.
 
@@ -203,7 +205,7 @@ The server value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:94](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L94)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:94](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L94)
 
 The state value.
 
@@ -239,7 +241,7 @@ The host ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:142](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L142)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:142](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L142)
 
 Private durable host identity and approved client credentials.
 
@@ -251,7 +253,7 @@ Private durable host identity and approved client credentials.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Timeout</code></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:132](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L132)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:132](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L132)
 
 The timer value.
 
@@ -263,7 +265,7 @@ The timer value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:128](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L128)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L128)
 
 The writes value.
 
@@ -275,7 +277,7 @@ The writes value.
 
 > **get** **automatic**(): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:326](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L326)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:326](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L326)
 
 Returns the automatic.
 
@@ -289,7 +291,7 @@ Returns the automatic.
 
 > `private` **acceptConnection**(`request`, `existing`, `authenticated`): `Promise`\<`unknown`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:410](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L410)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:410](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L410)
 
 Commits one binding only while the captured consent generation remains current.
 
@@ -317,7 +319,7 @@ Commits one binding only while the captured consent generation remains current.
 
 > **allowApp**(`id`): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:154](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L154)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:154](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L154)
 
 Adds a validated Provider-owned app identity without approving its registration.
 
@@ -337,7 +339,7 @@ Adds a validated Provider-owned app identity without approving its registration.
 
 > **candidates**(): `Promise`\<`object`[]\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:272](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L272)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:272](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L272)
 
 Lists running supported apps without exposing rendezvous credentials to Renderer.
 
@@ -351,7 +353,7 @@ Lists running supported apps without exposing rendezvous credentials to Renderer
 
 > **connect**(`clientId`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:290](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L290)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:290](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L290)
 
 Requests a handshake from a selected live client. Consent remains in the normal registration flow.
 
@@ -371,7 +373,7 @@ Requests a handshake from a selected live client. Consent remains in the normal 
 
 > **dispose**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:386](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L386)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:386](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L386)
 
 Unpublishes the running host, retains approved bindings and settles pending work.
 
@@ -385,7 +387,7 @@ Unpublishes the running host, retains approved bindings and settles pending work
 
 > **forget**(`appId`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:364](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L364)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:364](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L364)
 
 Drops credentials and all queued work after registration revocation.
 
@@ -405,7 +407,7 @@ Drops credentials and all queued work after registration revocation.
 
 > `private` **handle**(`route`, `value`): `Promise`\<`unknown`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:479](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L479)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:479](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L479)
 
 Dispatches only the fixed protocol operations; no remote code, shell commands or paths.
 
@@ -429,7 +431,7 @@ Dispatches only the fixed protocol operations; no remote code, shell commands or
 
 > **launch**(`appId`, `deepLink`, `active?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:336](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L336)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:336](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L336)
 
 Queues one handoff and waits for receiver acknowledgment, bounded to ten seconds/32 requests.
 
@@ -457,7 +459,7 @@ Queues one handoff and waits for receiver acknowledgment, bounded to ten seconds
 
 > **online**(`appId`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:331](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L331)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:331](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L331)
 
 True only while this authenticated peer is actively polling; never searches installed apps.
 
@@ -477,7 +479,7 @@ True only while this authenticated peer is actively polling; never searches inst
 
 > `private` **persist**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:402](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L402)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:402](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L402)
 
 Serializes credential snapshots so revoke cannot be overwritten by a concurrent connection.
 
@@ -491,7 +493,7 @@ Serializes credential snapshots so revoke cannot be overwritten by a concurrent 
 
 > **reconcile**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:245](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L245)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:245](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L245)
 
 Applies durable peer revocations even when the peer is no longer running.
 
@@ -505,7 +507,7 @@ Applies durable peer revocations even when the peer is no longer running.
 
 > **removeApp**(`id`): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:158](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L158)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:158](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L158)
 
 Stops discovery/handshakes for an integration whose last Provider was unloaded.
 
@@ -525,7 +527,7 @@ Stops discovery/handshakes for an integration whose last Provider was unloaded.
 
 > **setAutomatic**(`enabled`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:307](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L307)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:307](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L307)
 
 Controls discovery invitations; existing approved bindings continue to work.
 
@@ -545,7 +547,7 @@ Controls discovery invitations; existing approved bindings continue to work.
 
 > **start**(`authority`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:164](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L164)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:164](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L164)
 
 Loads bindings, starts an IPv4 loopback listener, then publishes this running host.
 

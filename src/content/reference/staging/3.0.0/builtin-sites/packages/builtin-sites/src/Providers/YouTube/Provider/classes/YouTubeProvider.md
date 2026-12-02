@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Built-in Sites · Providers"
-description: "Defined in: packages/builtin-sites/src/Providers/YouTube/Provider.ts:11"
+description: "Site navigation, authentication and PiP policy; Shorts is an attached Plugin."
 displayPath: "Providers/YouTube/Provider"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/YouTube/Provider/classes/YouTubeProvider.md"
 symbolKind: "Class"
 ---
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Provider.ts#L11)
+
 Site navigation, authentication and PiP policy; Shorts is an attached Plugin.
 
 ## Extends
@@ -23,7 +25,7 @@ Site navigation, authentication and PiP policy; Shorts is an attached Plugin.
 
 > **new YouTubeProvider**(`context`): `YouTubeProvider`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:354](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L354)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:374](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L374)
 
 Creates an instance of AbstractUrlProvider.
 
@@ -49,7 +51,7 @@ Creates an instance of AbstractUrlProvider.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/SiteContext/"><code>SiteContext</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:294](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L294)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:301](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L301)
 
 The context value.
 
@@ -63,7 +65,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/"><code>DisposableStore</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:296](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L296)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:303](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L303)
 
 The subscriptions value.
 
@@ -79,7 +81,7 @@ The subscriptions value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;https://www.youtube.com/&quot;</code></span>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:25](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Provider.ts#L25)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Provider.ts#L25)
 
 The URL value.
 
@@ -95,7 +97,7 @@ The URL value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/ExternalAppIntegration/"><code>ExternalAppIntegration[]</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Provider.ts#L13)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Provider.ts#L13)
 
 External app protocol and permissions owned by this Provider Bundle.
 
@@ -105,13 +107,22 @@ External app protocol and permissions owned by this Provider Bundle.
 
 > `protected` **afterLoad**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:360](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L360)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:400](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L400)
 
-Performs the after load operation.
+Reconcile the current document after a page lifecycle signal. With a page
+pipeline, load() registers this hook for both dom-ready and did-finish-load and
+invokes it again after loadURL resolves. It can run several times for one
+navigation; make changes idempotent and avoid accumulating listeners. It is not
+a signal for every SPA route change, nor proof that a player has appeared.
+Without script-injection, this base class does not invoke the hook.
 
 #### Returns
 
 `Promise`\<`void`\>
+
+#### See
+
+AbstractUrlProvider.load
 
 #### Inherited from
 
@@ -123,7 +134,7 @@ Performs the after load operation.
 
 > **allowNavigation**(`_url`): `boolean`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:315](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L315)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:326](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L326)
 
 Block a main-frame navigation before Electron commits it.
 
@@ -147,7 +158,7 @@ Block a main-frame navigation before Electron commits it.
 
 > **allowPictureInPicture**(`value`): `boolean`
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:73](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Provider.ts#L73)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:73](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Provider.ts#L73)
 
 Performs the allow picture in picture operation.
 
@@ -171,7 +182,7 @@ Performs the allow picture in picture operation.
 
 > `protected` **beforeLoad**(): `Promise`\<`void`\>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:57](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Provider.ts#L57)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:57](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Provider.ts#L57)
 
 Authentication compatibility remains mandatory.
 
@@ -189,7 +200,7 @@ Authentication compatibility remains mandatory.
 
 > **createPictureInPictureSubtitleController**(`session`): [`PictureInPictureSubtitleController`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PictureInPictureSubtitleController/)
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:28](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Provider.ts#L28)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Provider.ts#L28)
 
 Configure this player's captions through the shared, reversible PiP API.
 
@@ -213,7 +224,7 @@ Configure this player's captions through the shared, reversible PiP API.
 
 > **getShortFormVideoPublisher**(): `Promise`\<[`ShortFormVideoPublisher`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/ShortFormVideoPublisher/) \| `undefined`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:313](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L313)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:324](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L324)
 
 Resolve the active short video's publisher for the standard quick-ban action.
 
@@ -231,7 +242,7 @@ Resolve the active short video's publisher for the standard quick-ban action.
 
 > **getSpaceKeyAction**(`_url`): `string` \| `undefined`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:333](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L333)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:344](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L344)
 
 Optional action dispatched by the App for plain Space on this URL, including PiP.
 Return undefined to keep page-native behavior outside PiP. The action is sent
@@ -260,7 +271,7 @@ since PiP exit or SPA navigation may replace the media element.
 
 > **getTabNavigationPolicy**(`_url`): `"menu"` \| `"controls"`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:324](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L324)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:335](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L335)
 
 Selects Tab ownership for the current URL. Controls preserves native control traversal;
 menu gives Kawaikara's menu shortcut priority over non-editable player controls.
@@ -287,9 +298,13 @@ Called synchronously on input: keep this pure and inexpensive. Older bundles def
 
 > **load**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:356](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L356)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:382](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L382)
 
-Loads the operation.
+Await beforeLoad(), register page lifecycle callbacks, then navigate to url.
+With a page pipeline, afterLoad() also runs after successful navigation.
+ERR_ABORTED ends this call without that final callback; other navigation errors
+propagate. Event callbacks may already have run. Repeated calls on one instance
+would add listeners again; normal reuse belongs to a new activation.
 
 #### Returns
 
@@ -305,7 +320,7 @@ Loads the operation.
 
 > **onAction**(`_action`): `Promise`\<`boolean`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:306](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L306)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:317](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L317)
 
 Handle an action URL created with context.actions.createUrl().
 
@@ -329,7 +344,7 @@ Handle an action URL created with context.actions.createUrl().
 
 > **onBeforeRequest**(`_details`): [`SiteRequestRedirect`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/SiteRequestRedirect/) \| `undefined`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:317](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L317)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:328](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L328)
 
 Optionally cancel or redirect a network request before it is sent.
 
@@ -353,7 +368,7 @@ Optionally cancel or redirect a network request before it is sent.
 
 > **onBeforeSendHeaders**(`_details`): [`SiteRequestHeaders`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/SiteRequestHeaders/) \| `undefined`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:343](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L343)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:354](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L354)
 
 Optionally replace request headers for the current site.
 
@@ -377,7 +392,7 @@ Optionally replace request headers for the current site.
 
 > **onNewWindow**(`url`): [`NewWindowPolicy`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/NewWindowPolicy/)
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:62](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Provider.ts#L62)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Provider.ts#L62)
 
 Handles the new window.
 
@@ -401,7 +416,7 @@ Handles the new window.
 
 > **onSettingsChanged**(`_settings`): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:311](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L311)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:322](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L322)
 
 Receive this Provider's namespaced settings before load and whenever the
 user saves a change. Providers should treat missing keys as defaults.
@@ -426,9 +441,11 @@ user saves a change. Providers should treat missing keys as defaults.
 
 > `protected` **requirePage**(): [`SitePagePipeline`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/SitePagePipeline/)
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:347](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L347)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:367](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L367)
 
-Performs the require page operation.
+Return the permission-filtered page pipeline. Throws when script-injection is
+unavailable; use context.page directly when page enhancement is optional. This
+does not create or load a document.
 
 #### Returns
 
@@ -444,9 +461,12 @@ Performs the require page operation.
 
 > **unload**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:345](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L345)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:361](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L361)
 
-Performs the unload operation.
+Release registrations owned by this Provider instance. The default disposes
+subscriptions; overrides must call super.unload(), preferably in finally so
+custom cleanup failures cannot skip it. Do not retain this context for the next
+activation.
 
 #### Returns
 
@@ -462,7 +482,7 @@ Performs the unload operation.
 
 > `static` **onDownload**(`url`, `context`): `Promise`\<[`ProviderDownloadResult`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/ProviderDownloadResult/)\>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:20](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/YouTube/Provider.ts#L20)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Provider.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Provider.ts#L20)
 
 Selects the companion for this Provider's download requests.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Menu/Logic/AddressSuggestions.ts:25"
+description: "Creates the address suggestions."
 displayPath: "Renderer/View/Menu/Logic/AddressSuggestions"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Menu/Logic/AddressSuggestions/functions/createAddressSuggestions.md"
 symbolKind: "Function"
 ---
 > **createAddressSuggestions**(`sites`, `value`): [`AddressSuggestion`](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/interfaces/AddressSuggestion/)[]
 
-Defined in: [src/Renderer/View/Menu/Logic/AddressSuggestions.ts:25](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Menu/Logic/AddressSuggestions.ts#L25)
+Defined in: [src/Renderer/View/Menu/Logic/AddressSuggestions.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/Logic/AddressSuggestions.ts#L25)
 
 Creates the address suggestions.
 

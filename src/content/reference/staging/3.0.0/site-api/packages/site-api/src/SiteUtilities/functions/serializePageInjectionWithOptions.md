@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteUtilities"
-description: "Defined in: packages/site-api/src/SiteUtilities.ts:136"
+description: "Serialize a function invocation with options encoded by JSON.stringify. Does not execute it or capture its closure. Options must be JSON-safe: cycles and bigint throw, and unsupported object values follow JSON serialization rules."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteUtilities/functions/serializePageInjectionWithOptions.md"
 symbolKind: "Function"
 ---
 > **serializePageInjectionWithOptions**\<`T`\>(`entryPoint`, `options`): `string`
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:136](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteUtilities.ts#L136)
+Defined in: [packages/site-api/src/SiteUtilities.ts:169](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteUtilities.ts#L169)
 
-Serialize a self-contained page-world entry point and JSON-safe options.
+Serialize a function invocation with options encoded by JSON.stringify. Does not
+execute it or capture its closure. Options must be JSON-safe: cycles and bigint
+throw, and unsupported object values follow JSON serialization rules.
 
 ## Type Parameters
 

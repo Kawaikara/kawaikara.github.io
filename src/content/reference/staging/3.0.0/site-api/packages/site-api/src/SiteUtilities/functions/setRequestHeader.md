@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteUtilities"
-description: "Defined in: packages/site-api/src/SiteUtilities.ts:84"
+description: "Mutate the supplied header dictionary, reusing the first existing case-insensitive name when present. Does not send a request or validate header values; callers own the dictionary and destination policy."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteUtilities/functions/setRequestHeader.md"
 symbolKind: "Function"
 ---
 > **setRequestHeader**(`headers`, `name`, `value`): `void`
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:84](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteUtilities.ts#L84)
+Defined in: [packages/site-api/src/SiteUtilities.ts:101](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteUtilities.ts#L101)
 
-Sets the request header.
+Mutate the supplied header dictionary, reusing the first existing
+case-insensitive name when present. Does not send a request or validate header
+values; callers own the dictionary and destination policy.
 
 ## Parameters
 

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Update/ApplicationUpdates.ts:7"
+description: "Describes the application update signal contract."
 displayPath: "Main/Functional/Update/ApplicationUpdates"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Update/ApplicationUpdates/interfaces/ApplicationUpdateSignal.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Update/ApplicationUpdates.ts:7](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Update/ApplicationUpdates.ts#L7)
+
 Describes the application update signal contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the application update signal contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Update/ApplicationUpdates.ts:9](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Update/ApplicationUpdates.ts#L9)
+Defined in: [src/Main/Functional/Update/ApplicationUpdates.ts:9](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Update/ApplicationUpdates.ts#L9)
 
 Whether the available option is enabled.
 
@@ -31,7 +33,7 @@ Whether the available option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Update/ApplicationUpdates.ts:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Update/ApplicationUpdates.ts#L13)
+Defined in: [src/Main/Functional/Update/ApplicationUpdates.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Update/ApplicationUpdates.ts#L13)
 
 The release notes value.
 
@@ -43,6 +45,6 @@ The release notes value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Update/ApplicationUpdates.ts:11](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Update/ApplicationUpdates.ts#L11)
+Defined in: [src/Main/Functional/Update/ApplicationUpdates.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Update/ApplicationUpdates.ts#L11)
 
 The version value.

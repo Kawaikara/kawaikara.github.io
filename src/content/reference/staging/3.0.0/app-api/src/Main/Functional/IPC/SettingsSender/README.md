@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/IPC/SettingsSender module."
 displayPath: "Main/Functional/IPC/SettingsSender"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/IPC/SettingsSender/README.md"
 symbolKind: "Module"
 ---

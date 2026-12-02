@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/DevelopmentConnection.ts:25"
+description: "Durable binding to one approved development environment, never sent to Renderer."
 displayPath: "Main/Functional/ExternalApps/DevelopmentConnection/InternalDeclarations"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/DevelopmentConnection/InternalDeclarations/interfaces/Binding.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L25)
+
 Durable binding to one approved development environment, never sent to Renderer.
 
 ## Properties
@@ -21,7 +23,7 @@ Durable binding to one approved development environment, never sent to Renderer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:27](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L27)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L27)
 
 The client ID value.
 
@@ -31,6 +33,6 @@ The client ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:29](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/DevelopmentConnection.ts#L29)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnection.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnection.ts#L29)
 
 The key value.

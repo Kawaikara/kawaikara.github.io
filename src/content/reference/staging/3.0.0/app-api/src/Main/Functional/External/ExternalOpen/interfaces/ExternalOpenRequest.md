@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/External/ExternalOpen.ts:19"
+description: "Describes the external open request contract."
 displayPath: "Main/Functional/External/ExternalOpen"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/External/ExternalOpen/interfaces/ExternalOpenRequest.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/External/ExternalOpen.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/External/ExternalOpen.ts#L19)
+
 Describes the external open request contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the external open request contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/External/ExternalOpen.ts:23](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/External/ExternalOpen.ts#L23)
+Defined in: [src/Main/Functional/External/ExternalOpen.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/External/ExternalOpen.ts#L23)
 
 Starts or focuses the bridge host without opening content or granting permissions.
 
@@ -31,7 +33,7 @@ Starts or focuses the bridge host without opening content or granting permission
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/External/ExternalOpen.ts:25](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/External/ExternalOpen.ts#L25)
+Defined in: [src/Main/Functional/External/ExternalOpen.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/External/ExternalOpen.ts#L25)
 
 Absolute local video supplied by the operating system, never by a deep link.
 
@@ -43,6 +45,6 @@ Absolute local video supplied by the operating system, never by a deep link.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/External/ExternalOpen.ts:21](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/External/ExternalOpen.ts#L21)
+Defined in: [src/Main/Functional/External/ExternalOpen.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/External/ExternalOpen.ts#L21)
 
 The target URL value.

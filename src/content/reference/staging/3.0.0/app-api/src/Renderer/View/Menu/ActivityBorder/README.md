@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Menu/ActivityBorder module."
 displayPath: "Renderer/View/Menu/ActivityBorder"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Menu/ActivityBorder/README.md"
 symbolKind: "Module"
 ---

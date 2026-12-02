@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Bundle/Plugin/PluginRuntime module."
 displayPath: "Main/Functional/Bundle/Plugin/PluginRuntime"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Plugin/PluginRuntime/README.md"
 symbolKind: "Module"
 ---

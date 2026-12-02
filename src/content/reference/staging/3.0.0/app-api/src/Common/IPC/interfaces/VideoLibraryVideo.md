@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:887"
+description: "Describes the video library video contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/VideoLibraryVideo.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:887](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L887)
+
 Describes the video library video contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the video library video contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:893](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L893)
+Defined in: [src/Common/IPC.ts:893](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L893)
 
 The directory value.
 
@@ -31,7 +33,7 @@ The directory value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:895](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L895)
+Defined in: [src/Common/IPC.ts:895](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L895)
 
 The last opened at value.
 
@@ -43,7 +45,7 @@ The last opened at value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:889](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L889)
+Defined in: [src/Common/IPC.ts:889](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L889)
 
 The name value.
 
@@ -55,6 +57,6 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:891](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L891)
+Defined in: [src/Common/IPC.ts:891](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L891)
 
 The path value.

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteContext"
-description: "Defined in: packages/site-api/src/SiteContext.ts:112"
+description: "Describes the site actions contract."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteContext/interfaces/SiteActions.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/SiteContext.ts:124](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L124)
+
 Describes the site actions contract.
 
 ## Extended by
@@ -23,9 +25,11 @@ Describes the site actions contract.
 
 > **createUrl**(`action`): `string`
 
-Defined in: [packages/site-api/src/SiteContext.ts:114](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L114)
+Defined in: [packages/site-api/src/SiteContext.ts:130](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L130)
 
-Creates the URL.
+Create a host-routed action URL for a stable action id. Navigating the page to
+it dispatches a registered Plugin action or Provider.onAction; this call only
+creates the URL and does not execute the action.
 
 #### Parameters
 

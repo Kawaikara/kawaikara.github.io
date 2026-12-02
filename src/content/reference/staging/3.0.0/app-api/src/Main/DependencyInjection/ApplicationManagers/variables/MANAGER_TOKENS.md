@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/DependencyInjection/ApplicationManagers.ts:32"
+description: "Defines the shared manager tokens constant."
 displayPath: "Main/DependencyInjection/ApplicationManagers"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/DependencyInjection/ApplicationManagers/variables/MANAGER_TOKENS.md"
 symbolKind: "Variable"
 ---
 > `const` **MANAGER\_TOKENS**: `object`
 
-Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/DependencyInjection/ApplicationManagers.ts#L32)
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/DependencyInjection/ApplicationManagers.ts#L32)
 
 Defines the shared manager tokens constant.
 

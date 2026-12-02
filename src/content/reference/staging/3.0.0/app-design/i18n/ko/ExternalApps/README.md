@@ -7,7 +7,7 @@ category: "APP Design · ExternalApps"
 description: "English · 개발자 문서"
 displayPath: "ExternalApps"
 section: "app-design"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "i18n/ko/ExternalApps/README.md"
 symbolKind: "Guide"
 ---

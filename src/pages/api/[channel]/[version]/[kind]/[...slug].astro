@@ -9,6 +9,8 @@ import {
 
 interface Props {
   entry: CollectionEntry<'reference'>;
+  documentationLocale?: 'ko' | 'ja';
+  documentationLocalePaths: Partial<Record<'ko' | 'en' | 'ja', string>>;
   documentationSection: DocumentationSection;
   documentationVersion: DocumentationVersion;
 }
@@ -21,11 +23,14 @@ export async function getStaticPaths() {
       || data.section === 'site-api',
   );
 
-  return entries.flatMap((entry) => {
+  const routes = entries.flatMap((entry) => {
     const [channel, version, section, ...pathParts] = entry.id.split('/');
     const documentationVersion = getDocumentationVersion(channel, version);
     if (!documentationVersion) return [];
     if (pathParts.at(-1) === 'README') pathParts.pop();
+    const localized = pathParts[0] === 'i18n' && ['ko', 'ja'].includes(pathParts[1]);
+    const documentationLocale = localized ? pathParts[1] as 'ko' | 'ja' : undefined;
+    if (localized) pathParts.splice(0, 2);
     const documentationSection = section as DocumentationSection;
     if (documentationSection === 'app-api' && ['src', 'typescript_src'].includes(pathParts[0])) {
       pathParts.shift();
@@ -48,15 +53,26 @@ export async function getStaticPaths() {
           : documentationSection === 'builtin-sites'
             ? 'builtin-sites'
             : 'app',
-        slug: pathParts.length ? pathParts.join('/') : undefined,
+        slug: [...(documentationLocale ? ['i18n', documentationLocale] : []), ...pathParts].join('/') || undefined,
         version,
       },
-      props: { documentationSection, documentationVersion, entry },
+      translationKey: `${channel}/${version}/${section}/${pathParts.join('/')}`,
+      props: { documentationSection, documentationVersion, entry, documentationLocale },
     }];
   });
+  const paths = new Map<string, Partial<Record<'ko' | 'en' | 'ja', string>>>();
+  for (const route of routes) {
+    const { channel, version, kind, slug } = route.params;
+    const translations = paths.get(route.translationKey) ?? {};
+    translations[route.props.documentationLocale ?? 'en'] = `/api/${channel}/${version}/${kind}/${slug ? `${slug}/` : ''}`;
+    paths.set(route.translationKey, translations);
+  }
+  return routes.map(({ translationKey, ...route }) => ({
+    ...route, props: { ...route.props, documentationLocalePaths: paths.get(translationKey) ?? {} },
+  }));
 }
 
-const { entry, documentationSection, documentationVersion } = Astro.props as Props;
+const { entry, documentationSection, documentationVersion, documentationLocale, documentationLocalePaths } = Astro.props as Props;
 const { Content, headings } = await render(entry);
 const apiName = documentationSection === 'site-api'
   ? 'Site API'
@@ -73,6 +89,8 @@ const pageTitle = entry.data.title === apiName
   description={entry.data.description ?? `Kawaikara ${documentationVersion.version} ${apiName} reference`}
   {documentationVersion}
   {documentationSection}
+  {documentationLocale}
+  {documentationLocalePaths}
   {headings}
   referenceCategory={entry.data.category}
   referenceDescription={entry.data.description}

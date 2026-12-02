@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Menu/Hooks/useAddressNavigation module."
 displayPath: "Renderer/View/Menu/Hooks/useAddressNavigation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Menu/Hooks/useAddressNavigation/README.md"
 symbolKind: "Module"
 ---

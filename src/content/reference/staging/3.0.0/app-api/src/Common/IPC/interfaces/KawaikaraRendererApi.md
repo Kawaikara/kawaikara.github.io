@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:1214"
+description: "Describes the Kawaikara renderer API contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/KawaikaraRendererApi.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:1214](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1214)
+
 Describes the Kawaikara renderer API contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the Kawaikara renderer API contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/ExternalAppDistributionApi/"><code>ExternalAppDistributionApi</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1216](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1216)
+Defined in: [src/Common/IPC.ts:1216](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1216)
 
 Public distribution metadata; separate from registration and permissions.
 
@@ -31,7 +33,7 @@ Public distribution metadata; separate from registration and permissions.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1244](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1244)
+Defined in: [src/Common/IPC.ts:1244](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1244)
 
 The application value.
 
@@ -409,7 +411,7 @@ Trusted browser pairing, consent and connection management.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1426](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1426)
+Defined in: [src/Common/IPC.ts:1426](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1426)
 
 The bundles value.
 
@@ -497,7 +499,7 @@ Updates the operation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1530](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1530)
+Defined in: [src/Common/IPC.ts:1530](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1530)
 
 The data value.
 
@@ -633,7 +635,7 @@ Opens a native folder picker; cancellation leaves the draft unchanged.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1439](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1439)
+Defined in: [src/Common/IPC.ts:1439](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1439)
 
 The development value.
 
@@ -749,7 +751,7 @@ Sets the hot reload.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1226](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1226)
+Defined in: [src/Common/IPC.ts:1226](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1226)
 
 Moves one retained log viewer between native hosts.
 
@@ -809,7 +811,7 @@ Observes host, locale, and theme changes.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1507](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1507)
+Defined in: [src/Common/IPC.ts:1507](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1507)
 
 The media value.
 
@@ -857,7 +859,7 @@ Toggles the picture in picture.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1478](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1478)
+Defined in: [src/Common/IPC.ts:1478](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1478)
 
 The overlay value.
 
@@ -1013,7 +1015,7 @@ Sets the view.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1518](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1518)
+Defined in: [src/Common/IPC.ts:1518](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1518)
 
 The preferences value.
 
@@ -1071,7 +1073,7 @@ Updates the operation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1218](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1218)
+Defined in: [src/Common/IPC.ts:1218](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1218)
 
 Trusted overlay access to the existing companion actions and permission checks.
 
@@ -1103,7 +1105,7 @@ Retries an action using its Main-resolved Provider identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1459](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1459)
+Defined in: [src/Common/IPC.ts:1459](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1459)
 
 The sites value.
 
@@ -1197,7 +1199,7 @@ Opens the address.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1237](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1237)
+Defined in: [src/Common/IPC.ts:1237](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1237)
 
 View-facing social actions routed through Main's SocialManager.
 
@@ -1235,6 +1237,6 @@ Opens a fixed project/community destination.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryApi/"><code>VideoLibraryApi</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1476](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1476)
+Defined in: [src/Common/IPC.ts:1476](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1476)
 
 The video library value.

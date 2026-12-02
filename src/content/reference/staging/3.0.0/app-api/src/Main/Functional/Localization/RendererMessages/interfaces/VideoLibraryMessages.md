@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Localization/RendererMessages.ts:978"
+description: "Describes the video library messages contract."
 displayPath: "Main/Functional/Localization/RendererMessages"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Localization/RendererMessages/interfaces/VideoLibraryMessages.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:978](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L978)
+
 Describes the video library messages contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the video library messages contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:984](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L984)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:984](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L984)
 
 The description value.
 
@@ -31,7 +33,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:980](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L980)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:980](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L980)
 
 The eyebrow value.
 
@@ -43,7 +45,7 @@ The eyebrow value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:986](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L986)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:986](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L986)
 
 The folders value.
 
@@ -55,7 +57,7 @@ The folders value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:990](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L990)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:990](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L990)
 
 The no folders value.
 
@@ -67,7 +69,7 @@ The no folders value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:992](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L992)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:992](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L992)
 
 The no folders help value.
 
@@ -79,7 +81,7 @@ The no folders help value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:994](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L994)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:994](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L994)
 
 The no videos value.
 
@@ -91,7 +93,7 @@ The no videos value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:996](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L996)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:996](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L996)
 
 The no videos help value.
 
@@ -103,7 +105,7 @@ The no videos help value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:1000](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L1000)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:1000](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L1000)
 
 The pin value.
 
@@ -115,7 +117,7 @@ The pin value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:998](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L998)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:998](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L998)
 
 The pinned value.
 
@@ -127,7 +129,7 @@ The pinned value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:1004](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L1004)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:1004](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L1004)
 
 The remove value.
 
@@ -139,7 +141,7 @@ The remove value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:982](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L982)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:982](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L982)
 
 The title value.
 
@@ -151,7 +153,7 @@ The title value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:1002](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L1002)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:1002](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L1002)
 
 The unpin value.
 
@@ -163,6 +165,6 @@ The unpin value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:988](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Localization/RendererMessages.ts#L988)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:988](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L988)
 
 The videos value.

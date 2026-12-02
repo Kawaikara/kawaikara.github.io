@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteContext"
-description: "Defined in: packages/site-api/src/SiteContext.ts:220"
+description: "Describes the site context contract."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteContext/interfaces/SiteContext.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/SiteContext.ts:281](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L281)
+
 Describes the site context contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the site context contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteActions/"><code>SiteActions</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:234](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L234)
+Defined in: [packages/site-api/src/SiteContext.ts:295](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L295)
 
 The actions value.
 
@@ -31,7 +33,7 @@ The actions value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteBrowser/"><code>SiteBrowser</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:228](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L228)
+Defined in: [packages/site-api/src/SiteContext.ts:289](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L289)
 
 Available only with the network-interception permission.
 
@@ -43,7 +45,7 @@ Available only with the network-interception permission.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/PluginAPI/interfaces/CapabilityRegistry/"><code>CapabilityRegistry</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:224](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L224)
+Defined in: [packages/site-api/src/SiteContext.ts:285](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L285)
 
 Versioned services shared with attached Plugins, scoped to this activation.
 
@@ -55,7 +57,7 @@ Versioned services shared with attached Plugins, scoped to this activation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteCookieStore/"><code>SiteCookieStore</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:238](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L238)
+Defined in: [packages/site-api/src/SiteContext.ts:299](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L299)
 
 Available only to Providers that declare the cookies permission.
 
@@ -67,7 +69,7 @@ Available only to Providers that declare the cookies permission.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteExternalBrowser/"><code>SiteExternalBrowser</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:236](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L236)
+Defined in: [packages/site-api/src/SiteContext.ts:297](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L297)
 
 The external browser value.
 
@@ -79,7 +81,7 @@ The external browser value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteLocaleContext/"><code>SiteLocaleContext</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:240](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L240)
+Defined in: [packages/site-api/src/SiteContext.ts:301](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L301)
 
 Optional in Site API v1 for source compatibility.
 
@@ -91,7 +93,7 @@ Optional in Site API v1 for source compatibility.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteLogger/"><code>SiteLogger</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:232](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L232)
+Defined in: [packages/site-api/src/SiteContext.ts:293](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L293)
 
 The logger value.
 
@@ -103,7 +105,7 @@ The logger value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SitePagePipeline/"><code>SitePagePipeline</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:230](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L230)
+Defined in: [packages/site-api/src/SiteContext.ts:291](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L291)
 
 Available only to Providers that declare the script-injection permission.
 
@@ -115,7 +117,7 @@ Available only to Providers that declare the script-injection permission.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/VideoEffects/interfaces/VideoEffectsAPI/"><code>VideoEffectsAPI</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:222](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L222)
+Defined in: [packages/site-api/src/SiteContext.ts:283](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L283)
 
 Optional technically supported video-effect host, independent of site identity.
 
@@ -127,7 +129,7 @@ Optional technically supported video-effect host, independent of site identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteViewer/"><code>SiteViewer</code></a></span>
 
-Defined in: [packages/site-api/src/SiteContext.ts:226](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L226)
+Defined in: [packages/site-api/src/SiteContext.ts:287](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L287)
 
 The viewer value.
 
@@ -137,9 +139,11 @@ The viewer value.
 
 > **openExternal**(`url`): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:242](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L242)
+Defined in: [packages/site-api/src/SiteContext.ts:307](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L307)
 
-Opens the external.
+Ask the host to open a permitted URL in the system browser. This transfers
+navigation out of the embedded viewer; it does not share the Provider session or
+complete an external login flow.
 
 #### Parameters
 

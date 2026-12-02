@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:4"
+description: "One explicit loopback fixture replaces a single Provider-declared app source for this process."
 displayPath: "Main/Functional/ExternalApps/Distribution/LocalTesting"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/LocalTesting/interfaces/LocalDistributionTest.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts#L4)
+
 One explicit loopback fixture replaces a single Provider-declared app source for this process.
 
 ## Properties
@@ -21,7 +23,7 @@ One explicit loopback fixture replaces a single Provider-declared app source for
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:8](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/Distribution/LocalTesting.ts#L8)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts#L8)
 
 Product identity whose manifest may be replaced.
 
@@ -31,7 +33,7 @@ Product identity whose manifest may be replaced.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:10](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/Distribution/LocalTesting.ts#L10)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts#L10)
 
 Test document, including icon/artifact URLs resolved relative to it.
 
@@ -43,6 +45,6 @@ Test document, including icon/artifact URLs resolved relative to it.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:6](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/Distribution/LocalTesting.ts#L6)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts#L6)
 
 Exact HTTP loopback origin; arbitrary local networks remain inaccessible.

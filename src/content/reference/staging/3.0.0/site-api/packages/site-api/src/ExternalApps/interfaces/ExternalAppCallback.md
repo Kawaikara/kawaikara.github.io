@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · ExternalApps"
-description: "Defined in: packages/site-api/src/ExternalApps.ts:105"
+description: "Per-invocation callback capability. Never persist or expose it to a renderer."
 displayPath: "ExternalApps"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/ExternalApps/interfaces/ExternalAppCallback.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/ExternalApps.ts:105](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L105)
+
 Per-invocation callback capability. Never persist or expose it to a renderer.
 
 ## Properties
@@ -21,7 +23,7 @@ Per-invocation callback capability. Never persist or expose it to a renderer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/ExternalApps.ts:109](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L109)
+Defined in: [packages/site-api/src/ExternalApps.ts:109](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L109)
 
 Authenticated loopback event endpoint; append /host for host operations.
 
@@ -31,7 +33,7 @@ Authenticated loopback event endpoint; append /host for host operations.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/ExternalApps.ts:107](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L107)
+Defined in: [packages/site-api/src/ExternalApps.ts:107](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L107)
 
 Opaque request correlation identity.
 
@@ -43,6 +45,6 @@ Opaque request correlation identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/ExternalApps.ts:111](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L111)
+Defined in: [packages/site-api/src/ExternalApps.ts:111](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L111)
 
 Secret bearer credential scoped to this invocation.

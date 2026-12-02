@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/ExternalAppCookies.ts:10"
+description: "Reads cookies matching one invocation URL from the Provider-selected browser profile."
 displayPath: "Main/Functional/ExternalApps/ExternalAppCookies"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppCookies/functions/readExternalAppCookies.md"
 symbolKind: "Function"
 ---
 > **readExternalAppCookies**(`partition`, `url`): `Promise`\<readonly [`ExternalAppCookie`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppCookie/)[]\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCookies.ts:10](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ExternalAppCookies.ts#L10)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCookies.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCookies.ts#L10)
 
 Reads cookies matching one invocation URL from the Provider-selected browser profile.
 

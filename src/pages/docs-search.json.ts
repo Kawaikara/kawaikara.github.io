@@ -14,6 +14,7 @@ function referenceHref(id: string): string {
   if (section === 'app-design') {
     return `/docs/${channel}/${version}/app/${pathParts.length ? `${pathParts.join('/')}/` : ''}`;
   }
+  const localePrefix = pathParts[0] === 'i18n' ? pathParts.splice(0, 2) : [];
   if (section === 'app-api' && ['src', 'typescript_src'].includes(pathParts[0])) {
     pathParts.shift();
   }
@@ -24,6 +25,7 @@ function referenceHref(id: string): string {
     pathParts.splice(0, 3);
   }
 
+  pathParts.unshift(...localePrefix);
   const kind = section === 'site-api'
     ? 'site-api'
     : section === 'builtin-sites'

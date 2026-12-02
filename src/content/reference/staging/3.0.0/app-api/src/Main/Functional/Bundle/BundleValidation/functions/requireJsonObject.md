@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/BundleValidation.ts:119"
+description: "Performs the require JSON object operation."
 displayPath: "Main/Functional/Bundle/BundleValidation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/BundleValidation/functions/requireJsonObject.md"
 symbolKind: "Function"
 ---
 > **requireJsonObject**(`value`, `label`): `Record`\<`string`, `unknown`\>
 
-Defined in: [src/Main/Functional/Bundle/BundleValidation.ts:119](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/BundleValidation.ts#L119)
+Defined in: [src/Main/Functional/Bundle/BundleValidation.ts:119](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleValidation.ts#L119)
 
 Performs the require JSON object operation.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/KeyboardInput.ts:50"
+description: "Recognizes a single physical key press, excluding repeats and IME composition."
 displayPath: "Common/KeyboardInput"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/KeyboardInput/functions/isInitialKeyDown.md"
 symbolKind: "Function"
 ---
 > **isInitialKeyDown**(`input`): `boolean`
 
-Defined in: [src/Common/KeyboardInput.ts:50](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/KeyboardInput.ts#L50)
+Defined in: [src/Common/KeyboardInput.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KeyboardInput.ts#L50)
 
 Recognizes a single physical key press, excluding repeats and IME composition.
 

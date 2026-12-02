@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/HighlightedText.tsx:4"
+description: "Describes the highlighted text props contract."
 displayPath: "Renderer/View/LogViewer/HighlightedText"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/HighlightedText/interfaces/HighlightedTextProps.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/HighlightedText.tsx#L4)
+
 Describes the highlighted text props contract.
 
 ## Extends
@@ -33,7 +35,7 @@ Describes the highlighted text props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:10](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/HighlightedText.tsx#L10)
+Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/HighlightedText.tsx#L10)
 
 The locale used for case-insensitive matching.
 
@@ -43,7 +45,7 @@ The locale used for case-insensitive matching.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:8](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/HighlightedText.tsx#L8)
+Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/HighlightedText.tsx#L8)
 
 The search query value.
 
@@ -55,6 +57,6 @@ The search query value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:6](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/HighlightedText.tsx#L6)
+Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/HighlightedText.tsx#L6)
 
 The full visible value.

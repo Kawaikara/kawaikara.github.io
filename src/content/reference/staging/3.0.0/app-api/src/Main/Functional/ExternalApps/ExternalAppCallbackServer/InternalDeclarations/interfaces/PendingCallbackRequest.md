@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:33"
+description: "Authentication and acknowledgment state for one launched request."
 displayPath: "Main/Functional/ExternalApps/ExternalAppCallbackServer/InternalDeclarations"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppCallbackServer/InternalDeclarations/interfaces/PendingCallbackRequest.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L33)
+
 Authentication and acknowledgment state for one launched request.
 
 ## Properties
@@ -21,7 +23,7 @@ Authentication and acknowledgment state for one launched request.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:39](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L39)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:39](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L39)
 
 Whether at least one valid event has arrived.
 
@@ -31,7 +33,7 @@ Whether at least one valid event has arrived.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Timeout</code></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:43](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L43)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:43](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L43)
 
 Timer used to report a missing initial response.
 
@@ -43,7 +45,7 @@ Timer used to report a missing initial response.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppHost/"><code>ExternalAppHost</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:35](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L35)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:35](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L35)
 
 Invocation-scoped host resources; omitted when the app needs no protected resources.
 
@@ -55,7 +57,7 @@ Invocation-scoped host resources; omitted when the app needs no protected resour
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/type-aliases/ExternalAppCallbackEventHandler/"><code>ExternalAppCallbackEventHandler</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:37](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L37)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:37](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L37)
 
 Adapter-owned validation and lifecycle semantics for this request.
 
@@ -67,7 +69,7 @@ Adapter-owned validation and lifecycle semantics for this request.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Timeout</code></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:47](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L47)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:47](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L47)
 
 Timer preventing abandoned requests from accumulating indefinitely.
 
@@ -79,7 +81,7 @@ Timer preventing abandoned requests from accumulating indefinitely.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:41](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L41)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L41)
 
 Whether terminal delivery has already started the fixed grace period.
 
@@ -91,6 +93,6 @@ Whether terminal delivery has already started the fixed grace period.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:45](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L45)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:45](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L45)
 
 Request-scoped bearer token.

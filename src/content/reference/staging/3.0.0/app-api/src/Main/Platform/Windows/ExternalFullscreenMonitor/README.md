@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Windows/ExternalFullscreenMonitor module."
 displayPath: "Main/Platform/Windows/ExternalFullscreenMonitor"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Windows/ExternalFullscreenMonitor/README.md"
 symbolKind: "Module"
 ---

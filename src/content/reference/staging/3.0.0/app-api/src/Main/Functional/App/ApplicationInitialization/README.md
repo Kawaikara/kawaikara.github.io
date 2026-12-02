@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/App/ApplicationInitialization module."
 displayPath: "Main/Functional/App/ApplicationInitialization"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/App/ApplicationInitialization/README.md"
 symbolKind: "Module"
 ---

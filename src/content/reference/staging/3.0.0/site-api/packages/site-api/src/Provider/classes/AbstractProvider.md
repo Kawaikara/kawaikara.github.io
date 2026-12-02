@@ -4,14 +4,18 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Provider"
-description: "Defined in: packages/site-api/src/Provider.ts:382"
+description: "Owns one active site integration. Kawaikara supplies its context, applies initial settings, calls load(), and calls unload() when retiring the instance. Override policies rather than manipulating Electron windows."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Provider/classes/AbstractProvider.md"
 symbolKind: "Class"
 ---
-Implements the abstract site provider.
+Defined in: [packages/site-api/src/Provider.ts:389](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L389)
+
+Owns one active site integration. Kawaikara supplies its context, applies
+initial settings, calls load(), and calls unload() when retiring the instance.
+Override policies rather than manipulating Electron windows.
 
 ## Extended by
 
@@ -23,7 +27,7 @@ Implements the abstract site provider.
 
 > `protected` **new AbstractProvider**(`context`): `AbstractProvider`
 
-Defined in: [packages/site-api/src/Provider.ts:387](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L387)
+Defined in: [packages/site-api/src/Provider.ts:394](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L394)
 
 Creates an instance of AbstractProvider.
 
@@ -47,7 +51,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteContext/"><code>SiteContext</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:389](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L389)
+Defined in: [packages/site-api/src/Provider.ts:396](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L396)
 
 The context value.
 
@@ -57,7 +61,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Disposable/classes/DisposableStore/"><code>DisposableStore</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:384](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L384)
+Defined in: [packages/site-api/src/Provider.ts:391](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L391)
 
 The subscriptions value.
 
@@ -67,7 +71,7 @@ The subscriptions value.
 
 > **allowNavigation**(`_url`): `boolean`
 
-Defined in: [packages/site-api/src/Provider.ts:423](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L423)
+Defined in: [packages/site-api/src/Provider.ts:434](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L434)
 
 Block a main-frame navigation before Electron commits it.
 
@@ -87,7 +91,7 @@ Block a main-frame navigation before Electron commits it.
 
 > **allowPictureInPicture**(`_url`): `boolean`
 
-Defined in: [packages/site-api/src/Provider.ts:457](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L457)
+Defined in: [packages/site-api/src/Provider.ts:468](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L468)
 
 Decide whether PiP may start for the current page URL.
 
@@ -107,7 +111,7 @@ Decide whether PiP may start for the current page URL.
 
 > **createPictureInPictureSubtitleController**(`session`): [`PictureInPictureSubtitleController`](/api/staging/3.0.0/site-api/PictureInPictureSubtitles/interfaces/PictureInPictureSubtitleController/) \| `Promise`\<[`PictureInPictureSubtitleController`](/api/staging/3.0.0/site-api/PictureInPictureSubtitles/interfaces/PictureInPictureSubtitleController/) \| `undefined`\> \| `undefined`
 
-Defined in: [packages/site-api/src/Provider.ts:466](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L466)
+Defined in: [packages/site-api/src/Provider.ts:477](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L477)
 
 Override for site-specific caption targets or arbitrary subtitle logic.
 The App applies the common preference and disposes this adapter on exit,
@@ -129,7 +133,7 @@ failed entry, navigation, or player replacement. Returning undefined opts out.
 
 > **getShortFormVideoPublisher**(): `Promise`\<[`ShortFormVideoPublisher`](/api/staging/3.0.0/site-api/ShortFormVideo/interfaces/ShortFormVideoPublisher/) \| `undefined`\>
 
-Defined in: [packages/site-api/src/Provider.ts:416](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L416)
+Defined in: [packages/site-api/src/Provider.ts:427](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L427)
 
 Resolve the active short video's publisher for the standard quick-ban action.
 
@@ -143,7 +147,7 @@ Resolve the active short video's publisher for the standard quick-ban action.
 
 > **getSpaceKeyAction**(`_url`): `string` \| `undefined`
 
-Defined in: [packages/site-api/src/Provider.ts:452](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L452)
+Defined in: [packages/site-api/src/Provider.ts:463](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L463)
 
 Optional action dispatched by the App for plain Space on this URL, including PiP.
 Return undefined to keep page-native behavior outside PiP. The action is sent
@@ -168,7 +172,7 @@ since PiP exit or SPA navigation may replace the media element.
 
 > **getTabNavigationPolicy**(`_url`): `"menu"` \| `"controls"`
 
-Defined in: [packages/site-api/src/Provider.ts:440](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L440)
+Defined in: [packages/site-api/src/Provider.ts:451](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L451)
 
 Selects Tab ownership for the current URL. Controls preserves native control traversal;
 menu gives Kawaikara's menu shortcut priority over non-editable player controls.
@@ -191,9 +195,11 @@ Called synchronously on input: keep this pure and inexpensive. Older bundles def
 
 > `abstract` **load**(): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/Provider.ts:393](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L393)
+Defined in: [packages/site-api/src/Provider.ts:404](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L404)
 
-Loads the operation.
+Start this Provider after initial settings have been applied. Implementations
+must await required setup and navigation so failures reach the host. The base
+AbstractProvider supplies no loading behavior.
 
 #### Returns
 
@@ -205,7 +211,7 @@ Loads the operation.
 
 > **onAction**(`_action`): `Promise`\<`boolean`\>
 
-Defined in: [packages/site-api/src/Provider.ts:405](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L405)
+Defined in: [packages/site-api/src/Provider.ts:416](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L416)
 
 Handle an action URL created with context.actions.createUrl().
 
@@ -225,7 +231,7 @@ Handle an action URL created with context.actions.createUrl().
 
 > **onBeforeRequest**(`_details`): [`SiteRequestRedirect`](/api/staging/3.0.0/site-api/Provider/interfaces/SiteRequestRedirect/) \| `undefined`
 
-Defined in: [packages/site-api/src/Provider.ts:428](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L428)
+Defined in: [packages/site-api/src/Provider.ts:439](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L439)
 
 Optionally cancel or redirect a network request before it is sent.
 
@@ -245,7 +251,7 @@ Optionally cancel or redirect a network request before it is sent.
 
 > **onBeforeSendHeaders**(`_details`): [`SiteRequestHeaders`](/api/staging/3.0.0/site-api/Provider/type-aliases/SiteRequestHeaders/) \| `undefined`
 
-Defined in: [packages/site-api/src/Provider.ts:476](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L476)
+Defined in: [packages/site-api/src/Provider.ts:487](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L487)
 
 Optionally replace request headers for the current site.
 
@@ -265,7 +271,7 @@ Optionally replace request headers for the current site.
 
 > **onNewWindow**(`url`): [`NewWindowPolicy`](/api/staging/3.0.0/site-api/SiteContext/type-aliases/NewWindowPolicy/)
 
-Defined in: [packages/site-api/src/Provider.ts:396](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L396)
+Defined in: [packages/site-api/src/Provider.ts:407](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L407)
 
 Decide how a target=_blank/window.open navigation should be handled.
 
@@ -285,7 +291,7 @@ Decide how a target=_blank/window.open navigation should be handled.
 
 > **onSettingsChanged**(`_settings`): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/Provider.ts:413](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L413)
+Defined in: [packages/site-api/src/Provider.ts:424](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L424)
 
 Receive this Provider's namespaced settings before load and whenever the
 user saves a change. Providers should treat missing keys as defaults.
@@ -306,9 +312,11 @@ user saves a change. Providers should treat missing keys as defaults.
 
 > `protected` **requirePage**(): [`SitePagePipeline`](/api/staging/3.0.0/site-api/SiteContext/interfaces/SitePagePipeline/)
 
-Defined in: [packages/site-api/src/Provider.ts:488](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L488)
+Defined in: [packages/site-api/src/Provider.ts:508](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L508)
 
-Performs the require page operation.
+Return the permission-filtered page pipeline. Throws when script-injection is
+unavailable; use context.page directly when page enhancement is optional. This
+does not create or load a document.
 
 #### Returns
 
@@ -320,9 +328,12 @@ Performs the require page operation.
 
 > **unload**(): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/Provider.ts:483](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L483)
+Defined in: [packages/site-api/src/Provider.ts:499](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L499)
 
-Performs the unload operation.
+Release registrations owned by this Provider instance. The default disposes
+subscriptions; overrides must call super.unload(), preferably in finally so
+custom cleanup failures cannot skip it. Do not retain this context for the next
+activation.
 
 #### Returns
 

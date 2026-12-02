@@ -7,372 +7,372 @@ category: "Source API · categories"
 description: "Modules and symbols in the Renderer area of Source API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/renderer"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "categories/renderer.md"
 symbolKind: "Reference"
 ---
 ## Classes
 
-- [MpvSeekQueue](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/classes/MpvSeekQueue/) — Defined in: src/Renderer/View/Video/Playback/MpvSeekQueue.ts:76
+- [MpvSeekQueue](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/classes/MpvSeekQueue/) — Latest-target-wins seeks with silent previews and one final playback restart.
 
 ## Interfaces
 
-- [ActivityBorderProps](/api/staging/3.0.0/app/Renderer/View/Menu/ActivityBorder/interfaces/ActivityBorderProps/) — Defined in: src/Renderer/View/Menu/ActivityBorder.tsx:19
-- [AddressSuggestion](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/interfaces/AddressSuggestion/) — Defined in: src/Renderer/View/Menu/Logic/AddressSuggestions.ts:17
-- [ApplicationInfoControlProps](/api/staging/3.0.0/app/Renderer/Component/ApplicationInfoControl/interfaces/ApplicationInfoControlProps/) — Defined in: src/Renderer/Component/ApplicationInfoControl.tsx:19
-- [AutoHideScrollAreaProps](/api/staging/3.0.0/app/Renderer/Component/AutoHideScrollArea/InternalDeclarations/interfaces/AutoHideScrollAreaProps/) — Defined in: src/Renderer/Component/AutoHideScrollArea.tsx:15
-- [BrowserFolderContextMenu](/api/staging/3.0.0/app/Renderer/View/Video/Browser/Types/interfaces/BrowserFolderContextMenu/) — Defined in: src/Renderer/View/Video/Browser/Types.ts:9
-- [ChromiumSourceHandle](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/ChromiumSourceHandle/) — Defined in: src/Renderer/View/Video/Types.ts:17
-- [DescriptiveSelectOption](/api/staging/3.0.0/app/Renderer/View/Preference/DescriptiveSelect/interfaces/DescriptiveSelectOption/) — Defined in: src/Renderer/View/Preference/DescriptiveSelect.tsx:11
-- [DescriptiveSelectProps](/api/staging/3.0.0/app/Renderer/View/Preference/DescriptiveSelect/interfaces/DescriptiveSelectProps/) — Defined in: src/Renderer/View/Preference/DescriptiveSelect.tsx:21
-- [DeveloperLinkMessages](/api/staging/3.0.0/app/Renderer/View/Preference/DeveloperLinks/interfaces/DeveloperLinkMessages/) — Defined in: src/Renderer/View/Preference/DeveloperLinks.tsx:8
-- [DeveloperLinksProps](/api/staging/3.0.0/app/Renderer/View/Preference/DeveloperLinks/interfaces/DeveloperLinksProps/) — Defined in: src/Renderer/View/Preference/DeveloperLinks.tsx:32
-- [ExternalAppPresentation](/api/staging/3.0.0/app/Renderer/View/ExternalApps/ExternalAppSetupPanel/interfaces/ExternalAppPresentation/) — Defined in: src/Renderer/View/ExternalApps/ExternalAppSetupPanel.tsx:7
-- [ExternalLoginStatusPanelProps](/api/staging/3.0.0/app/Renderer/View/ExternalLogin/ExternalLoginStatusPanel/interfaces/ExternalLoginStatusPanelProps/) — Defined in: src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:6
-- [HighlightedTextProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/HighlightedText/interfaces/HighlightedTextProps/) — Defined in: src/Renderer/View/LogViewer/HighlightedText.tsx:4
-- [LogColumnWidths](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/interfaces/LogColumnWidths/) — Defined in: src/Renderer/View/LogViewer/Types.ts:30
-- [LogContextMenuState](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/interfaces/LogContextMenuState/) — Defined in: src/Renderer/View/LogViewer/Types.ts:22
-- [LogDeleteDialogProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogDeleteDialog/interfaces/LogDeleteDialogProps/) — Defined in: src/Renderer/View/LogViewer/LogDeleteDialog.tsx:13
-- [LogFileContextMenuProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFileContextMenu/interfaces/LogFileContextMenuProps/) — Defined in: src/Renderer/View/LogViewer/LogFileContextMenu.tsx:6
-- [LogImportDialogProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogImportDialog/interfaces/LogImportDialogProps/) — Defined in: src/Renderer/View/LogViewer/LogImportDialog.tsx:27
-- [LogViewerProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/interfaces/LogViewerProps/) — Defined in: src/Renderer/View/LogViewer/Types.ts:40
-- [MpvRawEvent](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/MpvRawEvent/) — Defined in: src/Renderer/View/Video/Types.ts:27
-- [MultiSelectFilterOption](/api/staging/3.0.0/app/Renderer/Component/MultiSelectFilter/interfaces/MultiSelectFilterOption/) — Defined in: src/Renderer/Component/MultiSelectFilter.tsx:13
-- [MultiSelectFilterProps](/api/staging/3.0.0/app/Renderer/Component/MultiSelectFilter/interfaces/MultiSelectFilterProps/) — Defined in: src/Renderer/Component/MultiSelectFilter.tsx:23
-- [NumberInputProps](/api/staging/3.0.0/app/Renderer/View/Preference/NumberInput/interfaces/NumberInputProps/) — Defined in: src/Renderer/View/Preference/NumberInput.tsx:13
-- [PermissionGroup](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppPermissionCards/interfaces/PermissionGroup/) — Defined in: src/Renderer/View/Preference/ExternalAppPermissionCards.tsx:11
-- [PictureInPictureButtonProps](/api/staging/3.0.0/app/Renderer/View/Menu/PictureInPictureButton/interfaces/PictureInPictureButtonProps/) — Defined in: src/Renderer/View/Menu/PictureInPictureButton.tsx:4
-- [PictureInPicturePlacementControlMessages](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPicturePlacementControl/interfaces/PictureInPicturePlacementControlMessages/) — Defined in: src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:10
-- [PictureInPicturePlacementControlProps](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPicturePlacementControl/interfaces/PictureInPicturePlacementControlProps/) — Defined in: src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:44
-- [PictureInPictureSizeControlMessages](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPictureSizeControl/interfaces/PictureInPictureSizeControlMessages/) — Defined in: src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:12
-- [PictureInPictureSizeControlProps](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPictureSizeControl/interfaces/PictureInPictureSizeControlProps/) — Defined in: src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:34
-- [PlaybackSourceValidation](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/PlaybackSourceValidation/) — Defined in: src/Renderer/View/Video/Types.ts:39
-- [PlayerSource](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/PlayerSource/) — Defined in: src/Renderer/View/Video/Types.ts:5
-- [PluginViewHostProps](/api/staging/3.0.0/app/Renderer/View/Menu/PluginViewHost/InternalDeclarations/interfaces/PluginViewHostProps/) — Defined in: src/Renderer/View/Menu/PluginViewHost.tsx:11
-- [PreferenceActionPolicy](/api/staging/3.0.0/app/Renderer/View/Preference/Types/interfaces/PreferenceActionPolicy/) — Defined in: src/Renderer/View/Preference/Types.ts:60
-- [PreferenceViewProps](/api/staging/3.0.0/app/Renderer/View/Preference/Types/interfaces/PreferenceViewProps/) — Defined in: src/Renderer/View/Preference/Types.ts:10
-- [RightArrowIconProps](/api/staging/3.0.0/app/Renderer/Component/RightArrowIcon/interfaces/RightArrowIconProps/) — Defined in: src/Renderer/Component/RightArrowIcon.tsx:2
-- [SeekBatch](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/InternalDeclarations/interfaces/SeekBatch/) — Defined in: src/Renderer/View/Video/Playback/MpvSeekQueue.ts:56
-- [SeekPlayer](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/interfaces/SeekPlayer/) — Defined in: src/Renderer/View/Video/Playback/MpvSeekQueue.ts:2
-- [ShortcutConflict](/api/staging/3.0.0/app/Renderer/View/Preference/Types/interfaces/ShortcutConflict/) — Defined in: src/Renderer/View/Preference/Types.ts:44
-- [ShortcutItem](/api/staging/3.0.0/app/Renderer/View/Preference/Types/interfaces/ShortcutItem/) — Defined in: src/Renderer/View/Preference/Types.ts:32
-- [SiteIconCacheProps](/api/staging/3.0.0/app/Renderer/Component/SiteIcon/interfaces/SiteIconCacheProps/) — Defined in: src/Renderer/Component/SiteIcon.tsx:11
-- [SiteIconProps](/api/staging/3.0.0/app/Renderer/Component/SiteIcon/interfaces/SiteIconProps/) — Defined in: src/Renderer/Component/SiteIcon.tsx:5
-- [SiteMenuButtonProps](/api/staging/3.0.0/app/Renderer/View/Menu/SiteMenuButton/interfaces/SiteMenuButtonProps/) — Defined in: src/Renderer/View/Menu/SiteMenuButton.tsx:7
-- [SubtitleScaleControlProps](/api/staging/3.0.0/app/Renderer/View/Preference/SubtitleScaleControl/interfaces/SubtitleScaleControlProps/) — Defined in: src/Renderer/View/Preference/SubtitleScaleControl.tsx:5
-- [UpdatePanelProps](/api/staging/3.0.0/app/Renderer/View/Update/Types/interfaces/UpdatePanelProps/) — Defined in: src/Renderer/View/Update/Types.ts:8
-- [VideoBackendPresentation](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/interfaces/VideoBackendPresentation/) — Defined in: src/Renderer/View/Video/Presentation.ts:173
-- [VideoBrowserProps](/api/staging/3.0.0/app/Renderer/View/Video/Browser/Types/interfaces/VideoBrowserProps/) — Defined in: src/Renderer/View/Video/Browser/Types.ts:19
-- [VideoIconProps](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/InternalDeclarations/interfaces/VideoIconProps/) — Defined in: src/Renderer/View/Video/VideoIcons.tsx:2
-- [VideoLibraryMenuPanelProps](/api/staging/3.0.0/app/Renderer/View/Menu/VideoLibraryMenuPanel/InternalDeclarations/interfaces/VideoLibraryMenuPanelProps/) — Defined in: src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx:12
-- [VideoSeekRange](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/VideoSeekRange/) — Defined in: src/Renderer/View/Video/Types.ts:47
-- [VideoThumbnailProps](/api/staging/3.0.0/app/Renderer/Component/VideoThumbnail/interfaces/VideoThumbnailProps/) — Defined in: src/Renderer/Component/VideoThumbnail.tsx:4
-- [Window](/api/staging/3.0.0/app/Renderer/Types/Global/interfaces/Window/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/node_modules/.pnpm/typescript@5.8.3/node_modules/typescript/lib/lib.dom.d.ts:26913
+- [ActivityBorderProps](/api/staging/3.0.0/app/Renderer/View/Menu/ActivityBorder/interfaces/ActivityBorderProps/) — Describes the activity border props contract.
+- [AddressSuggestion](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/interfaces/AddressSuggestion/) — Describes the address suggestion contract.
+- [ApplicationInfoControlProps](/api/staging/3.0.0/app/Renderer/Component/ApplicationInfoControl/interfaces/ApplicationInfoControlProps/) — Describes the log metadata control props contract.
+- [AutoHideScrollAreaProps](/api/staging/3.0.0/app/Renderer/Component/AutoHideScrollArea/InternalDeclarations/interfaces/AutoHideScrollAreaProps/) — Describes the auto hide scroll area props contract.
+- [BrowserFolderContextMenu](/api/staging/3.0.0/app/Renderer/View/Video/Browser/Types/interfaces/BrowserFolderContextMenu/) — Describes the browser folder context menu contract.
+- [ChromiumSourceHandle](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/ChromiumSourceHandle/) — Describes the chromium source handle contract.
+- [DescriptiveSelectOption](/api/staging/3.0.0/app/Renderer/View/Preference/DescriptiveSelect/interfaces/DescriptiveSelectOption/) — Describes the descriptive select option contract.
+- [DescriptiveSelectProps](/api/staging/3.0.0/app/Renderer/View/Preference/DescriptiveSelect/interfaces/DescriptiveSelectProps/) — Describes the descriptive select props contract.
+- [DeveloperLinkMessages](/api/staging/3.0.0/app/Renderer/View/Preference/DeveloperLinks/interfaces/DeveloperLinkMessages/) — Describes the developer link messages contract.
+- [DeveloperLinksProps](/api/staging/3.0.0/app/Renderer/View/Preference/DeveloperLinks/interfaces/DeveloperLinksProps/) — Describes the developer links props contract.
+- [ExternalAppPresentation](/api/staging/3.0.0/app/Renderer/View/ExternalApps/ExternalAppSetupPanel/interfaces/ExternalAppPresentation/) — Presentation-only identity supplied by bundled metadata or a Main-validated public descriptor.
+- [ExternalLoginStatusPanelProps](/api/staging/3.0.0/app/Renderer/View/ExternalLogin/ExternalLoginStatusPanel/interfaces/ExternalLoginStatusPanelProps/) — Describes the external login status panel props contract.
+- [HighlightedTextProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/HighlightedText/interfaces/HighlightedTextProps/) — Describes the highlighted text props contract.
+- [LogColumnWidths](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/interfaces/LogColumnWidths/) — Describes the resizable column width state.
+- [LogContextMenuState](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/interfaces/LogContextMenuState/) — Describes the visible custom context menu state.
+- [LogDeleteDialogProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogDeleteDialog/interfaces/LogDeleteDialogProps/) — Describes the log deletion confirmation props contract.
+- [LogFileContextMenuProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFileContextMenu/interfaces/LogFileContextMenuProps/) — Describes the log file context menu props contract.
+- [LogImportDialogProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogImportDialog/interfaces/LogImportDialogProps/) — Describes the staged log import dialog props contract.
+- [LogViewerProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/interfaces/LogViewerProps/) — Describes the log viewer props contract.
+- [MpvRawEvent](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/MpvRawEvent/) — Describes a raw event emitted by the libmpv renderer element.
+- [MultiSelectFilterOption](/api/staging/3.0.0/app/Renderer/Component/MultiSelectFilter/interfaces/MultiSelectFilterOption/) — Describes a multi-select filter option.
+- [MultiSelectFilterProps](/api/staging/3.0.0/app/Renderer/Component/MultiSelectFilter/interfaces/MultiSelectFilterProps/) — Describes the multi-select filter props contract.
+- [NumberInputProps](/api/staging/3.0.0/app/Renderer/View/Preference/NumberInput/interfaces/NumberInputProps/) — Describes the number input props contract.
+- [PermissionGroup](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppPermissionCards/interfaces/PermissionGroup/) — One visible capability with the exact declaration IDs submitted to Main.
+- [PictureInPictureButtonProps](/api/staging/3.0.0/app/Renderer/View/Menu/PictureInPictureButton/interfaces/PictureInPictureButtonProps/) — Describes the picture in picture button props contract.
+- [PictureInPicturePlacementControlMessages](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPicturePlacementControl/interfaces/PictureInPicturePlacementControlMessages/) — Describes the picture in picture placement control messages contract.
+- [PictureInPicturePlacementControlProps](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPicturePlacementControl/interfaces/PictureInPicturePlacementControlProps/) — Describes the picture in picture placement control props contract.
+- [PictureInPictureSizeControlMessages](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPictureSizeControl/interfaces/PictureInPictureSizeControlMessages/) — Describes the picture in picture size control messages contract.
+- [PictureInPictureSizeControlProps](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPictureSizeControl/interfaces/PictureInPictureSizeControlProps/) — Describes the picture in picture size control props contract.
+- [PlaybackSourceValidation](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/PlaybackSourceValidation/) — Describes an in-progress playback source validation.
+- [PlayerSource](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/PlayerSource/) — Describes the player source contract.
+- [PluginViewHostProps](/api/staging/3.0.0/app/Renderer/View/Menu/PluginViewHost/InternalDeclarations/interfaces/PluginViewHostProps/) — Describes the plugin view host props contract.
+- [PreferenceActionPolicy](/api/staging/3.0.0/app/Renderer/View/Preference/Types/interfaces/PreferenceActionPolicy/) — Describes the preference action policy contract.
+- [PreferenceViewProps](/api/staging/3.0.0/app/Renderer/View/Preference/Types/interfaces/PreferenceViewProps/) — Describes the preference view props contract.
+- [RightArrowIconProps](/api/staging/3.0.0/app/Renderer/Component/RightArrowIcon/interfaces/RightArrowIconProps/) — Describes the right arrow icon props contract.
+- [SeekBatch](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/InternalDeclarations/interfaces/SeekBatch/) — One paused batch, retained between preview seeks until the pointer is released.
+- [SeekPlayer](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/interfaces/SeekPlayer/) — Native operations used by the unmodified electron-mpv-video element.
+- [ShortcutConflict](/api/staging/3.0.0/app/Renderer/View/Preference/Types/interfaces/ShortcutConflict/) — Describes the shortcut conflict contract.
+- [ShortcutItem](/api/staging/3.0.0/app/Renderer/View/Preference/Types/interfaces/ShortcutItem/) — Describes the shortcut item contract.
+- [SiteIconCacheProps](/api/staging/3.0.0/app/Renderer/Component/SiteIcon/interfaces/SiteIconCacheProps/) — Describes the site icon cache props contract.
+- [SiteIconProps](/api/staging/3.0.0/app/Renderer/Component/SiteIcon/interfaces/SiteIconProps/) — Describes the site icon props contract.
+- [SiteMenuButtonProps](/api/staging/3.0.0/app/Renderer/View/Menu/SiteMenuButton/interfaces/SiteMenuButtonProps/) — Describes the site menu button props contract.
+- [SubtitleScaleControlProps](/api/staging/3.0.0/app/Renderer/View/Preference/SubtitleScaleControl/interfaces/SubtitleScaleControlProps/) — Shared percentage-based typography preference control.
+- [UpdatePanelProps](/api/staging/3.0.0/app/Renderer/View/Update/Types/interfaces/UpdatePanelProps/) — Describes the update panel props contract.
+- [VideoBackendPresentation](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/interfaces/VideoBackendPresentation/) — Presentation policy for the active native or Chromium renderer.
+- [VideoBrowserProps](/api/staging/3.0.0/app/Renderer/View/Video/Browser/Types/interfaces/VideoBrowserProps/) — Describes the video browser props contract.
+- [VideoIconProps](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/InternalDeclarations/interfaces/VideoIconProps/) — Describes the Video view icon props contract.
+- [VideoLibraryMenuPanelProps](/api/staging/3.0.0/app/Renderer/View/Menu/VideoLibraryMenuPanel/InternalDeclarations/interfaces/VideoLibraryMenuPanelProps/) — Describes the video library menu panel props contract.
+- [VideoSeekRange](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/VideoSeekRange/) — Describes the video seek range contract.
+- [VideoThumbnailProps](/api/staging/3.0.0/app/Renderer/Component/VideoThumbnail/interfaces/VideoThumbnailProps/) — Describes the video thumbnail props contract.
+- [Window](/api/staging/3.0.0/app/Renderer/Types/Global/interfaces/Window/) — A window containing a DOM document; the document property points to the DOM document loaded in that window.
 
 ## Functions
 
-- [ActivityBorder()](/api/staging/3.0.0/app/Renderer/View/Menu/ActivityBorder/functions/ActivityBorder/) — Defined in: src/Renderer/View/Menu/ActivityBorder.tsx:27
-- [addressSuggestionScore()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/functions/addressSuggestionScore/) — Defined in: src/Renderer/View/Menu/Logic/AddressSuggestions.ts:87
-- [AdvancedTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AdvancedTab/functions/AdvancedTab/) — Defined in: src/Renderer/View/Preference/Tabs/AdvancedTab.tsx:18
-- [AlwaysOnTopIcon()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuIcons/functions/AlwaysOnTopIcon/) — Defined in: src/Renderer/View/Menu/MenuIcons.tsx:27
-- [App()](/api/staging/3.0.0/app/Renderer/View/Menu/App/functions/App/) — Defined in: src/Renderer/View/Menu/App.tsx:27
-- [AppDataLocationControl()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppDataLocationControl/functions/AppDataLocationControl/) — Defined in: src/Renderer/View/Preference/Tabs/AppDataLocationControl.tsx:11
-- [AppInfoTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppInfoTab/functions/AppInfoTab/) — Defined in: src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:19
-- [ApplicationInfoControl()](/api/staging/3.0.0/app/Renderer/Component/ApplicationInfoControl/functions/ApplicationInfoControl/) — Defined in: src/Renderer/Component/ApplicationInfoControl.tsx:31
-- [appLocaleOptions()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceOptions/functions/appLocaleOptions/) — Defined in: src/Renderer/View/Preference/Logic/PreferenceOptions.ts:4
-- [applyPreferredOrder()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/applyPreferredOrder/) — Defined in: src/Renderer/Domain/MenuOrder.ts:37
-- [appThemeOptions()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceOptions/functions/appThemeOptions/) — Defined in: src/Renderer/View/Preference/Logic/PreferenceOptions.ts:26
-- [AppWindowSettings()](/api/staging/3.0.0/app/Renderer/View/Preference/AppWindowSettings/functions/AppWindowSettings/) — Defined in: src/Renderer/View/Preference/AppWindowSettings.tsx:19
-- [areShortcutRecordsEqual()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/areShortcutRecordsEqual/) — Defined in: src/Renderer/View/Video/Presentation.ts:141
-- [areVideoPreferencesEqual()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/areVideoPreferencesEqual/) — Defined in: src/Renderer/View/Video/Presentation.ts:126
-- [BackIconButton()](/api/staging/3.0.0/app/Renderer/Component/BackIconButton/functions/BackIconButton/) — Defined in: src/Renderer/Component/BackIconButton.tsx:6
-- [blurVideoControl()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/blurVideoControl/) — Defined in: src/Renderer/View/Video/Presentation.ts:16
-- [BrowserIcon()](/api/staging/3.0.0/app/Renderer/Component/BrowserIcon/functions/BrowserIcon/) — Defined in: src/Renderer/Component/BrowserIcon.tsx:2
-- [BrowserProfileCard()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BrowserProfilesTab/functions/BrowserProfileCard/) — Defined in: src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx:369
-- [BrowserProfilesTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BrowserProfilesTab/functions/BrowserProfilesTab/) — Defined in: src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx:20
-- [BundlesTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BundlesTab/functions/BundlesTab/) — Defined in: src/Renderer/View/Preference/Tabs/BundlesTab.tsx:57
-- [CheckIcon()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuIcons/functions/CheckIcon/) — Defined in: src/Renderer/View/Menu/MenuIcons.tsx:15
-- [clampSeekableVideoTime()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/clampSeekableVideoTime/) — Defined in: src/Renderer/View/Video/Playback/SeekRange.ts:15
-- [clampVideoTime()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/clampVideoTime/) — Defined in: src/Renderer/View/Video/Playback/SeekRange.ts:6
-- [CopyIcon()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuIcons/functions/CopyIcon/) — Defined in: src/Renderer/View/Menu/MenuIcons.tsx:2
-- [CopyIconButton()](/api/staging/3.0.0/app/Renderer/Component/CopyIconButton/functions/CopyIconButton/) — Defined in: src/Renderer/Component/CopyIconButton.tsx:5
-- [createAccelerator()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/createAccelerator/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:109
-- [createAddressSuggestions()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/functions/createAddressSuggestions/) — Defined in: src/Renderer/View/Menu/Logic/AddressSuggestions.ts:25
-- [createOrderedSiteGroups()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/createOrderedSiteGroups/) — Defined in: src/Renderer/Domain/MenuOrder.ts:11
-- [createUserBrowserProfileId()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/BrowserProfiles/functions/createUserBrowserProfileId/) — Defined in: src/Renderer/View/Preference/Logic/BrowserProfiles.ts:48
-- [DefaultVideoAppControl()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/DefaultVideoAppControl/functions/DefaultVideoAppControl/) — Defined in: src/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx:6
-- [DescriptiveSelect()](/api/staging/3.0.0/app/Renderer/View/Preference/DescriptiveSelect/functions/DescriptiveSelect/) — Defined in: src/Renderer/View/Preference/DescriptiveSelect.tsx:37
-- [DeveloperLinks()](/api/staging/3.0.0/app/Renderer/View/Preference/DeveloperLinks/functions/DeveloperLinks/) — Defined in: src/Renderer/View/Preference/DeveloperLinks.tsx:42
-- [DeveloperTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/DeveloperTab/functions/DeveloperTab/) — Defined in: src/Renderer/View/Preference/Tabs/DeveloperTab.tsx:15
-- [DevelopmentProjectCard()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/DeveloperTab/functions/DevelopmentProjectCard/) — Defined in: src/Renderer/View/Preference/Tabs/DeveloperTab.tsx:281
-- [developmentStatusLabel()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/DeveloperTab/functions/developmentStatusLabel/) — Defined in: src/Renderer/View/Preference/Tabs/DeveloperTab.tsx:381
-- [devToolsModeOptions()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceOptions/functions/devToolsModeOptions/) — Defined in: src/Renderer/View/Preference/Logic/PreferenceOptions.ts:40
-- [disableWebGpuForMpvSoftwareRenderer()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSource/functions/disableWebGpuForMpvSoftwareRenderer/) — Defined in: src/Renderer/View/Video/Playback/MpvSource.ts:110
-- [DistributionControls()](/api/staging/3.0.0/app/Renderer/View/ExternalApps/DistributionControls/functions/DistributionControls/) — Defined in: src/Renderer/View/ExternalApps/DistributionControls.tsx:16
-- [DistributionLookup()](/api/staging/3.0.0/app/Renderer/View/ExternalApps/DistributionControls/functions/DistributionLookup/) — Defined in: src/Renderer/View/ExternalApps/DistributionControls.tsx:141
-- [DragHandle()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/SortableRows/functions/DragHandle/) — Defined in: src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:117
-- [ExternalAppApproval()](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppApproval/functions/ExternalAppApproval/) — Defined in: src/Renderer/View/Preference/ExternalAppApproval.tsx:13
-- [ExternalAppPermissionCards()](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppPermissionCards/functions/ExternalAppPermissionCards/) — Defined in: src/Renderer/View/Preference/ExternalAppPermissionCards.tsx:39
-- [ExternalAppRegistrations()](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppRegistrations/functions/ExternalAppRegistrations/) — Defined in: src/Renderer/View/Preference/ExternalAppRegistrations.tsx:21
-- [ExternalAppSetupPanel()](/api/staging/3.0.0/app/Renderer/View/ExternalApps/ExternalAppSetupPanel/functions/ExternalAppSetupPanel/) — Defined in: src/Renderer/View/ExternalApps/ExternalAppSetupPanel.tsx:15
-- [ExternalLoginStatusPanel()](/api/staging/3.0.0/app/Renderer/View/ExternalLogin/ExternalLoginStatusPanel/functions/ExternalLoginStatusPanel/) — Defined in: src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:20
-- [ExternalLoginView()](/api/staging/3.0.0/app/Renderer/View/ExternalLogin/App/functions/ExternalLoginView/) — Defined in: src/Renderer/View/ExternalLogin/App.tsx:23
-- [findDuplicateShortcutIds()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/findDuplicateShortcutIds/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:54
-- [findShortcutConflicts()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/findShortcutConflicts/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:34
-- [finiteSeekRange()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/finiteSeekRange/) — Defined in: src/Renderer/View/Video/Playback/SeekRange.ts:28
-- [fitSoftwareRenderSize()](/api/staging/3.0.0/app/Renderer/Domain/MpvVideoPerformance/functions/fitSoftwareRenderSize/) — Defined in: src/Renderer/Domain/MpvVideoPerformance.ts:71
-- [formatAccelerator()](/api/staging/3.0.0/app/Renderer/Domain/ShortcutAccelerator/functions/formatAccelerator/) — Defined in: src/Renderer/Domain/ShortcutAccelerator.ts:4
-- [formatAddressForDisplay()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/functions/formatAddressForDisplay/) — Defined in: src/Renderer/View/Menu/Logic/AddressSuggestions.ts:4
-- [formatBundleDescriptors()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BundlesTab/functions/formatBundleDescriptors/) — Defined in: src/Renderer/View/Preference/Tabs/BundlesTab.tsx:314
-- [formatBytes()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/formatBytes/) — Defined in: src/Renderer/View/LogViewer/LogFormatting.ts:48
-- [formatBytes()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/formatBytes/) — Defined in: src/Renderer/View/Update/UpdatePresentation.ts:118
-- [formatChannel()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/formatChannel/) — Defined in: src/Renderer/View/Update/UpdatePresentation.ts:105
-- [formatDate()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/formatDate/) — Defined in: src/Renderer/View/LogViewer/LogFormatting.ts:38
-- [formatDuration()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/formatDuration/) — Defined in: src/Renderer/View/Video/Presentation.ts:21
-- [formatError()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/formatError/) — Defined in: src/Renderer/View/LogViewer/LogFormatting.ts:22
-- [formatFileSize()](/api/staging/3.0.0/app/Renderer/View/Video/Browser/BrowserFormatting/functions/formatFileSize/) — Defined in: src/Renderer/View/Video/Browser/BrowserFormatting.ts:2
-- [formatLogTimestamp()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/formatLogTimestamp/) — Defined in: src/Renderer/View/LogViewer/LogFormatting.ts:27
-- [formatProgress()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/formatProgress/) — Defined in: src/Renderer/View/Update/UpdatePresentation.ts:113
-- [GearIcon()](/api/staging/3.0.0/app/Renderer/View/Menu/GearIcon/functions/GearIcon/) — Defined in: src/Renderer/View/Menu/GearIcon.tsx:2
-- [GeneralTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/GeneralTab/functions/GeneralTab/) — Defined in: src/Renderer/View/Preference/Tabs/GeneralTab.tsx:64
-- [getBundleStatusLabel()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BundlesTab/functions/getBundleStatusLabel/) — Defined in: src/Renderer/View/Preference/Tabs/BundlesTab.tsx:302
-- [getChannelLabel()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppInfoTab/functions/getChannelLabel/) — Defined in: src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:231
-- [getChromiumErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getChromiumErrorMessage/) — Defined in: src/Renderer/View/Video/Presentation.ts:72
-- [getDefaultMenuCategoryShortcut()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/getDefaultMenuCategoryShortcut/) — Defined in: src/Renderer/Domain/MenuOrder.ts:86
-- [getEffectiveShortcut()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/getEffectiveShortcut/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:10
-- [getErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Browser/BrowserFormatting/functions/getErrorMessage/) — Defined in: src/Renderer/View/Video/Browser/BrowserFormatting.ts:15
-- [getErrorText()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getErrorText/) — Defined in: src/Renderer/View/Video/Presentation.ts:108
-- [getHlsPlaybackErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getHlsPlaybackErrorMessage/) — Defined in: src/Renderer/View/Video/Presentation.ts:83
-- [getMenuCategoryShortcutId()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/getMenuCategoryShortcutId/) — Defined in: src/Renderer/Domain/MenuOrder.ts:81
-- [getMetadataLabel()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getMetadataLabel/) — Defined in: src/Renderer/View/Video/Presentation.ts:35
-- [getMpvErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getMpvErrorMessage/) — Defined in: src/Renderer/View/Video/Presentation.ts:94
-- [getPhaseCopy()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/getPhaseCopy/) — Defined in: src/Renderer/View/Update/UpdatePresentation.ts:18
-- [getPictureInPictureError()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/MenuInput/functions/getPictureInPictureError/) — Defined in: src/Renderer/View/Menu/Logic/MenuInput.ts:7
-- [getPlaybackErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getPlaybackErrorMessage/) — Defined in: src/Renderer/View/Video/Presentation.ts:159
-- [getProgressValue()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/getProgressValue/) — Defined in: src/Renderer/View/Update/UpdatePresentation.ts:5
-- [getProviderBooleanSetting()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/ProviderSettings/functions/getProviderBooleanSetting/) — Defined in: src/Renderer/View/Preference/Logic/ProviderSettings.ts:12
-- [getStreamLabel()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getStreamLabel/) — Defined in: src/Renderer/View/Video/Presentation.ts:61
-- [getTimelinePosition()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getTimelinePosition/) — Defined in: src/Renderer/View/Video/Presentation.ts:231
-- [getTimelineProgress()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getTimelineProgress/) — Defined in: src/Renderer/View/Video/Presentation.ts:216
-- [getUpdateStatusMessage()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppInfoTab/functions/getUpdateStatusMessage/) — Defined in: src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:243
-- [getVideoBackendLabel()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getVideoBackendLabel/) — Defined in: src/Renderer/View/Video/Presentation.ts:205
-- [getVideoBackendWarning()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getVideoBackendWarning/) — Defined in: src/Renderer/View/Video/Presentation.ts:185
-- [GraphicsModeControl()](/api/staging/3.0.0/app/Renderer/View/Preference/GraphicsModeControl/functions/GraphicsModeControl/) — Defined in: src/Renderer/View/Preference/GraphicsModeControl.tsx:5
-- [groupExternalAppPermissions()](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppPermissionCards/functions/groupExternalAppPermissions/) — Defined in: src/Renderer/View/Preference/ExternalAppPermissionCards.tsx:21
-- [HighlightedText()](/api/staging/3.0.0/app/Renderer/View/LogViewer/HighlightedText/functions/HighlightedText/) — Defined in: src/Renderer/View/LogViewer/HighlightedText.tsx:14
-- [HlsSourcePanel()](/api/staging/3.0.0/app/Renderer/View/Video/HlsSourcePanel/functions/HlsSourcePanel/) — Defined in: src/Renderer/View/Video/HlsSourcePanel.tsx:26
-- [InfoRow()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppInfoTab/functions/InfoRow/) — Defined in: src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:258
-- [installMpvSoftwareRenderSizeLimit()](/api/staging/3.0.0/app/Renderer/Domain/MpvVideoPerformance/functions/installMpvSoftwareRenderSizeLimit/) — Defined in: src/Renderer/Domain/MpvVideoPerformance.ts:45
-- [isApplePlatform()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/isApplePlatform/) — Defined in: src/Renderer/Domain/MenuOrder.ts:91
-- [isEditableKeyboardTarget()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/MenuInput/functions/isEditableKeyboardTarget/) — Defined in: src/Renderer/View/Menu/Logic/MenuInput.ts:29
-- [isEditableTarget()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/isEditableTarget/) — Defined in: src/Renderer/View/Video/Playback/VideoShortcuts.ts:161
-- [isHttpUrl()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/isHttpUrl/) — Defined in: src/Renderer/View/Video/Presentation.ts:52
-- [isMacPlatform()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/isMacPlatform/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:144
-- [isModifierKey()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/isModifierKey/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:139
-- [isMpvRuntimeError()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSource/functions/isMpvRuntimeError/) — Defined in: src/Renderer/View/Video/Playback/MpvSource.ts:104
-- [isSamePlayerSource()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/isSamePlayerSource/) — Defined in: src/Renderer/View/Video/Presentation.ts:113
-- [loadVideoThumbnail()](/api/staging/3.0.0/app/Renderer/Domain/VideoThumbnailLoader/functions/loadVideoThumbnail/) — Defined in: src/Renderer/Domain/VideoThumbnailLoader.ts:27
-- [LocationSection()](/api/staging/3.0.0/app/Renderer/View/Video/Browser/LocationSection/functions/LocationSection/) — Defined in: src/Renderer/View/Video/Browser/LocationSection.tsx:4
-- [LogDeleteDialog()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogDeleteDialog/functions/LogDeleteDialog/) — Defined in: src/Renderer/View/LogViewer/LogDeleteDialog.tsx:27
-- [LogFileContextMenu()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFileContextMenu/functions/LogFileContextMenu/) — Defined in: src/Renderer/View/LogViewer/LogFileContextMenu.tsx:28
-- [LogHistory()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogHistory/functions/LogHistory/) — Defined in: src/Renderer/View/LogViewer/LogHistory.tsx:44
-- [LogImportDialog()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogImportDialog/functions/LogImportDialog/) — Defined in: src/Renderer/View/LogViewer/LogImportDialog.tsx:41
-- [LogTable()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogTable/functions/LogTable/) — Defined in: src/Renderer/View/LogViewer/LogTable.tsx:38
-- [LogViewer()](/api/staging/3.0.0/app/Renderer/View/LogViewer/App/functions/LogViewer/) — Defined in: src/Renderer/View/LogViewer/App.tsx:33
-- [LogViewerWindowApp()](/api/staging/3.0.0/app/Renderer/View/LogViewer/WindowApp/functions/LogViewerWindowApp/) — Defined in: src/Renderer/View/LogViewer/WindowApp.tsx:9
-- [matchesKeyboardAccelerator()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/matchesKeyboardAccelerator/) — Defined in: src/Renderer/Domain/MenuOrder.ts:96
-- [matchVideoAccelerator()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/matchVideoAccelerator/) — Defined in: src/Renderer/View/Video/Playback/VideoShortcuts.ts:55
-- [MenuAddressBar()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuAddressBar/functions/MenuAddressBar/) — Defined in: src/Renderer/View/Menu/MenuAddressBar.tsx:51
-- [MenuOrderEditor()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/MenuOrderEditor/functions/MenuOrderEditor/) — Defined in: src/Renderer/View/Preference/MenuOrder/MenuOrderEditor.tsx:33
-- [MenuRail()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuRail/functions/MenuRail/) — Defined in: src/Renderer/View/Menu/MenuRail.tsx:54
-- [mergeLogDocument()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogDocumentUpdate/functions/mergeLogDocument/) — Defined in: src/Renderer/View/LogViewer/LogDocumentUpdate.ts:7
-- [monitorMpvSourceValidation()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSource/functions/monitorMpvSourceValidation/) — Defined in: src/Renderer/View/Video/Playback/MpvSource.ts:11
-- [moveOrderedItem()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/moveOrderedItem/) — Defined in: src/Renderer/Domain/MenuOrder.ts:61
-- [MultiSelectFilter()](/api/staging/3.0.0/app/Renderer/Component/MultiSelectFilter/functions/MultiSelectFilter/) — Defined in: src/Renderer/Component/MultiSelectFilter.tsx:41
-- [normalizeAccelerator()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/normalizeAccelerator/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:72
-- [normalizeAddressSuggestionQuery()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/functions/normalizeAddressSuggestionQuery/) — Defined in: src/Renderer/View/Menu/Logic/AddressSuggestions.ts:62
-- [normalizeKey()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/normalizeKey/) — Defined in: src/Renderer/View/Video/Playback/VideoShortcuts.ts:143
-- [normalizeKeyboardEventKey()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/normalizeKeyboardEventKey/) — Defined in: src/Renderer/View/Video/Playback/VideoShortcuts.ts:136
-- [NumberInput()](/api/staging/3.0.0/app/Renderer/View/Preference/NumberInput/functions/NumberInput/) — Defined in: src/Renderer/View/Preference/NumberInput.tsx:49
-- [onUpdateProviderSetting()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/ProviderSettings/functions/onUpdateProviderSetting/) — Defined in: src/Renderer/View/Preference/Logic/ProviderSettings.ts:23
-- [openChromiumSource()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/ChromiumSource/functions/openChromiumSource/) — Defined in: src/Renderer/View/Video/Playback/ChromiumSource.ts:11
-- [OrderButtons()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/SortableRows/functions/OrderButtons/) — Defined in: src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:140
-- [PictureInPictureButton()](/api/staging/3.0.0/app/Renderer/View/Menu/PictureInPictureButton/functions/PictureInPictureButton/) — Defined in: src/Renderer/View/Menu/PictureInPictureButton.tsx:20
-- [PictureInPicturePlacementControl()](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPicturePlacementControl/functions/PictureInPicturePlacementControl/) — Defined in: src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:58
-- [PictureInPictureSizeControl()](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPictureSizeControl/functions/PictureInPictureSizeControl/) — Defined in: src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:69
-- [plainMarkdown()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateReleaseNotesView/functions/plainMarkdown/) — Defined in: src/Renderer/View/Update/UpdateReleaseNotesView.tsx:107
-- [PlaybackIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/PlaybackIcon/) — Defined in: src/Renderer/View/Video/VideoIcons.tsx:8
-- [PluginViewHost()](/api/staging/3.0.0/app/Renderer/View/Menu/PluginViewHost/functions/PluginViewHost/) — Defined in: src/Renderer/View/Menu/PluginViewHost.tsx:27
-- [preferencesEqual()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceOptions/functions/preferencesEqual/) — Defined in: src/Renderer/View/Preference/Logic/PreferenceOptions.ts:66
-- [PreferenceTabs()](/api/staging/3.0.0/app/Renderer/View/Preference/PreferenceTabs/functions/PreferenceTabs/) — Defined in: src/Renderer/View/Preference/PreferenceTabs.tsx:111
-- [PreferenceTabScroll()](/api/staging/3.0.0/app/Renderer/View/Preference/PreferenceTabScroll/functions/PreferenceTabScroll/) — Defined in: src/Renderer/View/Preference/PreferenceTabScroll.tsx:5
-- [PreferenceView()](/api/staging/3.0.0/app/Renderer/View/Preference/App/functions/PreferenceView/) — Defined in: src/Renderer/View/Preference/App.tsx:21
-- [profileAssignmentDescription()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/BrowserProfiles/functions/profileAssignmentDescription/) — Defined in: src/Renderer/View/Preference/Logic/BrowserProfiles.ts:25
-- [profileName()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/BrowserProfiles/functions/profileName/) — Defined in: src/Renderer/View/Preference/Logic/BrowserProfiles.ts:38
-- [profileOptions()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/BrowserProfiles/functions/profileOptions/) — Defined in: src/Renderer/View/Preference/Logic/BrowserProfiles.ts:4
-- [ProviderAppRequirement()](/api/staging/3.0.0/app/Renderer/View/ExternalApps/ProviderAppRequirement/functions/ProviderAppRequirement/) — Defined in: src/Renderer/View/ExternalApps/ProviderAppRequirement.tsx:10
-- [ProviderItemListSetting()](/api/staging/3.0.0/app/Renderer/View/Preference/Bundles/ProviderItemListSetting/functions/ProviderItemListSetting/) — Defined in: src/Renderer/View/Preference/Bundles/ProviderItemListSetting.tsx:8
-- [ProviderListItemIdentity()](/api/staging/3.0.0/app/Renderer/View/Preference/Bundles/ProviderItemListSetting/functions/ProviderListItemIdentity/) — Defined in: src/Renderer/View/Preference/Bundles/ProviderItemListSetting.tsx:207
-- [readVideoSeekRange()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/readVideoSeekRange/) — Defined in: src/Renderer/View/Video/Playback/SeekRange.ts:38
-- [ReleaseNotesContent()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateReleaseNotesView/functions/ReleaseNotesContent/) — Defined in: src/Renderer/View/Update/UpdateReleaseNotesView.tsx:70
-- [ResetShortcutIcon()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutSection/functions/ResetShortcutIcon/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutSection.tsx:123
-- [resolveProviderText()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/ProviderSettings/functions/resolveProviderText/) — Defined in: src/Renderer/View/Preference/Logic/ProviderSettings.ts:42
-- [resolveVideoSeekRange()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/resolveVideoSeekRange/) — Defined in: src/Renderer/View/Video/Playback/SeekRange.ts:59
-- [RestoreWindowIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/RestoreWindowIcon/) — Defined in: src/Renderer/View/Video/VideoIcons.tsx:34
-- [RightArrowIcon()](/api/staging/3.0.0/app/Renderer/Component/RightArrowIcon/functions/RightArrowIcon/) — Defined in: src/Renderer/Component/RightArrowIcon.tsx:8
-- [runVideoShortcut()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/runVideoShortcut/) — Defined in: src/Renderer/View/Video/Playback/VideoShortcuts.ts:11
-- [sameSeekRange()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/sameSeekRange/) — Defined in: src/Renderer/View/Video/Playback/SeekRange.ts:73
-- [seekMpvAndWait()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/functions/seekMpvAndWait/) — Defined in: src/Renderer/View/Video/Playback/MpvSeekQueue.ts:12
-- [ShortcutKeycaps()](/api/staging/3.0.0/app/Renderer/Component/ShortcutKeycaps/functions/ShortcutKeycaps/) — Defined in: src/Renderer/Component/ShortcutKeycaps.tsx:5
-- [ShortcutRecorder()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutRecorder/functions/ShortcutRecorder/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutRecorder.tsx:7
-- [ShortcutSection()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutSection/functions/ShortcutSection/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutSection.tsx:9
-- [SiteIcon()](/api/staging/3.0.0/app/Renderer/Component/SiteIcon/functions/SiteIcon/) — Defined in: src/Renderer/Component/SiteIcon.tsx:46
-- [SiteIconCache()](/api/staging/3.0.0/app/Renderer/Component/SiteIcon/functions/SiteIconCache/) — Defined in: src/Renderer/Component/SiteIcon.tsx:22
-- [SiteMenuButton()](/api/staging/3.0.0/app/Renderer/View/Menu/SiteMenuButton/functions/SiteMenuButton/) — Defined in: src/Renderer/View/Menu/SiteMenuButton.tsx:21
-- [SortableCategoryRow()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/SortableRows/functions/SortableCategoryRow/) — Defined in: src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:9
-- [SortableSiteRow()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/SortableRows/functions/SortableSiteRow/) — Defined in: src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:65
-- [SubtitleScaleControl()](/api/staging/3.0.0/app/Renderer/View/Preference/SubtitleScaleControl/functions/SubtitleScaleControl/) — Defined in: src/Renderer/View/Preference/SubtitleScaleControl.tsx:21
-- [toLogFileReference()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/toLogFileReference/) — Defined in: src/Renderer/View/LogViewer/LogFormatting.ts:11
-- [UnclippedSelect()](/api/staging/3.0.0/app/Renderer/View/Preference/UnclippedSelect/functions/UnclippedSelect/) — Defined in: src/Renderer/View/Preference/UnclippedSelect.tsx:5
-- [UpdateActions()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateActions/functions/UpdateActions/) — Defined in: src/Renderer/View/Update/UpdateActions.tsx:6
-- [UpdatePanel()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePanel/functions/UpdatePanel/) — Defined in: src/Renderer/View/Update/UpdatePanel.tsx:14
-- [UpdateReleaseNotesView()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateReleaseNotesView/functions/UpdateReleaseNotesView/) — Defined in: src/Renderer/View/Update/UpdateReleaseNotesView.tsx:8
-- [UpdateStatusContent()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateStatusContent/functions/UpdateStatusContent/) — Defined in: src/Renderer/View/Update/UpdateStatusContent.tsx:16
-- [useAddressNavigation()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useAddressNavigation/functions/useAddressNavigation/) — Defined in: src/Renderer/View/Menu/Hooks/useAddressNavigation.ts:26
-- [useBundleActions()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useBundleActions/functions/useBundleActions/) — Defined in: src/Renderer/View/Preference/Hooks/useBundleActions.ts:18
-- [useChromiumPlayback()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useChromiumPlayback/functions/useChromiumPlayback/) — Defined in: src/Renderer/View/Video/Hooks/useChromiumPlayback.ts:29
-- [useDevelopmentActions()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useDevelopmentActions/functions/useDevelopmentActions/) — Defined in: src/Renderer/View/Preference/Hooks/useDevelopmentActions.ts:21
-- [useGraphicsModeChange()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useGraphicsModeChange/functions/useGraphicsModeChange/) — Defined in: src/Renderer/View/Preference/Hooks/useGraphicsModeChange.ts:19
-- [useLogColumnResize()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogColumnResize/functions/useLogColumnResize/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogColumnResize.ts:12
-- [useLogFileActions()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogFileActions/functions/useLogFileActions/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogFileActions.ts:30
-- [useLogFilters()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogFilters/functions/useLogFilters/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogFilters.ts:23
-- [useLogHistorySelection()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogHistorySelection/functions/useLogHistorySelection/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogHistorySelection.ts:31
-- [useLogRepository()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogRepository/functions/useLogRepository/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogRepository.ts:33
-- [useLogViewerKeyboard()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard/functions/useLogViewerKeyboard/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard.ts:29
-- [useLogViewerState()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogViewerState/functions/useLogViewerState/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogViewerState.ts:17
-- [useMenuShortcuts()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuShortcuts/functions/useMenuShortcuts/) — Defined in: src/Renderer/View/Menu/Hooks/useMenuShortcuts.ts:46
-- [useMenuState()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuState/functions/useMenuState/) — Defined in: src/Renderer/View/Menu/Hooks/useMenuState.ts:16
-- [useMenuWindowActions()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuWindowActions/functions/useMenuWindowActions/) — Defined in: src/Renderer/View/Menu/Hooks/useMenuWindowActions.ts:28
-- [useMpvRenderer()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useMpvRenderer/functions/useMpvRenderer/) — Defined in: src/Renderer/View/Video/Hooks/useMpvRenderer.ts:52
-- [useOverlayEvents()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useOverlayEvents/functions/useOverlayEvents/) — Defined in: src/Renderer/View/Menu/Hooks/useOverlayEvents.ts:44
-- [useOverlayNavigation()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useOverlayNavigation/functions/useOverlayNavigation/) — Defined in: src/Renderer/View/Menu/Hooks/useOverlayNavigation.ts:17
-- [usePlaybackControls()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackControls/functions/usePlaybackControls/) — Defined in: src/Renderer/View/Video/Hooks/usePlaybackControls.ts:42
-- [usePlaybackSource()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackSource/functions/usePlaybackSource/) — Defined in: src/Renderer/View/Video/Hooks/usePlaybackSource.ts:56
-- [usePlaybackState()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackState/functions/usePlaybackState/) — Defined in: src/Renderer/View/Video/Hooks/usePlaybackState.ts:26
-- [usePreferenceApplicationActions()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceApplicationActions/functions/usePreferenceApplicationActions/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceApplicationActions.ts:12
-- [usePreferenceDataActions()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceDataActions/functions/usePreferenceDataActions/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceDataActions.ts:15
-- [usePreferenceDraft()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceDraft/functions/usePreferenceDraft/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceDraft.ts:36
-- [usePreferenceInitialization()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceInitialization/functions/usePreferenceInitialization/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceInitialization.ts:25
-- [usePreferenceState()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceState/functions/usePreferenceState/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceState.ts:22
-- [useShortcutItems()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useShortcutItems/functions/useShortcutItems/) — Defined in: src/Renderer/View/Preference/Hooks/useShortcutItems.ts:23
-- [useShortcutOverrides()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useShortcutOverrides/functions/useShortcutOverrides/) — Defined in: src/Renderer/View/Preference/Hooks/useShortcutOverrides.ts:26
-- [useTimelineScrubbing()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useTimelineScrubbing/functions/useTimelineScrubbing/) — Defined in: src/Renderer/View/Video/Hooks/useTimelineScrubbing.ts:22
-- [useVideoBrowser()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoBrowser/functions/useVideoBrowser/) — Defined in: src/Renderer/View/Video/Hooks/useVideoBrowser.ts:26
-- [useVideoChrome()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoChrome/functions/useVideoChrome/) — Defined in: src/Renderer/View/Video/Hooks/useVideoChrome.ts:23
-- [useVideoKeyboard()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoKeyboard/functions/useVideoKeyboard/) — Defined in: src/Renderer/View/Video/Hooks/useVideoKeyboard.ts:47
-- [useVideoPresentation()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoPresentation/functions/useVideoPresentation/) — Defined in: src/Renderer/View/Video/Hooks/useVideoPresentation.ts:11
-- [useVideoRequests()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoRequests/functions/useVideoRequests/) — Defined in: src/Renderer/View/Video/Hooks/useVideoRequests.ts:36
-- [useVideoState()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState/) — Defined in: src/Renderer/View/Video/Hooks/useVideoState.ts:20
-- [useVideoVisibility()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVisibility/functions/useVideoVisibility/) — Defined in: src/Renderer/View/Video/Hooks/useVideoVisibility.ts:24
-- [useVideoVolume()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVolume/functions/useVideoVolume/) — Defined in: src/Renderer/View/Video/Hooks/useVideoVolume.ts:23
-- [versionSummary()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/versionSummary/) — Defined in: src/Renderer/View/Update/UpdatePresentation.ts:94
-- [VideoBrowser()](/api/staging/3.0.0/app/Renderer/View/Video/VideoBrowser/functions/VideoBrowser/) — Defined in: src/Renderer/View/Video/VideoBrowser.tsx:11
-- [VideoCloseIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/VideoCloseIcon/) — Defined in: src/Renderer/View/Video/VideoIcons.tsx:111
-- [VideoControls()](/api/staging/3.0.0/app/Renderer/View/Video/VideoControls/functions/VideoControls/) — Defined in: src/Renderer/View/Video/VideoControls.tsx:67
-- [VideoHeader()](/api/staging/3.0.0/app/Renderer/View/Video/VideoHeader/functions/VideoHeader/) — Defined in: src/Renderer/View/Video/VideoHeader.tsx:31
-- [VideoHomeIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/VideoHomeIcon/) — Defined in: src/Renderer/View/Video/VideoIcons.tsx:54
-- [VideoLibraryMenuPanel()](/api/staging/3.0.0/app/Renderer/View/Menu/VideoLibraryMenuPanel/functions/VideoLibraryMenuPanel/) — Defined in: src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx:32
-- [VideoPictureInPicture()](/api/staging/3.0.0/app/Renderer/View/Video/VideoPictureInPicture/functions/VideoPictureInPicture/) — Defined in: src/Renderer/View/Video/VideoPictureInPicture.tsx:18
-- [VideoSearchIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/VideoSearchIcon/) — Defined in: src/Renderer/View/Video/VideoIcons.tsx:93
-- [VideoTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/VideoTab/functions/VideoTab/) — Defined in: src/Renderer/View/Preference/Tabs/VideoTab.tsx:15
-- [VideoThumbnail()](/api/staging/3.0.0/app/Renderer/Component/VideoThumbnail/functions/VideoThumbnail/) — Defined in: src/Renderer/Component/VideoThumbnail.tsx:16
-- [VideoUpIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/VideoUpIcon/) — Defined in: src/Renderer/View/Video/VideoIcons.tsx:74
-- [VideoView()](/api/staging/3.0.0/app/Renderer/View/Video/App/functions/VideoView/) — Defined in: src/Renderer/View/Video/App.tsx:44
-- [waitForChromiumVideo()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/ChromiumSource/functions/waitForChromiumVideo/) — Defined in: src/Renderer/View/Video/Playback/ChromiumSource.ts:105
-- [WebExtensionApproval()](/api/staging/3.0.0/app/Renderer/View/Preference/WebExtensionApproval/functions/WebExtensionApproval/) — Defined in: src/Renderer/View/Preference/WebExtensionApproval.tsx:7
-- [WebExtensionControl()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/WebExtensionControl/functions/WebExtensionControl/) — Defined in: src/Renderer/View/Preference/Tabs/WebExtensionControl.tsx:33
-- [writeShortcutOverride()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/writeShortcutOverride/) — Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:20
+- [ActivityBorder()](/api/staging/3.0.0/app/Renderer/View/Menu/ActivityBorder/functions/ActivityBorder/) — A short SVG stroke that follows a Menu item's measured outline.
+- [addressSuggestionScore()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/functions/addressSuggestionScore/) — Performs the address suggestion score operation.
+- [AdvancedTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AdvancedTab/functions/AdvancedTab/) — Renders advanced application behavior preferences.
+- [AlwaysOnTopIcon()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuIcons/functions/AlwaysOnTopIcon/) — Performs the always on top icon operation.
+- [App()](/api/staging/3.0.0/app/Renderer/View/Menu/App/functions/App/) — Performs the app operation.
+- [AppDataLocationControl()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppDataLocationControl/functions/AppDataLocationControl/) — Edits a next-launch path only; Main owns validation, folder selection and confirmation.
+- [AppInfoTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppInfoTab/functions/AppInfoTab/) — Performs the app info tab operation.
+- [ApplicationInfoControl()](/api/staging/3.0.0/app/Renderer/Component/ApplicationInfoControl/functions/ApplicationInfoControl/) — Renders the metadata trigger and its dismissible context panel.
+- [appLocaleOptions()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceOptions/functions/appLocaleOptions/) — Performs the app locale options operation.
+- [applyPreferredOrder()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/applyPreferredOrder/) — Applies the preferred order.
+- [appThemeOptions()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceOptions/functions/appThemeOptions/) — Performs the app theme options operation.
+- [AppWindowSettings()](/api/staging/3.0.0/app/Renderer/View/Preference/AppWindowSettings/functions/AppWindowSettings/) — Startup-only app window controls above the independent PiP settings.
+- [areShortcutRecordsEqual()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/areShortcutRecordsEqual/) — Performs the are shortcut records equal operation.
+- [areVideoPreferencesEqual()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/areVideoPreferencesEqual/) — Performs the are video preferences equal operation.
+- [BackIconButton()](/api/staging/3.0.0/app/Renderer/Component/BackIconButton/functions/BackIconButton/) — Shared, clearly bounded navigation control for detail views.
+- [blurVideoControl()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/blurVideoControl/) — Performs the blur video control operation.
+- [BrowserIcon()](/api/staging/3.0.0/app/Renderer/Component/BrowserIcon/functions/BrowserIcon/) — Compact browser marks shared by connection actions and browser selection.
+- [BrowserProfileCard()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BrowserProfilesTab/functions/BrowserProfileCard/) — Performs the browser profile card operation.
+- [BrowserProfilesTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BrowserProfilesTab/functions/BrowserProfilesTab/) — Performs the browser profiles tab operation.
+- [BundlesTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BundlesTab/functions/BundlesTab/) — Performs the bundles tab operation.
+- [CheckIcon()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuIcons/functions/CheckIcon/) — Performs the check icon operation.
+- [clampSeekableVideoTime()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/clampSeekableVideoTime/) — Performs the clamp seekable video time operation.
+- [clampVideoTime()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/clampVideoTime/) — Performs the clamp video time operation.
+- [CopyIcon()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuIcons/functions/CopyIcon/) — Copies the icon.
+- [CopyIconButton()](/api/staging/3.0.0/app/Renderer/Component/CopyIconButton/functions/CopyIconButton/) — Compact, consistently sized action for copying an entire information panel.
+- [createAccelerator()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/createAccelerator/) — Creates the accelerator.
+- [createAddressSuggestions()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/functions/createAddressSuggestions/) — Creates the address suggestions.
+- [createOrderedSiteGroups()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/createOrderedSiteGroups/) — Creates the ordered site groups.
+- [createUserBrowserProfileId()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/BrowserProfiles/functions/createUserBrowserProfileId/) — Creates the user browser profile ID.
+- [DefaultVideoAppControl()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/DefaultVideoAppControl/functions/DefaultVideoAppControl/) — A platform capability-driven row; association ownership and consent stay outside Renderer.
+- [DescriptiveSelect()](/api/staging/3.0.0/app/Renderer/View/Preference/DescriptiveSelect/functions/DescriptiveSelect/) — Renders the Preference view's descriptive select.
+- [DeveloperLinks()](/api/staging/3.0.0/app/Renderer/View/Preference/DeveloperLinks/functions/DeveloperLinks/) — Performs the developer links operation.
+- [DeveloperTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/DeveloperTab/functions/DeveloperTab/) — Performs the developer tab operation.
+- [DevelopmentProjectCard()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/DeveloperTab/functions/DevelopmentProjectCard/) — Performs the development project card operation.
+- [developmentStatusLabel()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/DeveloperTab/functions/developmentStatusLabel/) — Performs the development status label operation.
+- [devToolsModeOptions()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceOptions/functions/devToolsModeOptions/) — Performs the dev tools mode options operation.
+- [disableWebGpuForMpvSoftwareRenderer()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSource/functions/disableWebGpuForMpvSoftwareRenderer/) — Prevents the package from probing the frozen shared-texture path on retry.
+- [DistributionControls()](/api/staging/3.0.0/app/Renderer/View/ExternalApps/DistributionControls/functions/DistributionControls/) — OS-selected actions shared by manual manifest previews and Provider requirement cards.
+- [DistributionLookup()](/api/staging/3.0.0/app/Renderer/View/ExternalApps/DistributionControls/functions/DistributionLookup/) — Explicit public-manifest lookup in settings; viewing data never registers an external app.
+- [DragHandle()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/SortableRows/functions/DragHandle/) — Performs the drag handle operation.
+- [ExternalAppApproval()](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppApproval/functions/ExternalAppApproval/) — Settings-only consent UI with independent, initially unchecked resource grants.
+- [ExternalAppPermissionCards()](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppPermissionCards/functions/ExternalAppPermissionCards/) — Grouped permission cards; changing presentation never adds undeclared grants.
+- [ExternalAppRegistrations()](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppRegistrations/functions/ExternalAppRegistrations/) — Compact registrations with independently editable permissions in a modal detail panel.
+- [ExternalAppSetupPanel()](/api/staging/3.0.0/app/Renderer/View/ExternalApps/ExternalAppSetupPanel/functions/ExternalAppSetupPanel/) — Centered requirement dialog shared independently of any adapter or installer.
+- [ExternalLoginStatusPanel()](/api/staging/3.0.0/app/Renderer/View/ExternalLogin/ExternalLoginStatusPanel/functions/ExternalLoginStatusPanel/) — Performs the external login status panel operation.
+- [ExternalLoginView()](/api/staging/3.0.0/app/Renderer/View/ExternalLogin/App/functions/ExternalLoginView/) — Performs the external login view operation.
+- [findDuplicateShortcutIds()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/findDuplicateShortcutIds/) — Finds the duplicate shortcut IDs.
+- [findShortcutConflicts()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/findShortcutConflicts/) — Finds the shortcut conflicts.
+- [finiteSeekRange()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/finiteSeekRange/) — Performs the finite seek range operation.
+- [fitSoftwareRenderSize()](/api/staging/3.0.0/app/Renderer/Domain/MpvVideoPerformance/functions/fitSoftwareRenderSize/) — Performs the fit software render size operation.
+- [formatAccelerator()](/api/staging/3.0.0/app/Renderer/Domain/ShortcutAccelerator/functions/formatAccelerator/) — Formats an Electron accelerator as platform-native keycap labels.
+- [formatAddressForDisplay()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/functions/formatAddressForDisplay/) — Formats the address for display.
+- [formatBundleDescriptors()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BundlesTab/functions/formatBundleDescriptors/) — Formats the bundle descriptors.
+- [formatBytes()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/formatBytes/) — Formats a compact byte count.
+- [formatBytes()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/formatBytes/) — Formats the bytes.
+- [formatChannel()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/formatChannel/) — Formats the channel.
+- [formatDate()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/formatDate/) — Formats a log modification time in the active locale.
+- [formatDuration()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/formatDuration/) — Formats the duration.
+- [formatError()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/formatError/) — Formats an IPC or renderer error for the visible status region.
+- [formatFileSize()](/api/staging/3.0.0/app/Renderer/View/Video/Browser/BrowserFormatting/functions/formatFileSize/) — Formats the file size.
+- [formatLogTimestamp()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/formatLogTimestamp/) — Formats a full or compact log timestamp without timezone conversion.
+- [formatProgress()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/formatProgress/) — Formats the progress.
+- [GearIcon()](/api/staging/3.0.0/app/Renderer/View/Menu/GearIcon/functions/GearIcon/) — Renders the Menu preference icon.
+- [GeneralTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/GeneralTab/functions/GeneralTab/) — Performs the general tab operation.
+- [getBundleStatusLabel()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BundlesTab/functions/getBundleStatusLabel/) — Returns the bundle status label.
+- [getChannelLabel()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppInfoTab/functions/getChannelLabel/) — Returns the channel label.
+- [getChromiumErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getChromiumErrorMessage/) — Returns the chromium error message.
+- [getDefaultMenuCategoryShortcut()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/getDefaultMenuCategoryShortcut/) — Returns the default menu category shortcut.
+- [getEffectiveShortcut()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/getEffectiveShortcut/) — Returns the effective shortcut.
+- [getErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Browser/BrowserFormatting/functions/getErrorMessage/) — Returns the error message.
+- [getErrorText()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getErrorText/) — Returns the error text.
+- [getHlsPlaybackErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getHlsPlaybackErrorMessage/) — Returns an HLS source validation error message.
+- [getMenuCategoryShortcutId()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/getMenuCategoryShortcutId/) — Returns the menu category shortcut ID.
+- [getMetadataLabel()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getMetadataLabel/) — Returns the metadata label.
+- [getMpvErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getMpvErrorMessage/) — Returns the MPV error message.
+- [getPhaseCopy()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/getPhaseCopy/) — Returns the phase copy.
+- [getPictureInPictureError()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/MenuInput/functions/getPictureInPictureError/) — Returns the picture in picture error.
+- [getPlaybackErrorMessage()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getPlaybackErrorMessage/) — Chooses the source-specific error before the backend-specific fallback.
+- [getProgressValue()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/getProgressValue/) — Returns the progress value.
+- [getProviderBooleanSetting()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/ProviderSettings/functions/getProviderBooleanSetting/) — Returns the provider boolean setting.
+- [getStreamLabel()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getStreamLabel/) — Returns the stream label.
+- [getTimelinePosition()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getTimelinePosition/) — Resolves the slider position for live playback, finite ranges and unavailable timelines.
+- [getTimelineProgress()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getTimelineProgress/) — Keeps live-edge behavior distinct from finite seek-range progress.
+- [getUpdateStatusMessage()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppInfoTab/functions/getUpdateStatusMessage/) — Returns the update status message.
+- [getVideoBackendLabel()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getVideoBackendLabel/) — Formats the backend identity independently from graphics compatibility warnings.
+- [getVideoBackendWarning()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/getVideoBackendWarning/) — Resolves graphics warnings in their existing user-visible priority order.
+- [GraphicsModeControl()](/api/staging/3.0.0/app/Renderer/View/Preference/GraphicsModeControl/functions/GraphicsModeControl/) — Performs the graphics mode control operation.
+- [groupExternalAppPermissions()](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppPermissionCards/functions/groupExternalAppPermissions/) — Groups equivalent capabilities for display while preserving every declared permission ID and origin.
+- [HighlightedText()](/api/staging/3.0.0/app/Renderer/View/LogViewer/HighlightedText/functions/HighlightedText/) — Renders plain text with every matching search segment highlighted.
+- [HlsSourcePanel()](/api/staging/3.0.0/app/Renderer/View/Video/HlsSourcePanel/functions/HlsSourcePanel/) — Renders the HlsSourcePanel section of this View.
+- [InfoRow()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/AppInfoTab/functions/InfoRow/) — Performs the info row operation.
+- [installMpvSoftwareRenderSizeLimit()](/api/staging/3.0.0/app/Renderer/Domain/MpvVideoPerformance/functions/installMpvSoftwareRenderSizeLimit/) — Canvas2D transports a complete RGBA frame through the main process for every libmpv update. Rendering at Retina devicePixelRatio therefore moves an unnecessary 1920x1080 buffer even when the CSS player is much smaller. Keep the GPU renderer untouched, but cap the capture-compatible software surface at CSS resolution and 720p.
+- [isApplePlatform()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/isApplePlatform/) — Determines whether the apple platform condition applies.
+- [isEditableKeyboardTarget()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/MenuInput/functions/isEditableKeyboardTarget/) — Determines whether the editable keyboard target condition applies.
+- [isEditableTarget()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/isEditableTarget/) — Determines whether the editable target condition applies.
+- [isHttpUrl()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/isHttpUrl/) — Determines whether the HTTP URL condition applies.
+- [isMacPlatform()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/isMacPlatform/) — Determines whether the mac platform condition applies.
+- [isModifierKey()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/isModifierKey/) — Determines whether the modifier key condition applies.
+- [isMpvRuntimeError()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSource/functions/isMpvRuntimeError/) — Determines whether the MPV runtime error condition applies.
+- [isSamePlayerSource()](/api/staging/3.0.0/app/Renderer/View/Video/Presentation/functions/isSamePlayerSource/) — Determines whether the same player source condition applies.
+- [loadVideoThumbnail()](/api/staging/3.0.0/app/Renderer/Domain/VideoThumbnailLoader/functions/loadVideoThumbnail/) — Loads a native thumbnail and falls back to libmpv on Windows.
+- [LocationSection()](/api/staging/3.0.0/app/Renderer/View/Video/Browser/LocationSection/functions/LocationSection/) — Performs the location section operation.
+- [LogDeleteDialog()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogDeleteDialog/functions/LogDeleteDialog/) — Renders the destructive log deletion confirmation.
+- [LogFileContextMenu()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFileContextMenu/functions/LogFileContextMenu/) — Renders a dismissible context menu for selected history items.
+- [LogHistory()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogHistory/functions/LogHistory/) — Renders the LogHistory section of this View.
+- [LogImportDialog()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogImportDialog/functions/LogImportDialog/) — Renders the non-dismissible import naming flow.
+- [LogTable()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogTable/functions/LogTable/) — Renders the LogTable section of this View.
+- [LogViewer()](/api/staging/3.0.0/app/Renderer/View/LogViewer/App/functions/LogViewer/) — Renders the layered application log viewer.
+- [LogViewerWindowApp()](/api/staging/3.0.0/app/Renderer/View/LogViewer/WindowApp/functions/LogViewerWindowApp/) — Main supplies appearance and translations; renderer only presents and accepts input.
+- [matchesKeyboardAccelerator()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/matchesKeyboardAccelerator/) — Performs the matches keyboard accelerator operation.
+- [matchVideoAccelerator()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/matchVideoAccelerator/) — Performs the match video accelerator operation.
+- [MenuAddressBar()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuAddressBar/functions/MenuAddressBar/) — Renders the MenuAddressBar section of this View.
+- [MenuOrderEditor()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/MenuOrderEditor/functions/MenuOrderEditor/) — Performs the menu order editor operation.
+- [MenuRail()](/api/staging/3.0.0/app/Renderer/View/Menu/MenuRail/functions/MenuRail/) — Renders the MenuRail section of this View.
+- [mergeLogDocument()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogDocumentUpdate/functions/mergeLogDocument/) — Preserves unchanged row identities so polling does not repaint the entire table.
+- [monitorMpvSourceValidation()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSource/functions/monitorMpvSourceValidation/) — Monitors whether the next libmpv source becomes a decodable video.
+- [moveOrderedItem()](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/functions/moveOrderedItem/) — Moves the ordered item.
+- [MultiSelectFilter()](/api/staging/3.0.0/app/Renderer/Component/MultiSelectFilter/functions/MultiSelectFilter/) — Renders a compact checkbox-based multi-select control.
+- [normalizeAccelerator()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/normalizeAccelerator/) — Normalizes the accelerator.
+- [normalizeAddressSuggestionQuery()](/api/staging/3.0.0/app/Renderer/View/Menu/Logic/AddressSuggestions/functions/normalizeAddressSuggestionQuery/) — Normalizes the address suggestion query.
+- [normalizeKey()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/normalizeKey/) — Normalizes the key.
+- [normalizeKeyboardEventKey()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/normalizeKeyboardEventKey/) — Normalizes the keyboard event key.
+- [NumberInput()](/api/staging/3.0.0/app/Renderer/View/Preference/NumberInput/functions/NumberInput/) — Preference compatibility entry for the KawaiUI NumberInput introduced after 0.1.1.
+- [onUpdateProviderSetting()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/ProviderSettings/functions/onUpdateProviderSetting/) — Handles the update provider setting.
+- [openChromiumSource()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/ChromiumSource/functions/openChromiumSource/) — Opens the chromium source.
+- [OrderButtons()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/SortableRows/functions/OrderButtons/) — Performs the order buttons operation.
+- [PictureInPictureButton()](/api/staging/3.0.0/app/Renderer/View/Menu/PictureInPictureButton/functions/PictureInPictureButton/) — Renders the Menu view's picture-in-picture button.
+- [PictureInPicturePlacementControl()](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPicturePlacementControl/functions/PictureInPicturePlacementControl/) — Performs the picture in picture placement control operation.
+- [PictureInPictureSizeControl()](/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPictureSizeControl/functions/PictureInPictureSizeControl/) — Performs the picture in picture size control operation.
+- [plainMarkdown()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateReleaseNotesView/functions/plainMarkdown/) — Performs the plain markdown operation.
+- [PlaybackIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/PlaybackIcon/) — Renders the video playback-state icon.
+- [PluginViewHost()](/api/staging/3.0.0/app/Renderer/View/Menu/PluginViewHost/functions/PluginViewHost/) — Performs the plugin view host operation.
+- [preferencesEqual()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceOptions/functions/preferencesEqual/) — Performs the preferences equal operation.
+- [PreferenceTabs()](/api/staging/3.0.0/app/Renderer/View/Preference/PreferenceTabs/functions/PreferenceTabs/) — Renders the PreferenceTabs section of this View.
+- [PreferenceTabScroll()](/api/staging/3.0.0/app/Renderer/View/Preference/PreferenceTabScroll/functions/PreferenceTabScroll/) — Performs the preference tab scroll operation.
+- [PreferenceView()](/api/staging/3.0.0/app/Renderer/View/Preference/App/functions/PreferenceView/) — Performs the preference view operation.
+- [profileAssignmentDescription()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/BrowserProfiles/functions/profileAssignmentDescription/) — Performs the profile assignment description operation.
+- [profileName()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/BrowserProfiles/functions/profileName/) — Performs the profile name operation.
+- [profileOptions()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/BrowserProfiles/functions/profileOptions/) — Performs the profile options operation.
+- [ProviderAppRequirement()](/api/staging/3.0.0/app/Renderer/View/ExternalApps/ProviderAppRequirement/functions/ProviderAppRequirement/) — Presents a Provider-declared third-party dependency without inventing an adapter or installation status.
+- [ProviderItemListSetting()](/api/staging/3.0.0/app/Renderer/View/Preference/Bundles/ProviderItemListSetting/functions/ProviderItemListSetting/) — Performs the provider item list setting operation.
+- [ProviderListItemIdentity()](/api/staging/3.0.0/app/Renderer/View/Preference/Bundles/ProviderItemListSetting/functions/ProviderListItemIdentity/) — Performs the provider list item identity operation.
+- [readVideoSeekRange()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/readVideoSeekRange/) — Reads the video seek range.
+- [ReleaseNotesContent()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateReleaseNotesView/functions/ReleaseNotesContent/) — Performs the release notes content operation.
+- [ResetShortcutIcon()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutSection/functions/ResetShortcutIcon/) — Resets the shortcut icon.
+- [resolveProviderText()](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/ProviderSettings/functions/resolveProviderText/) — Resolves the provider text.
+- [resolveVideoSeekRange()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/resolveVideoSeekRange/) — Resolves the video seek range.
+- [RestoreWindowIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/RestoreWindowIcon/) — Renders the restore-window icon.
+- [RightArrowIcon()](/api/staging/3.0.0/app/Renderer/Component/RightArrowIcon/functions/RightArrowIcon/) — Renders a rounded, forward-facing action arrow.
+- [runVideoShortcut()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/VideoShortcuts/functions/runVideoShortcut/) — Runs the video shortcut.
+- [sameSeekRange()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/SeekRange/functions/sameSeekRange/) — Performs the same seek range operation.
+- [seekMpvAndWait()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/MpvSeekQueue/functions/seekMpvAndWait/) — Waits for the native seek/restart pair, not merely the IPC acknowledgement.
+- [ShortcutKeycaps()](/api/staging/3.0.0/app/Renderer/Component/ShortcutKeycaps/functions/ShortcutKeycaps/) — Renders an Electron accelerator as platform-native keycaps.
+- [ShortcutRecorder()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutRecorder/functions/ShortcutRecorder/) — Performs the shortcut recorder operation.
+- [ShortcutSection()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutSection/functions/ShortcutSection/) — Performs the shortcut section operation.
+- [SiteIcon()](/api/staging/3.0.0/app/Renderer/Component/SiteIcon/functions/SiteIcon/) — Performs the site icon operation.
+- [SiteIconCache()](/api/staging/3.0.0/app/Renderer/Component/SiteIcon/functions/SiteIconCache/) — Keep one decoded image element alive while the overlay renderer is running. The visible menu is intentionally unmounted after its close animation, but these retained elements prevent remote favicons from flashing blank when it is opened again with Tab.
+- [SiteMenuButton()](/api/staging/3.0.0/app/Renderer/View/Menu/SiteMenuButton/functions/SiteMenuButton/) — Performs the site menu button operation.
+- [SortableCategoryRow()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/SortableRows/functions/SortableCategoryRow/) — Performs the sortable category row operation.
+- [SortableSiteRow()](/api/staging/3.0.0/app/Renderer/View/Preference/MenuOrder/SortableRows/functions/SortableSiteRow/) — Performs the sortable site row operation.
+- [SubtitleScaleControl()](/api/staging/3.0.0/app/Renderer/View/Preference/SubtitleScaleControl/functions/SubtitleScaleControl/) — Reuse the existing numeric input's validation and keyboard accessibility.
+- [toLogFileReference()](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogFormatting/functions/toLogFileReference/) — Converts a file summary to the bounded Main-process reference shape.
+- [UnclippedSelect()](/api/staging/3.0.0/app/Renderer/View/Preference/UnclippedSelect/functions/UnclippedSelect/) — Keeps the shared keyboard-operated Select above dialog/card clipping using the browser top layer.
+- [UpdateActions()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateActions/functions/UpdateActions/) — Updates the actions.
+- [UpdatePanel()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePanel/functions/UpdatePanel/) — Updates the panel.
+- [UpdateReleaseNotesView()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateReleaseNotesView/functions/UpdateReleaseNotesView/) — Updates the release notes view.
+- [UpdateStatusContent()](/api/staging/3.0.0/app/Renderer/View/Update/UpdateStatusContent/functions/UpdateStatusContent/) — Crossfades phase content without animating panel geometry or retaining interactive controls.
+- [useAddressNavigation()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useAddressNavigation/functions/useAddressNavigation/) — Coordinates address navigation behavior for this View.
+- [useBundleActions()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useBundleActions/functions/useBundleActions/) — Coordinates bundle actions behavior for this View.
+- [useChromiumPlayback()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useChromiumPlayback/functions/useChromiumPlayback/) — Coordinates chromium playback behavior for this View.
+- [useDevelopmentActions()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useDevelopmentActions/functions/useDevelopmentActions/) — Coordinates development actions behavior for this View.
+- [useGraphicsModeChange()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useGraphicsModeChange/functions/useGraphicsModeChange/) — Coordinates graphics mode change behavior for this View.
+- [useLogColumnResize()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogColumnResize/functions/useLogColumnResize/) — Coordinates log column resize behavior for this View.
+- [useLogFileActions()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogFileActions/functions/useLogFileActions/) — Coordinates log file actions behavior for this View.
+- [useLogFilters()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogFilters/functions/useLogFilters/) — Coordinates log filters behavior for this View.
+- [useLogHistorySelection()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogHistorySelection/functions/useLogHistorySelection/) — Coordinates log history selection behavior for this View.
+- [useLogRepository()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogRepository/functions/useLogRepository/) — Coordinates log repository behavior for this View.
+- [useLogViewerKeyboard()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard/functions/useLogViewerKeyboard/) — Coordinates log viewer keyboard behavior for this View.
+- [useLogViewerState()](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogViewerState/functions/useLogViewerState/) — Coordinates log viewer state behavior for this View.
+- [useMenuShortcuts()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuShortcuts/functions/useMenuShortcuts/) — Coordinates menu shortcuts behavior for this View.
+- [useMenuState()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuState/functions/useMenuState/) — Coordinates menu state behavior for this View.
+- [useMenuWindowActions()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuWindowActions/functions/useMenuWindowActions/) — Coordinates menu window actions behavior for this View.
+- [useMpvRenderer()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useMpvRenderer/functions/useMpvRenderer/) — Coordinates mpv renderer behavior for this View.
+- [useOverlayEvents()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useOverlayEvents/functions/useOverlayEvents/) — Coordinates overlay events behavior for this View.
+- [useOverlayNavigation()](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useOverlayNavigation/functions/useOverlayNavigation/) — Coordinates overlay navigation behavior for this View.
+- [usePlaybackControls()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackControls/functions/usePlaybackControls/) — Coordinates playback controls behavior for this View.
+- [usePlaybackSource()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackSource/functions/usePlaybackSource/) — Coordinates playback source behavior for this View.
+- [usePlaybackState()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackState/functions/usePlaybackState/) — Coordinates playback state behavior for this View.
+- [usePreferenceApplicationActions()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceApplicationActions/functions/usePreferenceApplicationActions/) — Coordinates preference application actions behavior for this View.
+- [usePreferenceDataActions()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceDataActions/functions/usePreferenceDataActions/) — Coordinates preference data actions behavior for this View.
+- [usePreferenceDraft()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceDraft/functions/usePreferenceDraft/) — Coordinates preference draft behavior for this View.
+- [usePreferenceInitialization()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceInitialization/functions/usePreferenceInitialization/) — Coordinates preference initialization behavior for this View.
+- [usePreferenceState()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceState/functions/usePreferenceState/) — Coordinates preference state behavior for this View.
+- [useShortcutItems()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useShortcutItems/functions/useShortcutItems/) — Coordinates shortcut items behavior for this View.
+- [useShortcutOverrides()](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useShortcutOverrides/functions/useShortcutOverrides/) — Coordinates shortcut overrides behavior for this View.
+- [useTimelineScrubbing()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useTimelineScrubbing/functions/useTimelineScrubbing/) — Coordinates timeline scrubbing behavior for this View.
+- [useVideoBrowser()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoBrowser/functions/useVideoBrowser/) — Coordinates video browser behavior for this View.
+- [useVideoChrome()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoChrome/functions/useVideoChrome/) — Coordinates video chrome behavior for this View.
+- [useVideoKeyboard()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoKeyboard/functions/useVideoKeyboard/) — Coordinates video keyboard behavior for this View.
+- [useVideoPresentation()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoPresentation/functions/useVideoPresentation/) — Coordinates video presentation behavior for this View.
+- [useVideoRequests()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoRequests/functions/useVideoRequests/) — Coordinates video requests behavior for this View.
+- [useVideoState()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState/) — Coordinates video state behavior for this View.
+- [useVideoVisibility()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVisibility/functions/useVideoVisibility/) — Coordinates video visibility behavior for this View.
+- [useVideoVolume()](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVolume/functions/useVideoVolume/) — Coordinates video volume behavior for this View.
+- [versionSummary()](/api/staging/3.0.0/app/Renderer/View/Update/UpdatePresentation/functions/versionSummary/) — Performs the version summary operation.
+- [VideoBrowser()](/api/staging/3.0.0/app/Renderer/View/Video/VideoBrowser/functions/VideoBrowser/) — Performs the video browser operation.
+- [VideoCloseIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/VideoCloseIcon/) — Renders the close icon used by a video overlay.
+- [VideoControls()](/api/staging/3.0.0/app/Renderer/View/Video/VideoControls/functions/VideoControls/) — Renders the VideoControls section of this View.
+- [VideoHeader()](/api/staging/3.0.0/app/Renderer/View/Video/VideoHeader/functions/VideoHeader/) — Renders the VideoHeader section of this View.
+- [VideoHomeIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/VideoHomeIcon/) — Renders the video-library home icon.
+- [VideoLibraryMenuPanel()](/api/staging/3.0.0/app/Renderer/View/Menu/VideoLibraryMenuPanel/functions/VideoLibraryMenuPanel/) — Performs the video library menu panel operation.
+- [VideoPictureInPicture()](/api/staging/3.0.0/app/Renderer/View/Video/VideoPictureInPicture/functions/VideoPictureInPicture/) — Renders the VideoPictureInPicture section of this View.
+- [VideoSearchIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/VideoSearchIcon/) — Renders the video-library search icon.
+- [VideoTab()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/VideoTab/functions/VideoTab/) — Performs the video tab operation.
+- [VideoThumbnail()](/api/staging/3.0.0/app/Renderer/Component/VideoThumbnail/functions/VideoThumbnail/) — Performs the video thumbnail operation.
+- [VideoUpIcon()](/api/staging/3.0.0/app/Renderer/View/Video/VideoIcons/functions/VideoUpIcon/) — Renders the parent-directory icon.
+- [VideoView()](/api/staging/3.0.0/app/Renderer/View/Video/App/functions/VideoView/) — Performs the video view operation.
+- [waitForChromiumVideo()](/api/staging/3.0.0/app/Renderer/View/Video/Playback/ChromiumSource/functions/waitForChromiumVideo/) — Waits until Chromium has decoded video metadata for the selected source.
+- [WebExtensionApproval()](/api/staging/3.0.0/app/Renderer/View/Preference/WebExtensionApproval/functions/WebExtensionApproval/) — Trusted application popup; closing or timing out never grants a request.
+- [WebExtensionControl()](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/WebExtensionControl/functions/WebExtensionControl/) — Controls pairing, channel selection, and safe connected-client metadata.
+- [writeShortcutOverride()](/api/staging/3.0.0/app/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/writeShortcutOverride/) — Performs the write shortcut override operation.
 
 ## Type Aliases
 
-- [AddressNavigationOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useAddressNavigation/InternalDeclarations/type-aliases/AddressNavigationOptions/) — Defined in: src/Renderer/View/Menu/Hooks/useAddressNavigation.ts:6
-- [BundleActionsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useBundleActions/InternalDeclarations/type-aliases/BundleActionsOptions/) — Defined in: src/Renderer/View/Preference/Hooks/useBundleActions.ts:5
-- [BundlesTabProps](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BundlesTab/InternalDeclarations/type-aliases/BundlesTabProps/) — Defined in: src/Renderer/View/Preference/Tabs/BundlesTab.tsx:27
-- [ChromiumPlaybackOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useChromiumPlayback/InternalDeclarations/type-aliases/ChromiumPlaybackOptions/) — Defined in: src/Renderer/View/Video/Hooks/useChromiumPlayback.ts:8
-- [DevelopmentActionsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useDevelopmentActions/InternalDeclarations/type-aliases/DevelopmentActionsOptions/) — Defined in: src/Renderer/View/Preference/Hooks/useDevelopmentActions.ts:6
-- [FallbackReason](/api/staging/3.0.0/app/Renderer/View/Video/Types/type-aliases/FallbackReason/) — Defined in: src/Renderer/View/Video/Types.ts:58
-- [GeneralTabProps](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/GeneralTab/InternalDeclarations/type-aliases/GeneralTabProps/) — Defined in: src/Renderer/View/Preference/Tabs/GeneralTab.tsx:27
-- [GraphicsModeChangeOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useGraphicsModeChange/InternalDeclarations/type-aliases/GraphicsModeChangeOptions/) — Defined in: src/Renderer/View/Preference/Hooks/useGraphicsModeChange.ts:6
-- [HlsSourcePanelProps](/api/staging/3.0.0/app/Renderer/View/Video/HlsSourcePanel/InternalDeclarations/type-aliases/HlsSourcePanelProps/) — Defined in: src/Renderer/View/Video/HlsSourcePanel.tsx:10
-- [LogColumnResizeOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogColumnResize/InternalDeclarations/type-aliases/LogColumnResizeOptions/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogColumnResize.ts:6
-- [LogFileActionsOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogFileActions/InternalDeclarations/type-aliases/LogFileActionsOptions/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogFileActions.ts:8
-- [LogFiltersOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogFilters/InternalDeclarations/type-aliases/LogFiltersOptions/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogFilters.ts:9
-- [LogHistoryProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogHistory/InternalDeclarations/type-aliases/LogHistoryProps/) — Defined in: src/Renderer/View/LogViewer/LogHistory.tsx:21
-- [LogHistorySelectionOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogHistorySelection/InternalDeclarations/type-aliases/LogHistorySelectionOptions/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogHistorySelection.ts:12
-- [LogRepositoryOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogRepository/InternalDeclarations/type-aliases/LogRepositoryOptions/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogRepository.ts:11
-- [LogTableProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogTable/InternalDeclarations/type-aliases/LogTableProps/) — Defined in: src/Renderer/View/LogViewer/LogTable.tsx:18
-- [LogTimestampMode](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/type-aliases/LogTimestampMode/) — Defined in: src/Renderer/View/LogViewer/Types.ts:16
-- [LogViewerKeyboardOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard/InternalDeclarations/type-aliases/LogViewerKeyboardOptions/) — Defined in: src/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard.ts:9
-- [MenuAddressBarProps](/api/staging/3.0.0/app/Renderer/View/Menu/MenuAddressBar/InternalDeclarations/type-aliases/MenuAddressBarProps/) — Defined in: src/Renderer/View/Menu/MenuAddressBar.tsx:13
-- [MenuRailProps](/api/staging/3.0.0/app/Renderer/View/Menu/MenuRail/InternalDeclarations/type-aliases/MenuRailProps/) — Defined in: src/Renderer/View/Menu/MenuRail.tsx:23
-- [MenuShortcutsOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuShortcuts/InternalDeclarations/type-aliases/MenuShortcutsOptions/) — Defined in: src/Renderer/View/Menu/Hooks/useMenuShortcuts.ts:24
-- [MenuWindowActionsOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuWindowActions/InternalDeclarations/type-aliases/MenuWindowActionsOptions/) — Defined in: src/Renderer/View/Menu/Hooks/useMenuWindowActions.ts:6
-- [MpvRendererOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useMpvRenderer/InternalDeclarations/type-aliases/MpvRendererOptions/) — Defined in: src/Renderer/View/Video/Hooks/useMpvRenderer.ts:19
-- [OverlayEventsOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useOverlayEvents/InternalDeclarations/type-aliases/OverlayEventsOptions/) — Defined in: src/Renderer/View/Menu/Hooks/useOverlayEvents.ts:6
-- [OverlayNavigationOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useOverlayNavigation/InternalDeclarations/type-aliases/OverlayNavigationOptions/) — Defined in: src/Renderer/View/Menu/Hooks/useOverlayNavigation.ts:5
-- [PlaybackBackend](/api/staging/3.0.0/app/Renderer/View/Video/Types/type-aliases/PlaybackBackend/) — Defined in: src/Renderer/View/Video/Types.ts:55
-- [PlaybackControlsOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackControls/InternalDeclarations/type-aliases/PlaybackControlsOptions/) — Defined in: src/Renderer/View/Video/Hooks/usePlaybackControls.ts:14
-- [PlaybackSourceOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackSource/InternalDeclarations/type-aliases/PlaybackSourceOptions/) — Defined in: src/Renderer/View/Video/Hooks/usePlaybackSource.ts:17
-- [PlaybackStateOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackState/InternalDeclarations/type-aliases/PlaybackStateOptions/) — Defined in: src/Renderer/View/Video/Hooks/usePlaybackState.ts:8
-- [PreferenceActionCompletion](/api/staging/3.0.0/app/Renderer/View/Preference/Types/type-aliases/PreferenceActionCompletion/) — Defined in: src/Renderer/View/Preference/Types.ts:57
-- [PreferenceActionSavePolicy](/api/staging/3.0.0/app/Renderer/View/Preference/Types/type-aliases/PreferenceActionSavePolicy/) — Defined in: src/Renderer/View/Preference/Types.ts:54
-- [PreferenceApplicationActionsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceApplicationActions/InternalDeclarations/type-aliases/PreferenceApplicationActionsOptions/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceApplicationActions.ts:6
-- [PreferenceDataActionsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceDataActions/InternalDeclarations/type-aliases/PreferenceDataActionsOptions/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceDataActions.ts:5
-- [PreferenceDraftOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceDraft/InternalDeclarations/type-aliases/PreferenceDraftOptions/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceDraft.ts:13
-- [PreferenceInitializationOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceInitialization/InternalDeclarations/type-aliases/PreferenceInitializationOptions/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceInitialization.ts:6
-- [PreferenceStateOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceState/InternalDeclarations/type-aliases/PreferenceStateOptions/) — Defined in: src/Renderer/View/Preference/Hooks/usePreferenceState.ts:16
-- [PreferenceTabsProps](/api/staging/3.0.0/app/Renderer/View/Preference/PreferenceTabs/InternalDeclarations/type-aliases/PreferenceTabsProps/) — Defined in: src/Renderer/View/Preference/PreferenceTabs.tsx:23
-- [ReadyLogImportSelection](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/type-aliases/ReadyLogImportSelection/) — Defined in: src/Renderer/View/LogViewer/Types.ts:7
-- [ResizableLogColumn](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/type-aliases/ResizableLogColumn/) — Defined in: src/Renderer/View/LogViewer/Types.ts:19
-- [ShortcutItemsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useShortcutItems/InternalDeclarations/type-aliases/ShortcutItemsOptions/) — Defined in: src/Renderer/View/Preference/Hooks/useShortcutItems.ts:16
-- [ShortcutOverridesOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useShortcutOverrides/InternalDeclarations/type-aliases/ShortcutOverridesOptions/) — Defined in: src/Renderer/View/Preference/Hooks/useShortcutOverrides.ts:11
-- [SiteMenuGroup](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/type-aliases/SiteMenuGroup/) — Defined in: src/Renderer/Domain/MenuOrder.ts:5
-- [TimelineScrubbingOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useTimelineScrubbing/InternalDeclarations/type-aliases/TimelineScrubbingOptions/) — Defined in: src/Renderer/View/Video/Hooks/useTimelineScrubbing.ts:7
-- [UpdatePanelLabels](/api/staging/3.0.0/app/Renderer/View/Update/Types/type-aliases/UpdatePanelLabels/) — Defined in: src/Renderer/View/Update/Types.ts:32
-- [VideoBrowserOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoBrowser/InternalDeclarations/type-aliases/VideoBrowserOptions/) — Defined in: src/Renderer/View/Video/Hooks/useVideoBrowser.ts:20
-- [VideoChromeOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoChrome/InternalDeclarations/type-aliases/VideoChromeOptions/) — Defined in: src/Renderer/View/Video/Hooks/useVideoChrome.ts:5
-- [VideoControlsProps](/api/staging/3.0.0/app/Renderer/View/Video/VideoControls/InternalDeclarations/type-aliases/VideoControlsProps/) — Defined in: src/Renderer/View/Video/VideoControls.tsx:17
-- [VideoHeaderProps](/api/staging/3.0.0/app/Renderer/View/Video/VideoHeader/InternalDeclarations/type-aliases/VideoHeaderProps/) — Defined in: src/Renderer/View/Video/VideoHeader.tsx:7
-- [VideoKeyboardOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoKeyboard/InternalDeclarations/type-aliases/VideoKeyboardOptions/) — Defined in: src/Renderer/View/Video/Hooks/useVideoKeyboard.ts:19
-- [VideoPictureInPictureProps](/api/staging/3.0.0/app/Renderer/View/Video/VideoPictureInPicture/InternalDeclarations/type-aliases/VideoPictureInPictureProps/) — Defined in: src/Renderer/View/Video/VideoPictureInPicture.tsx:7
-- [VideoPreferences](/api/staging/3.0.0/app/Renderer/View/Video/Types/type-aliases/VideoPreferences/) — Defined in: src/Renderer/View/Video/Types.ts:61
-- [VideoPresentationOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoPresentation/InternalDeclarations/type-aliases/VideoPresentationOptions/) — Defined in: src/Renderer/View/Video/Hooks/useVideoPresentation.ts:5
-- [VideoRequestsOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoRequests/InternalDeclarations/type-aliases/VideoRequestsOptions/) — Defined in: src/Renderer/View/Video/Hooks/useVideoRequests.ts:13
-- [VideoVisibilityOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVisibility/InternalDeclarations/type-aliases/VideoVisibilityOptions/) — Defined in: src/Renderer/View/Video/Hooks/useVideoVisibility.ts:6
-- [VideoVolumeOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVolume/InternalDeclarations/type-aliases/VideoVolumeOptions/) — Defined in: src/Renderer/View/Video/Hooks/useVideoVolume.ts:7
+- [AddressNavigationOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useAddressNavigation/InternalDeclarations/type-aliases/AddressNavigationOptions/) — Inputs used by useAddressNavigation.
+- [BundleActionsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useBundleActions/InternalDeclarations/type-aliases/BundleActionsOptions/) — Inputs used by useBundleActions.
+- [BundlesTabProps](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/BundlesTab/InternalDeclarations/type-aliases/BundlesTabProps/) — Inputs shared by the BundlesTab composition and its local sections.
+- [ChromiumPlaybackOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useChromiumPlayback/InternalDeclarations/type-aliases/ChromiumPlaybackOptions/) — Inputs used by useChromiumPlayback.
+- [DevelopmentActionsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useDevelopmentActions/InternalDeclarations/type-aliases/DevelopmentActionsOptions/) — Inputs used by useDevelopmentActions.
+- [FallbackReason](/api/staging/3.0.0/app/Renderer/View/Video/Types/type-aliases/FallbackReason/) — Defines the fallback reason type.
+- [GeneralTabProps](/api/staging/3.0.0/app/Renderer/View/Preference/Tabs/GeneralTab/InternalDeclarations/type-aliases/GeneralTabProps/) — Inputs shared by the GeneralTab composition and its local sections.
+- [GraphicsModeChangeOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useGraphicsModeChange/InternalDeclarations/type-aliases/GraphicsModeChangeOptions/) — Inputs used by useGraphicsModeChange.
+- [HlsSourcePanelProps](/api/staging/3.0.0/app/Renderer/View/Video/HlsSourcePanel/InternalDeclarations/type-aliases/HlsSourcePanelProps/) — Inputs for the HlsSourcePanel section.
+- [LogColumnResizeOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogColumnResize/InternalDeclarations/type-aliases/LogColumnResizeOptions/) — Inputs used by useLogColumnResize.
+- [LogFileActionsOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogFileActions/InternalDeclarations/type-aliases/LogFileActionsOptions/) — Inputs used by useLogFileActions.
+- [LogFiltersOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogFilters/InternalDeclarations/type-aliases/LogFiltersOptions/) — Inputs used by useLogFilters.
+- [LogHistoryProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogHistory/InternalDeclarations/type-aliases/LogHistoryProps/) — Inputs for the LogHistory section.
+- [LogHistorySelectionOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogHistorySelection/InternalDeclarations/type-aliases/LogHistorySelectionOptions/) — Inputs used by useLogHistorySelection.
+- [LogRepositoryOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogRepository/InternalDeclarations/type-aliases/LogRepositoryOptions/) — Inputs used by useLogRepository.
+- [LogTableProps](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogTable/InternalDeclarations/type-aliases/LogTableProps/) — Inputs for the LogTable section.
+- [LogTimestampMode](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/type-aliases/LogTimestampMode/) — Defines a timestamp display mode.
+- [LogViewerKeyboardOptions](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard/InternalDeclarations/type-aliases/LogViewerKeyboardOptions/) — Inputs used by useLogViewerKeyboard.
+- [MenuAddressBarProps](/api/staging/3.0.0/app/Renderer/View/Menu/MenuAddressBar/InternalDeclarations/type-aliases/MenuAddressBarProps/) — Inputs for the MenuAddressBar section.
+- [MenuRailProps](/api/staging/3.0.0/app/Renderer/View/Menu/MenuRail/InternalDeclarations/type-aliases/MenuRailProps/) — Inputs for the MenuRail section.
+- [MenuShortcutsOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuShortcuts/InternalDeclarations/type-aliases/MenuShortcutsOptions/) — Inputs used by useMenuShortcuts.
+- [MenuWindowActionsOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuWindowActions/InternalDeclarations/type-aliases/MenuWindowActionsOptions/) — Inputs used by useMenuWindowActions.
+- [MpvRendererOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useMpvRenderer/InternalDeclarations/type-aliases/MpvRendererOptions/) — Inputs used by useMpvRenderer.
+- [OverlayEventsOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useOverlayEvents/InternalDeclarations/type-aliases/OverlayEventsOptions/) — Inputs used by useOverlayEvents.
+- [OverlayNavigationOptions](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useOverlayNavigation/InternalDeclarations/type-aliases/OverlayNavigationOptions/) — Inputs used by useOverlayNavigation.
+- [PlaybackBackend](/api/staging/3.0.0/app/Renderer/View/Video/Types/type-aliases/PlaybackBackend/) — Defines the playback backend type.
+- [PlaybackControlsOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackControls/InternalDeclarations/type-aliases/PlaybackControlsOptions/) — Inputs used by usePlaybackControls.
+- [PlaybackSourceOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackSource/InternalDeclarations/type-aliases/PlaybackSourceOptions/) — Inputs used by usePlaybackSource.
+- [PlaybackStateOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackState/InternalDeclarations/type-aliases/PlaybackStateOptions/) — Inputs used by usePlaybackState.
+- [PreferenceActionCompletion](/api/staging/3.0.0/app/Renderer/View/Preference/Types/type-aliases/PreferenceActionCompletion/) — Defines the preference action completion type.
+- [PreferenceActionSavePolicy](/api/staging/3.0.0/app/Renderer/View/Preference/Types/type-aliases/PreferenceActionSavePolicy/) — Defines the preference action save policy type.
+- [PreferenceApplicationActionsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceApplicationActions/InternalDeclarations/type-aliases/PreferenceApplicationActionsOptions/) — Inputs used by usePreferenceApplicationActions.
+- [PreferenceDataActionsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceDataActions/InternalDeclarations/type-aliases/PreferenceDataActionsOptions/) — Inputs used by usePreferenceDataActions.
+- [PreferenceDraftOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceDraft/InternalDeclarations/type-aliases/PreferenceDraftOptions/) — Inputs used by usePreferenceDraft.
+- [PreferenceInitializationOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceInitialization/InternalDeclarations/type-aliases/PreferenceInitializationOptions/) — Inputs used by usePreferenceInitialization.
+- [PreferenceStateOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceState/InternalDeclarations/type-aliases/PreferenceStateOptions/) — Inputs used by usePreferenceState.
+- [PreferenceTabsProps](/api/staging/3.0.0/app/Renderer/View/Preference/PreferenceTabs/InternalDeclarations/type-aliases/PreferenceTabsProps/) — Inputs for the PreferenceTabs section.
+- [ReadyLogImportSelection](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/type-aliases/ReadyLogImportSelection/) — Defines a ready staged log import selection.
+- [ResizableLogColumn](/api/staging/3.0.0/app/Renderer/View/LogViewer/Types/type-aliases/ResizableLogColumn/) — Defines a resizable log column.
+- [ShortcutItemsOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useShortcutItems/InternalDeclarations/type-aliases/ShortcutItemsOptions/) — Inputs used by useShortcutItems.
+- [ShortcutOverridesOptions](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/useShortcutOverrides/InternalDeclarations/type-aliases/ShortcutOverridesOptions/) — Inputs used by useShortcutOverrides.
+- [SiteMenuGroup](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/type-aliases/SiteMenuGroup/) — Defines the site menu group type.
+- [TimelineScrubbingOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useTimelineScrubbing/InternalDeclarations/type-aliases/TimelineScrubbingOptions/) — Inputs used by useTimelineScrubbing.
+- [UpdatePanelLabels](/api/staging/3.0.0/app/Renderer/View/Update/Types/type-aliases/UpdatePanelLabels/) — Local alias for the Main-resolved update copy contract.
+- [VideoBrowserOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoBrowser/InternalDeclarations/type-aliases/VideoBrowserOptions/) — Inputs used by useVideoBrowser.
+- [VideoChromeOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoChrome/InternalDeclarations/type-aliases/VideoChromeOptions/) — Inputs used by useVideoChrome.
+- [VideoControlsProps](/api/staging/3.0.0/app/Renderer/View/Video/VideoControls/InternalDeclarations/type-aliases/VideoControlsProps/) — Inputs for the VideoControls section.
+- [VideoHeaderProps](/api/staging/3.0.0/app/Renderer/View/Video/VideoHeader/InternalDeclarations/type-aliases/VideoHeaderProps/) — Inputs for the VideoHeader section.
+- [VideoKeyboardOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoKeyboard/InternalDeclarations/type-aliases/VideoKeyboardOptions/) — Inputs used by useVideoKeyboard.
+- [VideoPictureInPictureProps](/api/staging/3.0.0/app/Renderer/View/Video/VideoPictureInPicture/InternalDeclarations/type-aliases/VideoPictureInPictureProps/) — Inputs for the VideoPictureInPicture section.
+- [VideoPreferences](/api/staging/3.0.0/app/Renderer/View/Video/Types/type-aliases/VideoPreferences/) — Defines the video preferences type.
+- [VideoPresentationOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoPresentation/InternalDeclarations/type-aliases/VideoPresentationOptions/) — Inputs used by useVideoPresentation.
+- [VideoRequestsOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoRequests/InternalDeclarations/type-aliases/VideoRequestsOptions/) — Inputs used by useVideoRequests.
+- [VideoVisibilityOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVisibility/InternalDeclarations/type-aliases/VideoVisibilityOptions/) — Inputs used by useVideoVisibility.
+- [VideoVolumeOptions](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVolume/InternalDeclarations/type-aliases/VideoVolumeOptions/) — Inputs used by useVideoVolume.
 
 ## Variables
 
-- [ACTIVE_LOG_REFRESH_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/ACTIVE_LOG_REFRESH_INTERVAL_MS/) — Defined in: src/Renderer/View/LogViewer/LogViewerDefaults.ts:15
-- [AUTO_HIDE_SCROLLBAR_DELAY_MS](/api/staging/3.0.0/app/Renderer/Component/AutoHideScrollArea/variables/AUTO_HIDE_SCROLLBAR_DELAY_MS/) — Defined in: src/Renderer/Component/AutoHideScrollArea.tsx:12
-- [AutoHideScrollArea](/api/staging/3.0.0/app/Renderer/Component/AutoHideScrollArea/variables/AutoHideScrollArea/) — Defined in: src/Renderer/Component/AutoHideScrollArea.tsx:21
-- [CHROMIUM_SOURCE_VALIDATION_TIMEOUT_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/CHROMIUM_SOURCE_VALIDATION_TIMEOUT_MS/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:28
-- [default](/api/staging/3.0.0/app/Renderer/Types/Assets/variables/default/) — Defined in: src/Renderer/Types/Assets.d.ts:4
-- [DEFAULT_FRAME_RATE](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/DEFAULT_FRAME_RATE/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:4
-- [INITIAL_PLAYER_STATE](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/INITIAL_PLAYER_STATE/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:31
-- [LOG_CONTEXT_MENU_HEIGHT](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/LOG_CONTEXT_MENU_HEIGHT/) — Defined in: src/Renderer/View/LogViewer/LogViewerDefaults.ts:24
-- [LOG_CONTEXT_MENU_WIDTH](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/LOG_CONTEXT_MENU_WIDTH/) — Defined in: src/Renderer/View/LogViewer/LogViewerDefaults.ts:21
-- [LOG_HISTORY_REFRESH_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/LOG_HISTORY_REFRESH_INTERVAL_MS/) — Defined in: src/Renderer/View/LogViewer/LogViewerDefaults.ts:18
-- [LOG_LEVELS](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/LOG_LEVELS/) — Defined in: src/Renderer/View/LogViewer/LogViewerDefaults.ts:4
-- [MPV_INITIALIZATION_TIMEOUT_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/MPV_INITIALIZATION_TIMEOUT_MS/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:22
-- [MPV_SOURCE_VALIDATION_TIMEOUT_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/MPV_SOURCE_VALIDATION_TIMEOUT_MS/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:25
-- [PLAYER_UI_UPDATE_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/PLAYER_UI_UPDATE_INTERVAL_MS/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:19
-- [PREFERENCE_ACTION_POLICIES](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceActions/variables/PREFERENCE_ACTION_POLICIES/) — Defined in: src/Renderer/View/Preference/Logic/PreferenceActions.ts:4
-- [VIDEO_LONG_DURATION_SECONDS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_LONG_DURATION_SECONDS/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:16
-- [VIDEO_LONG_SCRUB_PREVIEW_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_LONG_SCRUB_PREVIEW_INTERVAL_MS/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:13
-- [VIDEO_SCRUB_PREVIEW_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_SCRUB_PREVIEW_INTERVAL_MS/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:10
-- [VIDEO_VOLUME_STEP](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_VOLUME_STEP/) — Defined in: src/Renderer/View/Video/Playback/PlayerDefaults.ts:7
-- [Window](/api/staging/3.0.0/app/Renderer/Types/Global/variables/Window/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/node_modules/.pnpm/typescript@5.8.3/node_modules/typescript/lib/lib.dom.d.ts:26913
+- [ACTIVE_LOG_REFRESH_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/ACTIVE_LOG_REFRESH_INTERVAL_MS/) — Defines the interval used to update the open active log.
+- [AUTO_HIDE_SCROLLBAR_DELAY_MS](/api/staging/3.0.0/app/Renderer/Component/AutoHideScrollArea/variables/AUTO_HIDE_SCROLLBAR_DELAY_MS/) — Defines the shared auto hide scrollbar delay ms constant.
+- [AutoHideScrollArea](/api/staging/3.0.0/app/Renderer/Component/AutoHideScrollArea/variables/AutoHideScrollArea/) — Stores the auto hide scroll area value.
+- [CHROMIUM_SOURCE_VALIDATION_TIMEOUT_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/CHROMIUM_SOURCE_VALIDATION_TIMEOUT_MS/) — Defines the Chromium source validation timeout ms constant.
+- [default](/api/staging/3.0.0/app/Renderer/Types/Assets/variables/default/) — Stores the source value.
+- [DEFAULT_FRAME_RATE](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/DEFAULT_FRAME_RATE/) — Defines the shared default frame rate constant.
+- [INITIAL_PLAYER_STATE](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/INITIAL_PLAYER_STATE/) — Defines the shared initial player state constant.
+- [LOG_CONTEXT_MENU_HEIGHT](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/LOG_CONTEXT_MENU_HEIGHT/) — Defines the approximate custom context menu height.
+- [LOG_CONTEXT_MENU_WIDTH](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/LOG_CONTEXT_MENU_WIDTH/) — Defines the approximate custom context menu width.
+- [LOG_HISTORY_REFRESH_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/LOG_HISTORY_REFRESH_INTERVAL_MS/) — Defines the interval used to update log histories.
+- [LOG_LEVELS](/api/staging/3.0.0/app/Renderer/View/LogViewer/LogViewerDefaults/variables/LOG_LEVELS/) — Defines the visible log levels in severity order.
+- [MPV_INITIALIZATION_TIMEOUT_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/MPV_INITIALIZATION_TIMEOUT_MS/) — Defines the shared MPV initialization timeout ms constant.
+- [MPV_SOURCE_VALIDATION_TIMEOUT_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/MPV_SOURCE_VALIDATION_TIMEOUT_MS/) — Defines the MPV source validation timeout ms constant.
+- [PLAYER_UI_UPDATE_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/PLAYER_UI_UPDATE_INTERVAL_MS/) — Defines the shared player UI update interval ms constant.
+- [PREFERENCE_ACTION_POLICIES](/api/staging/3.0.0/app/Renderer/View/Preference/Logic/PreferenceActions/variables/PREFERENCE_ACTION_POLICIES/) — Defines the shared preference action policies constant.
+- [VIDEO_LONG_DURATION_SECONDS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_LONG_DURATION_SECONDS/) — Defines the shared video long duration seconds constant.
+- [VIDEO_LONG_SCRUB_PREVIEW_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_LONG_SCRUB_PREVIEW_INTERVAL_MS/) — Defines the shared video long scrub preview interval ms constant.
+- [VIDEO_SCRUB_PREVIEW_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_SCRUB_PREVIEW_INTERVAL_MS/) — Defines the shared video scrub preview interval ms constant.
+- [VIDEO_VOLUME_STEP](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_VOLUME_STEP/) — Defines the shared video volume step constant.
+- [Window](/api/staging/3.0.0/app/Renderer/Types/Global/variables/Window/) — Window
 
 ## Modules
 

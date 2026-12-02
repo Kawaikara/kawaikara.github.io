@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Viewer/ViewerController module."
 displayPath: "Main/Functional/Viewer/ViewerController"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Viewer/ViewerController/README.md"
 symbolKind: "Module"
 ---

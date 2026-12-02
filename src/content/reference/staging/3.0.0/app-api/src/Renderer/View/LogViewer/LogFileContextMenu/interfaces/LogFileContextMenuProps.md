@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/LogFileContextMenu.tsx:6"
+description: "Describes the log file context menu props contract."
 displayPath: "Renderer/View/LogViewer/LogFileContextMenu"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/LogFileContextMenu/interfaces/LogFileContextMenuProps.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L6)
+
 Describes the log file context menu props contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the log file context menu props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:14](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogFileContextMenu.tsx#L14)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L14)
 
 Whether deletion is unavailable for the selection.
 
@@ -31,7 +33,7 @@ Whether deletion is unavailable for the selection.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/LogViewerMessages/"><code>LogViewerMessages</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogFileContextMenu.tsx#L16)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L16)
 
 The localized messages value.
 
@@ -43,7 +45,7 @@ The localized messages value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:24](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogFileContextMenu.tsx#L24)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L24)
 
 Callback used to close the menu.
 
@@ -59,7 +61,7 @@ Callback used to close the menu.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:22](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogFileContextMenu.tsx#L22)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L22)
 
 Callback used to request deletion.
 
@@ -75,7 +77,7 @@ Callback used to request deletion.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:18](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogFileContextMenu.tsx#L18)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L18)
 
 Callback used to export the selected logs.
 
@@ -91,7 +93,7 @@ Callback used to export the selected logs.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:20](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogFileContextMenu.tsx#L20)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L20)
 
 Callback used to open the owning log folder.
 
@@ -107,7 +109,7 @@ Callback used to open the owning log folder.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:12](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogFileContextMenu.tsx#L12)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L12)
 
 The selected log count value.
 
@@ -119,7 +121,7 @@ The selected log count value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:8](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogFileContextMenu.tsx#L8)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L8)
 
 The viewport x coordinate value.
 
@@ -131,6 +133,6 @@ The viewport x coordinate value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:10](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogFileContextMenu.tsx#L10)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L10)
 
 The viewport y coordinate value.

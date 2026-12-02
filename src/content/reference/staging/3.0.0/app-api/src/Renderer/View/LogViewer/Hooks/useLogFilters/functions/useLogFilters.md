@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/Hooks/useLogFilters.ts:23"
+description: "Coordinates log filters behavior for this View."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogFilters"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogFilters/functions/useLogFilters.md"
 symbolKind: "Function"
 ---
 > **useLogFilters**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/LogViewer/Hooks/useLogFilters.ts:23](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/Hooks/useLogFilters.ts#L23)
+Defined in: [src/Renderer/View/LogViewer/Hooks/useLogFilters.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Hooks/useLogFilters.ts#L23)
 
 Coordinates log filters behavior for this View.
 

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Provider"
-description: "Defined in: packages/site-api/src/Provider.ts:249"
+description: "Describes the provider metadata contract."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Provider/interfaces/ProviderMetadata.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/Provider.ts:249](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L249)
+
 Describes the provider metadata contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the provider metadata contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/interfaces/SiteAddressDescriptor/"><code>SiteAddressDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:279](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L279)
+Defined in: [packages/site-api/src/Provider.ts:282](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L282)
 
 The address value.
 
@@ -31,7 +33,7 @@ The address value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/SiteContext/interfaces/SiteBrowserIdentityOptions/"><code>SiteBrowserIdentityOptions</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:281](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L281)
+Defined in: [packages/site-api/src/Provider.ts:284](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L284)
 
 Browser identity applied by the app before Provider.load().
 
@@ -43,7 +45,7 @@ Browser identity applied by the app before Provider.load().
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:263](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L263)
+Defined in: [packages/site-api/src/Provider.ts:266](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L266)
 
 The description value.
 
@@ -55,9 +57,10 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:253](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L253)
+Defined in: [packages/site-api/src/Provider.ts:256](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L256)
 
-Public distribution manifests keyed by a declared external app ID; data only, never executable adapters.
+Public distribution manifests keyed by a declared external app ID; data only,
+never executable adapters.
 
 ***
 
@@ -67,7 +70,7 @@ Public distribution manifests keyed by a declared external app ID; data only, ne
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:251](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L251)
+Defined in: [packages/site-api/src/Provider.ts:251](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L251)
 
 External app identities this Provider may discover and invoke.
 
@@ -79,7 +82,7 @@ External app identities this Provider may discover and invoke.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/DragDrop/interfaces/ProviderFileDropDescriptor/"><code>ProviderFileDropDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:257](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L257)
+Defined in: [packages/site-api/src/Provider.ts:260](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L260)
 
 Manifest-owned OS file-drop registration, available before activation.
 
@@ -91,7 +94,7 @@ Manifest-owned OS file-drop registration, available before activation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:259](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L259)
+Defined in: [packages/site-api/src/Provider.ts:262](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L262)
 
 The ID value.
 
@@ -103,7 +106,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/interfaces/SiteIsolationDescriptor/"><code>SiteIsolationDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:275](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L275)
+Defined in: [packages/site-api/src/Provider.ts:278](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L278)
 
 Whether the isolation option is enabled.
 
@@ -115,7 +118,7 @@ Whether the isolation option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/interfaces/SiteLocaleDescriptor/"><code>SiteLocaleDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:273](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L273)
+Defined in: [packages/site-api/src/Provider.ts:276](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L276)
 
 The locale value.
 
@@ -127,7 +130,7 @@ The locale value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/interfaces/SiteMenuDescriptor/"><code>SiteMenuDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:265](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L265)
+Defined in: [packages/site-api/src/Provider.ts:268](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L268)
 
 The menu value.
 
@@ -139,7 +142,7 @@ The menu value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/SitePermission/"><code>readonly SitePermission[]</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:283](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L283)
+Defined in: [packages/site-api/src/Provider.ts:286](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L286)
 
 The permissions value.
 
@@ -151,7 +154,7 @@ The permissions value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/interfaces/SitePictureInPictureDescriptor/"><code>SitePictureInPictureDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:277](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L277)
+Defined in: [packages/site-api/src/Provider.ts:280](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L280)
 
 The picture in picture value.
 
@@ -163,7 +166,7 @@ The picture in picture value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/interfaces/ProviderSettingsDescriptor/"><code>ProviderSettingsDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:269](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L269)
+Defined in: [packages/site-api/src/Provider.ts:272](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L272)
 
 The settings value.
 
@@ -175,7 +178,7 @@ The settings value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/interfaces/SiteShortcutDescriptor/"><code>SiteShortcutDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:267](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L267)
+Defined in: [packages/site-api/src/Provider.ts:270](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L270)
 
 The shortcut value.
 
@@ -187,7 +190,7 @@ The shortcut value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/ShortFormVideo/interfaces/ShortFormVideoDescriptor/"><code>ShortFormVideoDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:271](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L271)
+Defined in: [packages/site-api/src/Provider.ts:274](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L274)
 
 The short form video value.
 
@@ -199,7 +202,7 @@ The short form video value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:261](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L261)
+Defined in: [packages/site-api/src/Provider.ts:264](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L264)
 
 The title value.
 
@@ -211,6 +214,6 @@ The title value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/WebExtension/interfaces/WebExtensionDescriptor/"><code>WebExtensionDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:255](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L255)
+Defined in: [packages/site-api/src/Provider.ts:258](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L258)
 
 Manifest-owned browser descriptors, separate from in-app script injection.

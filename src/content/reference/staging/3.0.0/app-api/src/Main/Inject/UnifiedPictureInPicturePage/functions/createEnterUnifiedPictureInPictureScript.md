@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Inject/UnifiedPictureInPicturePage.ts:960"
+description: "Creates the enter unified picture in picture script."
 displayPath: "Main/Inject/UnifiedPictureInPicturePage"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Inject/UnifiedPictureInPicturePage/functions/createEnterUnifiedPictureInPictureScript.md"
 symbolKind: "Function"
 ---
 > **createEnterUnifiedPictureInPictureScript**(`options`): `string`
 
-Defined in: [src/Main/Inject/UnifiedPictureInPicturePage.ts:960](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Inject/UnifiedPictureInPicturePage.ts#L960)
+Defined in: [src/Main/Inject/UnifiedPictureInPicturePage.ts:960](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Inject/UnifiedPictureInPicturePage.ts#L960)
 
 Creates the enter unified picture in picture script.
 

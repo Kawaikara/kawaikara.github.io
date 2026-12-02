@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:735"
+description: "Validates the locale."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/validateLocale.md"
 symbolKind: "Function"
 ---
 > **validateLocale**(`value`): [`BundleLocaleDescriptor`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleLocaleDescriptor/) \| `undefined`
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:735](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/BundleRuntime.ts#L735)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:735](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L735)
 
 Validates the locale.
 

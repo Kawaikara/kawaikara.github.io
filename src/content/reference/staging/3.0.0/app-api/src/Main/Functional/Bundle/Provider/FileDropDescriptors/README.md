@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Bundle/Provider/FileDropDescriptors module."
 displayPath: "Main/Functional/Bundle/Provider/FileDropDescriptors"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/FileDropDescriptors/README.md"
 symbolKind: "Module"
 ---

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/VideoHeader.tsx:31"
+description: "Renders the VideoHeader section of this View."
 displayPath: "Renderer/View/Video/VideoHeader"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/VideoHeader/functions/VideoHeader.md"
 symbolKind: "Function"
 ---
 > **VideoHeader**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Video/VideoHeader.tsx:31](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/VideoHeader.tsx#L31)
+Defined in: [src/Renderer/View/Video/VideoHeader.tsx:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/VideoHeader.tsx#L31)
 
 Renders the VideoHeader section of this View.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/PointerInput.ts:4"
+description: "True only beyond the rectangle edges; an edge itself remains inside. Uses DOM client coordinates for both React and native pointer events."
 displayPath: "Common/PointerInput"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/PointerInput/functions/isPointerOutsideBounds.md"
 symbolKind: "Function"
 ---
 > **isPointerOutsideBounds**(`event`, `bounds`): `boolean`
 
-Defined in: [src/Common/PointerInput.ts:4](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/PointerInput.ts#L4)
+Defined in: [src/Common/PointerInput.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PointerInput.ts#L4)
 
 True only beyond the rectangle edges; an edge itself remains inside.
 Uses DOM client coordinates for both React and native pointer events.

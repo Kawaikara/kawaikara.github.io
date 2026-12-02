@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/FileDropDescriptors.ts:33"
+description: "Rejects malformed or unsupported file-drop capabilities before Bundle commit."
 displayPath: "Main/Functional/Bundle/Provider/FileDropDescriptors"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/FileDropDescriptors/functions/validateFileDropDescriptor.md"
 symbolKind: "Function"
 ---
 > **validateFileDropDescriptor**(`metadata`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/FileDropDescriptors.ts:33](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/FileDropDescriptors.ts#L33)
+Defined in: [src/Main/Functional/Bundle/Provider/FileDropDescriptors.ts:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/FileDropDescriptors.ts#L33)
 
 Rejects malformed or unsupported file-drop capabilities before Bundle commit.
 

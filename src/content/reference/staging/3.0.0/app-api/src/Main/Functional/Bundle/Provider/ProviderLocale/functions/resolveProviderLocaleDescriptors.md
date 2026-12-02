@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/ProviderLocale.ts:67"
+description: "Resolves Provider UI text from explicit declarations and Locale resource keys."
 displayPath: "Main/Functional/Bundle/Provider/ProviderLocale"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderLocale/functions/resolveProviderLocaleDescriptors.md"
 symbolKind: "Function"
 ---
 > **resolveProviderLocaleDescriptors**(`metadata`, `localization`, `providerId`): [`ProviderMetadata`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderMetadata/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderLocale.ts:67](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderLocale.ts#L67)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderLocale.ts:67](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderLocale.ts#L67)
 
 Resolves Provider UI text from explicit declarations and Locale resource keys.
 

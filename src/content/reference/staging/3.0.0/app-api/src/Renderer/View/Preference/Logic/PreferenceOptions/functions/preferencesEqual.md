@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Logic/PreferenceOptions.ts:66"
+description: "Performs the preferences equal operation."
 displayPath: "Renderer/View/Preference/Logic/PreferenceOptions"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Logic/PreferenceOptions/functions/preferencesEqual.md"
 symbolKind: "Function"
 ---
 > **preferencesEqual**(`left`, `right`): `boolean`
 
-Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:66](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Logic/PreferenceOptions.ts#L66)
+Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:66](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Logic/PreferenceOptions.ts#L66)
 
 Performs the preferences equal operation.
 

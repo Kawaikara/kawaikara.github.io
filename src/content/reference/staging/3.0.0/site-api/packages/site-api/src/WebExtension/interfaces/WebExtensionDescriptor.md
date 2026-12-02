@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · WebExtension"
-description: "Defined in: packages/site-api/src/WebExtension.ts:98"
+description: "App-published contract; no catalog or site behavior is bundled in the extension."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/WebExtension/interfaces/WebExtensionDescriptor.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/WebExtension.ts:98](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L98)
+
 App-published contract; no catalog or site behavior is bundled in the extension.
 
 ## Extended by
@@ -25,7 +27,7 @@ App-published contract; no catalog or site behavior is bundled in the extension.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/WebExtension/interfaces/WebExtensionActionDefinition/"><code>Readonly&lt;Record&lt;string, WebExtensionActionDefinition&gt;&gt;</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:104](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L104)
+Defined in: [packages/site-api/src/WebExtension.ts:104](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L104)
 
 Action metadata and desktop routing.
 
@@ -35,7 +37,7 @@ Action metadata and desktop routing.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:102](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L102)
+Defined in: [packages/site-api/src/WebExtension.ts:102](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L102)
 
 Provider-local action identities, with no fixed command count.
 
@@ -47,7 +49,7 @@ Provider-local action identities, with no fixed command count.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/WebExtension/interfaces/WebExtensionContextItem/"><code>readonly WebExtensionContextItem[]</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:110](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L110)
+Defined in: [packages/site-api/src/WebExtension.ts:110](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L110)
 
 Browser context menu entries.
 
@@ -59,7 +61,7 @@ Browser context menu entries.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/WebExtension/interfaces/WebExtensionMenu/"><code>readonly WebExtensionMenu[]</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:114](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L114)
+Defined in: [packages/site-api/src/WebExtension.ts:114](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L114)
 
 Any number of independently declared DOM insertion recipes.
 
@@ -71,7 +73,7 @@ Any number of independently declared DOM insertion recipes.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/WebExtension/interfaces/WebExtensionSetting/"><code>readonly WebExtensionSetting[]</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:108](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L108)
+Defined in: [packages/site-api/src/WebExtension.ts:108](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L108)
 
 Provider-defined settings rendered dynamically by the adapter.
 
@@ -83,7 +85,7 @@ Provider-defined settings rendered dynamically by the adapter.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:112](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L112)
+Defined in: [packages/site-api/src/WebExtension.ts:112](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L112)
 
 Optional toolbar action identity.
 
@@ -95,6 +97,6 @@ Optional toolbar action identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>2</code></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:100](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L100)
+Defined in: [packages/site-api/src/WebExtension.ts:100](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L100)
 
 Protocol version for the connected-only adapter.

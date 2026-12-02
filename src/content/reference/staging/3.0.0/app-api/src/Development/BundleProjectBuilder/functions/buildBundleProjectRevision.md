@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Development"
-description: "Defined in: src/Development/BundleProjectBuilder.ts:32"
+description: "Builds one immutable revision. The caller activates it only after validation."
 displayPath: "Development/BundleProjectBuilder"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Development/BundleProjectBuilder/functions/buildBundleProjectRevision.md"
 symbolKind: "Function"
 ---
 > **buildBundleProjectRevision**(`config`, `outputPath?`): `Promise`\<[`BundleDevelopmentBuildResult`](/api/staging/3.0.0/app/Development/BundleProjectBuilder/interfaces/BundleDevelopmentBuildResult/)\>
 
-Defined in: [src/Development/BundleProjectBuilder.ts:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectBuilder.ts#L32)
+Defined in: [src/Development/BundleProjectBuilder.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectBuilder.ts#L32)
 
 Builds one immutable revision. The caller activates it only after validation.
 

@@ -7,17 +7,17 @@ category: "Source API · categories"
 description: "Modules and symbols in the Preload area of Source API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/preload"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "categories/preload.md"
 symbolKind: "Reference"
 ---
 ## Functions
 
-- [createVideoDropOverlay()](/api/staging/3.0.0/app/Preload/VideoDropOverlay/functions/createVideoDropOverlay/) — Defined in: src/Preload/VideoDropOverlay.ts:12
-- [installDragDropTarget()](/api/staging/3.0.0/app/Preload/DragDrop/functions/installDragDropTarget/) — Defined in: src/Preload/DragDrop.ts:7
-- [installEditableFocusReporter()](/api/staging/3.0.0/app/Preload/EditableFocus/functions/installEditableFocusReporter/) — Defined in: src/Preload/EditableFocus.ts:10
-- [subscribeDirectoryNavigation()](/api/staging/3.0.0/app/Preload/VideoDirectoryNavigation/functions/subscribeDirectoryNavigation/) — Defined in: src/Preload/VideoDirectoryNavigation.ts:4
-- [trackViewportMedia()](/api/staging/3.0.0/app/Preload/ViewportMedia/functions/trackViewportMedia/) — Defined in: src/Preload/ViewportMedia.ts:2
+- [createVideoDropOverlay()](/api/staging/3.0.0/app/Preload/VideoDropOverlay/functions/createVideoDropOverlay/) — App-owned drop feedback, isolated from each Provider's page styles.
+- [installDragDropTarget()](/api/staging/3.0.0/app/Preload/DragDrop/functions/installDragDropTarget/) — Captures OS file drops; Provider selection and execution belong to Main.
+- [installEditableFocusReporter()](/api/staging/3.0.0/app/Preload/EditableFocus/functions/installEditableFocusReporter/) — Reports editing independently from optional remote-page Tab ownership.
+- [subscribeDirectoryNavigation()](/api/staging/3.0.0/app/Preload/VideoDirectoryNavigation/functions/subscribeDirectoryNavigation/) — Subscribes while the folder browser is mounted, without navigating video.html.
+- [trackViewportMedia()](/api/staging/3.0.0/app/Preload/ViewportMedia/functions/trackViewportMedia/) — Marks media that fills the Provider viewport so its containing scrollports can release their gutters.
 
 ## Modules
 

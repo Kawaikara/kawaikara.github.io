@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Manager/UnifiedPictureInPictureManager.ts:91"
+description: "Coordinates unified picture in picture behavior."
 displayPath: "Main/Manager/UnifiedPictureInPictureManager"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Manager/UnifiedPictureInPictureManager/classes/UnifiedPictureInPictureManager.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:91](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L91)
+
 Coordinates unified picture in picture behavior.
 
 ## Constructors
@@ -19,7 +21,7 @@ Coordinates unified picture in picture behavior.
 
 > **new UnifiedPictureInPictureManager**(`getViewerWindow`, `getSiteView`, `getContentOverlaySelectors`, `logging`, `onStateChanged`, `onExited`, `onLastPlacementChanged?`, `getLocale?`): `UnifiedPictureInPictureManager`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:114](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L114)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:114](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L114)
 
 Creates an instance of UnifiedPictureInPictureManager.
 
@@ -85,7 +87,7 @@ Reads app language when creating native and page-world PiP controls.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/"><code>Promise&lt;PictureInPictureResult&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:93](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L93)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:93](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L93)
 
 The enter promise value.
 
@@ -95,7 +97,7 @@ The enter promise value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/"><code>Promise&lt;PictureInPictureResult&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:95](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L95)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:95](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L95)
 
 The exit promise value.
 
@@ -107,7 +109,7 @@ The exit promise value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; readonly string[]</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:120](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L120)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:120](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L120)
 
 Callback used to handle get content overlay selectors.
 
@@ -123,7 +125,7 @@ readonly `string`[]
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/"><code>() =&gt; AppLocale</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:134](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L134)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:134](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L134)
 
 Reads app language when creating native and page-world PiP controls.
 
@@ -139,7 +141,7 @@ Reads app language when creating native and page-world PiP controls.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; WebContentsView</code></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:118](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L118)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:118](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L118)
 
 Callback used to handle get site view.
 
@@ -155,7 +157,7 @@ Callback used to handle get site view.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; BrowserWindow</code></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:116](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L116)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:116](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L116)
 
 Callback used to handle get viewer window.
 
@@ -171,7 +173,7 @@ Callback used to handle get viewer window.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:109](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L109)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:109](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L109)
 
 The registered picture-in-picture manager logger value.
 
@@ -183,7 +185,7 @@ The registered picture-in-picture manager logger value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:122](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L122)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:122](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L122)
 
 The logging value.
 
@@ -195,7 +197,7 @@ The logging value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:128](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L128)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L128)
 
 Callback used to handle on exited.
 
@@ -211,7 +213,7 @@ Callback used to handle on exited.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(placement) =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:130](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L130)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:130](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L130)
 
 Callback used to handle on last placement changed.
 
@@ -233,7 +235,7 @@ Callback used to handle on last placement changed.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(result) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:124](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L124)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:124](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L124)
 
 Callback used to handle on state changed.
 
@@ -255,7 +257,7 @@ Callback used to handle on state changed.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPicturePlacementPreference/"><code>PictureInPicturePlacementPreference</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:101](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L101)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:101](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L101)
 
 The placement preference value.
 
@@ -267,7 +269,7 @@ The placement preference value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:103](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L103)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:103](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L103)
 
 The placement write value.
 
@@ -279,7 +281,7 @@ The placement write value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureSizePreference/"><code>PictureInPictureSizePreference</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:105](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L105)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:105](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L105)
 
 The portrait size preference value.
 
@@ -291,7 +293,7 @@ The portrait size preference value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureSizePreference/"><code>PictureInPictureSizePreference</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:107](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L107)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:107](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L107)
 
 The size preference value.
 
@@ -303,7 +305,7 @@ The size preference value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>(url) =&gt; (() =&gt; Promise&lt;boolean&gt;) | undefined</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:144](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L144)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:144](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L144)
 
 Shared Provider playback command used by Space and the PiP play button.
 
@@ -325,7 +327,7 @@ Shared Provider playback command used by Space and the PiP play button.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/UnifiedPictureInPictureState/"><code>UnifiedPictureInPictureState</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:99](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L99)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:99](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L99)
 
 The state value.
 
@@ -337,7 +339,7 @@ The state value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/classes/PictureInPictureSubtitleRuntime/"><code>PictureInPictureSubtitleRuntime</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:111](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L111)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:111](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L111)
 
 Frame-scoped subtitle lifecycle, isolated from native window errors.
 
@@ -349,7 +351,7 @@ Frame-scoped subtitle lifecycle, isolated from native window errors.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:97](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L97)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:97](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L97)
 
 Finish in-flight frame rebinding before restoring the viewer on exit.
 
@@ -359,7 +361,7 @@ Finish in-flight frame rebinding before restoring the viewer on exit.
 
 > `private` **activateControl**(`state`, `action`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:600](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L600)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:600](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L600)
 
 Performs the activate control operation.
 
@@ -383,7 +385,7 @@ Performs the activate control operation.
 
 > `private` **animateAspectRatio**(`state`, `aspectRatio`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:882](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L882)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:882](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L882)
 
 Smoothly resizes the PiP while retaining its nearest screen edges.
 
@@ -407,7 +409,7 @@ Smoothly resizes the PiP while retaining its nearest screen edges.
 
 > `private` **attachWindowEvents**(`state`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:548](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L548)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:548](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L548)
 
 Binds native events to the current session's semantic operations.
 
@@ -427,7 +429,7 @@ Binds native events to the current session's semantic operations.
 
 > `private` **clearFullscreenReassertions**(`state`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:694](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L694)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:694](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L694)
 
 Clears the fullscreen reassertions.
 
@@ -447,7 +449,7 @@ Clears the fullscreen reassertions.
 
 > `private` **clearResizeAnimation**(`state`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:960](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L960)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:960](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L960)
 
 Stops the current smooth PiP resize without moving it again.
 
@@ -467,7 +469,7 @@ Stops the current smooth PiP resize without moving it again.
 
 > `private` **clearVideoRefreshes**(`state`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:842](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L842)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:842](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L842)
 
 Clears the video refreshes.
 
@@ -487,7 +489,7 @@ Clears the video refreshes.
 
 > `private` **createEnterPageScript**(): `string`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1138](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L1138)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1138](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L1138)
 
 Selects runtime values; the injected DOM implementation stays in Inject/.
 
@@ -501,7 +503,7 @@ Selects runtime values; the injected DOM implementation stays in Inject/.
 
 > `private` **createPipWindow**(`bounds`, `aspectRatio?`): `BrowserWindow`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:535](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L535)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:535](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L535)
 
 Creates the native host using the current locale and diagnostics.
 
@@ -525,7 +527,7 @@ Creates the native host using the current locale and diagnostics.
 
 > `private` **enter**(`beforeEnter?`): `Promise`\<[`PictureInPictureResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/)\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:246](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L246)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:246](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L246)
 
 Performs the enter operation.
 
@@ -545,7 +547,7 @@ Performs the enter operation.
 
 > `private` **enterHostFrames**(`videoFrame`): `Promise`\<readonly `WebFrameMain`[]\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1151](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L1151)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1151](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L1151)
 
 Performs the enter host frames operation.
 
@@ -565,7 +567,7 @@ Performs the enter host frames operation.
 
 > `private` **exit**(): `Promise`\<[`PictureInPictureResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/)\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:462](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L462)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:462](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L462)
 
 Performs the exit operation.
 
@@ -579,7 +581,7 @@ Performs the exit operation.
 
 > **exitAllModes**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:196](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L196)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:196](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L196)
 
 Performs the exit all modes operation.
 
@@ -593,7 +595,7 @@ Performs the exit all modes operation.
 
 > `private` **findVideoCandidate**(`siteView`): `Promise`\<[`PictureInPictureVideoCandidate`](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/PictureInPictureVideoCandidate/) \| `undefined`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1025](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L1025)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1025](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L1025)
 
 Finds the video candidate.
 
@@ -613,7 +615,7 @@ Finds the video candidate.
 
 > `private` **finishPageTransition**(`frame`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:830](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L830)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:830](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L830)
 
 Finishes page layout stabilization after native view transfer.
 
@@ -633,7 +635,7 @@ Finishes page layout stabilization after native view transfer.
 
 > `private` **handlePointerInput**(`state`, `input`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:585](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L585)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:585](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L585)
 
 Connects pointer gestures to the current PiP lifecycle.
 
@@ -657,7 +659,7 @@ Connects pointer gestures to the current PiP lifecycle.
 
 > **handleViewerClosed**(): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:203](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L203)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:203](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L203)
 
 Handles the viewer closed.
 
@@ -671,7 +673,7 @@ Handles the viewer closed.
 
 > `private` **inspectVideoFrames**(`siteView`): `Promise`\<[`PictureInPictureVideoCandidate`](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/PictureInPictureVideoCandidate/) \| `undefined`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1044](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L1044)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1044](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L1044)
 
 Performs the inspect video frames operation.
 
@@ -691,7 +693,7 @@ Performs the inspect video frames operation.
 
 > **isActive**(): `boolean`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:175](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L175)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:175](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L175)
 
 Determines whether the active condition applies.
 
@@ -705,7 +707,7 @@ Determines whether the active condition applies.
 
 > `private` **performExit**(): `Promise`\<[`PictureInPictureResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/)\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:475](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L475)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:475](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L475)
 
 Performs the perform exit operation.
 
@@ -719,7 +721,7 @@ Performs the perform exit operation.
 
 > `private` **refreshActiveVideo**(`state`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:728](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L728)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:728](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L728)
 
 Performs the refresh active video operation.
 
@@ -739,7 +741,7 @@ Performs the refresh active video operation.
 
 > `private` **rememberCurrentPlacement**(`pipWindow`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1107](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L1107)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1107](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L1107)
 
 Performs the remember current placement operation.
 
@@ -759,7 +761,7 @@ Performs the remember current placement operation.
 
 > `private` **resolveInitialBounds**(`viewerWindow`, `aspectRatio?`): `Rectangle`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1077](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L1077)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1077](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L1077)
 
 Resolves the initial bounds.
 
@@ -783,7 +785,7 @@ Resolves the initial bounds.
 
 > `private` **restoreApplicationPresentationAfterPictureInPicture**(`pipWindow?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:970](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L970)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:970](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L970)
 
 Restores application presentation after leaving PiP.
 
@@ -803,7 +805,7 @@ Restores application presentation after leaving PiP.
 
 > `private` **restoreHostFrames**(`frames`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1185](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L1185)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1185](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L1185)
 
 Restores the host frames.
 
@@ -823,7 +825,7 @@ readonly `WebFrameMain`[]
 
 > `private` **restoreInjectedVideo**(`frame`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1125](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L1125)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1125](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L1125)
 
 Restores the injected video.
 
@@ -843,7 +845,7 @@ Restores the injected video.
 
 > `private` **restoreSiteView**(`viewerWindow`, `siteView`, `sourceWindow?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1009](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L1009)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:1009](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L1009)
 
 Restores the site view.
 
@@ -871,7 +873,7 @@ Restores the site view.
 
 > `private` **scheduleFullscreenReassertion**(`state`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:672](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L672)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:672](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L672)
 
 Schedules the fullscreen reassertion.
 
@@ -891,7 +893,7 @@ Schedules the fullscreen reassertion.
 
 > `private` **scheduleVideoRefresh**(`state`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:702](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L702)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:702](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L702)
 
 Schedules the video refresh.
 
@@ -911,7 +913,7 @@ Schedules the video refresh.
 
 > `private` **setControlsVisible**(`state`, `visible`, `force?`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:984](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L984)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:984](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L984)
 
 Sets the controls visible.
 
@@ -939,7 +941,7 @@ Sets the controls visible.
 
 > **setPortraitWindowSize**(`preference`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:164](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L164)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:164](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L164)
 
 Sets the portrait window size.
 
@@ -959,7 +961,7 @@ Sets the portrait window size.
 
 > **setSubtitleControllerFactory**(`factory`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:147](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L147)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:147](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L147)
 
 Connect the Provider method without expanding decorator metadata.
 
@@ -979,7 +981,7 @@ Connect the Provider method without expanding decorator metadata.
 
 > **setSubtitleScale**(`scale`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:154](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L154)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:154](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L154)
 
 Apply common subtitle settings to the current player and future PiP entries.
 
@@ -999,7 +1001,7 @@ Apply common subtitle settings to the current player and future PiP entries.
 
 > **setWindowPlacement**(`preference`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:169](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L169)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:169](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L169)
 
 Sets the window placement.
 
@@ -1019,7 +1021,7 @@ Sets the window placement.
 
 > **setWindowSize**(`preference`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:159](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L159)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:159](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L159)
 
 Sets the window size.
 
@@ -1039,7 +1041,7 @@ Sets the window size.
 
 > `private` **startHoverTracking**(`state`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:655](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L655)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:655](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L655)
 
 Starts the hover tracking.
 
@@ -1059,7 +1061,7 @@ Starts the hover tracking.
 
 > `private` **stopHoverTracking**(`state`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:666](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L666)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:666](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L666)
 
 Stops the hover tracking.
 
@@ -1079,7 +1081,7 @@ Stops the hover tracking.
 
 > `private` **syncSiteViewBounds**(`state`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:573](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L573)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:573](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L573)
 
 Performs the sync site view bounds operation.
 
@@ -1099,7 +1101,7 @@ Performs the sync site view bounds operation.
 
 > **toggle**(`beforeEnter?`): `Promise`\<[`PictureInPictureResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/)\>
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:180](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L180)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:180](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L180)
 
 Toggles the operation.
 
@@ -1119,7 +1121,7 @@ Toggles the operation.
 
 > `private` **updateAspectRatio**(`state`, `aspectRatio`): `void`
 
-Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:848](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/UnifiedPictureInPictureManager.ts#L848)
+Defined in: [src/Main/Manager/UnifiedPictureInPictureManager.ts:848](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/UnifiedPictureInPictureManager.ts#L848)
 
 Applies a meaningful video aspect-ratio change to the active PiP.
 

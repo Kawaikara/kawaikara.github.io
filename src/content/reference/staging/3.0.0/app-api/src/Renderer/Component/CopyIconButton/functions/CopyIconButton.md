@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/Component/CopyIconButton.tsx:5"
+description: "Compact, consistently sized action for copying an entire information panel."
 displayPath: "Renderer/Component/CopyIconButton"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/Component/CopyIconButton/functions/CopyIconButton.md"
 symbolKind: "Function"
 ---
 > **CopyIconButton**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/Component/CopyIconButton.tsx:5](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/Component/CopyIconButton.tsx#L5)
+Defined in: [src/Renderer/Component/CopyIconButton.tsx:5](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/CopyIconButton.tsx#L5)
 
 Compact, consistently sized action for copying an entire information panel.
 

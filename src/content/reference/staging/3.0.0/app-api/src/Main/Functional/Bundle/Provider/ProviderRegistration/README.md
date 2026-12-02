@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Bundle/Provider/ProviderRegistration module."
 displayPath: "Main/Functional/Bundle/Provider/ProviderRegistration"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderRegistration/README.md"
 symbolKind: "Module"
 ---

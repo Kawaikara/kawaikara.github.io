@@ -4,15 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteContext"
-description: "Defined in: packages/site-api/src/SiteContext.ts:144"
+description: "Defines the site page phase type."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteContext/type-aliases/SitePagePhase.md"
 symbolKind: "Type Alias"
 ---
 > **SitePagePhase** = `"dom-ready"` \| `"did-finish-load"` \| `"frame-ready"`
 
-Defined in: [packages/site-api/src/SiteContext.ts:144](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L144)
+Defined in: [packages/site-api/src/SiteContext.ts:168](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L168)
 
 Defines the site page phase type.

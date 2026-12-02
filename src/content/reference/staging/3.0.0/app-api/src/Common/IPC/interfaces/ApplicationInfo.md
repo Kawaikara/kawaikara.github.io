@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:564"
+description: "Main-resolved application information."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/ApplicationInfo.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:564](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L564)
+
 Main-resolved application information.
 
 ## Properties
@@ -21,7 +23,7 @@ Main-resolved application information.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:584](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L584)
+Defined in: [src/Common/IPC.ts:584](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L584)
 
 The arch value.
 
@@ -31,7 +33,7 @@ The arch value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/BuildConfig/type-aliases/ReleaseChannel/"><code>ReleaseChannel</code></a></span>
 
-Defined in: [src/Common/IPC.ts:586](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L586)
+Defined in: [src/Common/IPC.ts:586](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L586)
 
 The build channel value.
 
@@ -43,7 +45,7 @@ The build channel value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:568](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L568)
+Defined in: [src/Common/IPC.ts:568](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L568)
 
 Absent on other OSes; false for unpackaged Windows runs.
 
@@ -55,7 +57,7 @@ Absent on other OSes; false for unpackaged Windows runs.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:580](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L580)
+Defined in: [src/Common/IPC.ts:580](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L580)
 
 The chrome version value.
 
@@ -67,7 +69,7 @@ The chrome version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationDataLocation/"><code>ApplicationDataLocation</code></a></span>
 
-Defined in: [src/Common/IPC.ts:570](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L570)
+Defined in: [src/Common/IPC.ts:570](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L570)
 
 Omitted entirely on macOS and other unsupported platforms.
 
@@ -79,7 +81,7 @@ Omitted entirely on macOS and other unsupported platforms.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:578](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L578)
+Defined in: [src/Common/IPC.ts:578](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L578)
 
 The Electron version value.
 
@@ -91,7 +93,7 @@ The Electron version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogMetadata/"><code>ApplicationLogMetadata</code></a></span>
 
-Defined in: [src/Common/IPC.ts:566](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L566)
+Defined in: [src/Common/IPC.ts:566](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L566)
 
 Current session metadata shared with the diagnostic viewer.
 
@@ -103,7 +105,7 @@ Current session metadata shared with the diagnostic viewer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:572](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L572)
+Defined in: [src/Common/IPC.ts:572](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L572)
 
 The name value.
 
@@ -115,7 +117,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:582](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L582)
+Defined in: [src/Common/IPC.ts:582](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L582)
 
 The platform value.
 
@@ -127,7 +129,7 @@ The platform value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:576](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L576)
+Defined in: [src/Common/IPC.ts:576](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L576)
 
 The site API version value.
 
@@ -139,7 +141,7 @@ The site API version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:588](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L588)
+Defined in: [src/Common/IPC.ts:588](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L588)
 
 Whether the update channel locked option is enabled.
 
@@ -151,6 +153,6 @@ Whether the update channel locked option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:574](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L574)
+Defined in: [src/Common/IPC.ts:574](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L574)
 
 The version value.

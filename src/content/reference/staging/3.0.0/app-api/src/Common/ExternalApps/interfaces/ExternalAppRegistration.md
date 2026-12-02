@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/ExternalApps.ts:45"
+description: "Persisted registration metadata visible to application settings."
 displayPath: "Common/ExternalApps"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/ExternalApps/interfaces/ExternalAppRegistration.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/ExternalApps.ts:45](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L45)
+
 Persisted registration metadata visible to application settings.
 
 ## Properties
@@ -21,7 +23,7 @@ Persisted registration metadata visible to application settings.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:47](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalApps.ts#L47)
+Defined in: [src/Common/ExternalApps.ts:47](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L47)
 
 App identity.
 
@@ -31,7 +33,7 @@ App identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:55](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalApps.ts#L55)
+Defined in: [src/Common/ExternalApps.ts:55](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L55)
 
 Permissions requiring fresh approval on the next invocation.
 
@@ -43,7 +45,7 @@ Permissions requiring fresh approval on the next invocation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:51](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalApps.ts#L51)
+Defined in: [src/Common/ExternalApps.ts:51](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L51)
 
 Exact declaration digest; a changed declaration requires approval again.
 
@@ -55,7 +57,7 @@ Exact declaration digest; a changed declaration requires approval again.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:53](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalApps.ts#L53)
+Defined in: [src/Common/ExternalApps.ts:53](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L53)
 
 Individually approved permission IDs; empty is a valid restricted registration.
 
@@ -67,7 +69,7 @@ Individually approved permission IDs; empty is a valid restricted registration.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:49](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalApps.ts#L49)
+Defined in: [src/Common/ExternalApps.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L49)
 
 Registered display name.
 
@@ -79,6 +81,6 @@ Registered display name.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppProviderGrant/"><code>readonly ExternalAppProviderGrant[]</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:57](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/ExternalApps.ts#L57)
+Defined in: [src/Common/ExternalApps.ts:57](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L57)
 
 Provider authorizations; legacy app-wide cookies never migrate to these grants.

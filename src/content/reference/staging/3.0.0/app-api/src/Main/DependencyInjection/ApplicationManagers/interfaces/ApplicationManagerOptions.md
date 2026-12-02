@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/DependencyInjection/ApplicationManagers.ts:65"
+description: "Describes the application manager options contract."
 displayPath: "Main/DependencyInjection/ApplicationManagers"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/DependencyInjection/ApplicationManagers/interfaces/ApplicationManagerOptions.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:65](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/DependencyInjection/ApplicationManagers.ts#L65)
+
 Describes the application manager options contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the application manager options contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:67](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/DependencyInjection/ApplicationManagers.ts#L67)
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:67](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/DependencyInjection/ApplicationManagers.ts#L67)
 
 The bundle directory path value.
 
@@ -31,7 +33,7 @@ The bundle directory path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:69](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/DependencyInjection/ApplicationManagers.ts#L69)
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:69](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/DependencyInjection/ApplicationManagers.ts#L69)
 
 The development state file path value.
 
@@ -43,7 +45,7 @@ The development state file path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:71](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/DependencyInjection/ApplicationManagers.ts#L71)
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:71](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/DependencyInjection/ApplicationManagers.ts#L71)
 
 The logging value.
 
@@ -55,7 +57,7 @@ The logging value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:73](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/DependencyInjection/ApplicationManagers.ts#L73)
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:73](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/DependencyInjection/ApplicationManagers.ts#L73)
 
 The preference file path value.
 
@@ -67,7 +69,7 @@ The preference file path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/interfaces/StandardVideoLocation/"><code>readonly StandardVideoLocation[]</code></a></span>
 
-Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:77](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/DependencyInjection/ApplicationManagers.ts#L77)
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:77](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/DependencyInjection/ApplicationManagers.ts#L77)
 
 The standard video locations value.
 
@@ -79,6 +81,6 @@ The standard video locations value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:75](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/DependencyInjection/ApplicationManagers.ts#L75)
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:75](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/DependencyInjection/ApplicationManagers.ts#L75)
 
 The video library file path value.

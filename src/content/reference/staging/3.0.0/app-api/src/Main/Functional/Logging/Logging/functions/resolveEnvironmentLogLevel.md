@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/Logging.ts:103"
+description: "Resolves the environment log level."
 displayPath: "Main/Functional/Logging/Logging"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/Logging/functions/resolveEnvironmentLogLevel.md"
 symbolKind: "Function"
 ---
 > **resolveEnvironmentLogLevel**(): `"info"` \| `"error"` \| `"warn"` \| `"verbose"` \| `"debug"` \| `"silly"` \| `undefined`
 
-Defined in: [src/Main/Functional/Logging/Logging.ts:103](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/Logging.ts#L103)
+Defined in: [src/Main/Functional/Logging/Logging.ts:103](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/Logging.ts#L103)
 
 Resolves the environment log level.
 

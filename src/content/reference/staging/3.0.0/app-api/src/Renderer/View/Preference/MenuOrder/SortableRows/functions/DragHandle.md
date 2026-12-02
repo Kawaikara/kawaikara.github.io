@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:117"
+description: "Performs the drag handle operation."
 displayPath: "Renderer/View/Preference/MenuOrder/SortableRows"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/MenuOrder/SortableRows/functions/DragHandle.md"
 symbolKind: "Function"
 ---
 > **DragHandle**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:117](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/MenuOrder/SortableRows.tsx#L117)
+Defined in: [src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:117](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/MenuOrder/SortableRows.tsx#L117)
 
 Performs the drag handle operation.
 

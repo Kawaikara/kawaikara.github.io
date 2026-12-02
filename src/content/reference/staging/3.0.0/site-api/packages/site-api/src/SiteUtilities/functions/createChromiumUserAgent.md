@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteUtilities"
-description: "Defined in: packages/site-api/src/SiteUtilities.ts:96"
+description: "Remove whitespace-prefixed Electron/version and kawaikara/version tokens from a user-agent string, then trim it. Other tokens remain unchanged; this does not invent a Chrome version or alter request headers by itself."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteUtilities/functions/createChromiumUserAgent.md"
 symbolKind: "Function"
 ---
 > **createChromiumUserAgent**(`userAgent`): `string`
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:96](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteUtilities.ts#L96)
+Defined in: [packages/site-api/src/SiteUtilities.ts:117](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteUtilities.ts#L117)
 
-Creates the chromium user agent.
+Remove whitespace-prefixed Electron/version and kawaikara/version tokens from a
+user-agent string, then trim it. Other tokens remain unchanged; this does not
+invent a Chrome version or alter request headers by itself.
 
 ## Parameters
 

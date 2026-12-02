@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Darwin/Presentation module."
 displayPath: "Main/Platform/Darwin/Presentation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Darwin/Presentation/README.md"
 symbolKind: "Module"
 ---

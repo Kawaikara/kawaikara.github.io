@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Video/VideoLibrary.ts:59"
+description: "Describes the standard video location contract."
 displayPath: "Main/Functional/Video/VideoLibrary"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Video/VideoLibrary/interfaces/StandardVideoLocation.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:59](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoLibrary.ts#L59)
+
 Describes the standard video location contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the standard video location contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:68](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoLibrary.ts#L68)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:68](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoLibrary.ts#L68)
 
 The name value.
 
@@ -31,7 +33,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;downloads&quot; | &quot;home&quot; | &quot;desktop&quot; | &quot;documents&quot; | &quot;videos&quot;</code></span>
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:61](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoLibrary.ts#L61)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:61](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoLibrary.ts#L61)
 
 Optional catalog key for an OS-provided standard folder.
 
@@ -43,6 +45,6 @@ Optional catalog key for an OS-provided standard folder.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:70](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoLibrary.ts#L70)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:70](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoLibrary.ts#L70)
 
 The path value.

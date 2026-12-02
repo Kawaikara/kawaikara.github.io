@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:158"
+description: "Builds the application-facing Bundle settings catalog from committed registrations."
 displayPath: "Main/Functional/Bundle/Provider/ProviderCatalog"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listBundleRuntimeInfo.md"
 symbolKind: "Function"
 ---
 > **listBundleRuntimeInfo**(`bundles`, `context`): [`BundleRuntimeInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleRuntimeInfo/)[]
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:158](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L158)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:158](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L158)
 
 Builds the application-facing Bundle settings catalog from committed registrations.
 

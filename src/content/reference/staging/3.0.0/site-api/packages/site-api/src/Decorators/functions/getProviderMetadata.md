@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Decorators"
-description: "Defined in: packages/site-api/src/Decorators.ts:28"
+description: "Read the constructor metadata installed by @provider, or undefined when no marker is found. Returns the stored object, not a mutable copy or manifest-merged definition."
 displayPath: "Decorators"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Decorators/functions/getProviderMetadata.md"
 symbolKind: "Function"
 ---
 > **getProviderMetadata**(`target`): [`ProviderDecoratorMetadata`](/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderDecoratorMetadata/) \| `undefined`
 
-Defined in: [packages/site-api/src/Decorators.ts:28](https://github.com/fabyday/kawaikara/blob/8d72d56/Decorators.ts#L28)
+Defined in: [packages/site-api/src/Decorators.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Decorators.ts#L36)
 
-Returns the provider metadata.
+Read the constructor metadata installed by @provider, or undefined when no
+marker is found. Returns the stored object, not a mutable copy or
+manifest-merged definition.
 
 ## Parameters
 

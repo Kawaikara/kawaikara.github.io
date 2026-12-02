@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Video/VideoShortcutInput.ts:13"
+description: "Determines whether internal Video should receive a configured playback/timeline key."
 displayPath: "Main/Functional/Video/VideoShortcutInput"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Video/VideoShortcutInput/functions/matchesVideoShortcutInput.md"
 symbolKind: "Function"
 ---
 > **matchesVideoShortcutInput**(`input`, `overrides`): `boolean`
 
-Defined in: [src/Main/Functional/Video/VideoShortcutInput.ts:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoShortcutInput.ts#L13)
+Defined in: [src/Main/Functional/Video/VideoShortcutInput.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoShortcutInput.ts#L13)
 
 Determines whether internal Video should receive a configured playback/timeline key.
 

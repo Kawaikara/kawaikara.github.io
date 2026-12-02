@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/SiteSurfaceEvents.ts:60"
+description: "Connects remote renderer lifecycle and navigation while preserving Provider policies."
 displayPath: "Main/Functional/Window/SiteSurfaceEvents"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/SiteSurfaceEvents/functions/bindSiteSurfaceEvents.md"
 symbolKind: "Function"
 ---
 > **bindSiteSurfaceEvents**(`webContents`, `siteSession`, `events`): () => `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:60](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/SiteSurfaceEvents.ts#L60)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/SiteSurfaceEvents.ts#L60)
 
 Connects remote renderer lifecycle and navigation while preserving Provider policies.
 

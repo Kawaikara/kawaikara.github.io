@@ -7,7 +7,7 @@ category: "Built-in Sites · Functional"
 description: "Declarations and symbol index for the Functional/PluginMetadata module."
 displayPath: "Functional/PluginMetadata"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Functional/PluginMetadata/README.md"
 symbolKind: "Module"
 ---

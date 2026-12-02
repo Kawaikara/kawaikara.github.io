@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Types.ts:10"
+description: "Describes the preference view props contract."
 displayPath: "Renderer/View/Preference/Types"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Types/interfaces/PreferenceViewProps.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/Preference/Types.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L10)
+
 Describes the preference view props contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the preference view props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:12](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L12)
+Defined in: [src/Renderer/View/Preference/Types.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L12)
 
 The initial resolved locale value.
 
@@ -31,7 +33,7 @@ The initial resolved locale value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/LogViewerMessages/"><code>LogViewerMessages</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L16)
+Defined in: [src/Renderer/View/Preference/Types.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L16)
 
 The initial log viewer messages value.
 
@@ -43,7 +45,7 @@ The initial log viewer messages value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/AppMessages/"><code>AppMessages</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:14](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L14)
+Defined in: [src/Renderer/View/Preference/Types.ts:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L14)
 
 The initial messages value.
 
@@ -55,7 +57,7 @@ The initial messages value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:20](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L20)
+Defined in: [src/Renderer/View/Preference/Types.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L20)
 
 Callback used to handle on back.
 
@@ -71,7 +73,7 @@ Callback used to handle on back.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(handler) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:22](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L22)
+Defined in: [src/Renderer/View/Preference/Types.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L22)
 
 Callback used to handle on back handler change.
 
@@ -93,7 +95,7 @@ Callback used to handle on back handler change.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(messages) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:24](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L24)
+Defined in: [src/Renderer/View/Preference/Types.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L24)
 
 Callback used to handle on messages change.
 
@@ -115,7 +117,7 @@ Callback used to handle on messages change.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(preferences) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:26](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L26)
+Defined in: [src/Renderer/View/Preference/Types.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L26)
 
 Callback used to handle on preferences change.
 
@@ -137,7 +139,7 @@ Callback used to handle on preferences change.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(theme) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:28](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L28)
+Defined in: [src/Renderer/View/Preference/Types.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L28)
 
 Callback used to handle on theme preview.
 
@@ -159,6 +161,6 @@ Callback used to handle on theme preview.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/"><code>readonly SiteMenuItem[]</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:18](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L18)
+Defined in: [src/Renderer/View/Preference/Types.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L18)
 
 The sites value.

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/Domain/MenuOrder.ts:86"
+description: "Returns the default menu category shortcut."
 displayPath: "Renderer/Domain/MenuOrder"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/Domain/MenuOrder/functions/getDefaultMenuCategoryShortcut.md"
 symbolKind: "Function"
 ---
 > **getDefaultMenuCategoryShortcut**(`index`): `string`
 
-Defined in: [src/Renderer/Domain/MenuOrder.ts:86](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/Domain/MenuOrder.ts#L86)
+Defined in: [src/Renderer/Domain/MenuOrder.ts:86](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Domain/MenuOrder.ts#L86)
 
 Returns the default menu category shortcut.
 

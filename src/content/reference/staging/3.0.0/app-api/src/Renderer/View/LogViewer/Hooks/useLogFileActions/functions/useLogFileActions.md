@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/Hooks/useLogFileActions.ts:30"
+description: "Coordinates log file actions behavior for this View."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogFileActions"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogFileActions/functions/useLogFileActions.md"
 symbolKind: "Function"
 ---
 > **useLogFileActions**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/LogViewer/Hooks/useLogFileActions.ts:30](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/Hooks/useLogFileActions.ts#L30)
+Defined in: [src/Renderer/View/LogViewer/Hooks/useLogFileActions.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Hooks/useLogFileActions.ts#L30)
 
 Coordinates log file actions behavior for this View.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogParsing.ts:249"
+description: "Normalizes an optional source location into a bounded scope segment."
 displayPath: "Main/Functional/Logging/LogParsing"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogParsing/functions/normalizeLogLocation.md"
 symbolKind: "Function"
 ---
 > **normalizeLogLocation**(`value`): `string`
 
-Defined in: [src/Main/Functional/Logging/LogParsing.ts:249](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogParsing.ts#L249)
+Defined in: [src/Main/Functional/Logging/LogParsing.ts:249](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogParsing.ts#L249)
 
 Normalizes an optional source location into a bounded scope segment.
 

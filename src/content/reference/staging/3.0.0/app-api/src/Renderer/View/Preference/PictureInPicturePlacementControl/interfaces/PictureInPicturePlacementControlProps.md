@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:44"
+description: "Describes the picture in picture placement control props contract."
 displayPath: "Renderer/View/Preference/PictureInPicturePlacementControl"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/PictureInPicturePlacementControl/interfaces/PictureInPicturePlacementControlProps.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L44)
+
 Describes the picture in picture placement control props contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the picture in picture placement control props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:46](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L46)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:46](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L46)
 
 Whether the disabled option is enabled.
 
@@ -31,7 +33,7 @@ Whether the disabled option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/DisplayInfo/"><code>readonly DisplayInfo[]</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:48](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L48)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:48](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L48)
 
 The displays value.
 
@@ -43,7 +45,7 @@ The displays value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPicturePlacementControl/interfaces/PictureInPicturePlacementControlMessages/"><code>PictureInPicturePlacementControlMessages</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:50](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L50)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L50)
 
 The messages value.
 
@@ -55,7 +57,7 @@ The messages value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(value) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:54](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L54)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L54)
 
 Callback used to handle on change.
 
@@ -77,6 +79,6 @@ Callback used to handle on change.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPicturePlacementPreference/"><code>PictureInPicturePlacementPreference</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:52](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L52)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:52](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L52)
 
 The value value.

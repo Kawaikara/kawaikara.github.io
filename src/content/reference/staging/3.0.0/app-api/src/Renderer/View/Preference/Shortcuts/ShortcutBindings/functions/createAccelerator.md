@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:109"
+description: "Creates the accelerator."
 displayPath: "Renderer/View/Preference/Shortcuts/ShortcutBindings"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/createAccelerator.md"
 symbolKind: "Function"
 ---
 > **createAccelerator**(`event`): `string`
 
-Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:109](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts#L109)
+Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:109](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts#L109)
 
 Creates the accelerator.
 

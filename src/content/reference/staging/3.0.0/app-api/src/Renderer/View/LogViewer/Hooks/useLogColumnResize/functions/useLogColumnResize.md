@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/Hooks/useLogColumnResize.ts:12"
+description: "Coordinates log column resize behavior for this View."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogColumnResize"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogColumnResize/functions/useLogColumnResize.md"
 symbolKind: "Function"
 ---
 > **useLogColumnResize**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/LogViewer/Hooks/useLogColumnResize.ts:12](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/Hooks/useLogColumnResize.ts#L12)
+Defined in: [src/Renderer/View/LogViewer/Hooks/useLogColumnResize.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Hooks/useLogColumnResize.ts#L12)
 
 Coordinates log column resize behavior for this View.
 

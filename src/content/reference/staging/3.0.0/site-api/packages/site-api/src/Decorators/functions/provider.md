@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Decorators"
-description: "Defined in: packages/site-api/src/Decorators.ts:14"
+description: "Mark a Provider constructor with a frozen copy of runtime metadata. Returns the same constructor; it does not instantiate the Provider or grant manifest permissions. The metadata property is non-writable and non-configurable."
 displayPath: "Decorators"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Decorators/functions/provider.md"
 symbolKind: "Function"
 ---
 > **provider**(`metadata?`): \<`T`\>(`target`) => `T`
 
-Defined in: [packages/site-api/src/Decorators.ts:14](https://github.com/fabyday/kawaikara/blob/8d72d56/Decorators.ts#L14)
+Defined in: [packages/site-api/src/Decorators.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Decorators.ts#L18)
 
-Performs the provider operation.
+Mark a Provider constructor with a frozen copy of runtime metadata. Returns the
+same constructor; it does not instantiate the Provider or grant manifest
+permissions. The metadata property is non-writable and non-configurable.
 
 ## Parameters
 

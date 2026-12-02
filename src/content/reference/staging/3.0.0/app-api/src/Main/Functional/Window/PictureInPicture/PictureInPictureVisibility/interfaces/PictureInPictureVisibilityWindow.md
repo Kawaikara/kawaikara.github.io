@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:4"
+description: "Minimal native window state shared by internal and Provider PiP."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureVisibility"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/interfaces/PictureInPictureVisibilityWindow.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L4)
+
 Minimal native window state shared by internal and Provider PiP.
 
 ## Methods
@@ -19,7 +21,7 @@ Minimal native window state shared by internal and Provider PiP.
 
 > **getBounds**(): `Rectangle`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:12](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L12)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L12)
 
 Current screen-space bounds, including native dragging and resizing.
 
@@ -31,7 +33,7 @@ Current screen-space bounds, including native dragging and resizing.
 
 > **isDestroyed**(): `boolean`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:6](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L6)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L6)
 
 Whether the native host has been destroyed.
 
@@ -45,7 +47,7 @@ Whether the native host has been destroyed.
 
 > **isMinimized**(): `boolean`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:10](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L10)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L10)
 
 Whether the host has been minimized.
 
@@ -59,7 +61,7 @@ Whether the host has been minimized.
 
 > **isVisible**(): `boolean`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:8](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L8)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L8)
 
 Whether the native host is actually presented.
 

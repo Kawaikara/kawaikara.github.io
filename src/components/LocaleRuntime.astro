@@ -43,6 +43,10 @@ const {
     ['Returns', 'docs.api.returns'],
     ['Type Parameters', 'docs.api.typeParameters'],
     ['Type declaration', 'docs.api.typeDeclaration'],
+    ['Type Declaration', 'docs.api.typeDeclaration'],
+    ['Type Literal', 'docs.api.typeLiteral'],
+    ['Union Members', 'docs.api.unionMembers'],
+    ['Inherited from', 'docs.api.inheritedFrom'],
     ['Categories', 'docs.api.categories'],
     ['Using this reference', 'docs.api.usingReference'],
     ['Classes', 'docs.api.classes'],
@@ -53,6 +57,15 @@ const {
     ['Variables', 'docs.api.variables'],
     ['Modules', 'docs.api.modules'],
     ['References', 'docs.api.references'],
+    ['Extended by', 'docs.api.extendedBy'],
+    ['Extends', 'docs.api.extends'],
+    ['Implements', 'docs.api.implements'],
+    ['Overrides', 'docs.api.overrides'],
+    ['Implementation of', 'docs.api.implementationOf'],
+    ['See', 'docs.api.see'],
+    ['Throws', 'docs.api.throws'],
+    ['Deprecated', 'docs.api.deprecated'],
+    ['Default', 'docs.api.default'],
   ]);
 
   function readSavedLocale(): Locale | undefined {
@@ -143,7 +156,7 @@ const {
     document.querySelectorAll<HTMLElement>('.kc-prose p, .api-category-card span').forEach((element) => {
       if (element.childElementCount === 0) {
         element.dataset.localeSource ??= element.textContent ?? '';
-      element.textContent = translateDocumentationText(locale, element.dataset.localeSource);
+        element.textContent = translateDocumentationText(locale, element.dataset.localeSource);
       }
     });
     document
@@ -165,7 +178,7 @@ const {
         && !documentationLocalePaths[requestedDocumentationLocale];
       const isApiReference = ['site-api', 'app-api', 'builtin-sites']
         .includes(config.dataset.documentationSection ?? '');
-      const hasPartialTranslation = isApiReference && locale !== 'en';
+      const hasPartialTranslation = isApiReference && locale !== 'en' && !documentationLocale;
       translationFallback.hidden = !isMissingDesignTranslation && !hasPartialTranslation;
       if (!translationFallback.hidden) {
         translationFallback.textContent = translate(locale, hasPartialTranslation

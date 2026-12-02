@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · ShortFormVideo"
-description: "Defined in: packages/site-api/src/ShortFormVideo.ts:72"
+description: "Map one of the four standard short-video action ids to previous, next, announce or ban. Unknown action ids return undefined so other action handlers can continue."
 displayPath: "ShortFormVideo"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/ShortFormVideo/functions/resolveShortFormVideoCommand.md"
 symbolKind: "Function"
 ---
 > **resolveShortFormVideoCommand**(`action`): [`ShortFormVideoCommand`](/api/staging/3.0.0/site-api/ShortFormVideo/type-aliases/ShortFormVideoCommand/) \| `undefined`
 
-Defined in: [packages/site-api/src/ShortFormVideo.ts:72](https://github.com/fabyday/kawaikara/blob/8d72d56/ShortFormVideo.ts#L72)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:76](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ShortFormVideo.ts#L76)
 
-Resolves the short form video command.
+Map one of the four standard short-video action ids to previous, next, announce
+or ban. Unknown action ids return undefined so other action handlers can
+continue.
 
 ## Parameters
 

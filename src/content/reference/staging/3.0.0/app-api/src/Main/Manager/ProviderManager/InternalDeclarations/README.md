@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/ProviderManager/InternalDeclarations module."
 displayPath: "Main/Manager/ProviderManager/InternalDeclarations"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Manager/ProviderManager/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

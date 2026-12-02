@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/LogImportDialog.tsx:41"
+description: "Renders the non-dismissible import naming flow."
 displayPath: "Renderer/View/LogViewer/LogImportDialog"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/LogImportDialog/functions/LogImportDialog.md"
 symbolKind: "Function"
 ---
 > **LogImportDialog**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/LogViewer/LogImportDialog.tsx:41](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogImportDialog.tsx#L41)
+Defined in: [src/Renderer/View/LogViewer/LogImportDialog.tsx:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogImportDialog.tsx#L41)
 
 Renders the non-dismissible import naming flow.
 

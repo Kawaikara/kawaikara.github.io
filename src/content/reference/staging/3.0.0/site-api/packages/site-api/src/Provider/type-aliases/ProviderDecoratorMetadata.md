@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Provider"
-description: "Defined in: packages/site-api/src/Provider.ts:291"
+description: "Code-owned Provider descriptors. Keep installation/discovery metadata in the manifest; settings and site-specific runtime policy belong here, with translated copy imported from the Provider's locale resource."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Provider/type-aliases/ProviderDecoratorMetadata.md"
 symbolKind: "Type Alias"
 ---
 > **ProviderDecoratorMetadata** = `Partial`\<`Omit`\<[`ProviderMetadata`](/api/staging/3.0.0/site-api/Provider/interfaces/ProviderMetadata/), `"id"` \| `"title"` \| `"description"` \| `"permissions"` \| `"menu"` \| `"shortcut"` \| `"settings"` \| `"fileDrop"` \| `"webExtension"` \| `"externalApps"` \| `"externalAppManifests"`\>\> & `object`
 
-Defined in: [packages/site-api/src/Provider.ts:291](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L291)
+Defined in: [packages/site-api/src/Provider.ts:294](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L294)
 
 Code-owned Provider descriptors. Keep installation/discovery metadata in
 the manifest; settings and site-specific runtime policy belong here, with

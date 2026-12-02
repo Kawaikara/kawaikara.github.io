@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Bundle/Plugin/PluginDescriptors module."
 displayPath: "Main/Functional/Bundle/Plugin/PluginDescriptors"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Plugin/PluginDescriptors/README.md"
 symbolKind: "Module"
 ---

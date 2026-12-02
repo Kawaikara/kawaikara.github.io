@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/Domain/MpvVideoPerformance.ts:71"
+description: "Performs the fit software render size operation."
 displayPath: "Renderer/Domain/MpvVideoPerformance"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/Domain/MpvVideoPerformance/functions/fitSoftwareRenderSize.md"
 symbolKind: "Function"
 ---
 > **fitSoftwareRenderSize**(`cssWidth`, `cssHeight`): `object`
 
-Defined in: [src/Renderer/Domain/MpvVideoPerformance.ts:71](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/Domain/MpvVideoPerformance.ts#L71)
+Defined in: [src/Renderer/Domain/MpvVideoPerformance.ts:71](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Domain/MpvVideoPerformance.ts#L71)
 
 Performs the fit software render size operation.
 

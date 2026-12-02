@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/LogViewer/LogFormatting module."
 displayPath: "Renderer/View/LogViewer/LogFormatting"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/LogFormatting/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Preload"
 description: "Declarations and symbol index for the Preload/DragDrop module."
 displayPath: "Preload/DragDrop"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Preload/DragDrop/README.md"
 symbolKind: "Module"
 ---

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/Darwin/DefaultBrowser.ts:3"
+description: "Launch a validated URL using the native default-browser policy."
 displayPath: "Main/Platform/Darwin/DefaultBrowser"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Darwin/DefaultBrowser/functions/openInDefaultBrowser.md"
 symbolKind: "Function"
 ---
 > **openInDefaultBrowser**(`url`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Darwin/DefaultBrowser.ts:3](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/Darwin/DefaultBrowser.ts#L3)
+Defined in: [src/Main/Platform/Darwin/DefaultBrowser.ts:3](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Darwin/DefaultBrowser.ts#L3)
 
 Launch a validated URL using the native default-browser policy.
 

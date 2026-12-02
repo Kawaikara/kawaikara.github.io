@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Built-in Sites · Providers"
-description: "Defined in: packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:53"
+description: "Optional live/VOD processing. Selection never mutates original playback or App site policy."
 displayPath: "Providers/Chzzk/Plugins/Upscaling/Plugin"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin/classes/default.md"
 symbolKind: "Class"
 ---
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:53](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L53)
+
 Optional live/VOD processing. Selection never mutates original playback or App site policy.
 
 ## Extends
@@ -23,7 +25,7 @@ Optional live/VOD processing. Selection never mutates original playback or App s
 
 > **new default**(`context`): `ChzzkUpscalingPlugin`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:113](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L113)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:117](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L117)
 
 Creates an instance of AbstractPlugin.
 
@@ -51,7 +53,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:57](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L57)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:57](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L57)
 
 Unrelated Provider settings must not recompile this effect.
 
@@ -61,7 +63,7 @@ Unrelated Provider settings must not recompile this effect.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PluginContext/"><code>PluginContext</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:109](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L109)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:113](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L113)
 
 The context value.
 
@@ -77,7 +79,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/Disposable/"><code>Disposable</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:55](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L55)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:55](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L55)
 
 Exactly one active effect registration for this Plugin.
 
@@ -89,7 +91,7 @@ Exactly one active effect registration for this Plugin.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/"><code>DisposableStore</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:111](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L111)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:115](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L115)
 
 The subscriptions value.
 
@@ -103,7 +105,7 @@ The subscriptions value.
 
 > **activate**(): `void`
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:59](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L59)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:59](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L59)
 
 Register settings observation without site reload.
 
@@ -121,7 +123,7 @@ Register settings observation without site reload.
 
 > `private` **apply**(): `void`
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:66](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L66)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:66](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L66)
 
 Plugin decides eligible content; App only receives an eligible video resolver.
 
@@ -135,7 +137,7 @@ Plugin decides eligible content; App only receives an eligible video resolver.
 
 > **deactivate**(): `Promise`\<`void`\>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:64](https://github.com/fabyday/kawaikara/blob/8d72d56/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L64)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts:64](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Upscaling/Plugin.ts#L64)
 
 App-owned disposable removes GPU work even after Plugin authority is revoked.
 
@@ -153,7 +155,7 @@ App-owned disposable removes GPU work even after Plugin authority is revoked.
 
 > `protected` **requirePage**(): [`PluginPageAPI`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/PluginPageAPI/)
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:119](https://github.com/fabyday/kawaikara/blob/8d72d56/../../../../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L119)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L128)
 
 Fail clearly when a Plugin requires a capability its Provider did not request.
 

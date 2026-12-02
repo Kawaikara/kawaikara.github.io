@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Provider"
-description: "Defined in: packages/site-api/src/Provider.ts:547"
+description: "Constructor accepted by the Provider loader, plus optional static integrations that can run without opening a viewer. Instance creation receives the host-owned SiteContext."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Provider/type-aliases/ProviderConstructor.md"
 symbolKind: "Type Alias"
 ---
 > **ProviderConstructor** = [`AbstractProvider`](/api/staging/3.0.0/site-api/Provider/classes/AbstractProvider/)
 
-Defined in: [packages/site-api/src/Provider.ts:547](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L547)
+Defined in: [packages/site-api/src/Provider.ts:591](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L591)
 
-Defines the provider function Object() { [native code] } type.
+Constructor accepted by the Provider loader, plus optional static integrations
+that can run without opening a viewer. Instance creation receives the host-owned
+SiteContext.
 
 > **new ProviderConstructor**(`context`): [`AbstractProvider`](/api/staging/3.0.0/site-api/Provider/classes/AbstractProvider/)
 
@@ -39,7 +41,7 @@ Creates the viewer instance only when Kawaikara opens the Provider.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/ExternalApps/interfaces/ExternalAppIntegration/"><code>readonly ExternalAppIntegration[]</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:551](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L551)
+Defined in: [packages/site-api/src/Provider.ts:595](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L595)
 
 App integrations owned by this Provider; IDs must also appear in its manifest.
 
@@ -49,7 +51,7 @@ App integrations owned by this Provider; IDs must also appear in its manifest.
 
 > `optional` **onDownload**(`url`, `context`): `Promise`\<[`ProviderDownloadResult`](/api/staging/3.0.0/site-api/Provider/interfaces/ProviderDownloadResult/)\>
 
-Defined in: [packages/site-api/src/Provider.ts:558](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L558)
+Defined in: [packages/site-api/src/Provider.ts:602](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L602)
 
 Handles a declared download action without constructing a viewer instance.
 
@@ -77,7 +79,7 @@ The app selected by this Provider and its handoff outcome.
 
 > `optional` **onWebExtensionAction**(`request`): `Promise`\<`void` \| [`WebExtensionResult`](/api/staging/3.0.0/site-api/WebExtension/interfaces/WebExtensionResult/)\>
 
-Defined in: [packages/site-api/src/Provider.ts:563](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L563)
+Defined in: [packages/site-api/src/Provider.ts:607](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L607)
 
 Optional desktop handler for browser actions, callable without loading a viewer.
 

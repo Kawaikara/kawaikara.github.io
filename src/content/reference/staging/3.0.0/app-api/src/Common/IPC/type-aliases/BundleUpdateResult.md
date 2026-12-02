@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:441"
+description: "Defines the bundle update result type."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/type-aliases/BundleUpdateResult.md"
 symbolKind: "Type Alias"
 ---
 > **BundleUpdateResult** = \{ `status`: `"cancelled"`; \} \| \{ `bundle`: [`BundleInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/); `status`: `"updated"`; \}
 
-Defined in: [src/Common/IPC.ts:441](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L441)
+Defined in: [src/Common/IPC.ts:441](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L441)
 
 Defines the bundle update result type.
 

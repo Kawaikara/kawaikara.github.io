@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/Component/BackIconButton.tsx:6"
+description: "Shared, clearly bounded navigation control for detail views."
 displayPath: "Renderer/Component/BackIconButton"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/Component/BackIconButton/functions/BackIconButton.md"
 symbolKind: "Function"
 ---
 > **BackIconButton**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/Component/BackIconButton.tsx:6](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/Component/BackIconButton.tsx#L6)
+Defined in: [src/Renderer/Component/BackIconButton.tsx:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/BackIconButton.tsx#L6)
 
 Shared, clearly bounded navigation control for detail views.
 

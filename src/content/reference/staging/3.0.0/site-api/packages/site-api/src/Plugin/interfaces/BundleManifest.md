@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Plugin"
-description: "Defined in: packages/site-api/src/Plugin.ts:262"
+description: "Filesystem metadata stored at the root of an installable Bundle."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Plugin/interfaces/BundleManifest.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/Plugin.ts:279](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L279)
+
 Filesystem metadata stored at the root of an installable Bundle.
 
 ## Properties
@@ -21,7 +23,7 @@ Filesystem metadata stored at the root of an installable Bundle.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>1</code></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:278](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L278)
+Defined in: [packages/site-api/src/Plugin.ts:295](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L295)
 
 The API version value.
 
@@ -31,7 +33,7 @@ The API version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Plugin/interfaces/BundleBrowserProfileDescriptor/"><code>readonly BundleBrowserProfileDescriptor[]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:288](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L288)
+Defined in: [packages/site-api/src/Plugin.ts:305](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L305)
 
 The browser profiles value.
 
@@ -43,7 +45,7 @@ The browser profiles value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:270](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L270)
+Defined in: [packages/site-api/src/Plugin.ts:287](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L287)
 
 The description value.
 
@@ -55,7 +57,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:266](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L266)
+Defined in: [packages/site-api/src/Plugin.ts:283](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L283)
 
 The ID value.
 
@@ -67,7 +69,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Plugin/interfaces/BundleLocaleDescriptor/"><code>BundleLocaleDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:286](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L286)
+Defined in: [packages/site-api/src/Plugin.ts:303](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L303)
 
 The locale value.
 
@@ -79,7 +81,7 @@ The locale value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:268](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L268)
+Defined in: [packages/site-api/src/Plugin.ts:285](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L285)
 
 The name value.
 
@@ -91,7 +93,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/SitePermission/"><code>readonly SitePermission[]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:280](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L280)
+Defined in: [packages/site-api/src/Plugin.ts:297](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L297)
 
 The permissions value.
 
@@ -103,7 +105,7 @@ The permissions value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:284](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L284)
+Defined in: [packages/site-api/src/Plugin.ts:301](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L301)
 
 Bundle-level Plugin directories relative to the Bundle root.
 
@@ -115,7 +117,7 @@ Bundle-level Plugin directories relative to the Bundle root.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly [string, string]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:282](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L282)
+Defined in: [packages/site-api/src/Plugin.ts:299](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L299)
 
 Provider directories relative to the Bundle root.
 
@@ -127,7 +129,7 @@ Provider directories relative to the Bundle root.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>1</code></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:264](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L264)
+Defined in: [packages/site-api/src/Plugin.ts:281](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L281)
 
 The schema version value.
 
@@ -139,7 +141,7 @@ The schema version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Plugin/type-aliases/BundleUpdateManifest/"><code>BundleUpdateManifest</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:274](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L274)
+Defined in: [packages/site-api/src/Plugin.ts:291](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L291)
 
 Preferred top-level update declaration.
 
@@ -151,7 +153,7 @@ Preferred top-level update declaration.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:276](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L276)
+Defined in: [packages/site-api/src/Plugin.ts:293](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L293)
 
 #### Deprecated
 
@@ -165,6 +167,6 @@ Use update: { type: 'archive', url } instead.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:272](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L272)
+Defined in: [packages/site-api/src/Plugin.ts:289](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L289)
 
 The version value.

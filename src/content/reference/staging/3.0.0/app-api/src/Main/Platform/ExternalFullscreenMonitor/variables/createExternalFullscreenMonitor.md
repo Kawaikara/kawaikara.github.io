@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/ExternalFullscreenMonitor.ts:22"
+description: "Create a fullscreen monitor without exposing the native implementation."
 displayPath: "Main/Platform/ExternalFullscreenMonitor"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/ExternalFullscreenMonitor/variables/createExternalFullscreenMonitor.md"
 symbolKind: "Variable"
 ---
 > `const` **createExternalFullscreenMonitor**: () => [`ExternalFullscreenMonitor`](/api/staging/3.0.0/app/Main/Platform/FullscreenMonitor/interfaces/ExternalFullscreenMonitor/) = `implementation.createExternalFullscreenMonitor`
 
-Defined in: [src/Main/Platform/ExternalFullscreenMonitor.ts:22](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/ExternalFullscreenMonitor.ts#L22)
+Defined in: [src/Main/Platform/ExternalFullscreenMonitor.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/ExternalFullscreenMonitor.ts#L22)
 
 Create a fullscreen monitor without exposing the native implementation.
 

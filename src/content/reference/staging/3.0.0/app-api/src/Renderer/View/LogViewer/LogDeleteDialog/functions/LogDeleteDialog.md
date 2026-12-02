@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/LogDeleteDialog.tsx:27"
+description: "Renders the destructive log deletion confirmation."
 displayPath: "Renderer/View/LogViewer/LogDeleteDialog"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/LogDeleteDialog/functions/LogDeleteDialog.md"
 symbolKind: "Function"
 ---
 > **LogDeleteDialog**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:27](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogDeleteDialog.tsx#L27)
+Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogDeleteDialog.tsx#L27)
 
 Renders the destructive log deletion confirmation.
 

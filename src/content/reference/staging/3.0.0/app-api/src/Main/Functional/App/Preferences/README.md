@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/App/Preferences module."
 displayPath: "Main/Functional/App/Preferences"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/App/Preferences/README.md"
 symbolKind: "Module"
 ---

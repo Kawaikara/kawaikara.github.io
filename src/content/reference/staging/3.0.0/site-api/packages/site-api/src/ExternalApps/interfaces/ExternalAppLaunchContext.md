@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · ExternalApps"
-description: "Defined in: packages/site-api/src/ExternalApps.ts:115"
+description: "Permission-checked resources available while preparing an application handoff."
 displayPath: "ExternalApps"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/ExternalApps/interfaces/ExternalAppLaunchContext.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/ExternalApps.ts:115](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L115)
+
 Permission-checked resources available while preparing an application handoff.
 
 ## Properties
@@ -21,7 +23,7 @@ Permission-checked resources available while preparing an application handoff.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/ExternalApps/interfaces/ExternalAppCallback/"><code>ExternalAppCallback</code></a></span>
 
-Defined in: [packages/site-api/src/ExternalApps.ts:117](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L117)
+Defined in: [packages/site-api/src/ExternalApps.ts:117](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L117)
 
 Callback capability for the receiving external app.
 
@@ -31,7 +33,7 @@ Callback capability for the receiving external app.
 
 > **getUrl**(`permissionId`): `string`
 
-Defined in: [packages/site-api/src/ExternalApps.ts:121](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L121)
+Defined in: [packages/site-api/src/ExternalApps.ts:121](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L121)
 
 Reads the invocation URL after rechecking its resource.url grant.
 
@@ -49,7 +51,7 @@ Reads the invocation URL after rechecking its resource.url grant.
 
 > **hasPermission**(`permissionId`): `boolean`
 
-Defined in: [packages/site-api/src/ExternalApps.ts:119](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L119)
+Defined in: [packages/site-api/src/ExternalApps.ts:119](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L119)
 
 Checks the current grant for a declared permission.
 

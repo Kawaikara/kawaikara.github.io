@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:1164"
+description: "Describes one rejected external log import."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/ApplicationLogImportFailure.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:1164](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1164)
+
 Describes one rejected external log import.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes one rejected external log import.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1166](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1166)
+Defined in: [src/Common/IPC.ts:1166](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1166)
 
 The selected file name value.
 
@@ -31,6 +33,6 @@ The selected file name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportFailureReason/"><code>ApplicationLogImportFailureReason</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1168](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L1168)
+Defined in: [src/Common/IPC.ts:1168](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1168)
 
 The rejection reason value.

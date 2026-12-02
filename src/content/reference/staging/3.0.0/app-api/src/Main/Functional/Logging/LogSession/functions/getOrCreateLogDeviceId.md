@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogSession.ts:16"
+description: "Returns the persistent human-readable installation identity for logs."
 displayPath: "Main/Functional/Logging/LogSession"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogSession/functions/getOrCreateLogDeviceId.md"
 symbolKind: "Function"
 ---
 > **getOrCreateLogDeviceId**(): `string`
 
-Defined in: [src/Main/Functional/Logging/LogSession.ts:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogSession.ts#L16)
+Defined in: [src/Main/Functional/Logging/LogSession.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogSession.ts#L16)
 
 Returns the persistent human-readable installation identity for logs.
 

@@ -7,882 +7,882 @@ category: "Source API · categories"
 description: "Modules and symbols in the Main area of Source API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/main"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "categories/main.md"
 symbolKind: "Reference"
 ---
 ## Classes
 
-- [AbstractPlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractPlugin/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:107
-- [AbstractProvider](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractProvider/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:292
-- [ApplicationDataManager](/api/staging/3.0.0/app/Main/Manager/ApplicationDataManager/classes/ApplicationDataManager/) — Defined in: src/Main/Manager/ApplicationDataManager.ts:20
-- [ApplicationLifecycleManager](/api/staging/3.0.0/app/Main/Manager/ApplicationLifecycleManager/classes/ApplicationLifecycleManager/) — Defined in: src/Main/Manager/ApplicationLifecycleManager.ts:11
-- [BundleDevelopmentManager](/api/staging/3.0.0/app/Main/Manager/BundleDevelopmentManager/classes/BundleDevelopmentManager/) — Defined in: src/Main/Manager/BundleDevelopmentManager.ts:40
-- [BundleHost](/api/staging/3.0.0/app/Main/API/BundleHost/classes/BundleHost/) — Defined in: src/Main/API/BundleHost.ts:9
-- [BundleManager](/api/staging/3.0.0/app/Main/Manager/BundleManager/classes/BundleManager/) — Defined in: src/Main/Manager/BundleManager.ts:48
-- [DetachableWindowSurface](/api/staging/3.0.0/app/Main/Functional/Window/DetachableWindowSurface/classes/DetachableWindowSurface/) — Defined in: src/Main/Functional/Window/DetachableWindowSurface.ts:44
-- [DevelopmentConnection](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/classes/DevelopmentConnection/) — Defined in: src/Main/Functional/ExternalApps/DevelopmentConnection.ts:88
-- [DisposableStore](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/DisposableStore/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Disposable.d.ts:7
-- [DistributionCatalog](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Catalog/classes/DistributionCatalog/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Catalog.ts:14
-- [DistributionRepository](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Repository/classes/DistributionRepository/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Repository.ts:41
-- [DragDropManager](/api/staging/3.0.0/app/Main/Manager/DragDropManager/classes/DragDropManager/) — Defined in: src/Main/Manager/DragDropManager.ts:21
-- [ExternalAppCallbackServer](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/classes/ExternalAppCallbackServer/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:68
-- [ExternalAppIconCache](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppIconCache/classes/ExternalAppIconCache/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:46
-- [ExternalAppManager](/api/staging/3.0.0/app/Main/Manager/ExternalAppManager/classes/ExternalAppManager/) — Defined in: src/Main/Manager/ExternalAppManager.ts:24
-- [ExternalAppPermissions](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppPermissions/classes/ExternalAppPermissions/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:35
-- [ExternalBrowserManager](/api/staging/3.0.0/app/Main/Manager/ExternalBrowserManager/classes/ExternalBrowserManager/) — Defined in: src/Main/Manager/ExternalBrowserManager.ts:37
-- [FileReadError](/api/staging/3.0.0/app/Main/Functional/Files/FileRead/classes/FileReadError/) — Defined in: src/Main/Functional/Files/FileRead.ts:5
-- [IpcManager](/api/staging/3.0.0/app/Main/Manager/IPCManager/classes/IpcManager/) — Defined in: src/Main/Manager/IPCManager.ts:34
-- [KawaiLogArchiveError](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/classes/KawaiLogArchiveError/) — Defined in: src/Main/Functional/Logging/LogArchive.ts:99
-- [LoggingManager](/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/) — Defined in: src/Main/Manager/LoggingManager.ts:52
-- [LogImportError](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/classes/LogImportError/) — Defined in: src/Main/Functional/Logging/LogParsing.ts:283
-- [ManagerContainer](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/classes/ManagerContainer/) — Defined in: src/Main/DependencyInjection/ManagerContainer.ts:47
-- [PictureInPictureAlignment](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/classes/PictureInPictureAlignment/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts:58
-- [PictureInPictureSubtitleRuntime](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/classes/PictureInPictureSubtitleRuntime/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:58
-- [PluginRuntime](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/classes/PluginRuntime/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:48
-- [PluginScope](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginScope/classes/PluginScope/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginScope.ts:15
-- [PreferenceManager](/api/staging/3.0.0/app/Main/Manager/PreferenceManager/classes/PreferenceManager/) — Defined in: src/Main/Manager/PreferenceManager.ts:11
-- [ProviderAppRegistry](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppRegistry/classes/ProviderAppRegistry/) — Defined in: src/Main/Functional/ExternalApps/ProviderAppRegistry.ts:34
-- [ProviderManager](/api/staging/3.0.0/app/Main/Manager/ProviderManager/classes/ProviderManager/) — Defined in: src/Main/Manager/ProviderManager.ts:82
-- [ProviderSiteHost](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSiteHost/classes/ProviderSiteHost/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:144
-- [ScopedCapabilityRegistry](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/CapabilityRegistry/classes/ScopedCapabilityRegistry/) — Defined in: src/Main/Functional/Bundle/Plugin/CapabilityRegistry.ts:9
-- [ShortcutManager](/api/staging/3.0.0/app/Main/Manager/ShortcutManager/classes/ShortcutManager/) — Defined in: src/Main/Manager/ShortcutManager.ts:9
-- [SocialManager](/api/staging/3.0.0/app/Main/Manager/SocialManager/classes/SocialManager/) — Defined in: src/Main/Manager/SocialManager.ts:14
-- [UnifiedPictureInPictureManager](/api/staging/3.0.0/app/Main/Manager/UnifiedPictureInPictureManager/classes/UnifiedPictureInPictureManager/) — Defined in: src/Main/Manager/UnifiedPictureInPictureManager.ts:91
-- [UnsupportedExternalFullscreenMonitor](/api/staging/3.0.0/app/Main/Platform/FullscreenMonitor/classes/UnsupportedExternalFullscreenMonitor/) — Defined in: src/Main/Platform/FullscreenMonitor.ts:26
-- [UpdateManager](/api/staging/3.0.0/app/Main/Manager/UpdateManager/classes/UpdateManager/) — Defined in: src/Main/Manager/UpdateManager.ts:39
-- [VideoController](/api/staging/3.0.0/app/Main/Functional/Video/VideoController/classes/VideoController/) — Defined in: src/Main/Functional/Video/VideoController.ts:77
-- [VideoLibraryManager](/api/staging/3.0.0/app/Main/Manager/VideoLibraryManager/classes/VideoLibraryManager/) — Defined in: src/Main/Manager/VideoLibraryManager.ts:48
-- [VideoPlaybackRuntime](/api/staging/3.0.0/app/Main/Functional/Video/VideoPlaybackRuntime/classes/VideoPlaybackRuntime/) — Defined in: src/Main/Functional/Video/VideoPlaybackRuntime.ts:24
-- [ViewerController](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerController/classes/ViewerController/) — Defined in: src/Main/Functional/Viewer/ViewerController.ts:114
-- [ViewerDiagnostics](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerDiagnostics/classes/ViewerDiagnostics/) — Defined in: src/Main/Functional/Viewer/ViewerDiagnostics.ts:41
-- [ViewerInput](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerInput/classes/ViewerInput/) — Defined in: src/Main/Functional/Viewer/ViewerInput.ts:37
-- [ViewerLifecycle](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerLifecycle/classes/ViewerLifecycle/) — Defined in: src/Main/Functional/Viewer/ViewerLifecycle.ts:93
-- [ViewerPictureInPicture](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerPictureInPicture/classes/ViewerPictureInPicture/) — Defined in: src/Main/Functional/Viewer/ViewerPictureInPicture.ts:90
-- [WebExtensionBridge](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/classes/WebExtensionBridge/) — Defined in: src/Main/Functional/ExternalApps/WebExtensionBridge.ts:103
-- [WebExtensionManager](/api/staging/3.0.0/app/Main/Manager/WebExtensionManager/classes/WebExtensionManager/) — Defined in: src/Main/Manager/WebExtensionManager.ts:21
-- [WindowManager](/api/staging/3.0.0/app/Main/Manager/WindowManager/classes/WindowManager/) — Defined in: src/Main/Manager/WindowManager.ts:24
+- [AbstractPlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractPlugin/) — Base class for an optional feature attached to an active Provider. Kawaikara constructs the Plugin with a scoped context, invokes activate(), and revokes its authority before cleanup on disable or Provider retirement.
+- [AbstractProvider](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractProvider/) — Owns one active site integration. Kawaikara supplies its context, applies initial settings, calls load(), and calls unload() when retiring the instance. Override policies rather than manipulating Electron windows.
+- [ApplicationDataManager](/api/staging/3.0.0/app/Main/Manager/ApplicationDataManager/classes/ApplicationDataManager/) — Coordinates application data behavior.
+- [ApplicationLifecycleManager](/api/staging/3.0.0/app/Main/Manager/ApplicationLifecycleManager/classes/ApplicationLifecycleManager/) — Owns Electron process events and requests that can arrive before ready.
+- [BundleDevelopmentManager](/api/staging/3.0.0/app/Main/Manager/BundleDevelopmentManager/classes/BundleDevelopmentManager/) — Coordinates bundle development behavior.
+- [BundleHost](/api/staging/3.0.0/app/Main/API/BundleHost/classes/BundleHost/) — Hosts site-api Bundles with registration, replacement, and rollback ownership.
+- [BundleManager](/api/staging/3.0.0/app/Main/Manager/BundleManager/classes/BundleManager/) — Coordinates bundle behavior.
+- [DetachableWindowSurface](/api/staging/3.0.0/app/Main/Functional/Window/DetachableWindowSurface/classes/DetachableWindowSurface/) — Owns one app surface and its native hosts without reloading the renderer.
+- [DevelopmentConnection](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/classes/DevelopmentConnection/) — Native development-only rendezvous and authenticated handoff transport. One product is bound to one development environment until explicitly revoked. Registration, resource permissions and executable action implementations remain with the host.
+- [DisposableStore](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/DisposableStore/) — Owns a set of disposable resources. clear() releases current entries while allowing reuse; dispose() permanently closes the store and makes later additions dispose immediately.
+- [DistributionCatalog](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Catalog/classes/DistributionCatalog/) — Immutable source selections ensure a later click cannot silently switch the artifact or destination.
+- [DistributionRepository](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Repository/classes/DistributionRepository/) — Loads a small, source-scoped cache and never turns presentation into authorization.
+- [DragDropManager](/api/staging/3.0.0/app/Main/Manager/DragDropManager/classes/DragDropManager/) — Routes OS file drops without coupling preload/IPC to any Provider ID.
+- [ExternalAppCallbackServer](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/classes/ExternalAppCallbackServer/) — Owns a loopback-only, authenticated transport without interpreting app actions.
+- [ExternalAppIconCache](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppIconCache/classes/ExternalAppIconCache/) — Persistent presentation cache. Icon hashes are independent from permission fingerprints: replacing an icon never grants or resets permissions. Only authenticated peers may update it.
+- [ExternalAppManager](/api/staging/3.0.0/app/Main/Manager/ExternalAppManager/classes/ExternalAppManager/) — Coordinates adapter registration and action dispatch; application functions belong to adapters.
+- [ExternalAppPermissions](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppPermissions/classes/ExternalAppPermissions/) — Owns serialized consent and durable grants. Closing/canceling a prompt never registers an app.
+- [ExternalBrowserManager](/api/staging/3.0.0/app/Main/Manager/ExternalBrowserManager/classes/ExternalBrowserManager/) — Coordinates external browser behavior.
+- [FileReadError](/api/staging/3.0.0/app/Main/Functional/Files/FileRead/classes/FileReadError/) — A deliberate read rejection; callers translate it into their domain's public error.
+- [IpcManager](/api/staging/3.0.0/app/Main/Manager/IPCManager/classes/IpcManager/) — Explicit composition and lifetime owner for feature-specific IPC connections.
+- [KawaiLogArchiveError](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/classes/KawaiLogArchiveError/) — Represents a rejected or unsafe Kawai log archive.
+- [LoggingManager](/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/) — Owns logging session, source preferences and pending picker tokens; functional modules perform I/O and event wiring.
+- [LogImportError](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/classes/LogImportError/) — Represents a deliberate external log import rejection.
+- [ManagerContainer](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/classes/ManagerContainer/) — Application-scoped manager composition container.
+- [PictureInPictureAlignment](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/classes/PictureInPictureAlignment/) — Shared cancellable, critically damped motion for web and local-video PiP.
+- [PictureInPictureSubtitleRuntime](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/classes/PictureInPictureSubtitleRuntime/) — Serialize Provider creation, live settings changes, and restoration on exit.
+- [PluginRuntime](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/classes/PluginRuntime/) — Host-owned Plugin execution for exactly one Provider activation.
+- [PluginScope](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginScope/classes/PluginScope/) — Independent authority and registrations for exactly one Plugin activation.
+- [PreferenceManager](/api/staging/3.0.0/app/Main/Manager/PreferenceManager/classes/PreferenceManager/) — Coordinates preference behavior.
+- [ProviderAppRegistry](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppRegistry/classes/ProviderAppRegistry/) — Registers Bundle-owned adapters atomically and removes them when their owners unload.
+- [ProviderManager](/api/staging/3.0.0/app/Main/Manager/ProviderManager/classes/ProviderManager/) — Registers Providers and manages their activation, context, and Plugins.
+- [ProviderSiteHost](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSiteHost/classes/ProviderSiteHost/) — Owns site state and lifecycle independently of application composition.
+- [ScopedCapabilityRegistry](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/CapabilityRegistry/classes/ScopedCapabilityRegistry/) — One activation's service registry. No global registrations survive a site switch.
+- [ShortcutManager](/api/staging/3.0.0/app/Main/Manager/ShortcutManager/classes/ShortcutManager/) — Matches and dispatches feature-supplied shortcuts without interpreting their actions.
+- [SocialManager](/api/staging/3.0.0/app/Main/Manager/SocialManager/classes/SocialManager/) — App-scoped entry point for community links, live status, and social presence.
+- [UnifiedPictureInPictureManager](/api/staging/3.0.0/app/Main/Manager/UnifiedPictureInPictureManager/classes/UnifiedPictureInPictureManager/) — Coordinates unified picture in picture behavior.
+- [UnsupportedExternalFullscreenMonitor](/api/staging/3.0.0/app/Main/Platform/FullscreenMonitor/classes/UnsupportedExternalFullscreenMonitor/) — No-op implementation for platforms whose native window policy handles fullscreen.
+- [UpdateManager](/api/staging/3.0.0/app/Main/Manager/UpdateManager/classes/UpdateManager/) — Coordinates update behavior.
+- [VideoController](/api/staging/3.0.0/app/Main/Functional/Video/VideoController/classes/VideoController/) — Owns video state and lifecycle independently of application composition.
+- [VideoLibraryManager](/api/staging/3.0.0/app/Main/Manager/VideoLibraryManager/classes/VideoLibraryManager/) — Coordinates video library behavior.
+- [VideoPlaybackRuntime](/api/staging/3.0.0/app/Main/Functional/Video/VideoPlaybackRuntime/classes/VideoPlaybackRuntime/) — Owns native playback attachment and renderer recovery, not window presentation.
+- [ViewerController](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerController/classes/ViewerController/) — Owns viewer state and lifecycle independently of application composition.
+- [ViewerDiagnostics](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerDiagnostics/classes/ViewerDiagnostics/) — Owns diagnostics state and lifecycle independently of application composition.
+- [ViewerInput](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerInput/classes/ViewerInput/) — Owns input state and lifecycle independently of application composition.
+- [ViewerLifecycle](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerLifecycle/classes/ViewerLifecycle/) — Coordinates viewer shutdown, update preparation, and recovery.
+- [ViewerPictureInPicture](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerPictureInPicture/classes/ViewerPictureInPicture/) — Owns pip state and lifecycle independently of application composition.
+- [WebExtensionBridge](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/classes/WebExtensionBridge/) — Authenticated loopback adapter; no Electron or OS-specific APIs are needed.
+- [WebExtensionManager](/api/staging/3.0.0/app/Main/Manager/WebExtensionManager/classes/WebExtensionManager/) — Connects Provider declarations to browser clients without wrapping Electron in Platform.
+- [WindowManager](/api/staging/3.0.0/app/Main/Manager/WindowManager/classes/WindowManager/) — Owns native window geometry and presentation independently of application composition.
 
 ## Interfaces
 
-- [ActiveExternalLogin](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/interfaces/ActiveExternalLogin/) — Defined in: src/Main/Functional/External/ExternalBrowser.ts:10
-- [ActivePlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/ActivePlugin/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:20
-- [ActiveSubtitles](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/InternalDeclarations/interfaces/ActiveSubtitles/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:50
-- [ApplicationIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/ApplicationIpc/InternalDeclarations/interfaces/ApplicationIpcDependencies/) — Defined in: src/Main/Functional/IPC/ApplicationIpc.ts:21
-- [ApplicationManagerOptions](/api/staging/3.0.0/app/Main/DependencyInjection/ApplicationManagers/interfaces/ApplicationManagerOptions/) — Defined in: src/Main/DependencyInjection/ApplicationManagers.ts:65
-- [ApplicationUpdateSignal](/api/staging/3.0.0/app/Main/Functional/Update/ApplicationUpdates/interfaces/ApplicationUpdateSignal/) — Defined in: src/Main/Functional/Update/ApplicationUpdates.ts:7
-- [AppMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/AppMessages/) — Defined in: src/Main/Functional/Localization/RendererMessages.ts:6
-- [AuthorizedBridgeRequest](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/AuthorizedBridgeRequest/) — Defined in: src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1040
-- [Binding](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/InternalDeclarations/interfaces/Binding/) — Defined in: src/Main/Functional/ExternalApps/DevelopmentConnection.ts:25
-- [BridgeRequestContext](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/BridgeRequestContext/) — Defined in: src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1025
-- [BridgeState](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/BridgeState/) — Defined in: src/Main/Functional/ExternalApps/WebExtensionSession.ts:56
-- [BrowserClient](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/BrowserClient/) — Defined in: src/Main/Functional/ExternalApps/WebExtensionSession.ts:18
-- [BrowserDataTarget](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/BrowserDataTarget/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:68
-- [BundleBrowserProfileDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleBrowserProfileDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:18
-- [BundleDefinition](/api/staging/3.0.0/app/Main/Manager/ProviderManager/InternalDeclarations/interfaces/BundleDefinition/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:230
-- [BundleLocaleDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleLocaleDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:11
-- [BundleManifest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleManifest/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:198
-- [BundlesIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/BundlesIpc/InternalDeclarations/interfaces/BundlesIpcDependencies/) — Defined in: src/Main/Functional/IPC/BundlesIpc.ts:11
-- [BundleUpdateContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleUpdateContext/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:31
-- [CapabilityRegistry](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/CapabilityRegistry/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PluginAPI.d.ts:17
-- [CapabilityToken\](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/CapabilityToken/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PluginAPI.d.ts:6
-- [ClientPresence](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/interfaces/ClientPresence/) — Defined in: src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:89
-- [ConnectionPageLabels](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionPage/interfaces/ConnectionPageLabels/) — Defined in: src/Main/Functional/ExternalApps/ConnectionPage.ts:2
-- [DataIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/DataIpc/InternalDeclarations/interfaces/DataIpcDependencies/) — Defined in: src/Main/Functional/IPC/DataIpc.ts:15
-- [DetachableWindowSurfaceOptions](/api/staging/3.0.0/app/Main/Functional/Window/DetachableWindowSurface/interfaces/DetachableWindowSurfaceOptions/) — Defined in: src/Main/Functional/Window/DetachableWindowSurface.ts:13
-- [DevelopmentConnectionAuthority](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/interfaces/DevelopmentConnectionAuthority/) — Defined in: src/Main/Functional/ExternalApps/DevelopmentConnection.ts:32
-- [DevelopmentProjectRuntime](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/interfaces/DevelopmentProjectRuntime/) — Defined in: src/Main/Functional/Bundle/BundleDevelopment.ts:31
-- [DiscordPresence](/api/staging/3.0.0/app/Main/Functional/Social/DiscordPresence/interfaces/DiscordPresence/) — Defined in: src/Main/Functional/Social/DiscordPresence.ts:8
-- [Disposable](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/Disposable/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Disposable.d.ts:2
-- [DistributionRecord](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Repository/interfaces/DistributionRecord/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Repository.ts:14
-- [EnterUnifiedPictureInPictureOptions](/api/staging/3.0.0/app/Main/Inject/UnifiedPictureInPicturePage/InternalDeclarations/interfaces/EnterUnifiedPictureInPictureOptions/) — Defined in: src/Main/Inject/UnifiedPictureInPicturePage.ts:70
-- [Entry](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppRegistry/InternalDeclarations/interfaces/Entry/) — Defined in: src/Main/Functional/ExternalApps/ProviderAppRegistry.ts:24
-- [ExternalAppAction](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppAction/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:13
-- [ExternalAppAdapter](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppAdapter/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:50
-- [ExternalAppCallback](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppCallback/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:92
-- [ExternalAppCallbackLogger](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/interfaces/ExternalAppCallbackLogger/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:23
-- [ExternalAppCallbackOptions](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/interfaces/ExternalAppCallbackOptions/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:60
-- [ExternalAppCookie](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppCookie/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:8
-- [ExternalAppDecision](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppPermissions/InternalDeclarations/interfaces/ExternalAppDecision/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:25
-- [ExternalAppDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:20
-- [ExternalAppHost](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppHost/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:38
-- [ExternalAppIcon](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppIconCache/interfaces/ExternalAppIcon/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:9
-- [ExternalAppInfo](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppInfo/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:35
-- [ExternalAppIntegration](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppIntegration/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:114
-- [ExternalAppLaunchContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppLaunchContext/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:101
-- [ExternalAppPermission](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppPermission/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:4
-- [ExternalAppRequest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppRequest/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:51
-- [ExternalAppResource](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppResource/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:26
-- [ExternalApps](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalApps/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:74
-- [ExternalFullscreenMonitor](/api/staging/3.0.0/app/Main/Platform/FullscreenMonitor/interfaces/ExternalFullscreenMonitor/) — Defined in: src/Main/Platform/FullscreenMonitor.ts:7
-- [ExternalLogGroupMetadata](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/interfaces/ExternalLogGroupMetadata/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:41
-- [ExternalLoginOptions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalLoginOptions/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:9
-- [ExternalLoginViewData](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/interfaces/ExternalLoginViewData/) — Defined in: src/Main/Functional/Localization/Locale.ts:7
-- [ExternalOpenRequest](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/interfaces/ExternalOpenRequest/) — Defined in: src/Main/Functional/External/ExternalOpen.ts:19
-- [FileReadOptions](/api/staging/3.0.0/app/Main/Functional/Files/FileRead/interfaces/FileReadOptions/) — Defined in: src/Main/Functional/Files/FileRead.ts:13
-- [Grant](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/Grant/) — Defined in: src/Main/Functional/ExternalApps/WebExtensionSession.ts:6
-- [InitializedApplication](/api/staging/3.0.0/app/Main/Functional/App/ApplicationInitialization/interfaces/InitializedApplication/) — Defined in: src/Main/Functional/App/ApplicationInitialization.ts:28
-- [InspectedBundle](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedBundle/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:117
-- [InspectedPlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedPlugin/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:97
-- [InspectedProvider](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedProvider/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:105
-- [InstalledExternalApplication](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/interfaces/InstalledExternalApplication/) — Defined in: src/Main/Platform/ExternalApplication.ts:8
-- [InternalVideoPictureInPictureState](/api/staging/3.0.0/app/Main/Functional/Window/WindowRuntime/interfaces/InternalVideoPictureInPictureState/) — Defined in: src/Main/Functional/Window/WindowRuntime.ts:10
-- [IpcBindings](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/interfaces/IpcBindings/) — Defined in: src/Main/Functional/IPC/IpcBindings.ts:8
-- [KawaiLogArchiveContents](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveContents/) — Defined in: src/Main/Functional/Logging/LogArchive.ts:83
-- [KawaiLogArchiveCreator](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveCreator/) — Defined in: src/Main/Functional/Logging/LogArchive.ts:47
-- [KawaiLogArchiveLog](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveLog/) — Defined in: src/Main/Functional/Logging/LogArchive.ts:75
-- [KawaiLogArchiveSource](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveSource/) — Defined in: src/Main/Functional/Logging/LogArchive.ts:67
-- [LocalDistributionTest](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/LocalTesting/interfaces/LocalDistributionTest/) — Defined in: src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:4
-- [LogRepositoryState](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/interfaces/LogRepositoryState/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:54
-- [LogsIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/LogsIpc/InternalDeclarations/interfaces/LogsIpcDependencies/) — Defined in: src/Main/Functional/IPC/LogsIpc.ts:17
-- [LogViewerMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/LogViewerMessages/) — Defined in: src/Main/Functional/Localization/RendererMessages.ts:676
-- [ManagerResolver](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/interfaces/ManagerResolver/) — Defined in: src/Main/DependencyInjection/ManagerContainer.ts:12
-- [ManagerToken\](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/interfaces/ManagerToken/) — Defined in: src/Main/DependencyInjection/ManagerContainer.ts:2
-- [PagePictureInPicturePolicyInjectionOptions](/api/staging/3.0.0/app/Main/Inject/PagePictureInPicturePolicy/interfaces/PagePictureInPicturePolicyInjectionOptions/) — Defined in: src/Main/Inject/PagePictureInPicturePolicy.ts:4
-- [PagePictureInPicturePolicyOptions](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/InternalDeclarations/interfaces/PagePictureInPicturePolicyOptions/) — Defined in: src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:34
-- [PageVideoCandidate](/api/staging/3.0.0/app/Main/Inject/PictureInPictureVideo/interfaces/PageVideoCandidate/) — Defined in: src/Main/Inject/PictureInPictureVideo.ts:4
-- [ParsedVideoCandidate](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/ParsedVideoCandidate/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:22
-- [PendingCallbackRequest](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/InternalDeclarations/interfaces/PendingCallbackRequest/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:33
-- [PendingLogImport](/api/staging/3.0.0/app/Main/Functional/Logging/LogTypes/interfaces/PendingLogImport/) — Defined in: src/Main/Functional/Logging/LogTypes.ts:6
-- [PictureInPictureDomSubtitleOptions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureDomSubtitleOptions/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PictureInPictureSubtitles.d.ts:20
-- [PictureInPicturePointerActions](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureInput/interfaces/PictureInPicturePointerActions/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureInput.ts:24
-- [PictureInPictureSubtitleAlignment](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureSubtitleAlignment/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PictureInPictureSubtitles.d.ts:9
-- [PictureInPictureSubtitleController](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureSubtitleController/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PictureInPictureSubtitles.d.ts:2
-- [PictureInPictureSubtitleFrame](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/interfaces/PictureInPictureSubtitleFrame/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:15
-- [PictureInPictureVideoCandidate](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/PictureInPictureVideoCandidate/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:32
-- [PictureInPictureVisibilityTracker](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/interfaces/PictureInPictureVisibilityTracker/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:16
-- [PictureInPictureVisibilityWindow](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/interfaces/PictureInPictureVisibilityWindow/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:4
-- [PictureInPictureWindowEvents](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureEvents/interfaces/PictureInPictureWindowEvents/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureEvents.ts:5
-- [PluginActionRegistration](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/PluginActionRegistration/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:28
-- [PluginActionsAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginActionsAPI/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PluginAPI.d.ts:29
-- [PluginAppAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginAppAPI/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PluginAPI.d.ts:48
-- [PluginContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginContext/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:85
-- [PluginDefinition](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginDefinition/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:143
-- [PluginLifetime](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginLifetime/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PluginAPI.d.ts:41
-- [PluginManifest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginManifest/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:126
-- [PluginMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/InternalDeclarations/interfaces/PluginMetadata/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:68
-- [PluginNetworkAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginNetworkAPI/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PluginAPI.d.ts:24
-- [PluginRequestRegistration](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/PluginRequestRegistration/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:36
-- [PluginRuntimeState](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/InternalDeclarations/interfaces/PluginRuntimeState/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PluginAPI.d.ts:59
-- [PluginSettingsAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginSettingsAPI/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PluginAPI.d.ts:34
-- [PluginViewPanelDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginViewPanelDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:36
-- [PreferencesIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/PreferencesIpc/InternalDeclarations/interfaces/PreferencesIpcDependencies/) — Defined in: src/Main/Functional/IPC/PreferencesIpc.ts:21
-- [PreInitializedApplication](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPreInitialization/interfaces/PreInitializedApplication/) — Defined in: src/Main/Functional/App/ApplicationPreInitialization.ts:11
-- [PreparedBundleRegistration](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderRegistration/interfaces/PreparedBundleRegistration/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderRegistration.ts:31
-- [ProviderAppRegistration](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppRegistry/interfaces/ProviderAppRegistration/) — Defined in: src/Main/Functional/ExternalApps/ProviderAppRegistry.ts:15
-- [ProviderBridgeRequest](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/ProviderBridgeRequest/) — Defined in: src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1047
-- [ProviderCatalogContext](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/interfaces/ProviderCatalogContext/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:26
-- [ProviderDefinition](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderDefinition/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:187
-- [ProviderDownloadContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderDownloadContext/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:379
-- [ProviderDownloadDispatchResult](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderDownloads/interfaces/ProviderDownloadDispatchResult/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderDownloads.ts:9
-- [ProviderDownloadResult](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderDownloadResult/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:384
-- [ProviderFileDropDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderFileDropDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/DragDrop.d.ts:4
-- [ProviderIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/ProviderIpc/InternalDeclarations/interfaces/ProviderIpcDependencies/) — Defined in: src/Main/Functional/IPC/ProviderIpc.ts:7
-- [ProviderManifest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderManifest/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:150
-- [ProviderManifestPictureInPictureDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderManifestPictureInPictureDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:173
-- [ProviderMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderMetadata/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:194
-- [ProviderPagePolicy](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderPagePolicy/interfaces/ProviderPagePolicy/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:36
-- [ProviderPictureInPictureSession](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderPictureInPictureSession/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PictureInPictureSubtitles.d.ts:39
-- [ProviderRegistrationRegistry](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderRegistration/interfaces/ProviderRegistrationRegistry/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderRegistration.ts:19
-- [ProviderSettingListItem](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/InternalDeclarations/interfaces/ProviderSettingListItem/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:69
-- [ProviderSettingsDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderSettingsDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:134
-- [ProviderShortcutBindings](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderShortcuts/interfaces/ProviderShortcutBindings/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:5
-- [ProviderSiteHostHost](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSiteHost/interfaces/ProviderSiteHostHost/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:67
-- [RegisteredBundle](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredBundle/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:30
-- [RegisteredFileDrop](/api/staging/3.0.0/app/Main/Manager/DragDropManager/interfaces/RegisteredFileDrop/) — Defined in: src/Main/Manager/DragDropManager.ts:11
-- [RegisteredProvider](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredProvider/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:20
-- [RegisteredRuntimePlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredRuntimePlugin/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:42
-- [RendererMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/RendererMessages/) — Defined in: src/Main/Functional/Localization/RendererMessages.ts:1011
-- [ResolvedSiteAddress](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/ResolvedSiteAddress/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:78
-- [ScopedSiteContext](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ScopedSiteContext/interfaces/ScopedSiteContext/) — Defined in: src/Main/Functional/Bundle/Provider/ScopedSiteContext.ts:4
-- [ShortcutBinding](/api/staging/3.0.0/app/Main/Functional/Shortcut/ShortcutBinding/interfaces/ShortcutBinding/) — Defined in: src/Main/Functional/Shortcut/ShortcutBinding.ts:4
-- [ShortcutSource](/api/staging/3.0.0/app/Main/Functional/Shortcut/ShortcutBinding/interfaces/ShortcutSource/) — Defined in: src/Main/Functional/Shortcut/ShortcutBinding.ts:20
-- [ShortFormVideoDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ShortFormVideoDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ShortFormVideo.d.ts:36
-- [ShortFormVideoPublisher](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ShortFormVideoPublisher/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ShortFormVideo.d.ts:22
-- [SingletonRegistration\](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/InternalDeclarations/interfaces/SingletonRegistration/) — Defined in: src/Main/DependencyInjection/ManagerContainer.ts:21
-- [SiteActions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteActions/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:98
-- [SiteActionShortcutDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteActionShortcutDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:54
-- [SiteAddressDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteAddressDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:189
-- [SiteBrowser](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteBrowser/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:114
-- [SiteBrowserIdentityOptions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteBrowserIdentityOptions/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:103
-- [SiteContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteContext/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:189
-- [SiteCookieClearOptions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteCookieClearOptions/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:86
-- [SiteCookieMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteCookieMetadata/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:74
-- [SiteCookieQuery](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteCookieQuery/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:81
-- [SiteCookieStore](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteCookieStore/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:91
-- [SiteExternalBrowser](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteExternalBrowser/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:67
-- [SiteIsolationDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteIsolationDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:148
-- [SiteLocaleContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLocaleContext/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:180
-- [SiteLocaleDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLocaleDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:139
-- [SiteLogger](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLogger/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:169
-- [SiteMenuDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteMenuDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:11
-- [SitePageInjection](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SitePageInjection/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:130
-- [SitePagePipeline](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SitePagePipeline/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:150
-- [SitePictureInPictureDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SitePictureInPictureDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:158
-- [SiteRequestDetails](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteRequestDetails/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:270
-- [SiteRequestRedirect](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteRequestRedirect/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:279
-- [SiteRuntimeProfile](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/SiteRuntimeProfile/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:54
-- [SiteShortcutDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteShortcutDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:47
-- [SiteSurfaceEvents](/api/staging/3.0.0/app/Main/Functional/Window/SiteSurfaceEvents/interfaces/SiteSurfaceEvents/) — Defined in: src/Main/Functional/Window/SiteSurfaceEvents.ts:7
-- [SiteViewer](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteViewer/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:119
-- [SocialIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/SocialIpc/InternalDeclarations/interfaces/SocialIpcDependencies/) — Defined in: src/Main/Functional/IPC/SocialIpc.ts:7
-- [StandardVideoLocation](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/interfaces/StandardVideoLocation/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:59
-- [StoredDevelopmentProject](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/interfaces/StoredDevelopmentProject/) — Defined in: src/Main/Functional/Bundle/BundleDevelopment.ts:17
-- [StoredVideoLibraryState](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/interfaces/StoredVideoLibraryState/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:47
-- [SubtitleOperation](/api/staging/3.0.0/app/Main/Inject/PictureInPictureSubtitles/InternalDeclarations/interfaces/SubtitleOperation/) — Defined in: src/Main/Inject/PictureInPictureSubtitles.ts:5
-- [SupportedBrowser](/api/staging/3.0.0/app/Main/Platform/Browsers/interfaces/SupportedBrowser/) — Defined in: src/Main/Platform/Browsers.ts:17
-- [UnifiedPictureInPictureState](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/UnifiedPictureInPictureState/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:44
-- [UpdateInstallLifecycle](/api/staging/3.0.0/app/Main/Functional/Update/UpdateInstallation/interfaces/UpdateInstallLifecycle/) — Defined in: src/Main/Functional/Update/UpdateInstallation.ts:2
-- [UpdateLogger](/api/staging/3.0.0/app/Main/Platform/UpdateLogger/interfaces/UpdateLogger/) — Defined in: src/Main/Platform/UpdateLogger.ts:2
-- [UpdatesIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/UpdatesIpc/InternalDeclarations/interfaces/UpdatesIpcDependencies/) — Defined in: src/Main/Functional/IPC/UpdatesIpc.ts:6
-- [VideoBrowserMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/VideoBrowserMessages/) — Defined in: src/Main/Functional/Localization/RendererMessages.ts:910
-- [VideoControllerHost](/api/staging/3.0.0/app/Main/Functional/Video/VideoController/interfaces/VideoControllerHost/) — Defined in: src/Main/Functional/Video/VideoController.ts:34
-- [VideoEffectDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/VideoEffectDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/VideoEffects.d.ts:8
-- [VideoEffectsAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/VideoEffectsAPI/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/VideoEffects.d.ts:26
-- [VideoIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/VideoIpc/InternalDeclarations/interfaces/VideoIpcDependencies/) — Defined in: src/Main/Functional/IPC/VideoIpc.ts:11
-- [VideoLibraryMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/VideoLibraryMessages/) — Defined in: src/Main/Functional/Localization/RendererMessages.ts:978
-- [VideoMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/VideoMessages/) — Defined in: src/Main/Functional/Localization/RendererMessages.ts:812
-- [VideoPlaybackHost](/api/staging/3.0.0/app/Main/Functional/Video/VideoPlaybackRuntime/interfaces/VideoPlaybackHost/) — Defined in: src/Main/Functional/Video/VideoPlaybackRuntime.ts:14
-- [ViewerControllerHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerController/interfaces/ViewerControllerHost/) — Defined in: src/Main/Functional/Viewer/ViewerController.ts:43
-- [ViewerDiagnosticsHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerDiagnostics/interfaces/ViewerDiagnosticsHost/) — Defined in: src/Main/Functional/Viewer/ViewerDiagnostics.ts:20
-- [ViewerInputHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerInput/interfaces/ViewerInputHost/) — Defined in: src/Main/Functional/Viewer/ViewerInput.ts:11
-- [ViewerLifecycleHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerLifecycle/interfaces/ViewerLifecycleHost/) — Defined in: src/Main/Functional/Viewer/ViewerLifecycle.ts:15
-- [ViewerPictureInPictureHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerPictureInPicture/interfaces/ViewerPictureInPictureHost/) — Defined in: src/Main/Functional/Viewer/ViewerPictureInPicture.ts:48
-- [ViewerRuntime](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerRuntime/interfaces/ViewerRuntime/) — Defined in: src/Main/Functional/Viewer/ViewerRuntime.ts:13
-- [ViewerWindowEvents](/api/staging/3.0.0/app/Main/Functional/Window/ViewerWindowEvents/interfaces/ViewerWindowEvents/) — Defined in: src/Main/Functional/Window/ViewerWindowEvents.ts:6
-- [WebContentsViewTransferOptions](/api/staging/3.0.0/app/Main/Functional/Window/WebContentsViewTransfer/interfaces/WebContentsViewTransferOptions/) — Defined in: src/Main/Functional/Window/WebContentsViewTransfer.ts:7
-- [WebExtensionActionDefinition](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionActionDefinition/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:13
-- [WebExtensionBridgeOptions](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/interfaces/WebExtensionBridgeOptions/) — Defined in: src/Main/Functional/ExternalApps/WebExtensionBridge.ts:61
-- [WebExtensionContextItem](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionContextItem/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:36
-- [WebExtensionDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:74
-- [WebExtensionInvocation](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionInvocation/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:102
-- [WebExtensionIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/WebExtensionIpc/InternalDeclarations/interfaces/WebExtensionIpcDependencies/) — Defined in: src/Main/Functional/IPC/WebExtensionIpc.ts:7
-- [WebExtensionItem](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionItem/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:27
-- [WebExtensionLabel](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionLabel/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:6
-- [WebExtensionMenu](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionMenu/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:41
-- [WebExtensionProvider](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/WebExtensionProvider/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:91
-- [WebExtensionResult](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionResult/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:111
-- [WebExtensionSetting](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionSetting/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/WebExtension.d.ts:20
-- [WindowInputBindings](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/interfaces/WindowInputBindings/) — Defined in: src/Main/Functional/Window/WindowInput.ts:138
-- [WindowInputState](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/interfaces/WindowInputState/) — Defined in: src/Main/Functional/Window/WindowInput.ts:25
-- [WindowIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/WindowIpc/InternalDeclarations/interfaces/WindowIpcDependencies/) — Defined in: src/Main/Functional/IPC/WindowIpc.ts:8
-- [WindowsAuthenticodeIdentity](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/interfaces/WindowsAuthenticodeIdentity/) — Defined in: src/Main/Platform/Windows/UpdateSignature.ts:14
-- [WindowsSignatureInspection](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/interfaces/WindowsSignatureInspection/) — Defined in: src/Main/Platform/Windows/UpdateSignature.ts:30
-- [WindowsSignatureUpdater](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/interfaces/WindowsSignatureUpdater/) — Defined in: src/Main/Platform/Windows/UpdateSignature.ts:8
+- [ActiveExternalLogin](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/interfaces/ActiveExternalLogin/) — Describes the active external login contract.
+- [ActivePlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/ActivePlugin/) — Captured instance and its independently revocable authority.
+- [ActiveSubtitles](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/InternalDeclarations/interfaces/ActiveSubtitles/) — One controller and its frame-scoped cleanup boundary.
+- [ApplicationIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/ApplicationIpc/InternalDeclarations/interfaces/ApplicationIpcDependencies/) — Dependencies used by application IPC only.
+- [ApplicationManagerOptions](/api/staging/3.0.0/app/Main/DependencyInjection/ApplicationManagers/interfaces/ApplicationManagerOptions/) — Describes the application manager options contract.
+- [ApplicationUpdateSignal](/api/staging/3.0.0/app/Main/Functional/Update/ApplicationUpdates/interfaces/ApplicationUpdateSignal/) — Describes the application update signal contract.
+- [AppMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/AppMessages/) — Describes the app messages contract.
+- [AuthorizedBridgeRequest](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/AuthorizedBridgeRequest/) — Immutable authorization snapshot captured before provider operations.
+- [Binding](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/InternalDeclarations/interfaces/Binding/) — Durable binding to one approved development environment, never sent to Renderer.
+- [BridgeRequestContext](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/BridgeRequestContext/) — Transport lifetime shared by one authenticated request and its consent operation.
+- [BridgeState](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/BridgeState/) — Describes the bridge state contract.
+- [BrowserClient](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/BrowserClient/) — Independent authorization for one browser installation/profile.
+- [BrowserDataTarget](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/BrowserDataTarget/) — Describes the browser data target contract.
+- [BundleBrowserProfileDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleBrowserProfileDescriptor/) — A persistent browser profile declared by one Bundle.
+- [BundleDefinition](/api/staging/3.0.0/app/Main/Manager/ProviderManager/InternalDeclarations/interfaces/BundleDefinition/) — The only installable extension unit. A Bundle must contain one or more Providers. Bundle-level Plugins may be global or filtered with providerIds.
+- [BundleLocaleDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleLocaleDescriptor/) — Describes the bundle locale descriptor contract.
+- [BundleManifest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleManifest/) — Filesystem metadata stored at the root of an installable Bundle.
+- [BundlesIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/BundlesIpc/InternalDeclarations/interfaces/BundlesIpcDependencies/) — Dependencies used by bundles IPC only.
+- [BundleUpdateContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleUpdateContext/) — Values provided to a trusted Bundle update resolver when Update is clicked.
+- [CapabilityRegistry](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/CapabilityRegistry/) — Share contracts, never concrete Provider or Plugin class references.
+- [CapabilityToken\](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/CapabilityToken/) — A versioned, typed contract shared within one active Provider instance.
+- [ClientPresence](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/interfaces/ClientPresence/) — Describes the client presence contract.
+- [ConnectionPageLabels](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionPage/interfaces/ConnectionPageLabels/) — Copy supplied by the app locale, with English fallback for standalone bridges.
+- [DataIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/DataIpc/InternalDeclarations/interfaces/DataIpcDependencies/) — Dependencies used by data IPC only.
+- [DetachableWindowSurfaceOptions](/api/staging/3.0.0/app/Main/Functional/Window/DetachableWindowSurface/interfaces/DetachableWindowSurfaceOptions/) — App-owned renderer configuration, independent of its feature's IPC or state.
+- [DevelopmentConnectionAuthority](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/interfaces/DevelopmentConnectionAuthority/) — Authenticated development transport callbacks supplied by application composition.
+- [DevelopmentProjectRuntime](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/interfaces/DevelopmentProjectRuntime/) — Describes the development project runtime contract.
+- [DiscordPresence](/api/staging/3.0.0/app/Main/Functional/Social/DiscordPresence/interfaces/DiscordPresence/) — Lifecycle owned by SocialManager; no RPC client is exposed to Views.
+- [Disposable](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/Disposable/) — A resource registration whose dispose() releases owned listeners, timers or other handles. Implementations should tolerate repeated disposal.
+- [DistributionRecord](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Repository/interfaces/DistributionRecord/) — Cached public presentation; intentionally separate from authenticated handshake icons and permissions.
+- [EnterUnifiedPictureInPictureOptions](/api/staging/3.0.0/app/Main/Inject/UnifiedPictureInPicturePage/InternalDeclarations/interfaces/EnterUnifiedPictureInPictureOptions/) — Describes the enter unified picture in picture options contract.
+- [Entry](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppRegistry/InternalDeclarations/interfaces/Entry/) — One app declaration with independently owned Provider protocol implementations.
+- [ExternalAppAction](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppAction/) — An adapter-owned function, with no built-in media/download semantics.
+- [ExternalAppAdapter](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppAdapter/) — App-supplied integration. Kawaikara never evaluates remotely downloaded adapter JavaScript.
+- [ExternalAppCallback](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppCallback/) — Per-invocation callback capability. Never persist or expose it to a renderer.
+- [ExternalAppCallbackLogger](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/interfaces/ExternalAppCallbackLogger/) — Minimal scoped logger surface required by the callback receiver.
+- [ExternalAppCallbackOptions](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/interfaces/ExternalAppCallbackOptions/) — Invocation-scoped resources and app-specific callback behavior.
+- [ExternalAppCookie](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppCookie/) — Cookie snapshot returned only to an approved app over its authenticated transport.
+- [ExternalAppDecision](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppPermissions/InternalDeclarations/interfaces/ExternalAppDecision/) — Internal prompt result; undefined is cancellation, while an empty grant list is explicit approval.
+- [ExternalAppDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppDescriptor/) — Registration declaration supplied by an external app's trusted transport adapter.
+- [ExternalAppHost](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppHost/) — Host API given to adapter functions; every call enforces current registration/grants.
+- [ExternalAppIcon](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppIconCache/interfaces/ExternalAppIcon/) — PNG-only wire payload, at most 32 KiB; never accept remote URLs or executable SVG.
+- [ExternalAppInfo](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppInfo/) — Public installation and registration snapshot, without native paths or secret data.
+- [ExternalAppIntegration](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppIntegration/) — Provider-owned adapter for an external application's protocol. The host supplies discovery, native launch, callbacks and resource permissions. Only code shipped in the loaded Bundle implements this contract; manifests never supply executable code.
+- [ExternalAppLaunchContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppLaunchContext/) — Permission-checked resources available while preparing an application handoff.
+- [ExternalAppPermission](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppPermission/) — One independently approvable resource access declaration supplied by an adapter.
+- [ExternalAppRequest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppRequest/) — Opaque adapter-owned call; the manager does not interpret application parameters.
+- [ExternalAppResource](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppResource/) — Trusted invocation source, selected by Kawaikara rather than app-controlled parameters.
+- [ExternalApps](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalApps/) — Narrow Provider-facing facade, with no registration, installer or executable authority.
+- [ExternalFullscreenMonitor](/api/staging/3.0.0/app/Main/Platform/FullscreenMonitor/interfaces/ExternalFullscreenMonitor/) — Monitors platform fullscreen state without exposing platform details to callers.
+- [ExternalLogGroupMetadata](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/interfaces/ExternalLogGroupMetadata/) — Describes an external log group metadata document.
+- [ExternalLoginOptions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalLoginOptions/) — Describes the external login options contract.
+- [ExternalLoginViewData](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/interfaces/ExternalLoginViewData/) — Describes the external login view data contract.
+- [ExternalOpenRequest](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/interfaces/ExternalOpenRequest/) — Describes the external open request contract.
+- [FileReadOptions](/api/staging/3.0.0/app/Main/Functional/Files/FileRead/interfaces/FileReadOptions/) — Constraints for reading untrusted local files. Schema and text encoding stay with the caller.
+- [Grant](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/Grant/) — One desktop-approved origin and operation scope.
+- [InitializedApplication](/api/staging/3.0.0/app/Main/Functional/App/ApplicationInitialization/interfaces/InitializedApplication/) — Describes the initialized application contract.
+- [InspectedBundle](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedBundle/) — Describes the inspected bundle contract.
+- [InspectedPlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedPlugin/) — Describes the inspected plugin contract.
+- [InspectedProvider](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedProvider/) — Describes the inspected provider contract.
+- [InstalledExternalApplication](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/interfaces/InstalledExternalApplication/) — Installed native application metadata, without product-specific discovery paths.
+- [InternalVideoPictureInPictureState](/api/staging/3.0.0/app/Main/Functional/Window/WindowRuntime/interfaces/InternalVideoPictureInPictureState/) — Describes the internal video picture in picture state contract.
+- [IpcBindings](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/interfaces/IpcBindings/) — Registration scope that keeps cleanup alongside the resource it owns.
+- [KawaiLogArchiveContents](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveContents/) — Describes the safely validated contents of a Kawai log archive.
+- [KawaiLogArchiveCreator](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveCreator/) — Describes metadata identifying the application that creates an archive.
+- [KawaiLogArchiveLog](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveLog/) — Describes one safely validated log read from an archive.
+- [KawaiLogArchiveSource](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/interfaces/KawaiLogArchiveSource/) — Describes one source log captured in an archive.
+- [LocalDistributionTest](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/LocalTesting/interfaces/LocalDistributionTest/) — One explicit loopback fixture replaces a single Provider-declared app source for this process.
+- [LogRepositoryState](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/interfaces/LogRepositoryState/) — Mutable per-session repository cache owned by LoggingManager; no event or transport state.
+- [LogsIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/LogsIpc/InternalDeclarations/interfaces/LogsIpcDependencies/) — Dependencies used by logs IPC only.
+- [LogViewerMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/LogViewerMessages/) — Describes the log viewer messages contract.
+- [ManagerResolver](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/interfaces/ManagerResolver/) — Describes the manager resolver contract.
+- [ManagerToken\](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/interfaces/ManagerToken/) — Describes the manager token contract.
+- [PagePictureInPicturePolicyInjectionOptions](/api/staging/3.0.0/app/Main/Inject/PagePictureInPicturePolicy/interfaces/PagePictureInPicturePolicyInjectionOptions/) — Describes the page picture in picture policy injection options contract.
+- [PagePictureInPicturePolicyOptions](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/InternalDeclarations/interfaces/PagePictureInPicturePolicyOptions/) — Describes the page picture in picture policy options contract.
+- [PageVideoCandidate](/api/staging/3.0.0/app/Main/Inject/PictureInPictureVideo/interfaces/PageVideoCandidate/) — Describes the page video candidate contract.
+- [ParsedVideoCandidate](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/ParsedVideoCandidate/) — Describes the parsed video candidate contract.
+- [PendingCallbackRequest](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/InternalDeclarations/interfaces/PendingCallbackRequest/) — Authentication and acknowledgment state for one launched request.
+- [PendingLogImport](/api/staging/3.0.0/app/Main/Functional/Logging/LogTypes/interfaces/PendingLogImport/) — Describes a staged native file-picker selection.
+- [PictureInPictureDomSubtitleOptions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureDomSubtitleOptions/) — Optional convenience adapter for DOM captions; custom controllers need not use it.
+- [PictureInPicturePointerActions](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureInput/interfaces/PictureInPicturePointerActions/) — Semantic operations requested by native pointer input.
+- [PictureInPictureSubtitleAlignment](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureSubtitleAlignment/) — Provider-owned placement; omitted axes retain the App's default alignment.
+- [PictureInPictureSubtitleController](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureSubtitleController/) — A Provider-owned adapter, created once per active PiP player frame.
+- [PictureInPictureSubtitleFrame](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/interfaces/PictureInPictureSubtitleFrame/) — Minimal frame contract, also usable by lifecycle tests without Electron.
+- [PictureInPictureVideoCandidate](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/PictureInPictureVideoCandidate/) — Describes the picture in picture video candidate contract.
+- [PictureInPictureVisibilityTracker](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/interfaces/PictureInPictureVisibilityTracker/) — App-owned visibility subscription; no DOM hover/focus can override it.
+- [PictureInPictureVisibilityWindow](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/interfaces/PictureInPictureVisibilityWindow/) — Minimal native window state shared by internal and Provider PiP.
+- [PictureInPictureWindowEvents](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureEvents/interfaces/PictureInPictureWindowEvents/) — Lifecycle decisions supplied by the owner of the PiP session.
+- [PluginActionRegistration](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/PluginActionRegistration/) — An action belongs to exactly one active Plugin.
+- [PluginActionsAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginActionsAPI/) — Explicit namespaced action IDs; duplicate owners are rejected.
+- [PluginAppAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginAppAPI/) — Narrow services; not an Electron BrowserWindow or App attachment target.
+- [PluginContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginContext/) — Describes the plugin context contract.
+- [PluginDefinition](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginDefinition/) — Describes the plugin definition contract.
+- [PluginLifetime](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginLifetime/) — App revokes authority before asynchronous Plugin cleanup.
+- [PluginManifest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginManifest/) — Filesystem metadata owned by one Plugin directory.
+- [PluginMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/InternalDeclarations/interfaces/PluginMetadata/) — Describes the plugin metadata contract.
+- [PluginNetworkAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginNetworkAPI/) — App-managed request hooks. Higher priority runs first; cancellation always wins.
+- [PluginRequestRegistration](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/PluginRequestRegistration/) — Stable, synchronous request policy descriptor.
+- [PluginRuntimeState](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/InternalDeclarations/interfaces/PluginRuntimeState/) — Actual execution state is independent from the persisted desired state.
+- [PluginSettingsAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginSettingsAPI/) — Persisted settings declared by this Plugin, including effective defaults.
+- [PluginViewPanelDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginViewPanelDescriptor/) — Describes the plugin view panel descriptor contract.
+- [PreferencesIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/PreferencesIpc/InternalDeclarations/interfaces/PreferencesIpcDependencies/) — Dependencies used by preferences IPC only.
+- [PreInitializedApplication](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPreInitialization/interfaces/PreInitializedApplication/) — Describes the pre initialized application contract.
+- [PreparedBundleRegistration](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderRegistration/interfaces/PreparedBundleRegistration/) — Fully validated data; only the manager commits it to the live registry.
+- [ProviderAppRegistration](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppRegistry/interfaces/ProviderAppRegistration/) — Validated Provider ownership inputs supplied by Bundle registration.
+- [ProviderBridgeRequest](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/ProviderBridgeRequest/) — Provider resolution belongs to the same catalog snapshot as its authority.
+- [ProviderCatalogContext](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/interfaces/ProviderCatalogContext/) — Read-only data required to project registry state for application consumers.
+- [ProviderDefinition](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderDefinition/) — One Provider directory and the code loaded from its manifest entry.
+- [ProviderDownloadContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderDownloadContext/) — Services supplied to static download handlers without activating a viewer.
+- [ProviderDownloadDispatchResult](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderDownloads/interfaces/ProviderDownloadDispatchResult/) — Host-resolved installation source; Provider return values cannot override it.
+- [ProviderDownloadResult](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderDownloadResult/) — Provider-selected application and the outcome used by the desktop's setup UI.
+- [ProviderFileDropDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderFileDropDescriptor/) — Declarative routing; matching must not instantiate or navigate a Provider.
+- [ProviderIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/ProviderIpc/InternalDeclarations/interfaces/ProviderIpcDependencies/) — Dependencies used by provider IPC only.
+- [ProviderManifest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderManifest/) — Filesystem metadata owned by one Provider directory.
+- [ProviderManifestPictureInPictureDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderManifestPictureInPictureDescriptor/) — Manifest-owned PiP switch. Site-specific behavior belongs in @provider().
+- [ProviderMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderMetadata/) — Describes the provider metadata contract.
+- [ProviderPagePolicy](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderPagePolicy/interfaces/ProviderPagePolicy/) — Installed policy operations owned by one Provider activation.
+- [ProviderPictureInPictureSession](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderPictureInPictureSession/) — App-owned, frame-scoped capabilities. No Electron or remote-page DOM handles.
+- [ProviderRegistrationRegistry](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderRegistration/interfaces/ProviderRegistrationRegistry/) — Read-only registration state used to validate an entire Bundle before commit.
+- [ProviderSettingListItem](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/InternalDeclarations/interfaces/ProviderSettingListItem/) — Describes the provider setting list item contract.
+- [ProviderSettingsDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderSettingsDescriptor/) — Describes the provider settings descriptor contract.
+- [ProviderShortcutBindings](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderShortcuts/interfaces/ProviderShortcutBindings/) — Bindings grouped so composition can preserve action precedence over Provider selection.
+- [ProviderSiteHostHost](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSiteHost/interfaces/ProviderSiteHostHost/) — Capabilities used by ProviderSiteHost; values are resolved from their owner at dispatch time.
+- [RegisteredBundle](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredBundle/) — Describes the registered bundle contract.
+- [RegisteredFileDrop](/api/staging/3.0.0/app/Main/Manager/DragDropManager/interfaces/RegisteredFileDrop/) — One installed Provider's declarative file-drop route.
+- [RegisteredProvider](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredProvider/) — Describes the registered provider contract.
+- [RegisteredRuntimePlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredRuntimePlugin/) — Describes the registered runtime plugin contract.
+- [RendererMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/RendererMessages/) — Describes the renderer messages contract.
+- [ResolvedSiteAddress](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/ResolvedSiteAddress/) — Describes the resolved site address contract.
+- [ScopedSiteContext](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ScopedSiteContext/interfaces/ScopedSiteContext/) — Provider capabilities whose authority can be revoked before async teardown.
+- [ShortcutBinding](/api/staging/3.0.0/app/Main/Functional/Shortcut/ShortcutBinding/interfaces/ShortcutBinding/) — A feature-owned action exposed to the generic shortcut dispatcher.
+- [ShortcutSource](/api/staging/3.0.0/app/Main/Functional/Shortcut/ShortcutBinding/interfaces/ShortcutSource/) — Supplies live definitions and input routing without exposing feature managers.
+- [ShortFormVideoDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ShortFormVideoDescriptor/) — Standard short-form capabilities understood by Kawaikara. Providers expose these once and the app supplies local/PiP shortcuts and preference storage.
+- [ShortFormVideoPublisher](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ShortFormVideoPublisher/) — Describes the short form video publisher contract.
+- [SingletonRegistration\](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/InternalDeclarations/interfaces/SingletonRegistration/) — Describes the singleton registration contract.
+- [SiteActions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteActions/) — Describes the site actions contract.
+- [SiteActionShortcutDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteActionShortcutDescriptor/) — Describes the site action shortcut descriptor contract.
+- [SiteAddressDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteAddressDescriptor/) — Describes the site address descriptor contract.
+- [SiteBrowser](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteBrowser/) — Describes the site browser contract.
+- [SiteBrowserIdentityOptions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteBrowserIdentityOptions/) — Describes the site browser identity options contract.
+- [SiteContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteContext/) — Describes the site context contract.
+- [SiteCookieClearOptions](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteCookieClearOptions/) — Describes the site cookie clear options contract.
+- [SiteCookieMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteCookieMetadata/) — Describes the site cookie metadata contract.
+- [SiteCookieQuery](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteCookieQuery/) — Describes the site cookie query contract.
+- [SiteCookieStore](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteCookieStore/) — Describes the site cookie store contract.
+- [SiteExternalBrowser](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteExternalBrowser/) — Describes the site external browser contract.
+- [SiteIsolationDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteIsolationDescriptor/) — Describes the site isolation descriptor contract.
+- [SiteLocaleContext](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLocaleContext/) — Describes the site locale context contract.
+- [SiteLocaleDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLocaleDescriptor/) — Describes the site locale descriptor contract.
+- [SiteLogger](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLogger/) — Describes the site logger contract.
+- [SiteMenuDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteMenuDescriptor/) — Describes the site menu descriptor contract.
+- [SitePageInjection](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SitePageInjection/) — Describes the site page injection contract.
+- [SitePagePipeline](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SitePagePipeline/) — Application-owned page pipeline. It centralizes document lifecycle retries, frame traversal, failure isolation, diagnostics, and teardown for Providers.
+- [SitePictureInPictureDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SitePictureInPictureDescriptor/) — Describes the site picture in picture descriptor contract.
+- [SiteRequestDetails](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteRequestDetails/) — Describes the site request details contract.
+- [SiteRequestRedirect](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteRequestRedirect/) — Describes the site request redirect contract.
+- [SiteRuntimeProfile](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/SiteRuntimeProfile/) — Describes the site runtime profile contract.
+- [SiteShortcutDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteShortcutDescriptor/) — Describes the site shortcut descriptor contract.
+- [SiteSurfaceEvents](/api/staging/3.0.0/app/Main/Functional/Window/SiteSurfaceEvents/interfaces/SiteSurfaceEvents/) — Provider policies and state transitions needed by site event adapters.
+- [SiteViewer](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteViewer/) — Describes the site viewer contract.
+- [SocialIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/SocialIpc/InternalDeclarations/interfaces/SocialIpcDependencies/) — Dependencies used by social IPC only.
+- [StandardVideoLocation](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/interfaces/StandardVideoLocation/) — Describes the standard video location contract.
+- [StoredDevelopmentProject](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/interfaces/StoredDevelopmentProject/) — Describes the stored development project contract.
+- [StoredVideoLibraryState](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/interfaces/StoredVideoLibraryState/) — Describes the stored video library state contract.
+- [SubtitleOperation](/api/staging/3.0.0/app/Main/Inject/PictureInPictureSubtitles/InternalDeclarations/interfaces/SubtitleOperation/) — Serializable operations for one frame-scoped DOM adapter.
+- [SupportedBrowser](/api/staging/3.0.0/app/Main/Platform/Browsers/interfaces/SupportedBrowser/) — Public browser choice without native executable or profile paths.
+- [UnifiedPictureInPictureState](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/UnifiedPictureInPictureState/) — Describes the unified picture in picture state contract.
+- [UpdateInstallLifecycle](/api/staging/3.0.0/app/Main/Functional/Update/UpdateInstallation/interfaces/UpdateInstallLifecycle/) — Defines reversible work performed immediately before handing off to the installer.
+- [UpdateLogger](/api/staging/3.0.0/app/Main/Platform/UpdateLogger/interfaces/UpdateLogger/) — Logging surface for native update verification.
+- [UpdatesIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/UpdatesIpc/InternalDeclarations/interfaces/UpdatesIpcDependencies/) — Dependencies used by updates IPC only.
+- [VideoBrowserMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/VideoBrowserMessages/) — Describes the video browser messages contract.
+- [VideoControllerHost](/api/staging/3.0.0/app/Main/Functional/Video/VideoController/interfaces/VideoControllerHost/) — Capabilities used by VideoController; values are resolved from their owner at dispatch time.
+- [VideoEffectDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/VideoEffectDescriptor/) — Trusted Bundle descriptor executed beside the source video, never across frame IPC.
+- [VideoEffectsAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/VideoEffectsAPI/) — App checks technical support and owns quiet fallback and lifecycle, not content kinds.
+- [VideoIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/VideoIpc/InternalDeclarations/interfaces/VideoIpcDependencies/) — Dependencies used by video IPC only.
+- [VideoLibraryMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/VideoLibraryMessages/) — Describes the video library messages contract.
+- [VideoMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/VideoMessages/) — Describes the video messages contract.
+- [VideoPlaybackHost](/api/staging/3.0.0/app/Main/Functional/Video/VideoPlaybackRuntime/interfaces/VideoPlaybackHost/) — Window operations required by the playback runtime, independent of ViewerRuntime.
+- [ViewerControllerHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerController/interfaces/ViewerControllerHost/) — Capabilities used by ViewerController; values are resolved from their owner at dispatch time.
+- [ViewerDiagnosticsHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerDiagnostics/interfaces/ViewerDiagnosticsHost/) — Capabilities used by ViewerDiagnostics; values are resolved from their owner at dispatch time.
+- [ViewerInputHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerInput/interfaces/ViewerInputHost/) — Capabilities used by ViewerInput; values are resolved from their owner at dispatch time.
+- [ViewerLifecycleHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerLifecycle/interfaces/ViewerLifecycleHost/) — Capabilities used by ViewerLifecycle; values are resolved from their owner at dispatch time.
+- [ViewerPictureInPictureHost](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerPictureInPicture/interfaces/ViewerPictureInPictureHost/) — Capabilities used by ViewerPictureInPicture; values are resolved from their owner at dispatch time.
+- [ViewerRuntime](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerRuntime/interfaces/ViewerRuntime/) — Explicit feature owners, assembled once at application startup.
+- [ViewerWindowEvents](/api/staging/3.0.0/app/Main/Functional/Window/ViewerWindowEvents/interfaces/ViewerWindowEvents/) — State transitions requested by the viewer's native lifecycle.
+- [WebContentsViewTransferOptions](/api/staging/3.0.0/app/Main/Functional/Window/WebContentsViewTransfer/interfaces/WebContentsViewTransferOptions/) — Describes the web contents view transfer options contract.
+- [WebExtensionActionDefinition](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionActionDefinition/) — Metadata describing an action implemented by the desktop.
+- [WebExtensionBridgeOptions](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/interfaces/WebExtensionBridgeOptions/) — Desktop dependencies, kept separate from the transport for tests and reuse.
+- [WebExtensionContextItem](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionContextItem/) — Browser-native menu declaration in display order.
+- [WebExtensionDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionDescriptor/) — App-published contract; no catalog or site behavior is bundled in the extension.
+- [WebExtensionInvocation](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionInvocation/) — Desktop-only request delivered to a third-party Provider handler.
+- [WebExtensionIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/WebExtensionIpc/InternalDeclarations/interfaces/WebExtensionIpcDependencies/) — Dependencies used by webextension IPC only.
+- [WebExtensionItem](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionItem/) — Provider-owned menu presentation.
+- [WebExtensionLabel](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionLabel/) — Plain-text browser label; manifest titles may reference %locale.message.key%.
+- [WebExtensionMenu](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionMenu/) — Declarative DOM descriptor interpreted by the generic browser adapter.
+- [WebExtensionProvider](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/WebExtensionProvider/) — Serialized Provider descriptor available without activating its viewer.
+- [WebExtensionResult](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionResult/) — Supported browser effects returned by a desktop action.
+- [WebExtensionSetting](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionSetting/) — Provider-declared boolean setting rendered by the adapter.
+- [WindowInputBindings](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/interfaces/WindowInputBindings/) — Supplies state and actions without exposing ViewerRuntime to the adapter.
+- [WindowInputState](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/interfaces/WindowInputState/) — Live window state used to interpret a key without retaining stale UI state.
+- [WindowIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/WindowIpc/InternalDeclarations/interfaces/WindowIpcDependencies/) — Dependencies used by window IPC only.
+- [WindowsAuthenticodeIdentity](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/interfaces/WindowsAuthenticodeIdentity/) — Describes one Authenticode identity returned by PowerShell.
+- [WindowsSignatureInspection](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/interfaces/WindowsSignatureInspection/) — Describes both sides of a Windows signer-continuity check.
+- [WindowsSignatureUpdater](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/interfaces/WindowsSignatureUpdater/) — Describes the Windows updater surface that exposes signature verification.
 
 ## Functions
 
-- [activateApplication()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/activateApplication/) — Defined in: src/Main/Platform/Darwin/Presentation.ts:18
-- [activateApplication()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/activateApplication/) — Defined in: src/Main/Platform/Linux/Presentation.ts:7
-- [activateApplication()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/activateApplication/) — Defined in: src/Main/Platform/Windows/Presentation.ts:7
-- [alignmentDuration()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/functions/alignmentDuration/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts:39
-- [applicationPickerOptions()](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/functions/applicationPickerOptions/) — Defined in: src/Main/Platform/ExternalApplication.ts:129
-- [applyViewerAlwaysOnTop()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/applyViewerAlwaysOnTop/) — Defined in: src/Main/Platform/Darwin/Presentation.ts:83
-- [applyViewerAlwaysOnTop()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/applyViewerAlwaysOnTop/) — Defined in: src/Main/Platform/Linux/Presentation.ts:50
-- [applyViewerAlwaysOnTop()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/applyViewerAlwaysOnTop/) — Defined in: src/Main/Platform/Windows/Presentation.ts:50
-- [attachVideoPictureInPictureDrag()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/functions/attachVideoPictureInPictureDrag/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts:114
-- [attachWindowSurface()](/api/staging/3.0.0/app/Main/Functional/Window/WindowSurfaceHost/functions/attachWindowSurface/) — Defined in: src/Main/Functional/Window/WindowSurfaceHost.ts:4
-- [bindAppSurfaceEvents()](/api/staging/3.0.0/app/Main/Functional/Window/ViewerWindowEvents/functions/bindAppSurfaceEvents/) — Defined in: src/Main/Functional/Window/ViewerWindowEvents.ts:66
-- [bindDevToolsBoundsEvents()](/api/staging/3.0.0/app/Main/Functional/Window/WindowLifecycleEvents/functions/bindDevToolsBoundsEvents/) — Defined in: src/Main/Functional/Window/WindowLifecycleEvents.ts:61
-- [bindPictureInPictureContentFocus()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureFocus/functions/bindPictureInPictureContentFocus/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureFocus.ts:13
-- [bindPictureInPictureWindowEvents()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureEvents/functions/bindPictureInPictureWindowEvents/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureEvents.ts:32
-- [bindSiteSurfaceEvents()](/api/staging/3.0.0/app/Main/Functional/Window/SiteSurfaceEvents/functions/bindSiteSurfaceEvents/) — Defined in: src/Main/Functional/Window/SiteSurfaceEvents.ts:60
-- [bindVideoPictureInPictureEvents()](/api/staging/3.0.0/app/Main/Functional/Window/WindowLifecycleEvents/functions/bindVideoPictureInPictureEvents/) — Defined in: src/Main/Functional/Window/WindowLifecycleEvents.ts:35
-- [bindViewerWindowEvents()](/api/staging/3.0.0/app/Main/Functional/Window/ViewerWindowEvents/functions/bindViewerWindowEvents/) — Defined in: src/Main/Functional/Window/ViewerWindowEvents.ts:30
-- [bindWindowInput()](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/functions/bindWindowInput/) — Defined in: src/Main/Functional/Window/WindowInput.ts:148
-- [browserClientExtension()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/functions/browserClientExtension/) — Defined in: src/Main/Functional/ExternalApps/WebExtensionSession.ts:66
-- [canConfigureDefaultVideoApp()](/api/staging/3.0.0/app/Main/Platform/Darwin/DefaultVideoApp/functions/canConfigureDefaultVideoApp/) — Defined in: src/Main/Platform/Darwin/DefaultVideoApp.ts:2
-- [canConfigureDefaultVideoApp()](/api/staging/3.0.0/app/Main/Platform/Linux/DefaultVideoApp/functions/canConfigureDefaultVideoApp/) — Defined in: src/Main/Platform/Linux/DefaultVideoApp.ts:2
-- [canConfigureDefaultVideoApp()](/api/staging/3.0.0/app/Main/Platform/Windows/DefaultVideoApp/functions/canConfigureDefaultVideoApp/) — Defined in: src/Main/Platform/Windows/DefaultVideoApp.ts:10
-- [captureInternalVideoPictureInPicturePlacement()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/captureInternalVideoPictureInPicturePlacement/) — Defined in: src/Main/Functional/Window/WindowOperations.ts:384
-- [capturePictureInPicturePlacement()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/capturePictureInPicturePlacement/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:196
-- [clamp()](/api/staging/3.0.0/app/Main/Math/Scalar/functions/clamp/) — Defined in: src/Main/Math/Scalar.ts:11
-- [clearSessionCaches()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/clearSessionCaches/) — Defined in: src/Main/Functional/App/ApplicationData.ts:38
-- [clearSessionStorage()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/clearSessionStorage/) — Defined in: src/Main/Functional/App/ApplicationData.ts:28
-- [clients()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/clients/) — Defined in: src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:100
-- [cloneDevelopmentProjectInfo()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/functions/cloneDevelopmentProjectInfo/) — Defined in: src/Main/Functional/Bundle/BundleDevelopment.ts:63
-- [cloneLocalizedText()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/cloneLocalizedText/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:92
-- [collectBundlePermissions()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/collectBundlePermissions/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:991
-- [compareSemVer()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/compareSemVer/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1016
-- [compareVideoDirectoryEntries()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/compareVideoDirectoryEntries/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:145
-- [completeCleanup()](/api/staging/3.0.0/app/Main/Functional/App/Cleanup/functions/completeCleanup/) — Defined in: src/Main/Functional/App/Cleanup.ts:12
-- [configureCaptureCompatibleGraphics()](/api/staging/3.0.0/app/Main/Platform/Darwin/Graphics/functions/configureCaptureCompatibleGraphics/) — Defined in: src/Main/Platform/Darwin/Graphics.ts:3
-- [configureCaptureCompatibleGraphics()](/api/staging/3.0.0/app/Main/Platform/Linux/Graphics/functions/configureCaptureCompatibleGraphics/) — Defined in: src/Main/Platform/Linux/Graphics.ts:2
-- [configureCaptureCompatibleGraphics()](/api/staging/3.0.0/app/Main/Platform/Windows/Graphics/functions/configureCaptureCompatibleGraphics/) — Defined in: src/Main/Platform/Windows/Graphics.ts:3
-- [configureGraphics()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPreInitialization/functions/configureGraphics/) — Defined in: src/Main/Functional/App/ApplicationPreInitialization.ts:44
-- [configureLogTransport()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransport/functions/configureLogTransport/) — Defined in: src/Main/Functional/Logging/LogTransport.ts:100
-- [configurePictureInPictureWindow()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/configurePictureInPictureWindow/) — Defined in: src/Main/Platform/Darwin/Presentation.ts:41
-- [configurePictureInPictureWindow()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/configurePictureInPictureWindow/) — Defined in: src/Main/Platform/Linux/Presentation.ts:23
-- [configurePictureInPictureWindow()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/configurePictureInPictureWindow/) — Defined in: src/Main/Platform/Windows/Presentation.ts:23
-- [configureUpdateInstaller()](/api/staging/3.0.0/app/Main/Platform/Darwin/Updates/functions/configureUpdateInstaller/) — Defined in: src/Main/Platform/Darwin/Updates.ts:7
-- [configureUpdateInstaller()](/api/staging/3.0.0/app/Main/Platform/Linux/Updates/functions/configureUpdateInstaller/) — Defined in: src/Main/Platform/Linux/Updates.ts:5
-- [configureUpdateInstaller()](/api/staging/3.0.0/app/Main/Platform/Windows/Updates/functions/configureUpdateInstaller/) — Defined in: src/Main/Platform/Windows/Updates.ts:6
-- [configureUserDataPaths()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/configureUserDataPaths/) — Defined in: src/Main/Functional/App/UserDataPaths.ts:137
-- [configureWindowsUpdateSignatureVerification()](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/functions/configureWindowsUpdateSignatureVerification/) — Defined in: src/Main/Platform/Windows/UpdateSignature.ts:77
-- [confirmClearAllProfiles()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/confirmClearAllProfiles/) — Defined in: src/Main/Functional/App/ApplicationData.ts:64
-- [confirmDataClear()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/confirmDataClear/) — Defined in: src/Main/Functional/App/ApplicationData.ts:45
-- [confirmDataReset()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/confirmDataReset/) — Defined in: src/Main/Functional/App/ApplicationData.ts:55
-- [connectApplicationIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/ApplicationIpc/functions/connectApplicationIpc/) — Defined in: src/Main/Functional/IPC/ApplicationIpc.ts:31
-- [connectBundlesIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/BundlesIpc/functions/connectBundlesIpc/) — Defined in: src/Main/Functional/IPC/BundlesIpc.ts:23
-- [connectDataIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/DataIpc/functions/connectDataIpc/) — Defined in: src/Main/Functional/IPC/DataIpc.ts:23
-- [connectDistributionIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/DistributionIpc/functions/connectDistributionIpc/) — Defined in: src/Main/Functional/IPC/DistributionIpc.ts:11
-- [connectExternalAppsIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/ExternalAppsIpc/functions/connectExternalAppsIpc/) — Defined in: src/Main/Functional/IPC/ExternalAppsIpc.ts:10
-- [connectionPage()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionPage/functions/connectionPage/) — Defined in: src/Main/Functional/ExternalApps/ConnectionPage.ts:49
-- [connectLogsIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/LogsIpc/functions/connectLogsIpc/) — Defined in: src/Main/Functional/IPC/LogsIpc.ts:27
-- [connectPreferencesIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/PreferencesIpc/functions/connectPreferencesIpc/) — Defined in: src/Main/Functional/IPC/PreferencesIpc.ts:42
-- [connectProviderActionsIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/ProviderActionsIpc/functions/connectProviderActionsIpc/) — Defined in: src/Main/Functional/IPC/ProviderActionsIpc.ts:10
-- [connectProviderIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/ProviderIpc/functions/connectProviderIpc/) — Defined in: src/Main/Functional/IPC/ProviderIpc.ts:15
-- [connectRendererLogging()](/api/staging/3.0.0/app/Main/Functional/Logging/RendererLoggingEvents/functions/connectRendererLogging/) — Defined in: src/Main/Functional/Logging/RendererLoggingEvents.ts:16
-- [connectSocialIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/SocialIpc/functions/connectSocialIpc/) — Defined in: src/Main/Functional/IPC/SocialIpc.ts:13
-- [connectUpdatesIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/UpdatesIpc/functions/connectUpdatesIpc/) — Defined in: src/Main/Functional/IPC/UpdatesIpc.ts:12
-- [connectVideoIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/VideoIpc/functions/connectVideoIpc/) — Defined in: src/Main/Functional/IPC/VideoIpc.ts:23
-- [connectWebExtensionIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/WebExtensionIpc/functions/connectWebExtensionIpc/) — Defined in: src/Main/Functional/IPC/WebExtensionIpc.ts:13
-- [connectWindowIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/WindowIpc/functions/connectWindowIpc/) — Defined in: src/Main/Functional/IPC/WindowIpc.ts:19
-- [createAcceptLanguage()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/createAcceptLanguage/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:99
-- [createApplicationManagerContainer()](/api/staging/3.0.0/app/Main/DependencyInjection/ApplicationManagers/functions/createApplicationManagerContainer/) — Defined in: src/Main/DependencyInjection/ApplicationManagers.ts:81
-- [createApplicationShortcuts()](/api/staging/3.0.0/app/Main/Functional/Shortcut/ApplicationShortcuts/functions/createApplicationShortcuts/) — Defined in: src/Main/Functional/Shortcut/ApplicationShortcuts.ts:19
-- [createAvailableLogFileName()](/api/staging/3.0.0/app/Main/Functional/Logging/LogSession/functions/createAvailableLogFileName/) — Defined in: src/Main/Functional/Logging/LogSession.ts:51
-- [createBundleBrowserProfiles()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/createBundleBrowserProfiles/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:25
-- [createBundleInfo()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/createBundleInfo/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:936
-- [createCookieJarFingerprint()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/createCookieJarFingerprint/) — Defined in: src/Main/Functional/External/ExternalBrowser.ts:16
-- [createDevelopmentConnection()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnectionFactory/functions/createDevelopmentConnection/) — Defined in: src/Main/Functional/ExternalApps/DevelopmentConnectionFactory.ts:12
-- [createDiscordActivity()](/api/staging/3.0.0/app/Main/Functional/Social/DiscordPresence/functions/createDiscordActivity/) — Defined in: src/Main/Functional/Social/DiscordPresence.ts:16
-- [createDiscordPresence()](/api/staging/3.0.0/app/Main/Functional/Social/DiscordPresence/functions/createDiscordPresence/) — Defined in: src/Main/Functional/Social/DiscordPresence.ts:55
-- [createEnterUnifiedPictureInPictureHostScript()](/api/staging/3.0.0/app/Main/Inject/UnifiedPictureInPicturePage/functions/createEnterUnifiedPictureInPictureHostScript/) — Defined in: src/Main/Inject/UnifiedPictureInPicturePage.ts:975
-- [createEnterUnifiedPictureInPictureScript()](/api/staging/3.0.0/app/Main/Inject/UnifiedPictureInPicturePage/functions/createEnterUnifiedPictureInPictureScript/) — Defined in: src/Main/Inject/UnifiedPictureInPicturePage.ts:960
-- [createExitUnifiedPictureInPictureHostScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createExitUnifiedPictureInPictureHostScript/) — Defined in: src/Main/Inject/PictureInPictureControls.ts:222
-- [createExitUnifiedPictureInPictureScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createExitUnifiedPictureInPictureScript/) — Defined in: src/Main/Inject/PictureInPictureControls.ts:208
-- [createExternalAppHost()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppHost/functions/createExternalAppHost/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppHost.ts:16
-- [createExternalFullscreenMonitor()](/api/staging/3.0.0/app/Main/Platform/Darwin/ExternalFullscreenMonitor/functions/createExternalFullscreenMonitor/) — Defined in: src/Main/Platform/Darwin/ExternalFullscreenMonitor.ts:7
-- [createExternalFullscreenMonitor()](/api/staging/3.0.0/app/Main/Platform/Linux/ExternalFullscreenMonitor/functions/createExternalFullscreenMonitor/) — Defined in: src/Main/Platform/Linux/ExternalFullscreenMonitor.ts:7
-- [createExternalFullscreenMonitor()](/api/staging/3.0.0/app/Main/Platform/Windows/ExternalFullscreenMonitor/functions/createExternalFullscreenMonitor/) — Defined in: src/Main/Platform/Windows/ExternalFullscreenMonitor.ts:12
-- [createExternalGroupId()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/createExternalGroupId/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:409
-- [createFindPictureInPictureVideoScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureVideo/functions/createFindPictureInPictureVideoScript/) — Defined in: src/Main/Inject/PictureInPictureVideo.ts:80
-- [createFinishPictureInPictureTransitionScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createFinishPictureInPictureTransitionScript/) — Defined in: src/Main/Inject/PictureInPictureControls.ts:226
-- [createInspectedInfo()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/createInspectedInfo/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:964
-- [createIsolatedRuntime()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/createIsolatedRuntime/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:144
-- [createKawaiLogArchive()](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/functions/createKawaiLogArchive/) — Defined in: src/Main/Functional/Logging/LogArchive.ts:111
-- [createLocalVideoRequest()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/createLocalVideoRequest/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:179
-- [createLogMetadata()](/api/staging/3.0.0/app/Main/Functional/Logging/LogSession/functions/createLogMetadata/) — Defined in: src/Main/Functional/Logging/LogSession.ts:70
-- [createManagerToken()](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/functions/createManagerToken/) — Defined in: src/Main/DependencyInjection/ManagerContainer.ts:33
-- [createMpvViewHost()](/api/staging/3.0.0/app/Main/Functional/Video/MpvViewHost/functions/createMpvViewHost/) — Defined in: src/Main/Functional/Video/MpvViewHost.ts:9
-- [createPagePictureInPicturePolicyInjectionScript()](/api/staging/3.0.0/app/Main/Inject/PagePictureInPicturePolicy/functions/createPagePictureInPicturePolicyInjectionScript/) — Defined in: src/Main/Inject/PagePictureInPicturePolicy.ts:346
-- [createPagePictureInPicturePolicyScript()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/functions/createPagePictureInPicturePolicyScript/) — Defined in: src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:49
-- [createPauseDocumentVideosScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createPauseDocumentVideosScript/) — Defined in: src/Main/Inject/PictureInPictureControls.ts:219
-- [createPictureInPictureInputListener()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureInput/functions/createPictureInPictureInputListener/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureInput.ts:134
-- [createPictureInPictureSubtitleScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureSubtitles/functions/createPictureInPictureSubtitleScript/) — Defined in: src/Main/Inject/PictureInPictureSubtitles.ts:13
-- [createPictureInPictureWindow()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureWindow/functions/createPictureInPictureWindow/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureWindow.ts:23
-- [createPlatformChromeUserAgent()](/api/staging/3.0.0/app/Main/Platform/Runtime/functions/createPlatformChromeUserAgent/) — Defined in: src/Main/Platform/Runtime.ts:34
-- [createPluginBrowserProfileId()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/createPluginBrowserProfileId/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:136
-- [createPluginRegistration()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRegistration/functions/createPluginRegistration/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginRegistration.ts:19
-- [createPortableArchiveStem()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/createPortableArchiveStem/) — Defined in: src/Main/Functional/Logging/LogParsing.ts:347
-- [createProviderAppAdapter()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppAdapter/functions/createProviderAppAdapter/) — Defined in: src/Main/Functional/ExternalApps/ProviderAppAdapter.ts:54
-- [createProviderPictureInPictureSubtitleController()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/functions/createProviderPictureInPictureSubtitleController/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:33
-- [createProviderShortcutBindings()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderShortcuts/functions/createProviderShortcutBindings/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:20
-- [createRefreshUnifiedPictureInPictureVideoScript()](/api/staging/3.0.0/app/Main/Inject/UnifiedPictureInPicturePage/functions/createRefreshUnifiedPictureInPictureVideoScript/) — Defined in: src/Main/Inject/UnifiedPictureInPicturePage.ts:970
-- [createRemoteThemeBridgeInjectionScript()](/api/staging/3.0.0/app/Main/Inject/RemoteTheme/functions/createRemoteThemeBridgeInjectionScript/) — Defined in: src/Main/Inject/RemoteTheme.ts:83
-- [createScopedLogger()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransport/functions/createScopedLogger/) — Defined in: src/Main/Functional/Logging/LogTransport.ts:72
-- [createScopedSiteContext()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ScopedSiteContext/functions/createScopedSiteContext/) — Defined in: src/Main/Functional/Bundle/Provider/ScopedSiteContext.ts:12
-- [createSetPictureInPictureControlsVisibleScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createSetPictureInPictureControlsVisibleScript/) — Defined in: src/Main/Inject/PictureInPictureControls.ts:211
-- [createSharedRuntime()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/createSharedRuntime/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:155
-- [createShortFormShortcutBindings()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ShortFormShortcuts/functions/createShortFormShortcutBindings/) — Defined in: src/Main/Functional/Bundle/Provider/ShortFormShortcuts.ts:32
-- [createSiteCookieStore()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/createSiteCookieStore/) — Defined in: src/Main/Functional/Window/WindowOperations.ts:228
-- [createSitePagePipeline()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SitePagePipeline/functions/createSitePagePipeline/) — Defined in: src/Main/Functional/Bundle/Provider/SitePagePipeline.ts:14
-- [createSiteTransitionSurfaceHtml()](/api/staging/3.0.0/app/Main/Inject/SiteTransitionSurface/functions/createSiteTransitionSurfaceHtml/) — Defined in: src/Main/Inject/SiteTransitionSurface.ts:25
-- [createTogglePictureInPicturePlaybackScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createTogglePictureInPicturePlaybackScript/) — Defined in: src/Main/Inject/PictureInPictureControls.ts:205
-- [createUpdateSiteTransitionSurfaceScript()](/api/staging/3.0.0/app/Main/Inject/SiteTransitionSurface/functions/createUpdateSiteTransitionSurfaceScript/) — Defined in: src/Main/Inject/SiteTransitionSurface.ts:74
-- [createVideoEffectsHost()](/api/staging/3.0.0/app/Main/Functional/Video/VideoEffectsHost/functions/createVideoEffectsHost/) — Defined in: src/Main/Functional/Video/VideoEffectsHost.ts:51
-- [createVideoEffectWorker()](/api/staging/3.0.0/app/Main/Inject/VideoEffectWorker/functions/createVideoEffectWorker/) — Defined in: src/Main/Inject/VideoEffectWorker.ts:117
-- [createVideoEntry()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/createVideoEntry/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:156
-- [createViewerRuntime()](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerRuntime/functions/createViewerRuntime/) — Defined in: src/Main/Functional/Viewer/ViewerRuntime.ts:43
-- [createViewerShortcutBindings()](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerShortcuts/functions/createViewerShortcutBindings/) — Defined in: src/Main/Functional/Viewer/ViewerShortcuts.ts:14
-- [createWindowsUpdateSignatureVerifier()](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/functions/createWindowsUpdateSignatureVerifier/) — Defined in: src/Main/Platform/Windows/UpdateSignature.ts:94
-- [createYouTubeLiveStatusLookup()](/api/staging/3.0.0/app/Main/Functional/Social/YouTubeLiveStatus/functions/createYouTubeLiveStatusLookup/) — Defined in: src/Main/Functional/Social/YouTubeLiveStatus.ts:82
-- [deduplicateLogReferences()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/deduplicateLogReferences/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:393
-- [delay()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/delay/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:339
-- [deleteLogFiles()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/deleteLogFiles/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:278
-- [detachWindowSurface()](/api/staging/3.0.0/app/Main/Functional/Window/WindowSurfaceHost/functions/detachWindowSurface/) — Defined in: src/Main/Functional/Window/WindowSurfaceHost.ts:14
-- [disableMacOSFullScreenAuxiliary()](/api/staging/3.0.0/app/Main/Platform/Darwin/WindowSpaces/functions/disableMacOSFullScreenAuxiliary/) — Defined in: src/Main/Platform/Darwin/WindowSpaces.ts:27
-- [dispatchProviderDownload()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderDownloads/functions/dispatchProviderDownload/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderDownloads.ts:25
-- [disposeIpcBindings()](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/functions/disposeIpcBindings/) — Defined in: src/Main/Functional/IPC/IpcBindings.ts:21
-- [distributionAction()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/distributionAction/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Descriptor.ts:220
-- [distributionResourceUrl()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/distributionResourceUrl/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Descriptor.ts:48
-- [downloadBundleArchive()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/downloadBundleArchive/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1097
-- [enableMacOSFullScreenAuxiliary()](/api/staging/3.0.0/app/Main/Platform/Darwin/WindowSpaces/functions/enableMacOSFullScreenAuxiliary/) — Defined in: src/Main/Platform/Darwin/WindowSpaces.ts:21
-- [ensureSiteApiBridge()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/ensureSiteApiBridge/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:899
-- [evictRequireCache()](/api/staging/3.0.0/app/Main/Functional/Bundle/ModuleCache/functions/evictRequireCache/) — Defined in: src/Main/Functional/Bundle/ModuleCache.ts:5
-- [exportFiles()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransfer/functions/exportFiles/) — Defined in: src/Main/Functional/Logging/LogTransfer.ts:56
-- [externalAppConnectionDirectory()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionDirectories/functions/externalAppConnectionDirectory/) — Defined in: src/Main/Functional/ExternalApps/ConnectionDirectories.ts:12
-- [externalAppFingerprint()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppDescriptor/functions/externalAppFingerprint/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppDescriptor.ts:82
-- [extractArchive()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/extractArchive/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:131
-- [fetchYouTubeLiveStatus()](/api/staging/3.0.0/app/Main/Functional/Social/YouTubeLiveStatus/functions/fetchYouTubeLiveStatus/) — Defined in: src/Main/Functional/Social/YouTubeLiveStatus.ts:44
-- [filterExistingFolders()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/filterExistingFolders/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:231
-- [filterExistingVideos()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/filterExistingVideos/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:245
-- [findBrowser()](/api/staging/3.0.0/app/Main/Platform/Darwin/Browsers/functions/findBrowser/) — Defined in: src/Main/Platform/Darwin/Browsers.ts:9
-- [findBrowser()](/api/staging/3.0.0/app/Main/Platform/Linux/Browsers/functions/findBrowser/) — Defined in: src/Main/Platform/Linux/Browsers.ts:7
-- [findBrowser()](/api/staging/3.0.0/app/Main/Platform/Windows/Browsers/functions/findBrowser/) — Defined in: src/Main/Platform/Windows/Browsers.ts:9
-- [findBrowserProfile()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/findBrowserProfile/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:64
-- [findBundleRoot()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/findBundleRoot/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:173
-- [findExternalApplication()](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/functions/findExternalApplication/) — Defined in: src/Main/Platform/ExternalApplication.ts:56
-- [findTestApplication()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/InstallTesting/functions/findTestApplication/) — Defined in: src/Main/Functional/ExternalApps/Distribution/InstallTesting.ts:49
-- [fitPictureInPictureSize()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/fitPictureInPictureSize/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:224
-- [formatConsoleSource()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/formatConsoleSource/) — Defined in: src/Main/Functional/Logging/Logging.ts:27
-- [formatObservedUrl()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/formatObservedUrl/) — Defined in: src/Main/Functional/External/ExternalBrowser.ts:77
-- [getApplicationDataLocation()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/getApplicationDataLocation/) — Defined in: src/Main/Functional/App/UserDataPaths.ts:78
-- [getAppMessages()](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/functions/getAppMessages/) — Defined in: src/Main/Functional/Localization/RendererMessages.ts:1031
-- [getBundleActionCopy()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/getBundleActionCopy/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1149
-- [getBundleUpdateDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/getBundleUpdateDefinition/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:376
-- [getChooseDevelopmentProjectTitle()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/functions/getChooseDevelopmentProjectTitle/) — Defined in: src/Main/Functional/Bundle/BundleDevelopment.ts:81
-- [getClearAllProfilesConfirmationCopy()](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/functions/getClearAllProfilesConfirmationCopy/) — Defined in: src/Main/Functional/Localization/Locale.ts:48
-- [getDefaultVideoAppCapability()](/api/staging/3.0.0/app/Main/Platform/Darwin/DefaultVideoApp/functions/getDefaultVideoAppCapability/) — Defined in: src/Main/Platform/Darwin/DefaultVideoApp.ts:10
-- [getDefaultVideoAppCapability()](/api/staging/3.0.0/app/Main/Platform/Linux/DefaultVideoApp/functions/getDefaultVideoAppCapability/) — Defined in: src/Main/Platform/Linux/DefaultVideoApp.ts:10
-- [getDefaultVideoAppCapability()](/api/staging/3.0.0/app/Main/Platform/Windows/DefaultVideoApp/functions/getDefaultVideoAppCapability/) — Defined in: src/Main/Platform/Windows/DefaultVideoApp.ts:46
-- [getDirectoryDisplayName()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/getDirectoryDisplayName/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:199
-- [getExternalLoginViewData()](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/functions/getExternalLoginViewData/) — Defined in: src/Main/Functional/Localization/Locale.ts:57
-- [getFileSystemRootLabel()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/getFileSystemRootLabel/) — Defined in: src/Main/Platform/StorageDefaults.ts:44
-- [getFileSystemRootLabel()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/getFileSystemRootLabel/) — Defined in: src/Main/Platform/StorageDefaults.ts:44
-- [getFileSystemRootLabel()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/getFileSystemRootLabel/) — Defined in: src/Main/Platform/StorageDefaults.ts:44
-- [getFileSystemRootLabel()](/api/staging/3.0.0/app/Main/Platform/Windows/Storage/functions/getFileSystemRootLabel/) — Defined in: src/Main/Platform/Windows/Storage.ts:21
-- [getInstallCopy()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/getInstallCopy/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1127
-- [getKawaiDataPath()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/getKawaiDataPath/) — Defined in: src/Main/Functional/App/UserDataPaths.ts:179
-- [getLocaleMessages()](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/functions/getLocaleMessages/) — Defined in: src/Main/Functional/Localization/Locale.ts:40
-- [getLogDirectory()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/getLogDirectory/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:242
-- [getOperatingSystemLabel()](/api/staging/3.0.0/app/Main/Platform/Darwin/Information/functions/getOperatingSystemLabel/) — Defined in: src/Main/Platform/Darwin/Information.ts:2
-- [getOperatingSystemLabel()](/api/staging/3.0.0/app/Main/Platform/Linux/Information/functions/getOperatingSystemLabel/) — Defined in: src/Main/Platform/Linux/Information.ts:2
-- [getOperatingSystemLabel()](/api/staging/3.0.0/app/Main/Platform/Windows/Information/functions/getOperatingSystemLabel/) — Defined in: src/Main/Platform/Windows/Information.ts:3
-- [getOrCreateLogDeviceId()](/api/staging/3.0.0/app/Main/Functional/Logging/LogSession/functions/getOrCreateLogDeviceId/) — Defined in: src/Main/Functional/Logging/LogSession.ts:16
-- [getParentDirectory()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/getParentDirectory/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:208
-- [getPictureInPictureReassertionDelays()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/getPictureInPictureReassertionDelays/) — Defined in: src/Main/Platform/Darwin/Presentation.ts:36
-- [getPictureInPictureReassertionDelays()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/getPictureInPictureReassertionDelays/) — Defined in: src/Main/Platform/Linux/Presentation.ts:18
-- [getPictureInPictureReassertionDelays()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/getPictureInPictureReassertionDelays/) — Defined in: src/Main/Platform/Windows/Presentation.ts:18
-- [getPrimaryShortcutModifier()](/api/staging/3.0.0/app/Main/Platform/Darwin/Keyboard/functions/getPrimaryShortcutModifier/) — Defined in: src/Main/Platform/Darwin/Keyboard.ts:2
-- [getPrimaryShortcutModifier()](/api/staging/3.0.0/app/Main/Platform/Linux/Keyboard/functions/getPrimaryShortcutModifier/) — Defined in: src/Main/Platform/Linux/Keyboard.ts:2
-- [getPrimaryShortcutModifier()](/api/staging/3.0.0/app/Main/Platform/Windows/Keyboard/functions/getPrimaryShortcutModifier/) — Defined in: src/Main/Platform/Windows/Keyboard.ts:2
-- [getRendererMessages()](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/functions/getRendererMessages/) — Defined in: src/Main/Functional/Localization/RendererMessages.ts:1039
-- [getRepositoryDirectory()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/getRepositoryDirectory/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:229
-- [getUserDataLayout()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/getUserDataLayout/) — Defined in: src/Main/Functional/App/UserDataPaths.ts:184
-- [getWindowContentViewBounds()](/api/staging/3.0.0/app/Main/Functional/Window/WebContentsViewTransfer/functions/getWindowContentViewBounds/) — Defined in: src/Main/Functional/Window/WebContentsViewTransfer.ts:56
-- [handleNativeEditingShortcut()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/handleNativeEditingShortcut/) — Defined in: src/Main/Functional/Window/WindowOperations.ts:330
-- [handlePictureInPicturePointerInput()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureInput/functions/handlePictureInPicturePointerInput/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureInput.ts:44
-- [hasExactDeclaredActions()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/hasExactDeclaredActions/) — Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:50
-- [hasNativeVideoBackend()](/api/staging/3.0.0/app/Main/Platform/Darwin/Graphics/functions/hasNativeVideoBackend/) — Defined in: src/Main/Platform/Darwin/Graphics.ts:16
-- [hasNativeVideoBackend()](/api/staging/3.0.0/app/Main/Platform/Linux/Graphics/functions/hasNativeVideoBackend/) — Defined in: src/Main/Platform/Linux/Graphics.ts:4
-- [hasNativeVideoBackend()](/api/staging/3.0.0/app/Main/Platform/Windows/Graphics/functions/hasNativeVideoBackend/) — Defined in: src/Main/Platform/Windows/Graphics.ts:10
-- [importFiles()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransfer/functions/importFiles/) — Defined in: src/Main/Functional/Logging/LogTransfer.ts:148
-- [initializeApplication()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationInitialization/functions/initializeApplication/) — Defined in: src/Main/Functional/App/ApplicationInitialization.ts:52
-- [initializeLogTransport()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransport/functions/initializeLogTransport/) — Defined in: src/Main/Functional/Logging/LogTransport.ts:27
-- [initializeUserDataLayout()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/initializeUserDataLayout/) — Defined in: src/Main/Functional/App/UserDataPaths.ts:200
-- [inspectBundle()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/inspectBundle/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:201
-- [inspectMacApp()](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/functions/inspectMacApp/) — Defined in: src/Main/Platform/ExternalApplication.ts:23
-- [inspectPlugin()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/inspectPlugin/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:303
-- [installationTestPaths()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/InstallTesting/functions/installationTestPaths/) — Defined in: src/Main/Functional/ExternalApps/Distribution/InstallTesting.ts:18
-- [installProviderBrowserIdentity()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderPagePolicy/functions/installProviderBrowserIdentity/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:21
-- [installProviderPictureInPicturePolicy()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderPagePolicy/functions/installProviderPictureInPicturePolicy/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:54
-- [installTestApplication()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/InstallTesting/functions/installTestApplication/) — Defined in: src/Main/Functional/ExternalApps/Distribution/InstallTesting.ts:80
-- [installVideoEffect()](/api/staging/3.0.0/app/Main/Inject/VideoEffect/functions/installVideoEffect/) — Defined in: src/Main/Inject/VideoEffect.ts:2
-- [interpolateBounds()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry/functions/interpolateBounds/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts:38
-- [isAllowedSelfSignedSignerContinuation()](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/functions/isAllowedSelfSignedSignerContinuation/) — Defined in: src/Main/Platform/Windows/UpdateSignature.ts:141
-- [isApplicationLinkId()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/isApplicationLinkId/) — Defined in: src/Main/Functional/IPC/Validation.ts:23
-- [isArchiveLogPath()](/api/staging/3.0.0/app/Main/Functional/Logging/LogValidation/functions/isArchiveLogPath/) — Defined in: src/Main/Functional/Logging/LogValidation.ts:23
-- [isBase64IconPayload()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isBase64IconPayload/) — Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:11
-- [isBridgeRequestId()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isBridgeRequestId/) — Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:36
-- [isBrowserExtensionOrigin()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isBrowserExtensionOrigin/) — Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:26
-- [isConnectionRecordFileName()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isConnectionRecordFileName/) — Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:16
-- [isDirectory()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/isDirectory/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:221
-- [isDistributionCacheFileName()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isDistributionCacheFileName/) — Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:6
-- [isExpectedNavigationInterruption()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/isExpectedNavigationInterruption/) — Defined in: src/Main/Functional/External/ExternalBrowser.ts:87
-- [isExternalLogGroupId()](/api/staging/3.0.0/app/Main/Functional/Logging/LogValidation/functions/isExternalLogGroupId/) — Defined in: src/Main/Functional/Logging/LogValidation.ts:18
-- [isGoogleLoginCookie()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/isGoogleLoginCookie/) — Defined in: src/Main/Functional/External/ExternalBrowser.ts:34
-- [isGoogleMultiLoginCookie()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/isGoogleMultiLoginCookie/) — Defined in: src/Main/Functional/External/ExternalBrowser.ts:47
-- [isGraphicsRestartConfirmed()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/isGraphicsRestartConfirmed/) — Defined in: src/Main/Functional/IPC/Validation.ts:86
-- [isInlinePngIcon()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isInlinePngIcon/) — Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:31
-- [isInspectableFrameUrl()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/isInspectableFrameUrl/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:334
-- [isIntegrationProtocol()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isIntegrationProtocol/) — Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:21
-- [isLogDeviceId()](/api/staging/3.0.0/app/Main/Functional/Logging/LogValidation/functions/isLogDeviceId/) — Defined in: src/Main/Functional/Logging/LogValidation.ts:28
-- [isLogRuntime()](/api/staging/3.0.0/app/Main/Functional/Logging/LogValidation/functions/isLogRuntime/) — Defined in: src/Main/Functional/Logging/LogValidation.ts:7
-- [isLogSourceEnabled()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransport/functions/isLogSourceEnabled/) — Defined in: src/Main/Functional/Logging/LogTransport.ts:85
-- [isLoopbackRequestHost()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isLoopbackRequestHost/) — Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:41
-- [isNavigationAborted()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/isNavigationAborted/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:119
-- [isPathInside()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/isPathInside/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1076
-- [isPluginEnabled()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginDescriptors/functions/isPluginEnabled/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginDescriptors.ts:42
-- [isPointInside()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/isPointInside/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:250
-- [isPublicAddress()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/PublicResource/functions/isPublicAddress/) — Defined in: src/Main/Functional/ExternalApps/Distribution/PublicResource.ts:18
-- [isRevoked()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/isRevoked/) — Defined in: src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:77
-- [isValidBrowserUserAgent()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/BrowserIdentityValidation/functions/isValidBrowserUserAgent/) — Defined in: src/Main/Functional/Bundle/Provider/BrowserIdentityValidation.ts:5
-- [isValidRequestHeaderOverrides()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/BrowserIdentityValidation/functions/isValidRequestHeaderOverrides/) — Defined in: src/Main/Functional/Bundle/Provider/BrowserIdentityValidation.ts:15
-- [isVideoPath()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/isVideoPath/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:134
-- [isVisibleVideoDirectoryEntry()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/isVisibleVideoDirectoryEntry/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:139
-- [isYouTubeLivePage()](/api/staging/3.0.0/app/Main/Functional/Social/YouTubeLiveStatus/functions/isYouTubeLivePage/) — Defined in: src/Main/Functional/Social/YouTubeLiveStatus.ts:8
-- [launchExternalApplication()](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/functions/launchExternalApplication/) — Defined in: src/Main/Platform/ExternalApplication.ts:112
-- [launchManualConnection()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ManualConnection/functions/launchManualConnection/) — Defined in: src/Main/Functional/ExternalApps/ManualConnection.ts:16
-- [leaveViewerFullScreen()](/api/staging/3.0.0/app/Main/Functional/Window/WindowLifecycleEvents/functions/leaveViewerFullScreen/) — Defined in: src/Main/Functional/Window/WindowLifecycleEvents.ts:17
-- [lerp()](/api/staging/3.0.0/app/Main/Math/Scalar/functions/lerp/) — Defined in: src/Main/Math/Scalar.ts:24
-- [listBundleRuntimeInfo()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listBundleRuntimeInfo/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:158
-- [listDriveLocations()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/listDriveLocations/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:263
-- [listFileSystemRoots()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/listFileSystemRoots/) — Defined in: src/Main/Platform/StorageDefaults.ts:49
-- [listFileSystemRoots()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/listFileSystemRoots/) — Defined in: src/Main/Platform/StorageDefaults.ts:49
-- [listFileSystemRoots()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/listFileSystemRoots/) — Defined in: src/Main/Platform/StorageDefaults.ts:49
-- [listFileSystemRoots()](/api/staging/3.0.0/app/Main/Platform/Windows/Storage/functions/listFileSystemRoots/) — Defined in: src/Main/Platform/Windows/Storage.ts:26
-- [listLogFiles()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/listLogFiles/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:124
-- [listLogGroups()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/listLogGroups/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:71
-- [listProviderBrowserDataPartitions()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/listProviderBrowserDataPartitions/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:134
-- [listProviderExternalApps()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listProviderExternalApps/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:341
-- [listProviderMenuItems()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listProviderMenuItems/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:263
-- [listProviderWebExtensions()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listProviderWebExtensions/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:318
-- [listSupportedBrowsers()](/api/staging/3.0.0/app/Main/Platform/Browsers/functions/listSupportedBrowsers/) — Defined in: src/Main/Platform/Browsers.ts:25
-- [loadBundleDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadBundleDefinition/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:322
-- [loadBundleUpdateDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadBundleUpdateDefinition/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:349
-- [loadConstructor()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadConstructor/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:461
-- [loadPluginDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadPluginDefinition/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:446
-- [loadProviderDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadProviderDefinition/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:426
-- [loadUpdateResolver()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadUpdateResolver/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:388
-- [loadURLWithNavigationRecovery()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/loadURLWithNavigationRecovery/) — Defined in: src/Main/Functional/Window/WindowOperations.ts:115
-- [localDistributionTest()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/LocalTesting/functions/localDistributionTest/) — Defined in: src/Main/Functional/ExternalApps/Distribution/LocalTesting.ts:20
-- [markDownloadedFile()](/api/staging/3.0.0/app/Main/Platform/Darwin/DistributionInstaller/functions/markDownloadedFile/) — Defined in: src/Main/Platform/Darwin/DistributionInstaller.ts:5
-- [markDownloadedFile()](/api/staging/3.0.0/app/Main/Platform/Linux/DistributionInstaller/functions/markDownloadedFile/) — Defined in: src/Main/Platform/Linux/DistributionInstaller.ts:2
-- [markDownloadedFile()](/api/staging/3.0.0/app/Main/Platform/Windows/DistributionInstaller/functions/markDownloadedFile/) — Defined in: src/Main/Platform/Windows/DistributionInstaller.ts:4
-- [matchesAccelerator()](/api/staging/3.0.0/app/Main/Functional/Shortcut/Accelerator/functions/matchesAccelerator/) — Defined in: src/Main/Functional/Shortcut/Accelerator.ts:14
-- [matchesVideoShortcutInput()](/api/staging/3.0.0/app/Main/Functional/Video/VideoShortcutInput/functions/matchesVideoShortcutInput/) — Defined in: src/Main/Functional/Video/VideoShortcutInput.ts:13
-- [mergeValidatedPreferences()](/api/staging/3.0.0/app/Main/Functional/App/Preferences/functions/mergeValidatedPreferences/) — Defined in: src/Main/Functional/App/Preferences.ts:108
-- [normalizeAddressInput()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/normalizeAddressInput/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:129
-- [normalizeCookieDomain()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/normalizeCookieDomain/) — Defined in: src/Main/Functional/External/ExternalBrowser.ts:121
-- [normalizeDistributionIcon()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Repository/functions/normalizeDistributionIcon/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Repository.ts:23
-- [normalizeFilePathKey()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/normalizeFilePathKey/) — Defined in: src/Main/Platform/StorageDefaults.ts:39
-- [normalizeFilePathKey()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/normalizeFilePathKey/) — Defined in: src/Main/Platform/StorageDefaults.ts:39
-- [normalizeFilePathKey()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/normalizeFilePathKey/) — Defined in: src/Main/Platform/StorageDefaults.ts:39
-- [normalizeFilePathKey()](/api/staging/3.0.0/app/Main/Platform/Windows/Storage/functions/normalizeFilePathKey/) — Defined in: src/Main/Platform/Windows/Storage.ts:15
-- [normalizeGroupAlias()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/normalizeGroupAlias/) — Defined in: src/Main/Functional/Logging/LogParsing.ts:338
-- [normalizeLogLocation()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/normalizeLogLocation/) — Defined in: src/Main/Functional/Logging/LogParsing.ts:249
-- [normalizeReleaseNotes()](/api/staging/3.0.0/app/Main/Functional/Update/ApplicationUpdates/functions/normalizeReleaseNotes/) — Defined in: src/Main/Functional/Update/ApplicationUpdates.ts:17
-- [normalizeUpdateProgress()](/api/staging/3.0.0/app/Main/Functional/Update/ApplicationUpdates/functions/normalizeUpdateProgress/) — Defined in: src/Main/Functional/Update/ApplicationUpdates.ts:34
-- [normalizeVideoDimension()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/normalizeVideoDimension/) — Defined in: src/Main/Functional/Window/WindowOperations.ts:358
-- [normalizeVideoPathKey()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/normalizeVideoPathKey/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:216
-- [observeDisplayConfiguration()](/api/staging/3.0.0/app/Main/Functional/Window/WindowLifecycleEvents/functions/observeDisplayConfiguration/) — Defined in: src/Main/Functional/Window/WindowLifecycleEvents.ts:5
-- [openBrowser()](/api/staging/3.0.0/app/Main/Platform/Browsers/functions/openBrowser/) — Defined in: src/Main/Platform/Browsers.ts:43
-- [openBrowser()](/api/staging/3.0.0/app/Main/Platform/Darwin/Browsers/functions/openBrowser/) — Defined in: src/Main/Platform/Darwin/Browsers.ts:35
-- [openBrowser()](/api/staging/3.0.0/app/Main/Platform/Linux/Browsers/functions/openBrowser/) — Defined in: src/Main/Platform/Linux/Browsers.ts:20
-- [openBrowser()](/api/staging/3.0.0/app/Main/Platform/Windows/Browsers/functions/openBrowser/) — Defined in: src/Main/Platform/Windows/Browsers.ts:54
-- [openDefaultVideoAppSettings()](/api/staging/3.0.0/app/Main/Platform/Darwin/DefaultVideoApp/functions/openDefaultVideoAppSettings/) — Defined in: src/Main/Platform/Darwin/DefaultVideoApp.ts:6
-- [openDefaultVideoAppSettings()](/api/staging/3.0.0/app/Main/Platform/Linux/DefaultVideoApp/functions/openDefaultVideoAppSettings/) — Defined in: src/Main/Platform/Linux/DefaultVideoApp.ts:6
-- [openDefaultVideoAppSettings()](/api/staging/3.0.0/app/Main/Platform/Windows/DefaultVideoApp/functions/openDefaultVideoAppSettings/) — Defined in: src/Main/Platform/Windows/DefaultVideoApp.ts:15
-- [openExternalRequest()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPostInitialization/functions/openExternalRequest/) — Defined in: src/Main/Functional/App/ApplicationPostInitialization.ts:9
-- [openInDefaultBrowser()](/api/staging/3.0.0/app/Main/Platform/Darwin/DefaultBrowser/functions/openInDefaultBrowser/) — Defined in: src/Main/Platform/Darwin/DefaultBrowser.ts:3
-- [openInDefaultBrowser()](/api/staging/3.0.0/app/Main/Platform/DefaultBrowser/functions/openInDefaultBrowser/) — Defined in: src/Main/Platform/DefaultBrowser.ts:22
-- [openInDefaultBrowser()](/api/staging/3.0.0/app/Main/Platform/Linux/DefaultBrowser/functions/openInDefaultBrowser/) — Defined in: src/Main/Platform/Linux/DefaultBrowser.ts:3
-- [openInDefaultBrowser()](/api/staging/3.0.0/app/Main/Platform/Windows/DefaultBrowser/functions/openInDefaultBrowser/) — Defined in: src/Main/Platform/Windows/DefaultBrowser.ts:3
-- [openLogDirectory()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/openLogDirectory/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:522
-- [openProviderDownload()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderDownloads/functions/openProviderDownload/) — Defined in: src/Main/Functional/ExternalApps/ProviderDownloads.ts:15
-- [openPublicResource()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/PublicResource/functions/openPublicResource/) — Defined in: src/Main/Functional/ExternalApps/Distribution/PublicResource.ts:44
-- [openSelectedBrowser()](/api/staging/3.0.0/app/Main/Platform/Browsers/functions/openSelectedBrowser/) — Defined in: src/Main/Platform/Browsers.ts:54
-- [openSocialLink()](/api/staging/3.0.0/app/Main/Functional/Social/Links/functions/openSocialLink/) — Defined in: src/Main/Functional/Social/Links.ts:9
-- [optionalBoundedString()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/optionalBoundedString/) — Defined in: src/Main/Functional/Bundle/BundleValidation.ts:157
-- [ownEventConnections()](/api/staging/3.0.0/app/Main/Functional/Window/EventConnections/functions/ownEventConnections/) — Defined in: src/Main/Functional/Window/EventConnections.ts:15
-- [parseDistribution()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/parseDistribution/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Descriptor.ts:128
-- [parseExternalOpenArguments()](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/functions/parseExternalOpenArguments/) — Defined in: src/Main/Functional/External/ExternalOpen.ts:73
-- [parseExternalOpenUrl()](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/functions/parseExternalOpenUrl/) — Defined in: src/Main/Functional/External/ExternalOpen.ts:29
-- [parseExternalVideoFile()](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/functions/parseExternalVideoFile/) — Defined in: src/Main/Functional/External/ExternalOpen.ts:85
-- [parseLogEntries()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/parseLogEntries/) — Defined in: src/Main/Functional/Logging/LogParsing.ts:50
-- [parsePictureInPictureEnterResult()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/parsePictureInPictureEnterResult/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:298
-- [parseVideoCandidate()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/parseVideoCandidate/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:279
-- [parseVideoSizeMessage()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults/functions/parseVideoSizeMessage/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults.ts:8
-- [pathExists()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/pathExists/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1086
-- [pluginActivation()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginDescriptors/functions/pluginActivation/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginDescriptors.ts:22
-- [pluginMatchesProvider()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginDescriptors/functions/pluginMatchesProvider/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginDescriptors.ts:10
-- [postInitializeApplication()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPostInitialization/functions/postInitializeApplication/) — Defined in: src/Main/Functional/App/ApplicationPostInitialization.ts:42
-- [preInitializeApplication()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPreInitialization/functions/preInitializeApplication/) — Defined in: src/Main/Functional/App/ApplicationPreInitialization.ts:21
-- [prepareBundleRegistration()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderRegistration/functions/prepareBundleRegistration/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderRegistration.ts:56
-- [prepareCurrentDocumentForNavigation()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/prepareCurrentDocumentForNavigation/) — Defined in: src/Main/Functional/Window/WindowOperations.ts:71
-- [prepareDistributionArtifact()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Installer/functions/prepareDistributionArtifact/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Installer.ts:20
-- [prepareNativeUpdate()](/api/staging/3.0.0/app/Main/Platform/Darwin/Updates/functions/prepareNativeUpdate/) — Defined in: src/Main/Platform/Darwin/Updates.ts:19
-- [prepareNativeUpdate()](/api/staging/3.0.0/app/Main/Platform/Linux/Updates/functions/prepareNativeUpdate/) — Defined in: src/Main/Platform/Linux/Updates.ts:17
-- [prepareNativeUpdate()](/api/staging/3.0.0/app/Main/Platform/Windows/Updates/functions/prepareNativeUpdate/) — Defined in: src/Main/Platform/Windows/Updates.ts:21
-- [preparePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/preparePictureInPicturePresentation/) — Defined in: src/Main/Platform/Darwin/Presentation.ts:23
-- [preparePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/preparePictureInPicturePresentation/) — Defined in: src/Main/Platform/Linux/Presentation.ts:10
-- [preparePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/preparePictureInPicturePresentation/) — Defined in: src/Main/Platform/Windows/Presentation.ts:10
-- [presentPictureInPicture()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/presentPictureInPicture/) — Defined in: src/Main/Platform/Darwin/Presentation.ts:54
-- [presentPictureInPicture()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/presentPictureInPicture/) — Defined in: src/Main/Platform/Linux/Presentation.ts:31
-- [presentPictureInPicture()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/presentPictureInPicture/) — Defined in: src/Main/Platform/Windows/Presentation.ts:31
-- [publicResourceUrl()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/publicResourceUrl/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Descriptor.ts:39
-- [rasterDimensions()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/RasterBounds/functions/rasterDimensions/) — Defined in: src/Main/Functional/ExternalApps/Distribution/RasterBounds.ts:11
-- [readBundleManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/readBundleManifest/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:193
-- [readExternalAppCookies()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCookies/functions/readExternalAppCookies/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppCookies.ts:10
-- [readFileBytes()](/api/staging/3.0.0/app/Main/Functional/Files/FileRead/functions/readFileBytes/) — Defined in: src/Main/Functional/Files/FileRead.ts:27
-- [readImportedLog()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/readImportedLog/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:484
-- [readInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/readInstalledDataRoot/) — Defined in: src/Main/Platform/StorageDefaults.ts:3
-- [readInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/readInstalledDataRoot/) — Defined in: src/Main/Platform/StorageDefaults.ts:3
-- [readInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/readInstalledDataRoot/) — Defined in: src/Main/Platform/StorageDefaults.ts:3
-- [readJson()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/readJson/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:799
-- [readJsonFile()](/api/staging/3.0.0/app/Main/Functional/Files/JsonFile/functions/readJsonFile/) — Defined in: src/Main/Functional/Files/JsonFile.ts:9
-- [readKawaiLogArchive()](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/functions/readKawaiLogArchive/) — Defined in: src/Main/Functional/Logging/LogArchive.ts:177
-- [readLogDocument()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/readLogDocument/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:159
-- [readPageResultStatus()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults/functions/readPageResultStatus/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults.ts:19
-- [readPublicResource()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/PublicResource/functions/readPublicResource/) — Defined in: src/Main/Functional/ExternalApps/Distribution/PublicResource.ts:117
-- [readRecord()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/readRecord/) — Defined in: src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:31
-- [readRequestedGraphicsMode()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/readRequestedGraphicsMode/) — Defined in: src/Main/Functional/IPC/Validation.ts:70
-- [readStartupGraphicsMode()](/api/staging/3.0.0/app/Main/Functional/App/Preferences/functions/readStartupGraphicsMode/) — Defined in: src/Main/Functional/App/Preferences.ts:211
-- [readVideoAspectRatio()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults/functions/readVideoAspectRatio/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults.ts:25
-- [readWindowsDataRoot()](/api/staging/3.0.0/app/Main/Platform/Windows/DataLocation/functions/readWindowsDataRoot/) — Defined in: src/Main/Platform/Windows/DataLocation.ts:10
-- [rectanglesMatch()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry/functions/rectanglesMatch/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts:55
-- [registerIpcBindings()](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/functions/registerIpcBindings/) — Defined in: src/Main/Functional/IPC/IpcBindings.ts:35
-- [removeEmptyExternalGroupDirectory()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/removeEmptyExternalGroupDirectory/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:451
-- [removeProjectDevelopmentOutput()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/functions/removeProjectDevelopmentOutput/) — Defined in: src/Main/Functional/Bundle/BundleDevelopment.ts:92
-- [removeTemporaryProfile()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/removeTemporaryProfile/) — Defined in: src/Main/Functional/External/ExternalBrowser.ts:93
-- [requestUserDataReset()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/requestUserDataReset/) — Defined in: src/Main/Functional/App/UserDataPaths.ts:173
-- [requireAbsoluteVideoPath()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/requireAbsoluteVideoPath/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:118
-- [requireAppLocale()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requireAppLocale/) — Defined in: src/Main/Functional/IPC/Validation.ts:54
-- [requireAppTheme()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requireAppTheme/) — Defined in: src/Main/Functional/IPC/Validation.ts:62
-- [requireBoolean()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/requireBoolean/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1069
-- [requireBoundedString()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/requireBoundedString/) — Defined in: src/Main/Functional/Bundle/BundleValidation.ts:142
-- [requireDescriptorId()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/DescriptorText/functions/requireDescriptorId/) — Defined in: src/Main/Functional/Bundle/Provider/DescriptorText.ts:6
-- [requireDevelopmentProjectId()](/api/staging/3.0.0/app/Main/Functional/Bundle/DevelopmentValidation/functions/requireDevelopmentProjectId/) — Defined in: src/Main/Functional/Bundle/DevelopmentValidation.ts:3
-- [requireId()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/requireId/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:998
-- [requireIdentifier()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requireIdentifier/) — Defined in: src/Main/Functional/IPC/Validation.ts:46
-- [requireImportCapacity()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/requireImportCapacity/) — Defined in: src/Main/Functional/Logging/LogParsing.ts:310
-- [requireImportedLog()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/requireImportedLog/) — Defined in: src/Main/Functional/Logging/LogParsing.ts:299
-- [requireJsonObject()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/requireJsonObject/) — Defined in: src/Main/Functional/Bundle/BundleValidation.ts:119
-- [requireLogFile()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/requireLogFile/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:200
-- [requirePathString()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requirePathString/) — Defined in: src/Main/Functional/IPC/Validation.ts:30
-- [requireSafeRelativePath()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/requireSafeRelativePath/) — Defined in: src/Main/Functional/Bundle/BundleValidation.ts:168
-- [requireSearchQuery()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requireSearchQuery/) — Defined in: src/Main/Functional/IPC/Validation.ts:38
-- [requireSettingsSender()](/api/staging/3.0.0/app/Main/Functional/IPC/SettingsSender/functions/requireSettingsSender/) — Defined in: src/Main/Functional/IPC/SettingsSender.ts:6
-- [requiresProviderReload()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSettings/functions/requiresProviderReload/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderSettings.ts:4
-- [requireVersion()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/requireVersion/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1007
-- [resolveAnchoredResizeBounds()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry/functions/resolveAnchoredResizeBounds/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts:5
-- [resolveApplicationDataLocation()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/resolveApplicationDataLocation/) — Defined in: src/Main/Functional/App/UserDataPaths.ts:93
-- [resolveAppLocale()](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/functions/resolveAppLocale/) — Defined in: src/Main/Functional/Localization/Locale.ts:32
-- [resolveBrowserNavigation()](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/functions/resolveBrowserNavigation/) — Defined in: src/Main/Functional/Window/WindowInput.ts:129
-- [resolveBundleUpdateUrl()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/resolveBundleUpdateUrl/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:409
-- [resolveDataRootSelection()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/resolveDataRootSelection/) — Defined in: src/Main/Platform/StorageDefaults.ts:13
-- [resolveDataRootSelection()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/resolveDataRootSelection/) — Defined in: src/Main/Platform/StorageDefaults.ts:13
-- [resolveDataRootSelection()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/resolveDataRootSelection/) — Defined in: src/Main/Platform/StorageDefaults.ts:13
-- [resolveEnvironmentLogLevel()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/resolveEnvironmentLogLevel/) — Defined in: src/Main/Functional/Logging/Logging.ts:103
-- [resolveGlobalLocale()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderLocale/functions/resolveGlobalLocale/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderLocale.ts:31
-- [resolveGlobalMousePoint()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/resolveGlobalMousePoint/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:263
-- [resolveImportFailureReason()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/resolveImportFailureReason/) — Defined in: src/Main/Functional/Logging/LogParsing.ts:329
-- [resolveInternalVideoPictureInPictureBounds()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/resolveInternalVideoPictureInPictureBounds/) — Defined in: src/Main/Functional/Window/WindowOperations.ts:363
-- [resolveLocalUpdateFeed()](/api/staging/3.0.0/app/Main/Functional/Update/LocalUpdateFeed/functions/resolveLocalUpdateFeed/) — Defined in: src/Main/Functional/Update/LocalUpdateFeed.ts:3
-- [resolveLogLevel()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/resolveLogLevel/) — Defined in: src/Main/Functional/Logging/Logging.ts:97
-- [resolveMpvAddonPath()](/api/staging/3.0.0/app/Main/Functional/Video/MpvAddonPath/functions/resolveMpvAddonPath/) — Defined in: src/Main/Functional/Video/MpvAddonPath.ts:5
-- [resolveOwnedDirectory()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/resolveOwnedDirectory/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:817
-- [resolveOwnedEntry()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/resolveOwnedEntry/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:841
-- [resolvePictureInPictureAlignment()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/functions/resolvePictureInPictureAlignment/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts:16
-- [resolvePictureInPictureBounds()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/resolvePictureInPictureBounds/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:145
-- [resolvePictureInPictureDisplay()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/resolvePictureInPictureDisplay/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:120
-- [resolvePictureInPictureOverlaySelectors()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays/functions/resolvePictureInPictureOverlaySelectors/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays.ts:49
-- [resolvePreferenceLogLevel()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/resolvePreferenceLogLevel/) — Defined in: src/Main/Functional/Logging/Logging.ts:109
-- [resolveProviderAddress()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderAddress/functions/resolveProviderAddress/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderAddress.ts:23
-- [resolveProviderBrowserProfile()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/resolveProviderBrowserProfile/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:96
-- [resolveProviderLocaleDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderLocale/functions/resolveProviderLocaleDescriptors/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderLocale.ts:67
-- [resolveProviderLocales()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderLocale/functions/resolveProviderLocales/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderLocale.ts:251
-- [resolveWindowInput()](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/functions/resolveWindowInput/) — Defined in: src/Main/Functional/Window/WindowInput.ts:53
-- [resolveWindowsDataRootSelection()](/api/staging/3.0.0/app/Main/Platform/Windows/DataLocation/functions/resolveWindowsDataRootSelection/) — Defined in: src/Main/Platform/Windows/DataLocation.ts:82
-- [restoreApplicationPresentation()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/restoreApplicationPresentation/) — Defined in: src/Main/Platform/Darwin/Presentation.ts:11
-- [restoreApplicationPresentation()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/restoreApplicationPresentation/) — Defined in: src/Main/Platform/Linux/Presentation.ts:4
-- [restoreApplicationPresentation()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/restoreApplicationPresentation/) — Defined in: src/Main/Platform/Windows/Presentation.ts:4
-- [restorePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/restorePictureInPicturePresentation/) — Defined in: src/Main/Platform/Darwin/Presentation.ts:67
-- [restorePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/restorePictureInPicturePresentation/) — Defined in: src/Main/Platform/Linux/Presentation.ts:44
-- [restorePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/restorePictureInPicturePresentation/) — Defined in: src/Main/Platform/Windows/Presentation.ts:44
-- [revokeBinding()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/revokeBinding/) — Defined in: src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:66
-- [runVideoEffectWorker()](/api/staging/3.0.0/app/Main/Inject/VideoEffectWorker/functions/runVideoEffectWorker/) — Defined in: src/Main/Inject/VideoEffectWorker.ts:2
-- [sanitizeImportedLogBuffer()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/sanitizeImportedLogBuffer/) — Defined in: src/Main/Functional/Logging/LogParsing.ts:221
-- [sanitizeLogValue()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/sanitizeLogValue/) — Defined in: src/Main/Functional/Logging/Logging.ts:47
-- [saveApplicationDataLocation()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/saveApplicationDataLocation/) — Defined in: src/Main/Functional/App/UserDataPaths.ts:107
-- [selectDistributionTarget()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/selectDistributionTarget/) — Defined in: src/Main/Functional/ExternalApps/Distribution/Descriptor.ts:205
-- [selectLogImportPaths()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransfer/functions/selectLogImportPaths/) — Defined in: src/Main/Functional/Logging/LogTransfer.ts:273
-- [selectPlatform()](/api/staging/3.0.0/app/Main/Platform/Runtime/functions/selectPlatform/) — Defined in: src/Main/Platform/Runtime.ts:10
-- [serializePageInjection()](/api/staging/3.0.0/app/Main/Inject/Serialize/functions/serializePageInjection/) — Defined in: src/Main/Inject/Serialize.ts:8
-- [serializePageInjectionWithOptions()](/api/staging/3.0.0/app/Main/Inject/Serialize/functions/serializePageInjectionWithOptions/) — Defined in: src/Main/Inject/Serialize.ts:13
-- [setHeader()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/setHeader/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:107
-- [shouldHidePictureInPictureFromTaskbar()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/shouldHidePictureInPictureFromTaskbar/) — Defined in: src/Main/Platform/Darwin/Presentation.ts:31
-- [shouldHidePictureInPictureFromTaskbar()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/shouldHidePictureInPictureFromTaskbar/) — Defined in: src/Main/Platform/Linux/Presentation.ts:13
-- [shouldHidePictureInPictureFromTaskbar()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/shouldHidePictureInPictureFromTaskbar/) — Defined in: src/Main/Platform/Windows/Presentation.ts:13
-- [shouldInstallUpdateSilently()](/api/staging/3.0.0/app/Main/Platform/Darwin/Updates/functions/shouldInstallUpdateSilently/) — Defined in: src/Main/Platform/Darwin/Updates.ts:14
-- [shouldInstallUpdateSilently()](/api/staging/3.0.0/app/Main/Platform/Linux/Updates/functions/shouldInstallUpdateSilently/) — Defined in: src/Main/Platform/Linux/Updates.ts:12
-- [shouldInstallUpdateSilently()](/api/staging/3.0.0/app/Main/Platform/Windows/Updates/functions/shouldInstallUpdateSilently/) — Defined in: src/Main/Platform/Windows/Updates.ts:16
-- [shouldPrewarmVideoSurface()](/api/staging/3.0.0/app/Main/Platform/Darwin/Graphics/functions/shouldPrewarmVideoSurface/) — Defined in: src/Main/Platform/Darwin/Graphics.ts:20
-- [shouldPrewarmVideoSurface()](/api/staging/3.0.0/app/Main/Platform/Linux/Graphics/functions/shouldPrewarmVideoSurface/) — Defined in: src/Main/Platform/Linux/Graphics.ts:8
-- [shouldPrewarmVideoSurface()](/api/staging/3.0.0/app/Main/Platform/Windows/Graphics/functions/shouldPrewarmVideoSurface/) — Defined in: src/Main/Platform/Windows/Graphics.ts:14
-- [shouldSuppressPagePictureInPicture()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/functions/shouldSuppressPagePictureInPicture/) — Defined in: src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:27
-- [summarizeLogText()](/api/staging/3.0.0/app/Main/Functional/Logging/LogMessageSummary/functions/summarizeLogText/) — Defined in: src/Main/Functional/Logging/LogMessageSummary.ts:15
-- [supportsCustomDataLocation()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/supportsCustomDataLocation/) — Defined in: src/Main/Platform/StorageDefaults.ts:34
-- [supportsCustomDataLocation()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/supportsCustomDataLocation/) — Defined in: src/Main/Platform/StorageDefaults.ts:34
-- [supportsCustomDataLocation()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/supportsCustomDataLocation/) — Defined in: src/Main/Platform/StorageDefaults.ts:34
-- [supportsCustomDataLocation()](/api/staging/3.0.0/app/Main/Platform/Windows/Storage/functions/supportsCustomDataLocation/) — Defined in: src/Main/Platform/Windows/Storage.ts:10
-- [supportsRedoWithY()](/api/staging/3.0.0/app/Main/Platform/Darwin/Keyboard/functions/supportsRedoWithY/) — Defined in: src/Main/Platform/Darwin/Keyboard.ts:6
-- [supportsRedoWithY()](/api/staging/3.0.0/app/Main/Platform/Linux/Keyboard/functions/supportsRedoWithY/) — Defined in: src/Main/Platform/Linux/Keyboard.ts:6
-- [supportsRedoWithY()](/api/staging/3.0.0/app/Main/Platform/Windows/Keyboard/functions/supportsRedoWithY/) — Defined in: src/Main/Platform/Windows/Keyboard.ts:6
-- [toDevelopmentErrorMessage()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/functions/toDevelopmentErrorMessage/) — Defined in: src/Main/Functional/Bundle/BundleDevelopment.ts:87
-- [toErrorMessage()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/toErrorMessage/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:1122
-- [trackPictureInPictureVisibility()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/functions/trackPictureInPictureVisibility/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:24
-- [transferWebContentsView()](/api/staging/3.0.0/app/Main/Functional/Window/WebContentsViewTransfer/functions/transferWebContentsView/) — Defined in: src/Main/Functional/Window/WebContentsViewTransfer.ts:23
-- [trimVideoLibraryFolders()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/trimVideoLibraryFolders/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:102
-- [useDevelopmentExternalApps()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionMode/functions/useDevelopmentExternalApps/) — Defined in: src/Main/Functional/ExternalApps/ConnectionMode.ts:8
-- [validateArchiveEntryPath()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateArchiveEntryPath/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:160
-- [validateBrowserProfiles()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateBrowserProfiles/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:760
-- [validateBundleManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateBundleManifest/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:485
-- [validateBundleUpdateManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateBundleUpdateManifest/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:645
-- [validateDevelopmentInspectorPort()](/api/staging/3.0.0/app/Main/Functional/Bundle/DevelopmentValidation/functions/validateDevelopmentInspectorPort/) — Defined in: src/Main/Functional/Bundle/DevelopmentValidation.ts:11
-- [validateExternalAppDescriptor()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppDescriptor/functions/validateExternalAppDescriptor/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppDescriptor.ts:15
-- [validateExternalAppIntegration()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppAdapter/functions/validateExternalAppIntegration/) — Defined in: src/Main/Functional/ExternalApps/ProviderAppAdapter.ts:27
-- [validateExternalAppManifests()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ExternalAppDescriptors/functions/validateExternalAppManifests/) — Defined in: src/Main/Functional/Bundle/Provider/ExternalAppDescriptors.ts:10
-- [validateExtractedTree()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateExtractedTree/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:862
-- [validateFileDropDescriptor()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/FileDropDescriptors/functions/validateFileDropDescriptor/) — Defined in: src/Main/Functional/Bundle/Provider/FileDropDescriptors.ts:33
-- [validateIdArray()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateIdArray/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:724
-- [validateLocale()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateLocale/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:735
-- [validateLocalizedText()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/DescriptorText/functions/validateLocalizedText/) — Defined in: src/Main/Functional/Bundle/Provider/DescriptorText.ts:13
-- [validateMain()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateMain/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:636
-- [validateManifestHeader()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateManifestHeader/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:621
-- [validatePanelDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/PanelDescriptors/functions/validatePanelDescriptors/) — Defined in: src/Main/Functional/Bundle/Provider/PanelDescriptors.ts:6
-- [validatePathArray()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validatePathArray/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:705
-- [validatePermissions()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validatePermissions/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:680
-- [validatePluginManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validatePluginManifest/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:603
-- [validateProviderDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderDescriptorValidation/functions/validateProviderDescriptors/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderDescriptorValidation.ts:27
-- [validateProviderLocaleDescriptor()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/validateProviderLocaleDescriptor/) — Defined in: src/Main/Functional/Bundle/BundleValidation.ts:20
-- [validateProviderLocaleResource()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/validateProviderLocaleResource/) — Defined in: src/Main/Functional/Bundle/BundleValidation.ts:61
-- [validateProviderManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateProviderManifest/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:524
-- [validateProviderManifestDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateProviderManifestDescriptors/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:546
-- [validateProviderSettingDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSettingDescriptors/functions/validateProviderSettingDescriptors/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderSettingDescriptors.ts:16
-- [validateProviderSettings()](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/functions/validateProviderSettings/) — Defined in: src/Main/Functional/App/ProviderPreferences.ts:12
-- [validateResetOrigins()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/validateResetOrigins/) — Defined in: src/Main/Functional/External/ExternalBrowser.ts:55
-- [validateStoredVideoLibraryState()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/validateStoredVideoLibraryState/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:81
-- [validateStringArray()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/validateStringArray/) — Defined in: src/Main/Functional/Bundle/BundleValidation.ts:130
-- [validateUpdateUrl()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateUpdateUrl/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:666
-- [waitForNativeUpdate()](/api/staging/3.0.0/app/Main/Platform/Darwin/UpdateStaging/functions/waitForNativeUpdate/) — Defined in: src/Main/Platform/Darwin/UpdateStaging.ts:4
-- [waitForVisibleRendererFrames()](/api/staging/3.0.0/app/Main/Functional/Window/WebContentsViewTransfer/functions/waitForVisibleRendererFrames/) — Defined in: src/Main/Functional/Window/WebContentsViewTransfer.ts:67
-- [withPictureInPictureWindowMode()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/withPictureInPictureWindowMode/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:324
-- [withPluginSettings()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginDescriptors/functions/withPluginSettings/) — Defined in: src/Main/Functional/Bundle/Plugin/PluginDescriptors.ts:52
-- [writeImportedLog()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/writeImportedLog/) — Defined in: src/Main/Functional/Logging/LogRepository.ts:422
-- [writeInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/writeInstalledDataRoot/) — Defined in: src/Main/Platform/StorageDefaults.ts:23
-- [writeInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/writeInstalledDataRoot/) — Defined in: src/Main/Platform/StorageDefaults.ts:23
-- [writeInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/writeInstalledDataRoot/) — Defined in: src/Main/Platform/StorageDefaults.ts:23
-- [writeRecord()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/writeRecord/) — Defined in: src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:17
-- [writeWindowsDataRoot()](/api/staging/3.0.0/app/Main/Platform/Windows/DataLocation/functions/writeWindowsDataRoot/) — Defined in: src/Main/Platform/Windows/DataLocation.ts:120
+- [activateApplication()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/activateApplication/) — Activate the application when a user explicitly brings the viewer forward.
+- [activateApplication()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/activateApplication/) — Activate the application when a user explicitly brings the viewer forward.
+- [activateApplication()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/activateApplication/) — Activate the application when a user explicitly brings the viewer forward.
+- [alignmentDuration()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/functions/alignmentDuration/) — Long trips settle sooner; nearby corrections settle more gently.
+- [applicationPickerOptions()](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/functions/applicationPickerOptions/) — Uses native application filters where the operating system has an application file format.
+- [applyViewerAlwaysOnTop()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/applyViewerAlwaysOnTop/) — Apply always-on-top and repair a platform-level loss without stealing keyboard focus.
+- [applyViewerAlwaysOnTop()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/applyViewerAlwaysOnTop/) — Apply always-on-top and repair a platform-level loss without stealing keyboard focus.
+- [applyViewerAlwaysOnTop()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/applyViewerAlwaysOnTop/) — Apply always-on-top and repair a platform-level loss without stealing keyboard focus.
+- [attachVideoPictureInPictureDrag()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/functions/attachVideoPictureInPictureDrag/) — Binds local PiP input focus and pointer dragging for the retained video view. Uses explicit pointer release, avoiding macOS's continuous native moved event. The returned disposer releases focus repair, pointer listeners and alignment.
+- [attachWindowSurface()](/api/staging/3.0.0/app/Main/Functional/Window/WindowSurfaceHost/functions/attachWindowSurface/) — Attaches or raises a caller-owned surface without loading or recreating its renderer.
+- [bindAppSurfaceEvents()](/api/staging/3.0.0/app/Main/Functional/Window/ViewerWindowEvents/functions/bindAppSurfaceEvents/) — Connects an app-owned renderer's editing, title, and teardown lifecycle.
+- [bindDevToolsBoundsEvents()](/api/staging/3.0.0/app/Main/Functional/Window/WindowLifecycleEvents/functions/bindDevToolsBoundsEvents/) — Tracks detached developer-tools placement for the next inspected site.
+- [bindPictureInPictureContentFocus()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureFocus/functions/bindPictureInPictureContentFocus/) — Routes an already active PiP host's input to its retained media view.
+- [bindPictureInPictureWindowEvents()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureEvents/functions/bindPictureInPictureWindowEvents/) — Connects native PiP events to the current session's lifecycle operations.
+- [bindSiteSurfaceEvents()](/api/staging/3.0.0/app/Main/Functional/Window/SiteSurfaceEvents/functions/bindSiteSurfaceEvents/) — Connects remote renderer lifecycle and navigation while preserving Provider policies.
+- [bindVideoPictureInPictureEvents()](/api/staging/3.0.0/app/Main/Functional/Window/WindowLifecycleEvents/functions/bindVideoPictureInPictureEvents/) — Connects native PiP events to the existing placement and restore policies.
+- [bindViewerWindowEvents()](/api/staging/3.0.0/app/Main/Functional/Window/ViewerWindowEvents/functions/bindViewerWindowEvents/) — Connects native viewer events to explicit window-state transitions.
+- [bindWindowInput()](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/functions/bindWindowInput/) — Binds native editing, built-in actions, and configurable shortcuts in priority order.
+- [browserClientExtension()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/functions/browserClientExtension/) — Sanitizes optional extension presentation fields without granting authority.
+- [canConfigureDefaultVideoApp()](/api/staging/3.0.0/app/Main/Platform/Darwin/DefaultVideoApp/functions/canConfigureDefaultVideoApp/) — Default-video-app registration is not implemented on this OS.
+- [canConfigureDefaultVideoApp()](/api/staging/3.0.0/app/Main/Platform/Linux/DefaultVideoApp/functions/canConfigureDefaultVideoApp/) — Default-video-app registration is not implemented on this OS.
+- [canConfigureDefaultVideoApp()](/api/staging/3.0.0/app/Main/Platform/Windows/DefaultVideoApp/functions/canConfigureDefaultVideoApp/) — Source runs and isolated updater fixtures must never claim installed application defaults.
+- [captureInternalVideoPictureInPicturePlacement()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/captureInternalVideoPictureInPicturePlacement/) — Performs the capture internal video picture in picture placement operation.
+- [capturePictureInPicturePlacement()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/capturePictureInPicturePlacement/) — Performs the capture picture in picture placement operation.
+- [clamp()](/api/staging/3.0.0/app/Main/Math/Scalar/functions/clamp/) — Bounds a numeric value to an inclusive interval without rounding it.
+- [clearSessionCaches()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/clearSessionCaches/) — Clears the session caches.
+- [clearSessionStorage()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/clearSessionStorage/) — Clears the session storage.
+- [clients()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/clients/) — Returns only live same-user client advertisements; callers still filter trusted adapter identities.
+- [cloneDevelopmentProjectInfo()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/functions/cloneDevelopmentProjectInfo/) — Performs the clone development project info operation.
+- [cloneLocalizedText()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/cloneLocalizedText/) — Performs the clone localized text operation.
+- [collectBundlePermissions()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/collectBundlePermissions/) — Collects the bundle permissions.
+- [compareSemVer()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/compareSemVer/) — Performs the compare sem ver operation.
+- [compareVideoDirectoryEntries()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/compareVideoDirectoryEntries/) — Performs the compare video directory entries operation.
+- [completeCleanup()](/api/staging/3.0.0/app/Main/Functional/App/Cleanup/functions/completeCleanup/) — Attempts every cleanup step in order and reports failures after all steps finish.
+- [configureCaptureCompatibleGraphics()](/api/staging/3.0.0/app/Main/Platform/Darwin/Graphics/functions/configureCaptureCompatibleGraphics/) — Apply capture-compatible native video overlay settings.
+- [configureCaptureCompatibleGraphics()](/api/staging/3.0.0/app/Main/Platform/Linux/Graphics/functions/configureCaptureCompatibleGraphics/) — Apply capture-compatible native video overlay settings.
+- [configureCaptureCompatibleGraphics()](/api/staging/3.0.0/app/Main/Platform/Windows/Graphics/functions/configureCaptureCompatibleGraphics/) — Apply capture-compatible native video overlay settings.
+- [configureGraphics()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPreInitialization/functions/configureGraphics/) — Performs the configure graphics operation.
+- [configureLogTransport()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransport/functions/configureLogTransport/) — Applies the environment override before the user-configured file logging threshold.
+- [configurePictureInPictureWindow()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/configurePictureInPictureWindow/) — Configure the native window level and fullscreen workspace membership.
+- [configurePictureInPictureWindow()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/configurePictureInPictureWindow/) — Configure the native window level and fullscreen workspace membership.
+- [configurePictureInPictureWindow()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/configurePictureInPictureWindow/) — Configure the native window level and fullscreen workspace membership.
+- [configureUpdateInstaller()](/api/staging/3.0.0/app/Main/Platform/Darwin/Updates/functions/configureUpdateInstaller/) — Configure the platform's installer and downloaded-code verification requirements.
+- [configureUpdateInstaller()](/api/staging/3.0.0/app/Main/Platform/Linux/Updates/functions/configureUpdateInstaller/) — Configure the platform's installer and downloaded-code verification requirements.
+- [configureUpdateInstaller()](/api/staging/3.0.0/app/Main/Platform/Windows/Updates/functions/configureUpdateInstaller/) — Configure the platform's installer and downloaded-code verification requirements.
+- [configureUserDataPaths()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/configureUserDataPaths/) — Performs the configure user data paths operation.
+- [configureWindowsUpdateSignatureVerification()](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/functions/configureWindowsUpdateSignatureVerification/) — Installs certificate-continuity verification without weakening normal Authenticode checks.
+- [confirmClearAllProfiles()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/confirmClearAllProfiles/) — Performs the confirm clear all profiles operation.
+- [confirmDataClear()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/confirmDataClear/) — Performs the confirm data clear operation.
+- [confirmDataReset()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/functions/confirmDataReset/) — Performs the confirm data reset operation.
+- [connectApplicationIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/ApplicationIpc/functions/connectApplicationIpc/) — Connects application requests and events to their application services.
+- [connectBundlesIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/BundlesIpc/functions/connectBundlesIpc/) — Connects bundles requests and events to their application services.
+- [connectDataIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/DataIpc/functions/connectDataIpc/) — Connects data requests and events to their application services.
+- [connectDistributionIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/DistributionIpc/functions/connectDistributionIpc/) — Registers distribution lookup independently of adapter/permission registration.
+- [connectExternalAppsIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/ExternalAppsIpc/functions/connectExternalAppsIpc/) — Exposes only registration decisions/revocation to the trusted application settings frame.
+- [connectionPage()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionPage/functions/connectionPage/) — A compact image-first panel matching the desktop updater.
+- [connectLogsIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/LogsIpc/functions/connectLogsIpc/) — Connects logs requests and events to their application services.
+- [connectPreferencesIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/PreferencesIpc/functions/connectPreferencesIpc/) — Connects preferences requests and events to their application services.
+- [connectProviderActionsIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/ProviderActionsIpc/functions/connectProviderActionsIpc/) — Routes source actions to their owning Provider without selecting an external app.
+- [connectProviderIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/ProviderIpc/functions/connectProviderIpc/) — Connects provider requests and events to their application services.
+- [connectRendererLogging()](/api/staging/3.0.0/app/Main/Functional/Logging/RendererLoggingEvents/functions/connectRendererLogging/) — Registers renderer console and responsiveness diagnostics without retaining a manager.
+- [connectSocialIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/SocialIpc/functions/connectSocialIpc/) — Connects social requests and events to their application services.
+- [connectUpdatesIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/UpdatesIpc/functions/connectUpdatesIpc/) — Connects updates requests and events to their application services.
+- [connectVideoIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/VideoIpc/functions/connectVideoIpc/) — Connects video requests and events to their application services.
+- [connectWebExtensionIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/WebExtensionIpc/functions/connectWebExtensionIpc/) — Connects webextension requests and events to their application services.
+- [connectWindowIpc()](/api/staging/3.0.0/app/Main/Functional/IPC/WindowIpc/functions/connectWindowIpc/) — Connects window requests and events to their application services.
+- [createAcceptLanguage()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/createAcceptLanguage/) — Creates the accept language.
+- [createApplicationManagerContainer()](/api/staging/3.0.0/app/Main/DependencyInjection/ApplicationManagers/functions/createApplicationManagerContainer/) — Creates the application manager container.
+- [createApplicationShortcuts()](/api/staging/3.0.0/app/Main/Functional/Shortcut/ApplicationShortcuts/functions/createApplicationShortcuts/) — Connects feature-owned actions to a generic shortcut dispatcher.
+- [createAvailableLogFileName()](/api/staging/3.0.0/app/Main/Functional/Logging/LogSession/functions/createAvailableLogFileName/) — Creates a unique session file name without merging two rapid restarts.
+- [createBundleBrowserProfiles()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/createBundleBrowserProfiles/) — Validates Bundle-local browser profiles and qualifies their runtime identifiers.
+- [createBundleInfo()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/createBundleInfo/) — Creates the bundle info.
+- [createCookieJarFingerprint()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/createCookieJarFingerprint/) — Creates the cookie jar fingerprint.
+- [createDevelopmentConnection()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnectionFactory/functions/createDevelopmentConnection/) — Creates the test-only transport and isolates its grants, binding state and icons.
+- [createDiscordActivity()](/api/staging/3.0.0/app/Main/Functional/Social/DiscordPresence/functions/createDiscordActivity/) — Builds localized activity using the same canonical URLs as the app's links.
+- [createDiscordPresence()](/api/staging/3.0.0/app/Main/Functional/Social/DiscordPresence/functions/createDiscordPresence/) — Creates an isolated RPC lifecycle without connecting until start is called.
+- [createEnterUnifiedPictureInPictureHostScript()](/api/staging/3.0.0/app/Main/Inject/UnifiedPictureInPicturePage/functions/createEnterUnifiedPictureInPictureHostScript/) — Creates the enter unified picture in picture host script.
+- [createEnterUnifiedPictureInPictureScript()](/api/staging/3.0.0/app/Main/Inject/UnifiedPictureInPicturePage/functions/createEnterUnifiedPictureInPictureScript/) — Creates the enter unified picture in picture script.
+- [createExitUnifiedPictureInPictureHostScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createExitUnifiedPictureInPictureHostScript/) — Creates the exit unified picture in picture host script.
+- [createExitUnifiedPictureInPictureScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createExitUnifiedPictureInPictureScript/) — Creates the exit unified picture in picture script.
+- [createExternalAppHost()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppHost/functions/createExternalAppHost/) — Builds a host facade bound to one registration generation and one Provider resource.
+- [createExternalFullscreenMonitor()](/api/staging/3.0.0/app/Main/Platform/Darwin/ExternalFullscreenMonitor/functions/createExternalFullscreenMonitor/) — Native window policy currently needs no explicit fullscreen monitor.
+- [createExternalFullscreenMonitor()](/api/staging/3.0.0/app/Main/Platform/Linux/ExternalFullscreenMonitor/functions/createExternalFullscreenMonitor/) — Native window policy currently needs no explicit fullscreen monitor.
+- [createExternalFullscreenMonitor()](/api/staging/3.0.0/app/Main/Platform/Windows/ExternalFullscreenMonitor/functions/createExternalFullscreenMonitor/) — Create the Windows native fullscreen ownership monitor.
+- [createExternalGroupId()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/createExternalGroupId/) — Creates a readable collision-resistant external group ID.
+- [createFindPictureInPictureVideoScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureVideo/functions/createFindPictureInPictureVideoScript/) — Creates the find picture in picture video script.
+- [createFinishPictureInPictureTransitionScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createFinishPictureInPictureTransitionScript/) — Signals that the native view has reached its destination window and bounds.
+- [createInspectedInfo()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/createInspectedInfo/) — Creates the inspected info.
+- [createIsolatedRuntime()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/createIsolatedRuntime/) — Creates the isolated runtime.
+- [createKawaiLogArchive()](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/functions/createKawaiLogArchive/) — Creates a verified Kawai log ZIP archive at the selected path.
+- [createLocalVideoRequest()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/createLocalVideoRequest/) — Creates the local video request.
+- [createLogMetadata()](/api/staging/3.0.0/app/Main/Functional/Logging/LogSession/functions/createLogMetadata/) — Creates the trusted metadata written before the first log entry.
+- [createManagerToken()](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/functions/createManagerToken/) — Creates the manager token.
+- [createMpvViewHost()](/api/staging/3.0.0/app/Main/Functional/Video/MpvViewHost/functions/createMpvViewHost/) — Adapts a Video view to electron-mpv-video 0.1.1's BrowserWindow-only host interface. That package uses the host's WebContents, destroyed state, and closed event; the playback renderer and libmpv remain unmodified.
+- [createPagePictureInPicturePolicyInjectionScript()](/api/staging/3.0.0/app/Main/Inject/PagePictureInPicturePolicy/functions/createPagePictureInPicturePolicyInjectionScript/) — Creates the page picture in picture policy injection script.
+- [createPagePictureInPicturePolicyScript()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/functions/createPagePictureInPicturePolicyScript/) — Resolves application defaults and Provider selector declarations.
+- [createPauseDocumentVideosScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createPauseDocumentVideosScript/) — Creates the pause document videos script.
+- [createPictureInPictureInputListener()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureInput/functions/createPictureInPictureInputListener/) — Creates the native PiP keyboard adapter without subscribing it to a renderer.
+- [createPictureInPictureSubtitleScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureSubtitles/functions/createPictureInPictureSubtitleScript/) — Serialize the reversible subtitle adapter without closing over Main values.
+- [createPictureInPictureWindow()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureWindow/functions/createPictureInPictureWindow/) — Creates and configures a hidden native host for a unified PiP session.
+- [createPlatformChromeUserAgent()](/api/staging/3.0.0/app/Main/Platform/Runtime/functions/createPlatformChromeUserAgent/) — Creates a reduced Chrome user agent for the platform Electron actually runs on.
+- [createPluginBrowserProfileId()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/createPluginBrowserProfileId/) — Creates the plugin browser profile ID.
+- [createPluginRegistration()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRegistration/functions/createPluginRegistration/) — Validates Plugin metadata against its manifest and resolves its registration scope.
+- [createPortableArchiveStem()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/createPortableArchiveStem/) — Creates a portable archive file stem from a visible alias.
+- [createProviderAppAdapter()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppAdapter/functions/createProviderAppAdapter/) — Supplies native transport to a Bundle-owned protocol adapter.
+- [createProviderPictureInPictureSubtitleController()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/functions/createProviderPictureInPictureSubtitleController/) — Apply the existing script permission boundary and retain old-bundle fallback.
+- [createProviderShortcutBindings()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderShortcuts/functions/createProviderShortcutBindings/) — Maps Provider metadata to selection and active-Provider action handlers.
+- [createRefreshUnifiedPictureInPictureVideoScript()](/api/staging/3.0.0/app/Main/Inject/UnifiedPictureInPicturePage/functions/createRefreshUnifiedPictureInPictureVideoScript/) — Creates the refresh unified picture in picture video script.
+- [createRemoteThemeBridgeInjectionScript()](/api/staging/3.0.0/app/Main/Inject/RemoteTheme/functions/createRemoteThemeBridgeInjectionScript/) — Creates the remote theme bridge injection script.
+- [createScopedLogger()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransport/functions/createScopedLogger/) — Returns a logger registered for an application class or call location.
+- [createScopedSiteContext()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ScopedSiteContext/functions/createScopedSiteContext/) — Prevents late outgoing cleanup from navigating, authenticating, or mutating a successor.
+- [createSetPictureInPictureControlsVisibleScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createSetPictureInPictureControlsVisibleScript/) — Creates the set picture in picture controls visible script.
+- [createSharedRuntime()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/createSharedRuntime/) — Creates the shared runtime.
+- [createShortFormShortcutBindings()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ShortFormShortcuts/functions/createShortFormShortcutBindings/) — Creates bindings only for capabilities declared by the current Provider.
+- [createSiteCookieStore()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/createSiteCookieStore/) — Creates the site cookie store.
+- [createSitePagePipeline()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SitePagePipeline/functions/createSitePagePipeline/) — Build the page-world execution pipeline owned by one active Site view.
+- [createSiteTransitionSurfaceHtml()](/api/staging/3.0.0/app/Main/Inject/SiteTransitionSurface/functions/createSiteTransitionSurfaceHtml/) — Creates an idle backing page that shows feedback only after activation fails.
+- [createTogglePictureInPicturePlaybackScript()](/api/staging/3.0.0/app/Main/Inject/PictureInPictureControls/functions/createTogglePictureInPicturePlaybackScript/) — Creates the toggle picture in picture playback script.
+- [createUpdateSiteTransitionSurfaceScript()](/api/staging/3.0.0/app/Main/Inject/SiteTransitionSurface/functions/createUpdateSiteTransitionSurfaceScript/) — Creates the backing-page update command with a small locale-backed payload.
+- [createVideoEffectsHost()](/api/staging/3.0.0/app/Main/Functional/Video/VideoEffectsHost/functions/createVideoEffectsHost/) — App-owned execution boundary; descriptors and content policy remain Bundle-owned.
+- [createVideoEffectWorker()](/api/staging/3.0.0/app/Main/Inject/VideoEffectWorker/functions/createVideoEffectWorker/) — Page-side transport: one transferable decoded frame at a time, never a frame backlog or audio IPC.
+- [createVideoEntry()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/createVideoEntry/) — Creates the video entry.
+- [createViewerRuntime()](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerRuntime/functions/createViewerRuntime/) — Constructs feature owners and connects their narrow capabilities for one application runtime.
+- [createViewerShortcutBindings()](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerShortcuts/functions/createViewerShortcutBindings/) — Creates viewer action handlers with shared debounce and PiP concurrency guards.
+- [createWindowsUpdateSignatureVerifier()](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/functions/createWindowsUpdateSignatureVerifier/) — Creates a verifier that falls back to exact signer continuity for an untrusted root only.
+- [createYouTubeLiveStatusLookup()](/api/staging/3.0.0/app/Main/Functional/Social/YouTubeLiveStatus/functions/createYouTubeLiveStatusLookup/) — Creates one channel lookup with shared in-flight requests and status-specific TTLs.
+- [deduplicateLogReferences()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/deduplicateLogReferences/) — Removes duplicate renderer-provided log references.
+- [delay()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/delay/) — Performs the delay operation.
+- [deleteLogFiles()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/deleteLogFiles/) — Deletes validated inactive files; active or invalid references are reported as skipped.
+- [detachWindowSurface()](/api/staging/3.0.0/app/Main/Functional/Window/WindowSurfaceHost/functions/detachWindowSurface/) — Detaches presentation only; renderer and playback lifetime stay with their owner.
+- [disableMacOSFullScreenAuxiliary()](/api/staging/3.0.0/app/Main/Platform/Darwin/WindowSpaces/functions/disableMacOSFullScreenAuxiliary/) — Performs the disable mac OS full screen auxiliary operation.
+- [dispatchProviderDownload()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderDownloads/functions/dispatchProviderDownload/) — Authorizes a declared static download handler without activating the Provider.
+- [disposeIpcBindings()](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/functions/disposeIpcBindings/) — Releases all resources in reverse order, even if one cleanup fails.
+- [distributionAction()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/distributionAction/) — Only OS-owned installer opening is supported; archives/packages otherwise remain manual downloads.
+- [distributionResourceUrl()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/distributionResourceUrl/) — Resolves resources under an explicit process-local test origin, otherwise requiring public HTTPS.
+- [downloadBundleArchive()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/downloadBundleArchive/) — Performs the download bundle archive operation.
+- [enableMacOSFullScreenAuxiliary()](/api/staging/3.0.0/app/Main/Platform/Darwin/WindowSpaces/functions/enableMacOSFullScreenAuxiliary/) — Performs the enable mac OS full screen auxiliary operation.
+- [ensureSiteApiBridge()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/ensureSiteApiBridge/) — Ensures the site API bridge.
+- [evictRequireCache()](/api/staging/3.0.0/app/Main/Functional/Bundle/ModuleCache/functions/evictRequireCache/) — Performs the evict require cache operation.
+- [exportFiles()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransfer/functions/exportFiles/) — Exports selected validated logs through a localized native save dialog.
+- [externalAppConnectionDirectory()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionDirectories/functions/externalAppConnectionDirectory/) — Resolves separate per-user rendezvous namespaces without creating directories.
+- [externalAppFingerprint()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppDescriptor/functions/externalAppFingerprint/) — Binds grants to the complete declaration, including optional permissions and action requirements.
+- [extractArchive()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/extractArchive/) — Performs the extract archive operation.
+- [fetchYouTubeLiveStatus()](/api/staging/3.0.0/app/Main/Functional/Social/YouTubeLiveStatus/functions/fetchYouTubeLiveStatus/) — Fetches a channel's live page without retaining state between calls.
+- [filterExistingFolders()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/filterExistingFolders/) — Performs the filter existing folders operation.
+- [filterExistingVideos()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/filterExistingVideos/) — Performs the filter existing videos operation.
+- [findBrowser()](/api/staging/3.0.0/app/Main/Platform/Darwin/Browsers/functions/findBrowser/) — Locates the signed application bundle, including nonstandard Spotlight locations.
+- [findBrowser()](/api/staging/3.0.0/app/Main/Platform/Linux/Browsers/functions/findBrowser/) — Resolves supported executable names through the user's application search path.
+- [findBrowser()](/api/staging/3.0.0/app/Main/Platform/Windows/Browsers/functions/findBrowser/) — Finds installer registrations before checking per-user and system install paths.
+- [findBrowserProfile()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/findBrowserProfile/) — Looks up a qualified user or Bundle browser profile.
+- [findBundleRoot()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/findBundleRoot/) — Finds the bundle root.
+- [findExternalApplication()](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/functions/findExternalApplication/) — Rechecks OS registration using only the Provider-supplied product identity and scheme.
+- [findTestApplication()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/InstallTesting/functions/findTestApplication/) — Finds only the validated test copy; never queries Spotlight, protocols or the regular Applications directories.
+- [fitPictureInPictureSize()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/fitPictureInPictureSize/) — Performs the fit picture in picture size operation.
+- [formatConsoleSource()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/formatConsoleSource/) — Formats the console source.
+- [formatObservedUrl()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/formatObservedUrl/) — Formats the observed URL.
+- [getApplicationDataLocation()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/getApplicationDataLocation/) — Main owns the capability; renderers must not infer it from a translated OS label.
+- [getAppMessages()](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/functions/getAppMessages/) — Returns the app messages.
+- [getBundleActionCopy()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/getBundleActionCopy/) — Returns the bundle action copy.
+- [getBundleUpdateDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/getBundleUpdateDefinition/) — Returns the bundle update definition.
+- [getChooseDevelopmentProjectTitle()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/functions/getChooseDevelopmentProjectTitle/) — Returns the choose development project title.
+- [getClearAllProfilesConfirmationCopy()](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/functions/getClearAllProfilesConfirmationCopy/) — Returns locale-backed copy for the destructive all-profile confirmation.
+- [getDefaultVideoAppCapability()](/api/staging/3.0.0/app/Main/Platform/Darwin/DefaultVideoApp/functions/getDefaultVideoAppCapability/) — Omit the settings capability on unsupported desktops.
+- [getDefaultVideoAppCapability()](/api/staging/3.0.0/app/Main/Platform/Linux/DefaultVideoApp/functions/getDefaultVideoAppCapability/) — Omit the settings capability on unsupported desktops.
+- [getDefaultVideoAppCapability()](/api/staging/3.0.0/app/Main/Platform/Windows/DefaultVideoApp/functions/getDefaultVideoAppCapability/) — Optional UI capability: omitted where default-video-app settings are unavailable.
+- [getDirectoryDisplayName()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/getDirectoryDisplayName/) — Returns the directory display name.
+- [getExternalLoginViewData()](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/functions/getExternalLoginViewData/) — Returns the external login view data.
+- [getFileSystemRootLabel()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/getFileSystemRootLabel/) — Keep the standard filesystem root label unchanged.
+- [getFileSystemRootLabel()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/getFileSystemRootLabel/) — Keep the standard filesystem root label unchanged.
+- [getFileSystemRootLabel()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/getFileSystemRootLabel/) — Keep the standard filesystem root label unchanged.
+- [getFileSystemRootLabel()](/api/staging/3.0.0/app/Main/Platform/Windows/Storage/functions/getFileSystemRootLabel/) — Display a filesystem root without a trailing Windows drive separator.
+- [getInstallCopy()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/getInstallCopy/) — Returns the install copy.
+- [getKawaiDataPath()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/getKawaiDataPath/) — Returns the kawai data path.
+- [getLocaleMessages()](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/functions/getLocaleMessages/) — Resolves the application's JSON catalog only in Main.
+- [getLogDirectory()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/getLogDirectory/) — Returns a validated application or external group log directory.
+- [getOperatingSystemLabel()](/api/staging/3.0.0/app/Main/Platform/Darwin/Information/functions/getOperatingSystemLabel/) — Return the operating system's user-facing release label.
+- [getOperatingSystemLabel()](/api/staging/3.0.0/app/Main/Platform/Linux/Information/functions/getOperatingSystemLabel/) — Return the operating system's user-facing release label.
+- [getOperatingSystemLabel()](/api/staging/3.0.0/app/Main/Platform/Windows/Information/functions/getOperatingSystemLabel/) — Return the Windows edition and kernel build.
+- [getOrCreateLogDeviceId()](/api/staging/3.0.0/app/Main/Functional/Logging/LogSession/functions/getOrCreateLogDeviceId/) — Returns the persistent human-readable installation identity for logs.
+- [getParentDirectory()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/getParentDirectory/) — Returns the parent directory.
+- [getPictureInPictureReassertionDelays()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/getPictureInPictureReassertionDelays/) — Delayed reassertions needed while native fullscreen Spaces settle.
+- [getPictureInPictureReassertionDelays()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/getPictureInPictureReassertionDelays/) — Delayed reassertions needed while native fullscreen Spaces settle.
+- [getPictureInPictureReassertionDelays()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/getPictureInPictureReassertionDelays/) — Delayed reassertions needed while native fullscreen Spaces settle.
+- [getPrimaryShortcutModifier()](/api/staging/3.0.0/app/Main/Platform/Darwin/Keyboard/functions/getPrimaryShortcutModifier/) — Modifier used for standard native application shortcuts.
+- [getPrimaryShortcutModifier()](/api/staging/3.0.0/app/Main/Platform/Linux/Keyboard/functions/getPrimaryShortcutModifier/) — Modifier used for standard native application shortcuts.
+- [getPrimaryShortcutModifier()](/api/staging/3.0.0/app/Main/Platform/Windows/Keyboard/functions/getPrimaryShortcutModifier/) — Modifier used for standard native application shortcuts.
+- [getRendererMessages()](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/functions/getRendererMessages/) — Returns the renderer messages.
+- [getRepositoryDirectory()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/getRepositoryDirectory/) — Returns the resolved root for a log repository.
+- [getUserDataLayout()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/getUserDataLayout/) — Returns the user data layout.
+- [getWindowContentViewBounds()](/api/staging/3.0.0/app/Main/Functional/Window/WebContentsViewTransfer/functions/getWindowContentViewBounds/) — Returns the window content view bounds.
+- [handleNativeEditingShortcut()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/handleNativeEditingShortcut/) — Restore standard text-editing accelerators after removing Electron's menu.
+- [handlePictureInPicturePointerInput()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureInput/functions/handlePictureInPicturePointerInput/) — Interprets PiP pointer gestures as control actions, window dragging and deferred resizing.
+- [hasExactDeclaredActions()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/hasExactDeclaredActions/) — Accepts each declared action exactly once, regardless of order.
+- [hasNativeVideoBackend()](/api/staging/3.0.0/app/Main/Platform/Darwin/Graphics/functions/hasNativeVideoBackend/) — Whether this target ships a native video backend.
+- [hasNativeVideoBackend()](/api/staging/3.0.0/app/Main/Platform/Linux/Graphics/functions/hasNativeVideoBackend/) — Whether this target ships a native video backend.
+- [hasNativeVideoBackend()](/api/staging/3.0.0/app/Main/Platform/Windows/Graphics/functions/hasNativeVideoBackend/) — Whether this target ships a native video backend.
+- [importFiles()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransfer/functions/importFiles/) — Imports raw logs and verified archives into a newly allocated external group.
+- [initializeApplication()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationInitialization/functions/initializeApplication/) — Create, load, and connect managers after Electron is ready.
+- [initializeLogTransport()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransport/functions/initializeLogTransport/) — Configures electron-log once for this process and creates the exclusive session file.
+- [initializeUserDataLayout()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/initializeUserDataLayout/) — Initializes the user data layout.
+- [inspectBundle()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/inspectBundle/) — Performs the inspect bundle operation.
+- [inspectMacApp()](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/functions/inspectMacApp/) — Inspects a macOS bundle against its expected application identity.
+- [inspectPlugin()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/inspectPlugin/) — Performs the inspect plugin operation.
+- [installationTestPaths()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/InstallTesting/functions/installationTestPaths/) — Paths belonging to a single explicit installation test, separate from grants and rendezvous records.
+- [installProviderBrowserIdentity()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderPagePolicy/functions/installProviderBrowserIdentity/) — Installs a Provider's declared browser identity into its scoped browser capability.
+- [installProviderPictureInPicturePolicy()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderPagePolicy/functions/installProviderPictureInPicturePolicy/) — Registers the application-owned page PiP policy for a Provider activation.
+- [installTestApplication()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/InstallTesting/functions/installTestApplication/) — Copies a verified macOS test artifact into its isolated installation root.
+- [installVideoEffect()](/api/staging/3.0.0/app/Main/Inject/VideoEffect/functions/installVideoEffect/) — Serializable page-world host. No site names, routes, or content classification belong here.
+- [interpolateBounds()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry/functions/interpolateBounds/) — Interpolates integer native window bounds for one animation frame.
+- [isAllowedSelfSignedSignerContinuation()](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/functions/isAllowedSelfSignedSignerContinuation/) — Checks a self-signed installer against the exact signer of the installed executable.
+- [isApplicationLinkId()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/isApplicationLinkId/) — Determines whether the application link ID condition applies.
+- [isArchiveLogPath()](/api/staging/3.0.0/app/Main/Functional/Logging/LogValidation/functions/isArchiveLogPath/) — Recognizes one direct .log file inside an archive's logs directory.
+- [isBase64IconPayload()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isBase64IconPayload/) — Recognizes base64 icon syntax; decoded size and canonical encoding are checked separately.
+- [isBridgeRequestId()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isBridgeRequestId/) — Recognizes bounded browser request IDs used for replay tracking.
+- [isBrowserExtensionOrigin()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isBrowserExtensionOrigin/) — Recognizes supported Chrome/Firefox extension origins for pairing.
+- [isConnectionRecordFileName()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isConnectionRecordFileName/) — Recognizes filenames owned by the connection-record store.
+- [isDirectory()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/isDirectory/) — Determines whether the directory condition applies.
+- [isDistributionCacheFileName()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isDistributionCacheFileName/) — Recognizes digest-named JSON cache entries.
+- [isExpectedNavigationInterruption()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/isExpectedNavigationInterruption/) — Determines whether the expected navigation interruption condition applies.
+- [isExternalLogGroupId()](/api/staging/3.0.0/app/Main/Functional/Logging/LogValidation/functions/isExternalLogGroupId/) — Recognizes persisted external log-group identities.
+- [isGoogleLoginCookie()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/isGoogleLoginCookie/) — Determines whether the google login cookie condition applies.
+- [isGoogleMultiLoginCookie()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/isGoogleMultiLoginCookie/) — Determines whether the google multi login cookie condition applies.
+- [isGraphicsRestartConfirmed()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/isGraphicsRestartConfirmed/) — Determines whether the graphics restart confirmed condition applies.
+- [isInlinePngIcon()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isInlinePngIcon/) — Recognizes the bridge's inline PNG base64 syntax; decoding and size limits are separate.
+- [isInspectableFrameUrl()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/isInspectableFrameUrl/) — Determines whether the inspectable frame URL condition applies.
+- [isIntegrationProtocol()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isIntegrationProtocol/) — Recognizes the restricted external integration protocol name syntax.
+- [isLogDeviceId()](/api/staging/3.0.0/app/Main/Functional/Logging/LogValidation/functions/isLogDeviceId/) — Recognizes persisted log installation identities.
+- [isLogRuntime()](/api/staging/3.0.0/app/Main/Functional/Logging/LogValidation/functions/isLogRuntime/) — Validates all runtime version labels using the importing format's string limit.
+- [isLogSourceEnabled()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransport/functions/isLogSourceEnabled/) — Returns whether a scoped message is enabled for the file transport.
+- [isLoopbackRequestHost()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionValidation/functions/isLoopbackRequestHost/) — Requires an exact loopback authority, rejecting aliases and alternate ports.
+- [isNavigationAborted()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/isNavigationAborted/) — Determines whether the navigation aborted condition applies.
+- [isPathInside()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/isPathInside/) — Determines whether the path inside condition applies.
+- [isPluginEnabled()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginDescriptors/functions/isPluginEnabled/) — Desired state is resolved from the containing Provider's persisted preferences.
+- [isPointInside()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/isPointInside/) — Determines whether the point inside condition applies.
+- [isPublicAddress()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/PublicResource/functions/isPublicAddress/) — Rejects local, special-use and mapped addresses before opening a public resource socket.
+- [isRevoked()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/isRevoked/) — Determines whether the revoked condition applies.
+- [isValidBrowserUserAgent()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/BrowserIdentityValidation/functions/isValidBrowserUserAgent/) — Checks that a Provider has supplied a nonempty UA that fits in one header.
+- [isValidRequestHeaderOverrides()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/BrowserIdentityValidation/functions/isValidRequestHeaderOverrides/) — Validates literal HTTP fields and rejects duplicate names with different casing.
+- [isVideoPath()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/isVideoPath/) — Determines whether the video path condition applies.
+- [isVisibleVideoDirectoryEntry()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/isVisibleVideoDirectoryEntry/) — Determines whether the visible video directory entry condition applies.
+- [isYouTubeLivePage()](/api/staging/3.0.0/app/Main/Functional/Social/YouTubeLiveStatus/functions/isYouTubeLivePage/) — Determines whether the you tube live page condition applies.
+- [launchExternalApplication()](/api/staging/3.0.0/app/Main/Platform/ExternalApplication/functions/launchExternalApplication/) — Launches a validated custom protocol through its native app or registered OS handler.
+- [launchManualConnection()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ManualConnection/functions/launchManualConnection/) — Lets the user select a local application and starts it without shell arguments. Selection is native-only: Renderer cannot supply an executable path. Launching does not register the app or grant permissions; its authenticated connection request must still pass the existing adapter and consent checks.
+- [leaveViewerFullScreen()](/api/staging/3.0.0/app/Main/Functional/Window/WindowLifecycleEvents/functions/leaveViewerFullScreen/) — Waits for native fullscreen exit or teardown before applying normal bounds.
+- [lerp()](/api/staging/3.0.0/app/Main/Math/Scalar/functions/lerp/) — Linearly interpolates or extrapolates between two numbers.
+- [listBundleRuntimeInfo()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listBundleRuntimeInfo/) — Builds the application-facing Bundle settings catalog from committed registrations.
+- [listDriveLocations()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/listDriveLocations/) — Lists the drive locations.
+- [listFileSystemRoots()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/listFileSystemRoots/) — Enumerate accessible filesystem roots; Linux mount discovery is not implemented.
+- [listFileSystemRoots()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/listFileSystemRoots/) — Enumerate accessible filesystem roots; Linux mount discovery is not implemented.
+- [listFileSystemRoots()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/listFileSystemRoots/) — Enumerate accessible filesystem roots; Linux mount discovery is not implemented.
+- [listFileSystemRoots()](/api/staging/3.0.0/app/Main/Platform/Windows/Storage/functions/listFileSystemRoots/) — Enumerate accessible Windows drive roots.
+- [listLogFiles()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/listLogFiles/) — Lists one log repository or external group with the active session first.
+- [listLogGroups()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/listLogGroups/) — Lists the safely readable external log groups.
+- [listProviderBrowserDataPartitions()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/listProviderBrowserDataPartitions/) — Enumerates known storage partitions for browser-data operations.
+- [listProviderExternalApps()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listProviderExternalApps/) — Lists only current manifest-declared app consumers, without activating Providers.
+- [listProviderMenuItems()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listProviderMenuItems/) — Projects registered Providers into menu entries and currently available panels.
+- [listProviderWebExtensions()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listProviderWebExtensions/) — Publishes static browser descriptors for every registered Provider that declares them.
+- [listSupportedBrowsers()](/api/staging/3.0.0/app/Main/Platform/Browsers/functions/listSupportedBrowsers/) — Discovers installed supported browsers without exposing executable paths.
+- [loadBundleDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadBundleDefinition/) — Loads the bundle definition.
+- [loadBundleUpdateDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadBundleUpdateDefinition/) — Loads the bundle update definition.
+- [loadConstructor()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadConstructor/) — Selects a Provider or Plugin constructor from a trusted installed Bundle entry.
+- [loadPluginDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadPluginDefinition/) — Loads the plugin definition.
+- [loadProviderDefinition()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadProviderDefinition/) — Loads the provider definition.
+- [loadUpdateResolver()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/loadUpdateResolver/) — Loads the update resolver.
+- [loadURLWithNavigationRecovery()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/loadURLWithNavigationRecovery/) — Loads the URL with navigation recovery.
+- [localDistributionTest()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/LocalTesting/functions/localDistributionTest/) — Reads a deliberate local test override without changing normal public-resource policy.
+- [markDownloadedFile()](/api/staging/3.0.0/app/Main/Platform/Darwin/DistributionInstaller/functions/markDownloadedFile/) — Applies quarantine to a newly downloaded file without disabling Gatekeeper.
+- [markDownloadedFile()](/api/staging/3.0.0/app/Main/Platform/Linux/DistributionInstaller/functions/markDownloadedFile/) — Linux downloads are saved as non-executable files and are never launched automatically.
+- [markDownloadedFile()](/api/staging/3.0.0/app/Main/Platform/Windows/DistributionInstaller/functions/markDownloadedFile/) — Marks a downloaded file as internet-origin so Windows retains its normal launch checks.
+- [matchesAccelerator()](/api/staging/3.0.0/app/Main/Functional/Shortcut/Accelerator/functions/matchesAccelerator/) — Compares a native keyboard event with an Electron accelerator.
+- [matchesVideoShortcutInput()](/api/staging/3.0.0/app/Main/Functional/Video/VideoShortcutInput/functions/matchesVideoShortcutInput/) — Determines whether internal Video should receive a configured playback/timeline key.
+- [mergeValidatedPreferences()](/api/staging/3.0.0/app/Main/Functional/App/Preferences/functions/mergeValidatedPreferences/) — Merges the validated preferences.
+- [normalizeAddressInput()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/normalizeAddressInput/) — Normalizes the address input.
+- [normalizeCookieDomain()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/normalizeCookieDomain/) — Normalizes the cookie domain.
+- [normalizeDistributionIcon()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Repository/functions/normalizeDistributionIcon/) — Decodes raster images and removes metadata before returning a renderer-safe PNG.
+- [normalizeFilePathKey()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/normalizeFilePathKey/) — Compare file paths using the platform's existing path-key policy.
+- [normalizeFilePathKey()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/normalizeFilePathKey/) — Compare file paths using the platform's existing path-key policy.
+- [normalizeFilePathKey()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/normalizeFilePathKey/) — Compare file paths using the platform's existing path-key policy.
+- [normalizeFilePathKey()](/api/staging/3.0.0/app/Main/Platform/Windows/Storage/functions/normalizeFilePathKey/) — Compare file paths using the platform's existing path-key policy.
+- [normalizeGroupAlias()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/normalizeGroupAlias/) — Normalizes a user-assigned external group alias.
+- [normalizeLogLocation()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/normalizeLogLocation/) — Normalizes an optional source location into a bounded scope segment.
+- [normalizeReleaseNotes()](/api/staging/3.0.0/app/Main/Functional/Update/ApplicationUpdates/functions/normalizeReleaseNotes/) — Normalizes the release notes.
+- [normalizeUpdateProgress()](/api/staging/3.0.0/app/Main/Functional/Update/ApplicationUpdates/functions/normalizeUpdateProgress/) — Normalizes the update progress.
+- [normalizeVideoDimension()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/normalizeVideoDimension/) — Normalizes the video dimension.
+- [normalizeVideoPathKey()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/normalizeVideoPathKey/) — Normalizes the video path key.
+- [observeDisplayConfiguration()](/api/staging/3.0.0/app/Main/Functional/Window/WindowLifecycleEvents/functions/observeDisplayConfiguration/) — Observes display topology only while the owning window policy is active.
+- [openBrowser()](/api/staging/3.0.0/app/Main/Platform/Browsers/functions/openBrowser/) — Launches only a discovered supported browser with a loopback pairing URL.
+- [openBrowser()](/api/staging/3.0.0/app/Main/Platform/Darwin/Browsers/functions/openBrowser/) — LaunchServices passes the URL to the selected application.
+- [openBrowser()](/api/staging/3.0.0/app/Main/Platform/Linux/Browsers/functions/openBrowser/) — Starts the known executable without invoking a command shell.
+- [openBrowser()](/api/staging/3.0.0/app/Main/Platform/Windows/Browsers/functions/openBrowser/) — Starts the known executable without invoking a command shell.
+- [openDefaultVideoAppSettings()](/api/staging/3.0.0/app/Main/Platform/Darwin/DefaultVideoApp/functions/openDefaultVideoAppSettings/) — Reject unavailable settings without opening another application.
+- [openDefaultVideoAppSettings()](/api/staging/3.0.0/app/Main/Platform/Linux/DefaultVideoApp/functions/openDefaultVideoAppSettings/) — Reject unavailable settings without opening another application.
+- [openDefaultVideoAppSettings()](/api/staging/3.0.0/app/Main/Platform/Windows/DefaultVideoApp/functions/openDefaultVideoAppSettings/) — Opens the OS-owned consent UI for this channel, not whichever channel owns the URL protocol.
+- [openExternalRequest()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPostInitialization/functions/openExternalRequest/) — Routes OS requests through the same retained video surface used by the library.
+- [openInDefaultBrowser()](/api/staging/3.0.0/app/Main/Platform/Darwin/DefaultBrowser/functions/openInDefaultBrowser/) — Launch a validated URL using the native default-browser policy.
+- [openInDefaultBrowser()](/api/staging/3.0.0/app/Main/Platform/DefaultBrowser/functions/openInDefaultBrowser/) — Open a web URL with the operating system's registered default browser. Keeping this in Main also prevents remote page content from invoking arbitrary external protocols through Electron's shell API.
+- [openInDefaultBrowser()](/api/staging/3.0.0/app/Main/Platform/Linux/DefaultBrowser/functions/openInDefaultBrowser/) — Launch a validated URL using the native default-browser policy.
+- [openInDefaultBrowser()](/api/staging/3.0.0/app/Main/Platform/Windows/DefaultBrowser/functions/openInDefaultBrowser/) — Launch a validated URL using the native default-browser policy.
+- [openLogDirectory()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/openLogDirectory/) — Opens one log repository or external group directory.
+- [openProviderDownload()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderDownloads/functions/openProviderDownload/) — Connects Provider-owned download selection to the existing companion setup view.
+- [openPublicResource()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/PublicResource/functions/openPublicResource/) — Opens a bounded public HTTPS request without Electron cookies, credentials, or private network access. DNS results are checked and pinned to the socket; every redirect repeats validation.
+- [openSelectedBrowser()](/api/staging/3.0.0/app/Main/Platform/Browsers/functions/openSelectedBrowser/) — Launches an application chosen through the trusted native picker; never accepts a renderer path.
+- [openSocialLink()](/api/staging/3.0.0/app/Main/Functional/Social/Links/functions/openSocialLink/) — Opens only known project/community links through the platform browser API.
+- [optionalBoundedString()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/optionalBoundedString/) — Performs the optional bounded string operation.
+- [ownEventConnections()](/api/staging/3.0.0/app/Main/Functional/Window/EventConnections/functions/ownEventConnections/) — Captures synchronous registrations on one emitter and owns only those listeners.
+- [parseDistribution()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/parseDistribution/) — Parses a data-only manifest and resolves relative URLs against the original document URL.
+- [parseExternalOpenArguments()](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/functions/parseExternalOpenArguments/) — Parses the external open arguments.
+- [parseExternalOpenUrl()](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/functions/parseExternalOpenUrl/) — Parses the external open URL.
+- [parseExternalVideoFile()](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/functions/parseExternalVideoFile/) — Accepts absolute video arguments without granting local access to protocol URLs.
+- [parseLogEntries()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/parseLogEntries/) — Parses electron-log output and joins structured continuation lines.
+- [parsePictureInPictureEnterResult()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/parsePictureInPictureEnterResult/) — Parses the picture in picture enter result.
+- [parseVideoCandidate()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/parseVideoCandidate/) — Parses the video candidate.
+- [parseVideoSizeMessage()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults/functions/parseVideoSizeMessage/) — Parses a trusted in-page video-size notification into an aspect ratio.
+- [pathExists()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/pathExists/) — Performs the path exists operation.
+- [pluginActivation()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginDescriptors/functions/pluginActivation/) — Every registered Plugin has a real switch, even legacy Plugins without settings.
+- [pluginMatchesProvider()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginDescriptors/functions/pluginMatchesProvider/) — Physical ownership takes precedence over a Bundle-level target list.
+- [postInitializeApplication()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPostInitialization/functions/postInitializeApplication/) — Load the first UI/site and start services that depend on initialized managers.
+- [preInitializeApplication()](/api/staging/3.0.0/app/Main/Functional/App/ApplicationPreInitialization/functions/preInitializeApplication/) — Configure process-wide Electron behavior that must be set before ready.
+- [prepareBundleRegistration()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderRegistration/functions/prepareBundleRegistration/) — Validates a complete Bundle and prepares its registry changes without committing them.
+- [prepareCurrentDocumentForNavigation()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/prepareCurrentDocumentForNavigation/) — Prepares the current document for navigation.
+- [prepareDistributionArtifact()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Installer/functions/prepareDistributionArtifact/) — Downloads a selected artifact, verifies its digest, and optionally opens its native installer. A native installer handoff is never reported as installation or connection success.
+- [prepareNativeUpdate()](/api/staging/3.0.0/app/Main/Platform/Darwin/Updates/functions/prepareNativeUpdate/) — Stage Squirrel before irreversible shutdown; other updaters finish staging during download.
+- [prepareNativeUpdate()](/api/staging/3.0.0/app/Main/Platform/Linux/Updates/functions/prepareNativeUpdate/) — Stage Squirrel before irreversible shutdown; other updaters finish staging during download.
+- [prepareNativeUpdate()](/api/staging/3.0.0/app/Main/Platform/Windows/Updates/functions/prepareNativeUpdate/) — Stage Squirrel before irreversible shutdown; other updaters finish staging during download.
+- [preparePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/preparePictureInPicturePresentation/) — Prepare the application to display PiP above native fullscreen Spaces.
+- [preparePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/preparePictureInPicturePresentation/) — Prepare the application to display PiP above native fullscreen Spaces.
+- [preparePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/preparePictureInPicturePresentation/) — Prepare the application to display PiP above native fullscreen Spaces.
+- [presentPictureInPicture()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/presentPictureInPicture/) — Show PiP while respecting the platform's fullscreen activation policy.
+- [presentPictureInPicture()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/presentPictureInPicture/) — Show PiP while respecting the platform's fullscreen activation policy.
+- [presentPictureInPicture()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/presentPictureInPicture/) — Show PiP while respecting the platform's fullscreen activation policy.
+- [publicResourceUrl()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/publicResourceUrl/) — Normalizes a public HTTPS resource, including manifest-relative URLs.
+- [rasterDimensions()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/RasterBounds/functions/rasterDimensions/) — Reads raster dimensions before native decoding, bounding decompression work for remote icons.
+- [readBundleManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/readBundleManifest/) — Reads the bundle manifest.
+- [readExternalAppCookies()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCookies/functions/readExternalAppCookies/) — Reads cookies matching one invocation URL from the Provider-selected browser profile.
+- [readFileBytes()](/api/staging/3.0.0/app/Main/Functional/Files/FileRead/functions/readFileBytes/) — Reads a regular file through one descriptor and closes it on success or failure.
+- [readImportedLog()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/readImportedLog/) — Reads, decodes, and strips unsafe terminal controls from an imported log.
+- [readInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/readInstalledDataRoot/) — Standard profile locations do not use an installer-owned data locator.
+- [readInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/readInstalledDataRoot/) — Standard profile locations do not use an installer-owned data locator.
+- [readInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/readInstalledDataRoot/) — Standard profile locations do not use an installer-owned data locator.
+- [readJson()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/readJson/) — Reads the JSON.
+- [readJsonFile()](/api/staging/3.0.0/app/Main/Functional/Files/JsonFile/functions/readJsonFile/) — Reads JSON without trusting its shape or suppressing filesystem/parse failures.
+- [readKawaiLogArchive()](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/functions/readKawaiLogArchive/) — Reads and validates a Kawai log archive without trusting ZIP contents.
+- [readLogDocument()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/readLogDocument/) — Reads one validated log without scanning application siblings; caches only unchanged file identities.
+- [readPageResultStatus()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults/functions/readPageResultStatus/) — Read page lifecycle status without trusting untyped remote values.
+- [readPublicResource()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/PublicResource/functions/readPublicResource/) — Downloads a bounded metadata/image buffer; large installer bytes use a separate streaming path.
+- [readRecord()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/readRecord/) — Reads bounded same-user private records. Missing records are normal; unsafe records fail closed.
+- [readRequestedGraphicsMode()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/readRequestedGraphicsMode/) — Reads the requested graphics mode.
+- [readStartupGraphicsMode()](/api/staging/3.0.0/app/Main/Functional/App/Preferences/functions/readStartupGraphicsMode/) — Reads the startup graphics mode.
+- [readVideoAspectRatio()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults/functions/readVideoAspectRatio/) — Reads an aspect ratio from a page-script result.
+- [readWindowsDataRoot()](/api/staging/3.0.0/app/Main/Platform/Windows/DataLocation/functions/readWindowsDataRoot/) — Reads the per-user NSIS locator; never falls back silently from a broken selected profile.
+- [rectanglesMatch()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry/functions/rectanglesMatch/) — Determines whether two native window rectangles match.
+- [registerIpcBindings()](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/functions/registerIpcBindings/) — Registers one feature atomically and returns an idempotent cleanup function.
+- [removeEmptyExternalGroupDirectory()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/removeEmptyExternalGroupDirectory/) — Removes only an inspected empty external group directory.
+- [removeProjectDevelopmentOutput()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/functions/removeProjectDevelopmentOutput/) — Removes the project development output.
+- [removeTemporaryProfile()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/removeTemporaryProfile/) — Removes the temporary profile.
+- [requestUserDataReset()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/requestUserDataReset/) — Defers deletion until the next process starts, before Chromium, logging, or PreferenceManager opens files beneath the data roots.
+- [requireAbsoluteVideoPath()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/requireAbsoluteVideoPath/) — Performs the require absolute video path operation.
+- [requireAppLocale()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requireAppLocale/) — Performs the require app locale operation.
+- [requireAppTheme()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requireAppTheme/) — Performs the require app theme operation.
+- [requireBoolean()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/requireBoolean/) — Performs the require boolean operation.
+- [requireBoundedString()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/requireBoundedString/) — Performs the require bounded string operation.
+- [requireDescriptorId()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/DescriptorText/functions/requireDescriptorId/) — Requires the shared Provider/Plugin descriptor identifier syntax without coercion.
+- [requireDevelopmentProjectId()](/api/staging/3.0.0/app/Main/Functional/Bundle/DevelopmentValidation/functions/requireDevelopmentProjectId/) — Performs the require development project ID operation.
+- [requireId()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/requireId/) — Performs the require ID operation.
+- [requireIdentifier()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requireIdentifier/) — Performs the require identifier operation.
+- [requireImportCapacity()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/requireImportCapacity/) — Requires one import batch to remain within its aggregate disk limits.
+- [requireImportedLog()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/requireImportedLog/) — Requires one parsed imported log to use the bounded log schema.
+- [requireJsonObject()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/requireJsonObject/) — Performs the require JSON object operation.
+- [requireLogFile()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/requireLogFile/) — Resolves a renderer-provided file name to an existing log summary.
+- [requirePathString()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requirePathString/) — Performs the require path string operation.
+- [requireSafeRelativePath()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/requireSafeRelativePath/) — Performs the require safe relative path operation.
+- [requireSearchQuery()](/api/staging/3.0.0/app/Main/Functional/IPC/Validation/functions/requireSearchQuery/) — Performs the require search query operation.
+- [requireSettingsSender()](/api/staging/3.0.0/app/Main/Functional/IPC/SettingsSender/functions/requireSettingsSender/) — A remote Provider or subframe must never redirect the application's data root.
+- [requiresProviderReload()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSettings/functions/requiresProviderReload/) — Compare effective values so writing an unchanged default never reloads a page.
+- [requireVersion()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/requireVersion/) — Performs the require version operation.
+- [resolveAnchoredResizeBounds()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry/functions/resolveAnchoredResizeBounds/) — Resolves resized PiP bounds while retaining the nearest screen edges.
+- [resolveApplicationDataLocation()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/resolveApplicationDataLocation/) — Validates without changing the currently running profile.
+- [resolveAppLocale()](/api/staging/3.0.0/app/Main/Functional/Localization/Locale/functions/resolveAppLocale/) — Resolves the app locale.
+- [resolveBrowserNavigation()](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/functions/resolveBrowserNavigation/) — Converts native browser buttons into directory navigation intent.
+- [resolveBundleUpdateUrl()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/resolveBundleUpdateUrl/) — Resolves the bundle update URL.
+- [resolveDataRootSelection()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/resolveDataRootSelection/) — Reject relocation when no native data-locator integration is available.
+- [resolveDataRootSelection()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/resolveDataRootSelection/) — Reject relocation when no native data-locator integration is available.
+- [resolveDataRootSelection()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/resolveDataRootSelection/) — Reject relocation when no native data-locator integration is available.
+- [resolveEnvironmentLogLevel()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/resolveEnvironmentLogLevel/) — Resolves the environment log level.
+- [resolveGlobalLocale()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderLocale/functions/resolveGlobalLocale/) — Chooses an effective language from an application's locale and a declaration.
+- [resolveGlobalMousePoint()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/resolveGlobalMousePoint/) — Resolves the global mouse point.
+- [resolveImportFailureReason()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/resolveImportFailureReason/) — Maps archive and raw-log validation failures to a public reason.
+- [resolveInternalVideoPictureInPictureBounds()](/api/staging/3.0.0/app/Main/Functional/Window/WindowOperations/functions/resolveInternalVideoPictureInPictureBounds/) — Resolves the internal video picture in picture bounds.
+- [resolveLocalUpdateFeed()](/api/staging/3.0.0/app/Main/Functional/Update/LocalUpdateFeed/functions/resolveLocalUpdateFeed/) — Accepts an explicit loopback-only feed for packaged update testing.
+- [resolveLogLevel()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/resolveLogLevel/) — Resolves the log level.
+- [resolveMpvAddonPath()](/api/staging/3.0.0/app/Main/Functional/Video/MpvAddonPath/functions/resolveMpvAddonPath/) — Resolves the MPV addon path.
+- [resolveOwnedDirectory()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/resolveOwnedDirectory/) — Resolves the owned directory.
+- [resolveOwnedEntry()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/resolveOwnedEntry/) — Resolves the owned entry.
+- [resolvePictureInPictureAlignment()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/functions/resolvePictureInPictureAlignment/) — Selects the corner using the PiP center, not the nearest edge or primary monitor.
+- [resolvePictureInPictureBounds()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/resolvePictureInPictureBounds/) — Resolves the picture in picture bounds.
+- [resolvePictureInPictureDisplay()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/resolvePictureInPictureDisplay/) — Resolves the picture in picture display.
+- [resolvePictureInPictureOverlaySelectors()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays/functions/resolvePictureInPictureOverlaySelectors/) — Resolves the picture in picture overlay selectors.
+- [resolvePreferenceLogLevel()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/resolvePreferenceLogLevel/) — Maps the hierarchical preference onto electron-log's transport threshold.
+- [resolveProviderAddress()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderAddress/functions/resolveProviderAddress/) — Resolves an address to the most specific registered Provider host.
+- [resolveProviderBrowserProfile()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/resolveProviderBrowserProfile/) — Selects the storage runtime for a Provider using the current profile assignment.
+- [resolveProviderLocaleDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderLocale/functions/resolveProviderLocaleDescriptors/) — Resolves Provider UI text from explicit declarations and Locale resource keys.
+- [resolveProviderLocales()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderLocale/functions/resolveProviderLocales/) — Resolves application, Bundle and Provider language choices for an activation.
+- [resolveWindowInput()](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/functions/resolveWindowInput/) — Resolves built-in key policy independently of Electron event registration.
+- [resolveWindowsDataRootSelection()](/api/staging/3.0.0/app/Main/Platform/Windows/DataLocation/functions/resolveWindowsDataRootSelection/) — Accept either an existing channel root or a parent folder, matching the installer convention.
+- [restoreApplicationPresentation()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/restoreApplicationPresentation/) — Restore the application to normal task switching and Dock presentation.
+- [restoreApplicationPresentation()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/restoreApplicationPresentation/) — Restore the application to normal task switching and Dock presentation.
+- [restoreApplicationPresentation()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/restoreApplicationPresentation/) — Restore the application to normal task switching and Dock presentation.
+- [restorePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/restorePictureInPicturePresentation/) — Undo PiP's native workspace membership before returning to the viewer.
+- [restorePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/restorePictureInPicturePresentation/) — Undo PiP's native workspace membership before returning to the viewer.
+- [restorePictureInPicturePresentation()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/restorePictureInPicturePresentation/) — Undo PiP's native workspace membership before returning to the viewer.
+- [revokeBinding()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/revokeBinding/) — Performs the revoke binding operation.
+- [runVideoEffectWorker()](/api/staging/3.0.0/app/Main/Inject/VideoEffectWorker/functions/runVideoEffectWorker/) — Serializable dedicated-worker entry. Bundle code stays compressed until inside this worker.
+- [sanitizeImportedLogBuffer()](/api/staging/3.0.0/app/Main/Functional/Logging/LogParsing/functions/sanitizeImportedLogBuffer/) — Decodes and sanitizes one bounded imported log buffer.
+- [sanitizeLogValue()](/api/staging/3.0.0/app/Main/Functional/Logging/Logging/functions/sanitizeLogValue/) — Performs the sanitize log value operation.
+- [saveApplicationDataLocation()](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/functions/saveApplicationDataLocation/) — Save only the next-launch pointer; active sessions keep their original directory until shutdown.
+- [selectDistributionTarget()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Descriptor/functions/selectDistributionTarget/) — Selects an exact native CPU before a universal build, preserving manifest preference order.
+- [selectLogImportPaths()](/api/staging/3.0.0/app/Main/Functional/Logging/LogTransfer/functions/selectLogImportPaths/) — Opens the localized native picker; only the manager turns its paths into an opaque Renderer token.
+- [selectPlatform()](/api/staging/3.0.0/app/Main/Platform/Runtime/functions/selectPlatform/) — Select an implementation without exposing OS dispatch to application callers.
+- [serializePageInjection()](/api/staging/3.0.0/app/Main/Inject/Serialize/functions/serializePageInjection/) — Serialize a self-contained, typed function for Electron's remote page world. Main/Inject modules use this boundary before their scripts reach WebContents.executeJavaScript or WebFrameMain.executeJavaScript. Entry functions must not close over runtime values; pass those through the options overload so TypeScript and JSON serialization keep the boundary explicit.
+- [serializePageInjectionWithOptions()](/api/staging/3.0.0/app/Main/Inject/Serialize/functions/serializePageInjectionWithOptions/) — Serializes the page injection with options.
+- [setHeader()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/functions/setHeader/) — Sets the header.
+- [shouldHidePictureInPictureFromTaskbar()](/api/staging/3.0.0/app/Main/Platform/Darwin/Presentation/functions/shouldHidePictureInPictureFromTaskbar/) — Taskbar suppression is separate from macOS's process-wide Dock policy.
+- [shouldHidePictureInPictureFromTaskbar()](/api/staging/3.0.0/app/Main/Platform/Linux/Presentation/functions/shouldHidePictureInPictureFromTaskbar/) — Taskbar suppression is separate from macOS's process-wide Dock policy.
+- [shouldHidePictureInPictureFromTaskbar()](/api/staging/3.0.0/app/Main/Platform/Windows/Presentation/functions/shouldHidePictureInPictureFromTaskbar/) — Taskbar suppression is separate from macOS's process-wide Dock policy.
+- [shouldInstallUpdateSilently()](/api/staging/3.0.0/app/Main/Platform/Darwin/Updates/functions/shouldInstallUpdateSilently/) — In-app consent replaces the NSIS wizard; other updaters retain their native behavior.
+- [shouldInstallUpdateSilently()](/api/staging/3.0.0/app/Main/Platform/Linux/Updates/functions/shouldInstallUpdateSilently/) — In-app consent replaces the NSIS wizard; other updaters retain their native behavior.
+- [shouldInstallUpdateSilently()](/api/staging/3.0.0/app/Main/Platform/Windows/Updates/functions/shouldInstallUpdateSilently/) — In-app consent replaces the NSIS wizard; other updaters retain their native behavior.
+- [shouldPrewarmVideoSurface()](/api/staging/3.0.0/app/Main/Platform/Darwin/Graphics/functions/shouldPrewarmVideoSurface/) — Whether a retained video surface needs warming before activation.
+- [shouldPrewarmVideoSurface()](/api/staging/3.0.0/app/Main/Platform/Linux/Graphics/functions/shouldPrewarmVideoSurface/) — Whether a retained video surface needs warming before activation.
+- [shouldPrewarmVideoSurface()](/api/staging/3.0.0/app/Main/Platform/Windows/Graphics/functions/shouldPrewarmVideoSurface/) — Whether a retained video surface needs warming before activation.
+- [shouldSuppressPagePictureInPicture()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/functions/shouldSuppressPagePictureInPicture/) — Determines whether the suppress page picture in picture condition applies.
+- [summarizeLogText()](/api/staging/3.0.0/app/Main/Functional/Logging/LogMessageSummary/functions/summarizeLogText/) — Bounds individual source lines while preserving surrounding error messages and stack frames. Plain diagnostic text is retained. Source excerpts are explicitly labelled, never promoted to runtime errors; no raw source sidecar is written by default.
+- [supportsCustomDataLocation()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/supportsCustomDataLocation/) — Whether this platform supports choosing a persistent app data root.
+- [supportsCustomDataLocation()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/supportsCustomDataLocation/) — Whether this platform supports choosing a persistent app data root.
+- [supportsCustomDataLocation()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/supportsCustomDataLocation/) — Whether this platform supports choosing a persistent app data root.
+- [supportsCustomDataLocation()](/api/staging/3.0.0/app/Main/Platform/Windows/Storage/functions/supportsCustomDataLocation/) — Whether this platform supports choosing a persistent app data root.
+- [supportsRedoWithY()](/api/staging/3.0.0/app/Main/Platform/Darwin/Keyboard/functions/supportsRedoWithY/) — Whether the native editing convention supports Control+Y for redo.
+- [supportsRedoWithY()](/api/staging/3.0.0/app/Main/Platform/Linux/Keyboard/functions/supportsRedoWithY/) — Whether the native editing convention supports Control+Y for redo.
+- [supportsRedoWithY()](/api/staging/3.0.0/app/Main/Platform/Windows/Keyboard/functions/supportsRedoWithY/) — Whether the native editing convention supports Control+Y for redo.
+- [toDevelopmentErrorMessage()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/functions/toDevelopmentErrorMessage/) — Performs the to development error message operation.
+- [toErrorMessage()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/toErrorMessage/) — Performs the to error message operation.
+- [trackPictureInPictureVisibility()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/functions/trackPictureInPictureVisibility/) — Tracks native hover consistently even over Electron app-region drag surfaces.
+- [transferWebContentsView()](/api/staging/3.0.0/app/Main/Functional/Window/WebContentsViewTransfer/functions/transferWebContentsView/) — Reparents a WebContentsView only after its target native window is visible, then gives Chromium time to submit frames for the new view hierarchy. Keeping this sequence platform-neutral avoids separate macOS and Windows PiP flows.
+- [trimVideoLibraryFolders()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/trimVideoLibraryFolders/) — Performs the trim video library folders operation.
+- [useDevelopmentExternalApps()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionMode/functions/useDevelopmentExternalApps/) — Selects the companion transport at process startup; never falls back between permission stores.
+- [validateArchiveEntryPath()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateArchiveEntryPath/) — Validates the archive entry path.
+- [validateBrowserProfiles()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateBrowserProfiles/) — Validates the browser profiles.
+- [validateBundleManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateBundleManifest/) — Validates the bundle manifest.
+- [validateBundleUpdateManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateBundleUpdateManifest/) — Validates the bundle update manifest.
+- [validateDevelopmentInspectorPort()](/api/staging/3.0.0/app/Main/Functional/Bundle/DevelopmentValidation/functions/validateDevelopmentInspectorPort/) — Validates the development inspector port.
+- [validateExternalAppDescriptor()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppDescriptor/functions/validateExternalAppDescriptor/) — Validates and snapshots app declarations before displaying or persisting their authority.
+- [validateExternalAppIntegration()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppAdapter/functions/validateExternalAppIntegration/) — Validates the data boundary before any Provider integration is registered.
+- [validateExternalAppManifests()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ExternalAppDescriptors/functions/validateExternalAppManifests/) — Validates static distribution sources without fetching them or granting app permissions.
+- [validateExtractedTree()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateExtractedTree/) — Validates the extracted tree.
+- [validateFileDropDescriptor()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/FileDropDescriptors/functions/validateFileDropDescriptor/) — Rejects malformed or unsupported file-drop capabilities before Bundle commit.
+- [validateIdArray()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateIdArray/) — Validates the ID array.
+- [validateLocale()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateLocale/) — Validates the locale.
+- [validateLocalizedText()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/DescriptorText/functions/validateLocalizedText/) — Validates the localized text.
+- [validateMain()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateMain/) — Validates the main.
+- [validateManifestHeader()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateManifestHeader/) — Validates the manifest header.
+- [validatePanelDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/PanelDescriptors/functions/validatePanelDescriptors/) — Validates the panel descriptors.
+- [validatePathArray()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validatePathArray/) — Validates the path array.
+- [validatePermissions()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validatePermissions/) — Validates the permissions.
+- [validatePluginManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validatePluginManifest/) — Validates the plugin manifest.
+- [validateProviderDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderDescriptorValidation/functions/validateProviderDescriptors/) — Validates the provider descriptors.
+- [validateProviderLocaleDescriptor()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/validateProviderLocaleDescriptor/) — Validates the provider locale descriptor.
+- [validateProviderLocaleResource()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/validateProviderLocaleResource/) — Validates the provider locale resource.
+- [validateProviderManifest()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateProviderManifest/) — Validates the provider manifest.
+- [validateProviderManifestDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateProviderManifestDescriptors/) — Validates the provider manifest descriptors.
+- [validateProviderSettingDescriptors()](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSettingDescriptors/functions/validateProviderSettingDescriptors/) — Validates declarations in source order and indexes types for short-form capability references.
+- [validateProviderSettings()](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/functions/validateProviderSettings/) — Restores bounded Provider settings, discarding invalid values and empty providers.
+- [validateResetOrigins()](/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/functions/validateResetOrigins/) — Validates the reset origins.
+- [validateStoredVideoLibraryState()](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/functions/validateStoredVideoLibraryState/) — Validates the stored video library state.
+- [validateStringArray()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/functions/validateStringArray/) — Validates the string array.
+- [validateUpdateUrl()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/functions/validateUpdateUrl/) — Validates the update URL.
+- [waitForNativeUpdate()](/api/staging/3.0.0/app/Main/Platform/Darwin/UpdateStaging/functions/waitForNativeUpdate/) — Waits for Squirrel's staging/signature verification without scheduling a quit.
+- [waitForVisibleRendererFrames()](/api/staging/3.0.0/app/Main/Functional/Window/WebContentsViewTransfer/functions/waitForVisibleRendererFrames/) — Waits for layout and native drag regions to settle while the current host is alive.
+- [withPictureInPictureWindowMode()](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/withPictureInPictureWindowMode/) — Performs the with picture in picture window mode operation.
+- [withPluginSettings()](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginDescriptors/functions/withPluginSettings/) — Compose UI from registered Plugins; Providers never manufacture fake Plugin switches.
+- [writeImportedLog()](/api/staging/3.0.0/app/Main/Functional/Logging/LogRepository/functions/writeImportedLog/) — Writes one sanitized imported log into a new external group.
+- [writeInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/Darwin/Storage/functions/writeInstalledDataRoot/) — Reject persistence without creating or moving profile data.
+- [writeInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/Linux/Storage/functions/writeInstalledDataRoot/) — Reject persistence without creating or moving profile data.
+- [writeInstalledDataRoot()](/api/staging/3.0.0/app/Main/Platform/StorageDefaults/functions/writeInstalledDataRoot/) — Reject persistence without creating or moving profile data.
+- [writeRecord()](/api/staging/3.0.0/app/Main/Functional/ExternalApps/LocalConnectionRecords/functions/writeRecord/) — Local protocol v1. Both applications keep this module compatible; no page data is stored here.
+- [writeWindowsDataRoot()](/api/staging/3.0.0/app/Main/Platform/Windows/DataLocation/functions/writeWindowsDataRoot/) — Atomically replaces only the bootstrap locator; never copies or removes profile contents.
 
 ## Type Aliases
 
-- [ApplicationLogSourceId](/api/staging/3.0.0/app/Main/Functional/Logging/LogTypes/type-aliases/ApplicationLogSourceId/) — Defined in: src/Main/Functional/Logging/LogTypes.ts:3
-- [BrowserId](/api/staging/3.0.0/app/Main/Platform/Browsers/type-aliases/BrowserId/) — Defined in: src/Main/Platform/Browsers.ts:9
-- [BundleReleaseChannel](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/BundleReleaseChannel/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:29
-- [BundleUpdateDefinition](/api/staging/3.0.0/app/Main/Manager/BundleManager/InternalDeclarations/type-aliases/BundleUpdateDefinition/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:56
-- [BundleUpdateManifest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/BundleUpdateManifest/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:44
-- [BundleUpdateResolver](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/BundleUpdateResolver/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:42
-- [ClearTargetKind](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/InternalDeclarations/type-aliases/ClearTargetKind/) — Defined in: src/Main/Functional/App/ApplicationData.ts:9
-- [DisposeIpc](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/type-aliases/DisposeIpc/) — Defined in: src/Main/Functional/IPC/IpcBindings.ts:5
-- [ExternalAppCallbackEventHandler](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/type-aliases/ExternalAppCallbackEventHandler/) — Defined in: src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:54
-- [ExternalAppPermissionKind](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalAppPermissionKind/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:2
-- [ExternalAppResult](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalAppResult/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalApps.d.ts:58
-- [ExternalFullscreenChanged](/api/staging/3.0.0/app/Main/Platform/FullscreenMonitor/type-aliases/ExternalFullscreenChanged/) — Defined in: src/Main/Platform/FullscreenMonitor.ts:4
-- [ExternalLoginResult](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalLoginResult/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:7
-- [FileDropScope](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/FileDropScope/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/DragDrop.d.ts:2
-- [KawaiLogArchiveErrorCode](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/type-aliases/KawaiLogArchiveErrorCode/) — Defined in: src/Main/Functional/Logging/LogArchive.ts:93
-- [ManagerFactory\](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/type-aliases/ManagerFactory/) — Defined in: src/Main/DependencyInjection/ManagerContainer.ts:18
-- [NewWindowPolicy](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/NewWindowPolicy/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:5
-- [PictureInPictureManagerFactory](/api/staging/3.0.0/app/Main/Functional/Window/WindowRuntime/type-aliases/PictureInPictureManagerFactory/) — Defined in: src/Main/Functional/Window/WindowRuntime.ts:5
-- [PictureInPictureSubtitleFactory](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/type-aliases/PictureInPictureSubtitleFactory/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:25
-- [PluginConstructor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/PluginConstructor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:124
-- [PluginPageAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/PluginPageAPI/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/PluginAPI.d.ts:57
-- [PluginViewPanelContent](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/PluginViewPanelContent/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:24
-- [ProviderConstructor()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderConstructor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:363
-- [ProviderDecoratorMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderDecoratorMetadata/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:235
-- [ProviderLocaleResource](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/InternalDeclarations/type-aliases/ProviderLocaleResource/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Locale.d.ts:3
-- [ProviderManifestDescriptors](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderManifestDescriptors/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:178
-- [ProviderSettings](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderSettings/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:290
-- [ProviderSettingValue](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/InternalDeclarations/type-aliases/ProviderSettingValue/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:288
-- [ResetKind](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/InternalDeclarations/type-aliases/ResetKind/) — Defined in: src/Main/Functional/App/ApplicationData.ts:11
-- [ShortFormPreferences](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ShortFormShortcuts/InternalDeclarations/type-aliases/ShortFormPreferences/) — Defined in: src/Main/Functional/Bundle/Provider/ShortFormShortcuts.ts:21
-- [ShortFormProviders](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ShortFormShortcuts/InternalDeclarations/type-aliases/ShortFormProviders/) — Defined in: src/Main/Functional/Bundle/Provider/ShortFormShortcuts.ts:12
-- [SiteContextFactory](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/type-aliases/SiteContextFactory/) — Defined in: src/Main/Functional/Bundle/Provider/SiteRuntime.ts:86
-- [SitePageFrameScope](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SitePageFrameScope/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:128
-- [SitePagePhase](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SitePagePhase/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:126
-- [SitePermission](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SitePermission/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:9
-- [SiteRequestHeaders](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SiteRequestHeaders/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:286
-- [SiteTransitionMessages](/api/staging/3.0.0/app/Main/Inject/SiteTransitionSurface/type-aliases/SiteTransitionMessages/) — Defined in: src/Main/Inject/SiteTransitionSurface.ts:7
-- [SupportedPlatform](/api/staging/3.0.0/app/Main/Platform/Runtime/type-aliases/SupportedPlatform/) — Defined in: src/Main/Platform/Runtime.ts:7
-- [UnresolvedProviderMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderLocale/InternalDeclarations/type-aliases/UnresolvedProviderMetadata/) — Defined in: src/Main/Functional/Bundle/Provider/ProviderLocale.ts:13
-- [UpdateMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/type-aliases/UpdateMessages/) — Defined in: src/Main/Functional/Localization/RendererMessages.ts:1008
-- [UserDataResetMode](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/type-aliases/UserDataResetMode/) — Defined in: src/Main/Functional/App/UserDataPaths.ts:121
-- [WindowInputAction](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/type-aliases/WindowInputAction/) — Defined in: src/Main/Functional/Window/WindowInput.ts:12
-- [WindowInputIntent](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/type-aliases/WindowInputIntent/) — Defined in: src/Main/Functional/Window/WindowInput.ts:46
-- [WindowInputSurface](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/type-aliases/WindowInputSurface/) — Defined in: src/Main/Functional/Window/WindowInput.ts:18
-- [WindowsSignatureInspector](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/type-aliases/WindowsSignatureInspector/) — Defined in: src/Main/Platform/Windows/UpdateSignature.ts:38
+- [ApplicationLogSourceId](/api/staging/3.0.0/app/Main/Functional/Logging/LogTypes/type-aliases/ApplicationLogSourceId/) — Defines a registered application log source key.
+- [BrowserId](/api/staging/3.0.0/app/Main/Platform/Browsers/type-aliases/BrowserId/) — Browsers supported by the external adapter.
+- [BundleReleaseChannel](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/BundleReleaseChannel/) — Defines the bundle release channel type.
+- [BundleUpdateDefinition](/api/staging/3.0.0/app/Main/Manager/BundleManager/InternalDeclarations/type-aliases/BundleUpdateDefinition/) — Validated runtime form of Bundle update metadata.
+- [BundleUpdateManifest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/BundleUpdateManifest/) — Update metadata stored in the top-level Bundle manifest.
+- [BundleUpdateResolver](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/BundleUpdateResolver/) — Defines the bundle update resolver type.
+- [ClearTargetKind](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/InternalDeclarations/type-aliases/ClearTargetKind/) — Defines the clear target kind type.
+- [DisposeIpc](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/type-aliases/DisposeIpc/) — Releases one group of IPC handlers, events, and subscriptions.
+- [ExternalAppCallbackEventHandler](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/type-aliases/ExternalAppCallbackEventHandler/) — Adapter-owned event processing; true retires the request after duplicate-delivery grace. The payload is decoded but untrusted. Implementations must validate their own event schema and match the host-issued request ID; throwing rejects the callback.
+- [ExternalAppPermissionKind](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalAppPermissionKind/) — Kawaikara-owned resources an external adapter may request.
+- [ExternalAppResult](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalAppResult/) — Acceptance means handed off to the application, not completion of its background job.
+- [ExternalFullscreenChanged](/api/staging/3.0.0/app/Main/Platform/FullscreenMonitor/type-aliases/ExternalFullscreenChanged/) — Receives a platform event that can change external fullscreen ownership.
+- [ExternalLoginResult](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalLoginResult/) — Defines the external login result type.
+- [FileDropScope](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/FileDropScope/) — Where a registered Provider accepts an OS file drop.
+- [KawaiLogArchiveErrorCode](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/type-aliases/KawaiLogArchiveErrorCode/) — Defines a Kawai log archive validation error code.
+- [ManagerFactory\](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/type-aliases/ManagerFactory/) — Defines the manager factory type.
+- [NewWindowPolicy](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/NewWindowPolicy/) — Defines the new window policy type.
+- [PictureInPictureManagerFactory](/api/staging/3.0.0/app/Main/Functional/Window/WindowRuntime/type-aliases/PictureInPictureManagerFactory/) — Defines the picture in picture manager factory type.
+- [PictureInPictureSubtitleFactory](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/type-aliases/PictureInPictureSubtitleFactory/) — Optional Provider factory; undefined retains the legacy default adapter.
+- [PluginConstructor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/PluginConstructor/) — Constructor used by the Plugin loader for each activation; receives only that activation’s scoped PluginContext.
+- [PluginPageAPI](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/PluginPageAPI/) — A Plugin cannot dispose its Provider's page pipeline.
+- [PluginViewPanelContent](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/PluginViewPanelContent/) — Defines the plugin view panel content type.
+- [ProviderConstructor()](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderConstructor/) — Constructor accepted by the Provider loader, plus optional static integrations that can run without opening a viewer. Instance creation receives the host-owned SiteContext.
+- [ProviderDecoratorMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderDecoratorMetadata/) — Code-owned Provider descriptors. Keep installation/discovery metadata in the manifest; settings and site-specific runtime policy belong here, with translated copy imported from the Provider's locale resource.
+- [ProviderLocaleResource](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleValidation/InternalDeclarations/type-aliases/ProviderLocaleResource/) — Defines the provider locale resource type.
+- [ProviderManifestDescriptors](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderManifestDescriptors/) — Defines the provider manifest descriptors type.
+- [ProviderSettings](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderSettings/) — Defines the provider settings type.
+- [ProviderSettingValue](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/InternalDeclarations/type-aliases/ProviderSettingValue/) — Defines the provider setting value type.
+- [ResetKind](/api/staging/3.0.0/app/Main/Functional/App/ApplicationData/InternalDeclarations/type-aliases/ResetKind/) — Defines the reset kind type.
+- [ShortFormPreferences](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ShortFormShortcuts/InternalDeclarations/type-aliases/ShortFormPreferences/) — Settings access owned by the application, not the shortcut dispatcher.
+- [ShortFormProviders](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ShortFormShortcuts/InternalDeclarations/type-aliases/ShortFormProviders/) — Provider capabilities used by the short-form action adapter.
+- [SiteContextFactory](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/type-aliases/SiteContextFactory/) — Defines the site context factory type.
+- [SitePageFrameScope](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SitePageFrameScope/) — Defines the site page frame scope type.
+- [SitePagePhase](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SitePagePhase/) — Defines the site page phase type.
+- [SitePermission](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SitePermission/) — Defines the site permission type.
+- [SiteRequestHeaders](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SiteRequestHeaders/) — Defines the site request headers type.
+- [SiteTransitionMessages](/api/staging/3.0.0/app/Main/Inject/SiteTransitionSurface/type-aliases/SiteTransitionMessages/) — Failure copy needed by the lightweight app-owned viewer backing page.
+- [SupportedPlatform](/api/staging/3.0.0/app/Main/Platform/Runtime/type-aliases/SupportedPlatform/) — Operating systems supported by Kawaikara's native integration layer.
+- [UnresolvedProviderMetadata](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderLocale/InternalDeclarations/type-aliases/UnresolvedProviderMetadata/) — Defines the unresolved provider metadata type.
+- [UpdateMessages](/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/type-aliases/UpdateMessages/) — Update copy selected in Main from the application catalog.
+- [UserDataResetMode](/api/staging/3.0.0/app/Main/Functional/App/UserDataPaths/type-aliases/UserDataResetMode/) — Defines the user data reset mode type.
+- [WindowInputAction](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/type-aliases/WindowInputAction/) — Window actions interpreted before configurable application shortcuts.
+- [WindowInputIntent](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/type-aliases/WindowInputIntent/) — Input disposition, including events deliberately left to the renderer.
+- [WindowInputSurface](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/type-aliases/WindowInputSurface/) — Input ownership determines which built-in actions are available.
+- [WindowsSignatureInspector](/api/staging/3.0.0/app/Main/Platform/Windows/UpdateSignature/type-aliases/WindowsSignatureInspector/) — Reads Authenticode identities for the current executable and downloaded installer.
 
 ## Variables
 
-- [activateApplication](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/activateApplication/) — Defined in: src/Main/Platform/Presentation.ts:21
-- [ANSI_ESCAPE_PATTERN](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/ANSI_ESCAPE_PATTERN/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:51
-- [APPLICATION_LINKS](/api/staging/3.0.0/app/Main/Functional/Social/Links/variables/APPLICATION_LINKS/) — Defined in: src/Main/Functional/Social/Links.ts:5
-- [applyViewerAlwaysOnTop](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/applyViewerAlwaysOnTop/) — Defined in: src/Main/Platform/Presentation.ts:47
-- [canConfigureDefaultVideoApp](/api/staging/3.0.0/app/Main/Platform/DefaultVideoApp/variables/canConfigureDefaultVideoApp/) — Defined in: src/Main/Platform/DefaultVideoApp.ts:17
-- [configureCaptureCompatibleGraphics](/api/staging/3.0.0/app/Main/Platform/Graphics/variables/configureCaptureCompatibleGraphics/) — Defined in: src/Main/Platform/Graphics.ts:17
-- [configurePictureInPictureWindow](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/configurePictureInPictureWindow/) — Defined in: src/Main/Platform/Presentation.ts:36
-- [configureUpdateInstaller](/api/staging/3.0.0/app/Main/Platform/Updates/variables/configureUpdateInstaller/) — Defined in: src/Main/Platform/Updates.ts:19
-- [connectionPageCss](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionPage/variables/connectionPageCss/) — Defined in: src/Main/Functional/ExternalApps/ConnectionPage.ts:58
-- [connectionPageScript](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionPage/variables/connectionPageScript/) — Defined in: src/Main/Functional/ExternalApps/ConnectionPage.ts:60
-- [createExternalFullscreenMonitor](/api/staging/3.0.0/app/Main/Platform/ExternalFullscreenMonitor/variables/createExternalFullscreenMonitor/) — Defined in: src/Main/Platform/ExternalFullscreenMonitor.ts:22
-- [DEFAULT_PREFERENCES](/api/staging/3.0.0/app/Main/Functional/App/Preferences/variables/DEFAULT_PREFERENCES/) — Defined in: src/Main/Functional/App/Preferences.ts:66
-- [DEVELOPMENT_DISCOVERY_DIRECTORY](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/variables/DEVELOPMENT_DISCOVERY_DIRECTORY/) — Defined in: src/Main/Functional/ExternalApps/DevelopmentConnection.ts:21
-- [EMPTY_VIDEO_LIBRARY_STATE](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/variables/EMPTY_VIDEO_LIBRARY_STATE/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:74
-- [EXTERNAL_GROUP_METADATA_FILE_NAME](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/EXTERNAL_GROUP_METADATA_FILE_NAME/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:32
-- [EXTERNAL_LOG_DIRECTORY_NAME](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/EXTERNAL_LOG_DIRECTORY_NAME/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:29
-- [EXTERNAL_UNGROUPED_GROUP_ID](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/EXTERNAL_UNGROUPED_GROUP_ID/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:35
-- [getDefaultVideoAppCapability](/api/staging/3.0.0/app/Main/Platform/DefaultVideoApp/variables/getDefaultVideoAppCapability/) — Defined in: src/Main/Platform/DefaultVideoApp.ts:25
-- [getFileSystemRootLabel](/api/staging/3.0.0/app/Main/Platform/Storage/variables/getFileSystemRootLabel/) — Defined in: src/Main/Platform/Storage.ts:33
-- [getOperatingSystemLabel](/api/staging/3.0.0/app/Main/Platform/Information/variables/getOperatingSystemLabel/) — Defined in: src/Main/Platform/Information.ts:17
-- [getPictureInPictureReassertionDelays](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/getPictureInPictureReassertionDelays/) — Defined in: src/Main/Platform/Presentation.ts:32
-- [getPrimaryShortcutModifier](/api/staging/3.0.0/app/Main/Platform/Keyboard/variables/getPrimaryShortcutModifier/) — Defined in: src/Main/Platform/Keyboard.ts:17
-- [hasNativeVideoBackend](/api/staging/3.0.0/app/Main/Platform/Graphics/variables/hasNativeVideoBackend/) — Defined in: src/Main/Platform/Graphics.ts:21
-- [IMPORTED_LOG_INPUT_MAX_COUNT](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_INPUT_MAX_COUNT/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:11
-- [IMPORTED_LOG_MAX_LINE_COUNT](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_MAX_LINE_COUNT/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:23
-- [IMPORTED_LOG_MAX_LINE_LENGTH](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_MAX_LINE_LENGTH/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:20
-- [IMPORTED_LOG_MAX_SIZE_BYTES](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_MAX_SIZE_BYTES/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:8
-- [IMPORTED_LOG_OUTPUT_MAX_COUNT](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_OUTPUT_MAX_COUNT/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:14
-- [IMPORTED_LOG_TOTAL_SIZE_BYTES](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_TOTAL_SIZE_BYTES/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:17
-- [KAWAI_LOG_ARCHIVE_EXTENSION](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/variables/KAWAI_LOG_ARCHIVE_EXTENSION/) — Defined in: src/Main/Functional/Logging/LogArchive.ts:26
-- [KAWAIKARA_PROTOCOL](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/variables/KAWAIKARA_PROTOCOL/) — Defined in: src/Main/Functional/External/ExternalOpen.ts:11
-- [listFileSystemRoots](/api/staging/3.0.0/app/Main/Platform/Storage/variables/listFileSystemRoots/) — Defined in: src/Main/Platform/Storage.ts:36
-- [LOG_DEVICE_ID_FILE_NAME](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_DEVICE_ID_FILE_NAME/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:38
-- [LOG_ENTRY_PATTERN](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_ENTRY_PATTERN/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:47
-- [LOG_MAX_SIZE_BYTES](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_MAX_SIZE_BYTES/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:2
-- [LOG_METADATA_PREFIX](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_METADATA_PREFIX/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:44
-- [LOG_VIEWER_ENTRY_LIMIT](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_VIEWER_ENTRY_LIMIT/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:5
-- [LOG_VIEWER_MESSAGE_MAX_LENGTH](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_VIEWER_MESSAGE_MAX_LENGTH/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:26
-- [MANAGER_TOKENS](/api/staging/3.0.0/app/Main/DependencyInjection/ApplicationManagers/variables/MANAGER_TOKENS/) — Defined in: src/Main/DependencyInjection/ApplicationManagers.ts:32
-- [markDownloadedFile](/api/staging/3.0.0/app/Main/Platform/DistributionInstaller/variables/markDownloadedFile/) — Defined in: src/Main/Platform/DistributionInstaller.ts:16
-- [MAX_ARCHIVE_BYTES](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/variables/MAX_ARCHIVE_BYTES/) — Defined in: src/Main/Functional/Bundle/BundleRuntime.ts:57
-- [MAX_PATH_LENGTH](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/variables/MAX_PATH_LENGTH/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:26
-- [MAX_RECENT_VIDEOS](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/variables/MAX_RECENT_VIDEOS/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:24
-- [normalizeFilePathKey](/api/staging/3.0.0/app/Main/Platform/Storage/variables/normalizeFilePathKey/) — Defined in: src/Main/Platform/Storage.ts:30
-- [openDefaultVideoAppSettings](/api/staging/3.0.0/app/Main/Platform/DefaultVideoApp/variables/openDefaultVideoAppSettings/) — Defined in: src/Main/Platform/DefaultVideoApp.ts:21
-- [PAUSE_DOCUMENT_MEDIA_SCRIPT](/api/staging/3.0.0/app/Main/Inject/MediaCleanup/variables/PAUSE_DOCUMENT_MEDIA_SCRIPT/) — Defined in: src/Main/Inject/MediaCleanup.ts:21
-- [PENDING_IMPORT_MAX_AGE_MS](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/PENDING_IMPORT_MAX_AGE_MS/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:41
-- [PIP_ASPECT_RATIO_CHANGE_THRESHOLD](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_ASPECT_RATIO_CHANGE_THRESHOLD/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:25
-- [PIP_CONTROL_ACTION_DEBOUNCE_MS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_CONTROL_ACTION_DEBOUNCE_MS/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:19
-- [PIP_PLAYBACK_BUTTON_SIZE](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_PLAYBACK_BUTTON_SIZE/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:21
-- [PIP_PLAYBACK_MESSAGE](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_PLAYBACK_MESSAGE/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:17
-- [PIP_RESIZE_ANIMATION_DURATION_MS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_RESIZE_ANIMATION_DURATION_MS/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:27
-- [PIP_RESIZE_ANIMATION_FRAME_MS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_RESIZE_ANIMATION_FRAME_MS/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:29
-- [PIP_RESTORE_MESSAGE](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_RESTORE_MESSAGE/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:15
-- [PIP_RETURN_BUTTON_BOUNDS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_RETURN_BUTTON_BOUNDS/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:8
-- [PIP_VIDEO_DISCOVERY_ATTEMPTS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_VIDEO_DISCOVERY_ATTEMPTS/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:6
-- [PIP_VIDEO_DISCOVERY_RETRY_MS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_VIDEO_DISCOVERY_RETRY_MS/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:4
-- [PIP_VIDEO_SIZE_MESSAGE](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_VIDEO_SIZE_MESSAGE/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:23
-- [prepareNativeUpdate](/api/staging/3.0.0/app/Main/Platform/Updates/variables/prepareNativeUpdate/) — Defined in: src/Main/Platform/Updates.ts:26
-- [preparePictureInPicturePresentation](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/preparePictureInPicturePresentation/) — Defined in: src/Main/Platform/Presentation.ts:24
-- [presentPictureInPicture](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/presentPictureInPicture/) — Defined in: src/Main/Platform/Presentation.ts:40
-- [readInstalledDataRoot](/api/staging/3.0.0/app/Main/Platform/Storage/variables/readInstalledDataRoot/) — Defined in: src/Main/Platform/Storage.ts:17
-- [resolveDataRootSelection](/api/staging/3.0.0/app/Main/Platform/Storage/variables/resolveDataRootSelection/) — Defined in: src/Main/Platform/Storage.ts:20
-- [restoreApplicationPresentation](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/restoreApplicationPresentation/) — Defined in: src/Main/Platform/Presentation.ts:17
-- [restorePictureInPicturePresentation](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/restorePictureInPicturePresentation/) — Defined in: src/Main/Platform/Presentation.ts:43
-- [shouldHidePictureInPictureFromTaskbar](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/shouldHidePictureInPictureFromTaskbar/) — Defined in: src/Main/Platform/Presentation.ts:28
-- [shouldInstallUpdateSilently](/api/staging/3.0.0/app/Main/Platform/Updates/variables/shouldInstallUpdateSilently/) — Defined in: src/Main/Platform/Updates.ts:22
-- [shouldPrewarmVideoSurface](/api/staging/3.0.0/app/Main/Platform/Graphics/variables/shouldPrewarmVideoSurface/) — Defined in: src/Main/Platform/Graphics.ts:24
-- [STANDARD_PICTURE_IN_PICTURE_OVERLAY_SELECTORS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays/variables/STANDARD_PICTURE_IN_PICTURE_OVERLAY_SELECTORS/) — Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays.ts:6
-- [supportsCustomDataLocation](/api/staging/3.0.0/app/Main/Platform/Storage/variables/supportsCustomDataLocation/) — Defined in: src/Main/Platform/Storage.ts:26
-- [supportsRedoWithY](/api/staging/3.0.0/app/Main/Platform/Keyboard/variables/supportsRedoWithY/) — Defined in: src/Main/Platform/Keyboard.ts:21
-- [UNSAFE_CONTROL_CHARACTER_PATTERN](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/UNSAFE_CONTROL_CHARACTER_PATTERN/) — Defined in: src/Main/Functional/Logging/LogConstants.ts:55
-- [VIDEO_FILE_EXTENSIONS](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/variables/VIDEO_FILE_EXTENSIONS/) — Defined in: src/Main/Functional/Video/VideoLibrary.ts:28
-- [WAIT_FOR_VISIBLE_RENDERER_FRAMES_SCRIPT](/api/staging/3.0.0/app/Main/Inject/RendererFrames/variables/WAIT_FOR_VISIBLE_RENDERER_FRAMES_SCRIPT/) — Defined in: src/Main/Inject/RendererFrames.ts:16
-- [writeInstalledDataRoot](/api/staging/3.0.0/app/Main/Platform/Storage/variables/writeInstalledDataRoot/) — Defined in: src/Main/Platform/Storage.ts:23
+- [activateApplication](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/activateApplication/) — Activate the application when a user explicitly brings the viewer forward.
+- [ANSI_ESCAPE_PATTERN](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/ANSI_ESCAPE_PATTERN/) — Matches ANSI terminal control sequences in imported text.
+- [APPLICATION_LINKS](/api/staging/3.0.0/app/Main/Functional/Social/Links/variables/APPLICATION_LINKS/) — Public destinations injected by Webpack; shared by buttons and Presence.
+- [applyViewerAlwaysOnTop](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/applyViewerAlwaysOnTop/) — Apply always-on-top and repair a platform-level loss without stealing keyboard focus.
+- [canConfigureDefaultVideoApp](/api/staging/3.0.0/app/Main/Platform/DefaultVideoApp/variables/canConfigureDefaultVideoApp/) — Whether native default-video-app settings are available.
+- [configureCaptureCompatibleGraphics](/api/staging/3.0.0/app/Main/Platform/Graphics/variables/configureCaptureCompatibleGraphics/) — Configure native overlays so video remains capturable.
+- [configurePictureInPictureWindow](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/configurePictureInPictureWindow/) — Configure the native window level and fullscreen workspace membership.
+- [configureUpdateInstaller](/api/staging/3.0.0/app/Main/Platform/Updates/variables/configureUpdateInstaller/) — Configure native downloaded-code verification and installation.
+- [connectionPageCss](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionPage/variables/connectionPageCss/) — Stores the connection page CSS value.
+- [connectionPageScript](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionPage/variables/connectionPageScript/) — Stores the connection page script value.
+- [createExternalFullscreenMonitor](/api/staging/3.0.0/app/Main/Platform/ExternalFullscreenMonitor/variables/createExternalFullscreenMonitor/) — Create a fullscreen monitor without exposing the native implementation.
+- [DEFAULT_PREFERENCES](/api/staging/3.0.0/app/Main/Functional/App/Preferences/variables/DEFAULT_PREFERENCES/) — Startup defaults used when stored preferences are absent or invalid.
+- [DEVELOPMENT_DISCOVERY_DIRECTORY](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/variables/DEVELOPMENT_DISCOVERY_DIRECTORY/) — Private per-user discovery directory. Production apps never publish here.
+- [EMPTY_VIDEO_LIBRARY_STATE](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/variables/EMPTY_VIDEO_LIBRARY_STATE/) — Defines the shared empty video library state constant.
+- [EXTERNAL_GROUP_METADATA_FILE_NAME](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/EXTERNAL_GROUP_METADATA_FILE_NAME/) — Defines the external group metadata file name.
+- [EXTERNAL_LOG_DIRECTORY_NAME](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/EXTERNAL_LOG_DIRECTORY_NAME/) — Defines the external log repository directory name.
+- [EXTERNAL_UNGROUPED_GROUP_ID](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/EXTERNAL_UNGROUPED_GROUP_ID/) — Defines the virtual group containing legacy raw external logs.
+- [getDefaultVideoAppCapability](/api/staging/3.0.0/app/Main/Platform/DefaultVideoApp/variables/getDefaultVideoAppCapability/) — Return the optional default-video-app settings capability.
+- [getFileSystemRootLabel](/api/staging/3.0.0/app/Main/Platform/Storage/variables/getFileSystemRootLabel/) — Return the display label of a filesystem root.
+- [getOperatingSystemLabel](/api/staging/3.0.0/app/Main/Platform/Information/variables/getOperatingSystemLabel/) — Return a user-facing operating system name and release.
+- [getPictureInPictureReassertionDelays](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/getPictureInPictureReassertionDelays/) — Delayed reassertions needed while native fullscreen Spaces settle.
+- [getPrimaryShortcutModifier](/api/staging/3.0.0/app/Main/Platform/Keyboard/variables/getPrimaryShortcutModifier/) — Modifier used for standard application shortcuts.
+- [hasNativeVideoBackend](/api/staging/3.0.0/app/Main/Platform/Graphics/variables/hasNativeVideoBackend/) — Whether this target ships a native video backend.
+- [IMPORTED_LOG_INPUT_MAX_COUNT](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_INPUT_MAX_COUNT/) — Defines the maximum number of selected inputs accepted from one picker operation.
+- [IMPORTED_LOG_MAX_LINE_COUNT](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_MAX_LINE_COUNT/) — Defines the maximum accepted number of lines in one imported log.
+- [IMPORTED_LOG_MAX_LINE_LENGTH](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_MAX_LINE_LENGTH/) — Defines the maximum retained length of one imported log line.
+- [IMPORTED_LOG_MAX_SIZE_BYTES](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_MAX_SIZE_BYTES/) — Defines the maximum accepted size of one imported log.
+- [IMPORTED_LOG_OUTPUT_MAX_COUNT](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_OUTPUT_MAX_COUNT/) — Defines the maximum number of extracted logs stored by one import operation.
+- [IMPORTED_LOG_TOTAL_SIZE_BYTES](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/IMPORTED_LOG_TOTAL_SIZE_BYTES/) — Defines the maximum combined UTF-8 log size stored by one import operation.
+- [KAWAI_LOG_ARCHIVE_EXTENSION](/api/staging/3.0.0/app/Main/Functional/Logging/LogArchive/variables/KAWAI_LOG_ARCHIVE_EXTENSION/) — Defines the Kawai log archive extension.
+- [KAWAIKARA_PROTOCOL](/api/staging/3.0.0/app/Main/Functional/External/ExternalOpen/variables/KAWAIKARA_PROTOCOL/) — Defines the shared Kawaikara protocol constant.
+- [listFileSystemRoots](/api/staging/3.0.0/app/Main/Platform/Storage/variables/listFileSystemRoots/) — Enumerate accessible filesystem roots.
+- [LOG_DEVICE_ID_FILE_NAME](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_DEVICE_ID_FILE_NAME/) — Defines the persistent readable log device identity file name.
+- [LOG_ENTRY_PATTERN](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_ENTRY_PATTERN/) — Matches the beginning of an electron-log file line.
+- [LOG_MAX_SIZE_BYTES](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_MAX_SIZE_BYTES/) — Defines the shared log max size bytes constant.
+- [LOG_METADATA_PREFIX](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_METADATA_PREFIX/) — Defines the structured metadata header prefix.
+- [LOG_VIEWER_ENTRY_LIMIT](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_VIEWER_ENTRY_LIMIT/) — Defines the maximum number of parsed entries returned to the renderer.
+- [LOG_VIEWER_MESSAGE_MAX_LENGTH](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/LOG_VIEWER_MESSAGE_MAX_LENGTH/) — Defines the maximum visible size of one joined log message.
+- [MANAGER_TOKENS](/api/staging/3.0.0/app/Main/DependencyInjection/ApplicationManagers/variables/MANAGER_TOKENS/) — Defines the shared manager tokens constant.
+- [markDownloadedFile](/api/staging/3.0.0/app/Main/Platform/DistributionInstaller/variables/markDownloadedFile/) — Records download provenance while retaining the OS's normal security checks.
+- [MAX_ARCHIVE_BYTES](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/variables/MAX_ARCHIVE_BYTES/) — Defines the shared max archive bytes constant.
+- [MAX_PATH_LENGTH](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/variables/MAX_PATH_LENGTH/) — Defines the shared max path length constant.
+- [MAX_RECENT_VIDEOS](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/variables/MAX_RECENT_VIDEOS/) — Defines the shared max recent videos constant.
+- [normalizeFilePathKey](/api/staging/3.0.0/app/Main/Platform/Storage/variables/normalizeFilePathKey/) — Normalize paths for native filesystem comparison.
+- [openDefaultVideoAppSettings](/api/staging/3.0.0/app/Main/Platform/DefaultVideoApp/variables/openDefaultVideoAppSettings/) — Open OS-owned consent settings for this installed application.
+- [PAUSE_DOCUMENT_MEDIA_SCRIPT](/api/staging/3.0.0/app/Main/Inject/MediaCleanup/variables/PAUSE_DOCUMENT_MEDIA_SCRIPT/) — Defines the shared pause document media script constant.
+- [PENDING_IMPORT_MAX_AGE_MS](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/PENDING_IMPORT_MAX_AGE_MS/) — Defines the maximum age of an unconfirmed import selection.
+- [PIP_ASPECT_RATIO_CHANGE_THRESHOLD](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_ASPECT_RATIO_CHANGE_THRESHOLD/) — Defines the minimum relative aspect-ratio change worth resizing for.
+- [PIP_CONTROL_ACTION_DEBOUNCE_MS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_CONTROL_ACTION_DEBOUNCE_MS/) — Defines the shared PiP control action debounce ms constant.
+- [PIP_PLAYBACK_BUTTON_SIZE](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_PLAYBACK_BUTTON_SIZE/) — Defines the shared PiP playback button size constant.
+- [PIP_PLAYBACK_MESSAGE](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_PLAYBACK_MESSAGE/) — Defines the shared PiP playback message constant.
+- [PIP_RESIZE_ANIMATION_DURATION_MS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_RESIZE_ANIMATION_DURATION_MS/) — Defines the smooth PiP resize duration.
+- [PIP_RESIZE_ANIMATION_FRAME_MS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_RESIZE_ANIMATION_FRAME_MS/) — Defines the smooth PiP resize frame interval.
+- [PIP_RESTORE_MESSAGE](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_RESTORE_MESSAGE/) — Defines the shared PiP restore message constant.
+- [PIP_RETURN_BUTTON_BOUNDS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_RETURN_BUTTON_BOUNDS/) — Defines the shared PiP return button bounds constant.
+- [PIP_VIDEO_DISCOVERY_ATTEMPTS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_VIDEO_DISCOVERY_ATTEMPTS/) — Defines the shared PiP video discovery attempts constant.
+- [PIP_VIDEO_DISCOVERY_RETRY_MS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_VIDEO_DISCOVERY_RETRY_MS/) — Defines the shared PiP video discovery retry ms constant.
+- [PIP_VIDEO_SIZE_MESSAGE](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_VIDEO_SIZE_MESSAGE/) — Defines the unified PiP video-size console message prefix.
+- [prepareNativeUpdate](/api/staging/3.0.0/app/Main/Platform/Updates/variables/prepareNativeUpdate/) — Wait for native staging before application shutdown.
+- [preparePictureInPicturePresentation](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/preparePictureInPicturePresentation/) — Prepare the application to display PiP above native fullscreen Spaces.
+- [presentPictureInPicture](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/presentPictureInPicture/) — Show PiP while respecting the platform's fullscreen activation policy.
+- [readInstalledDataRoot](/api/staging/3.0.0/app/Main/Platform/Storage/variables/readInstalledDataRoot/) — Read an installed application data locator.
+- [resolveDataRootSelection](/api/staging/3.0.0/app/Main/Platform/Storage/variables/resolveDataRootSelection/) — Validate a data location using native installer rules.
+- [restoreApplicationPresentation](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/restoreApplicationPresentation/) — Restore the application to normal task switching and Dock presentation.
+- [restorePictureInPicturePresentation](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/restorePictureInPicturePresentation/) — Undo PiP's native workspace membership before returning to the viewer.
+- [shouldHidePictureInPictureFromTaskbar](/api/staging/3.0.0/app/Main/Platform/Presentation/variables/shouldHidePictureInPictureFromTaskbar/) — Taskbar suppression is separate from macOS's process-wide Dock policy.
+- [shouldInstallUpdateSilently](/api/staging/3.0.0/app/Main/Platform/Updates/variables/shouldInstallUpdateSilently/) — Whether the native installer supports an in-app consent flow.
+- [shouldPrewarmVideoSurface](/api/staging/3.0.0/app/Main/Platform/Graphics/variables/shouldPrewarmVideoSurface/) — Whether the retained video surface needs warming before activation.
+- [STANDARD_PICTURE_IN_PICTURE_OVERLAY_SELECTORS](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays/variables/STANDARD_PICTURE_IN_PICTURE_OVERLAY_SELECTORS/) — DOM-rendered caption layers automatically retained in every unified PiP. Native WebVTT cues painted by the video element do not need a selector. Providers only declare selectors unique to their player.
+- [supportsCustomDataLocation](/api/staging/3.0.0/app/Main/Platform/Storage/variables/supportsCustomDataLocation/) — Whether custom persistent data locations are supported.
+- [supportsRedoWithY](/api/staging/3.0.0/app/Main/Platform/Keyboard/variables/supportsRedoWithY/) — Whether the editing menu supports Control+Y for redo.
+- [UNSAFE_CONTROL_CHARACTER_PATTERN](/api/staging/3.0.0/app/Main/Functional/Logging/LogConstants/variables/UNSAFE_CONTROL_CHARACTER_PATTERN/) — Matches unsafe control characters while preserving tabs and line breaks.
+- [VIDEO_FILE_EXTENSIONS](/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/variables/VIDEO_FILE_EXTENSIONS/) — Defines the shared video file extensions constant.
+- [WAIT_FOR_VISIBLE_RENDERER_FRAMES_SCRIPT](/api/staging/3.0.0/app/Main/Inject/RendererFrames/variables/WAIT_FOR_VISIBLE_RENDERER_FRAMES_SCRIPT/) — Defines the shared wait for visible renderer frames script constant.
+- [writeInstalledDataRoot](/api/staging/3.0.0/app/Main/Platform/Storage/variables/writeInstalledDataRoot/) — Persist the next-launch data locator.
 
 ## Modules
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/ExternalAppApproval.tsx:13"
+description: "Settings-only consent UI with independent, initially unchecked resource grants."
 displayPath: "Renderer/View/Preference/ExternalAppApproval"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/ExternalAppApproval/functions/ExternalAppApproval.md"
 symbolKind: "Function"
 ---
 > **ExternalAppApproval**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/ExternalAppApproval.tsx:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/ExternalAppApproval.tsx#L13)
+Defined in: [src/Renderer/View/Preference/ExternalAppApproval.tsx:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/ExternalAppApproval.tsx#L13)
 
 Settings-only consent UI with independent, initially unchecked resource grants.
 

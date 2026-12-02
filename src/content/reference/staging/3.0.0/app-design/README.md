@@ -7,7 +7,7 @@ category: "APP Design"
 description: "This documentation describes the active dev branch and the version 3.0 implementation. These documents are intended for contributors working on the application, built-in Providers, or installable Bundles."
 displayPath: ""
 section: "app-design"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "README.md"
 symbolKind: "Guide"
 ---

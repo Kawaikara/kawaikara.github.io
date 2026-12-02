@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/Component/MultiSelectFilter.tsx:13"
+description: "Describes a multi-select filter option."
 displayPath: "Renderer/Component/MultiSelectFilter"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/Component/MultiSelectFilter/interfaces/MultiSelectFilterOption.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/Component/MultiSelectFilter.tsx:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/MultiSelectFilter.tsx#L13)
+
 Describes a multi-select filter option.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes a multi-select filter option.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/Component/MultiSelectFilter.tsx:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/Component/MultiSelectFilter.tsx#L19)
+Defined in: [src/Renderer/Component/MultiSelectFilter.tsx:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/MultiSelectFilter.tsx#L19)
 
 The optional class applied to the option copy.
 
@@ -31,7 +33,7 @@ The optional class applied to the option copy.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/Component/MultiSelectFilter.tsx:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/Component/MultiSelectFilter.tsx#L17)
+Defined in: [src/Renderer/Component/MultiSelectFilter.tsx:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/MultiSelectFilter.tsx#L17)
 
 The visible option label.
 
@@ -43,6 +45,6 @@ The visible option label.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/Component/MultiSelectFilter.tsx:15](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/Component/MultiSelectFilter.tsx#L15)
+Defined in: [src/Renderer/Component/MultiSelectFilter.tsx:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/MultiSelectFilter.tsx#L15)
 
 The option value.

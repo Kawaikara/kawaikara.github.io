@@ -7,7 +7,7 @@ category: "Built-in Sites · Index"
 description: "Re-exports AppleMusicProvider"
 displayPath: "Index"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Index/README.md"
 symbolKind: "Module"
 ---

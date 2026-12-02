@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/ConnectionValidation.ts:50"
+description: "Accepts each declared action exactly once, regardless of order."
 displayPath: "Main/Functional/ExternalApps/ConnectionValidation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/ConnectionValidation/functions/hasExactDeclaredActions.md"
 symbolKind: "Function"
 ---
 > **hasExactDeclaredActions**\<`T`\>(`value`, `declared`): `value is T[]`
 
-Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:50](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ConnectionValidation.ts#L50)
+Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ConnectionValidation.ts#L50)
 
 Accepts each declared action exactly once, regardless of order.
 

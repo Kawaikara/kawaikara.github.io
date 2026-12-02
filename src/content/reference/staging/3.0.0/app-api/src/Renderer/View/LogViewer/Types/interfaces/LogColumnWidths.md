@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/Types.ts:30"
+description: "Describes the resizable column width state."
 displayPath: "Renderer/View/LogViewer/Types"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/Types/interfaces/LogColumnWidths.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/LogViewer/Types.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Types.ts#L30)
+
 Describes the resizable column width state.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the resizable column width state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/Types.ts:34](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/Types.ts#L34)
+Defined in: [src/Renderer/View/LogViewer/Types.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Types.ts#L34)
 
 The level column width value.
 
@@ -31,7 +33,7 @@ The level column width value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/Types.ts:36](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/Types.ts#L36)
+Defined in: [src/Renderer/View/LogViewer/Types.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Types.ts#L36)
 
 The location column width value.
 
@@ -43,6 +45,6 @@ The location column width value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/Types.ts:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/Types.ts#L32)
+Defined in: [src/Renderer/View/LogViewer/Types.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Types.ts#L32)
 
 The time column width value.

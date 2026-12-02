@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureEvents.ts:32"
+description: "Connects native PiP events to the current session's lifecycle operations."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureEvents"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureEvents/functions/bindPictureInPictureWindowEvents.md"
 symbolKind: "Function"
 ---
 > **bindPictureInPictureWindowEvents**(`state`, `events`): () => `void`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureEvents.ts:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureEvents.ts#L32)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureEvents.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureEvents.ts#L32)
 
 Connects native PiP events to the current session's lifecycle operations.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/PictureInPicture.ts:36"
+description: "Defines the shared picture in picture automatic minimum constant."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_AUTOMATIC_MINIMUM.md"
 symbolKind: "Variable"
 ---
 > `const` **PICTURE\_IN\_PICTURE\_AUTOMATIC\_MINIMUM**: `object`
 
-Defined in: [src/Common/PictureInPicture.ts:36](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/PictureInPicture.ts#L36)
+Defined in: [src/Common/PictureInPicture.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L36)
 
 Defines the shared picture in picture automatic minimum constant.
 

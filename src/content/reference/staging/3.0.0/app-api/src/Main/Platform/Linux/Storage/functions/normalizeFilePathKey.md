@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/StorageDefaults.ts:39"
+description: "Compare file paths using the platform's existing path-key policy."
 displayPath: "Main/Platform/Linux/Storage"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Linux/Storage/functions/normalizeFilePathKey.md"
 symbolKind: "Function"
 ---
 > **normalizeFilePathKey**(`value`): `string`
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:39](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/StorageDefaults.ts#L39)
+Defined in: [src/Main/Platform/StorageDefaults.ts:39](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/StorageDefaults.ts#L39)
 
 Compare file paths using the platform's existing path-key policy.
 

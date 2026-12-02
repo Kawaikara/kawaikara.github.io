@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/Hooks/useVideoVisibility.ts:24"
+description: "Coordinates video visibility behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/useVideoVisibility"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoVisibility/functions/useVideoVisibility.md"
 symbolKind: "Function"
 ---
 > **useVideoVisibility**(`__namedParameters`): `void`
 
-Defined in: [src/Renderer/View/Video/Hooks/useVideoVisibility.ts:24](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Hooks/useVideoVisibility.ts#L24)
+Defined in: [src/Renderer/View/Video/Hooks/useVideoVisibility.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Hooks/useVideoVisibility.ts#L24)
 
 Coordinates video visibility behavior for this View.
 

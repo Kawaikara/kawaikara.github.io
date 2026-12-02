@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Development"
-description: "Defined in: src/Development/BundleProjectConfig.ts:24"
+description: "Describes the resolved bundle project config contract."
 displayPath: "Development/BundleProjectConfig"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Development/BundleProjectConfig/interfaces/ResolvedBundleProjectConfig.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Development/BundleProjectConfig.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L24)
+
 Describes the resolved bundle project config contract.
 
 ## Extends
@@ -25,7 +27,7 @@ Describes the resolved bundle project config contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:30](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L30)
+Defined in: [src/Development/BundleProjectConfig.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L30)
 
 The entry paths value.
 
@@ -35,7 +37,7 @@ The entry paths value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:18](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L18)
+Defined in: [src/Development/BundleProjectConfig.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L18)
 
 The entry points value.
 
@@ -51,7 +53,7 @@ The entry points value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:34](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L34)
+Defined in: [src/Development/BundleProjectConfig.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L34)
 
 The output directory value.
 
@@ -63,7 +65,7 @@ The output directory value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:36](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L36)
+Defined in: [src/Development/BundleProjectConfig.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L36)
 
 The output path value.
 
@@ -75,7 +77,7 @@ The output path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:26](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L26)
+Defined in: [src/Development/BundleProjectConfig.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L26)
 
 The project path value.
 
@@ -87,7 +89,7 @@ The project path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>1</code></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:14](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L14)
+Defined in: [src/Development/BundleProjectConfig.ts:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L14)
 
 The schema version value.
 
@@ -103,7 +105,7 @@ The schema version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L16)
+Defined in: [src/Development/BundleProjectConfig.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L16)
 
 The source directory value.
 
@@ -119,7 +121,7 @@ The source directory value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:28](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L28)
+Defined in: [src/Development/BundleProjectConfig.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L28)
 
 The source path value.
 
@@ -131,7 +133,7 @@ The source path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:20](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L20)
+Defined in: [src/Development/BundleProjectConfig.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L20)
 
 The watch value.
 
@@ -147,6 +149,6 @@ The watch value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Development/BundleProjectConfig.ts:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L32)
+Defined in: [src/Development/BundleProjectConfig.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L32)
 
 The watch paths value.

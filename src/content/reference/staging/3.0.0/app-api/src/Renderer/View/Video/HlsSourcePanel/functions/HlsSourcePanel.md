@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/HlsSourcePanel.tsx:26"
+description: "Renders the HlsSourcePanel section of this View."
 displayPath: "Renderer/View/Video/HlsSourcePanel"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/HlsSourcePanel/functions/HlsSourcePanel.md"
 symbolKind: "Function"
 ---
 > **HlsSourcePanel**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Video/HlsSourcePanel.tsx:26](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/HlsSourcePanel.tsx#L26)
+Defined in: [src/Renderer/View/Video/HlsSourcePanel.tsx:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/HlsSourcePanel.tsx#L26)
 
 Renders the HlsSourcePanel section of this View.
 

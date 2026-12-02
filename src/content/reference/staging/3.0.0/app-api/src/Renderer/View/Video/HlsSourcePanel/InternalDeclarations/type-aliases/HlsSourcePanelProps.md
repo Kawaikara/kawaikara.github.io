@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/HlsSourcePanel.tsx:10"
+description: "Inputs for the HlsSourcePanel section."
 displayPath: "Renderer/View/Video/HlsSourcePanel/InternalDeclarations"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/HlsSourcePanel/InternalDeclarations/type-aliases/HlsSourcePanelProps.md"
 symbolKind: "Type Alias"
 ---
 > **HlsSourcePanelProps** = `Pick`\<`ReturnType`\<*typeof* [`useVideoChrome`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoChrome/functions/useVideoChrome/)\>, `"closeHlsPanel"`\> & `Pick`\<`ReturnType`\<*typeof* [`useVideoState`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState/)\>, `"hlsUrl"` \| `"setHlsUrl"`\> & `object`
 
-Defined in: [src/Renderer/View/Video/HlsSourcePanel.tsx:10](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/HlsSourcePanel.tsx#L10)
+Defined in: [src/Renderer/View/Video/HlsSourcePanel.tsx:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/HlsSourcePanel.tsx#L10)
 
 Inputs for the HlsSourcePanel section.
 

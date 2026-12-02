@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/RidiBooks/Provider module."
 displayPath: "Providers/RidiBooks/Provider"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/RidiBooks/Provider/README.md"
 symbolKind: "Module"
 ---

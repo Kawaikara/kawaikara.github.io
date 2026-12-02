@@ -7,7 +7,7 @@ category: "Site API · VideoEffects"
 description: "Declarations and symbol index for the VideoEffects module."
 displayPath: "VideoEffects"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/VideoEffects/README.md"
 symbolKind: "Module"
 ---

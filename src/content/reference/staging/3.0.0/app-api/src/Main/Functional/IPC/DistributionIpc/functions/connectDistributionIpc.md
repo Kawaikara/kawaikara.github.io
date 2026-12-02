@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/IPC/DistributionIpc.ts:11"
+description: "Registers distribution lookup independently of adapter/permission registration."
 displayPath: "Main/Functional/IPC/DistributionIpc"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/IPC/DistributionIpc/functions/connectDistributionIpc.md"
 symbolKind: "Function"
 ---
 > **connectDistributionIpc**(`getLocale`): [`DisposeIpc`](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/type-aliases/DisposeIpc/)
 
-Defined in: [src/Main/Functional/IPC/DistributionIpc.ts:11](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/IPC/DistributionIpc.ts#L11)
+Defined in: [src/Main/Functional/IPC/DistributionIpc.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/DistributionIpc.ts#L11)
 
 Registers distribution lookup independently of adapter/permission registration.
 

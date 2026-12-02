@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/PictureInPicture/PictureInPictureFocus.ts:13"
+description: "Routes an already active PiP host's input to its retained media view."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureFocus"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureFocus/functions/bindPictureInPictureContentFocus.md"
 symbolKind: "Function"
 ---
 > **bindPictureInPictureContentFocus**(`window`, `contents`, `isCurrent`): () => `void`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureFocus.ts:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PictureInPictureFocus.ts#L13)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureFocus.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureFocus.ts#L13)
 
 Routes an already active PiP host's input to its retained media view.
 

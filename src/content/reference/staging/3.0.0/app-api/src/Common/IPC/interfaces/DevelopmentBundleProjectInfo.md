@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:476"
+description: "Describes the development bundle project info contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/DevelopmentBundleProjectInfo.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:476](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L476)
+
 Describes the development bundle project info contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the development bundle project info contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:486](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L486)
+Defined in: [src/Common/IPC.ts:486](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L486)
 
 The bundle ID value.
 
@@ -31,7 +33,7 @@ The bundle ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:496](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L496)
+Defined in: [src/Common/IPC.ts:496](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L496)
 
 The error value.
 
@@ -43,7 +45,7 @@ The error value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:488](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L488)
+Defined in: [src/Common/IPC.ts:488](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L488)
 
 Whether the hot reload option is enabled.
 
@@ -55,7 +57,7 @@ Whether the hot reload option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:478](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L478)
+Defined in: [src/Common/IPC.ts:478](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L478)
 
 The ID value.
 
@@ -67,7 +69,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:494](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L494)
+Defined in: [src/Common/IPC.ts:494](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L494)
 
 The last built at value.
 
@@ -79,7 +81,7 @@ The last built at value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:480](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L480)
+Defined in: [src/Common/IPC.ts:480](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L480)
 
 The name value.
 
@@ -91,7 +93,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:484](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L484)
+Defined in: [src/Common/IPC.ts:484](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L484)
 
 The output directory value.
 
@@ -103,7 +105,7 @@ The output directory value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:482](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L482)
+Defined in: [src/Common/IPC.ts:482](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L482)
 
 The project path value.
 
@@ -115,7 +117,7 @@ The project path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:492](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L492)
+Defined in: [src/Common/IPC.ts:492](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L492)
 
 The revision value.
 
@@ -127,6 +129,6 @@ The revision value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/DevelopmentBundleStatus/"><code>DevelopmentBundleStatus</code></a></span>
 
-Defined in: [src/Common/IPC.ts:490](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L490)
+Defined in: [src/Common/IPC.ts:490](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L490)
 
 The status value.

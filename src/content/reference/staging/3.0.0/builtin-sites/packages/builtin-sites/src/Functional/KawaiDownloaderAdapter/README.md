@@ -7,7 +7,7 @@ category: "Built-in Sites · Functional"
 description: "Declarations and symbol index for the Functional/KawaiDownloaderAdapter module."
 displayPath: "Functional/KawaiDownloaderAdapter"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Functional/KawaiDownloaderAdapter/README.md"
 symbolKind: "Module"
 ---

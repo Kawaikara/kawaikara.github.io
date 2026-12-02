@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/LogViewer/HighlightedText module."
 displayPath: "Renderer/View/LogViewer/HighlightedText"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/HighlightedText/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/ExternalApps/Distribution/Installer module."
 displayPath: "Main/Functional/ExternalApps/Distribution/Installer"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/Installer/README.md"
 symbolKind: "Module"
 ---

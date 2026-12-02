@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Inject/PictureInPictureSubtitles module."
 displayPath: "Main/Inject/PictureInPictureSubtitles"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Inject/PictureInPictureSubtitles/README.md"
 symbolKind: "Module"
 ---

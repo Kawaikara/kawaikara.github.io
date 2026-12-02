@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/PreferenceTabScroll.tsx:5"
+description: "Performs the preference tab scroll operation."
 displayPath: "Renderer/View/Preference/PreferenceTabScroll"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/PreferenceTabScroll/functions/PreferenceTabScroll.md"
 symbolKind: "Function"
 ---
 > **PreferenceTabScroll**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/PreferenceTabScroll.tsx:5](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PreferenceTabScroll.tsx#L5)
+Defined in: [src/Renderer/View/Preference/PreferenceTabScroll.tsx:5](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PreferenceTabScroll.tsx#L5)
 
 Performs the preference tab scroll operation.
 

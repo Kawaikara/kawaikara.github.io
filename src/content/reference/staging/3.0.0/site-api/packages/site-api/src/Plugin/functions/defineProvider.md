@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Plugin"
-description: "Defined in: packages/site-api/src/Plugin.ts:340"
+description: "Compose a Provider constructor, manifest, locale resources and child Plugins into a frozen definition. Copies owned arrays and locale dictionaries; does not open the viewer or validate an installable archive."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Plugin/functions/defineProvider.md"
 symbolKind: "Function"
 ---
 > **defineProvider**(`definition`): [`ProviderDefinition`](/api/staging/3.0.0/site-api/Plugin/interfaces/ProviderDefinition/)
 
-Defined in: [packages/site-api/src/Plugin.ts:340](https://github.com/fabyday/kawaikara/blob/8d72d56/Plugin.ts#L340)
+Defined in: [packages/site-api/src/Plugin.ts:365](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L365)
 
-Performs the define provider operation.
+Compose a Provider constructor, manifest, locale resources and child Plugins
+into a frozen definition. Copies owned arrays and locale dictionaries; does not
+open the viewer or validate an installable archive.
 
 ## Parameters
 

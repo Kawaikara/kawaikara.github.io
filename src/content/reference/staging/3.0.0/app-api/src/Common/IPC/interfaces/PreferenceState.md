@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:730"
+description: "Describes the preference state contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/PreferenceState.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:730](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L730)
+
 Describes the preference state contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the preference state contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:736](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L736)
+Defined in: [src/Common/IPC.ts:736](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L736)
 
 Whether the always on top option is enabled.
 
@@ -31,7 +33,7 @@ Whether the always on top option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/"><code>AppLocale</code></a></span>
 
-Defined in: [src/Common/IPC.ts:768](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L768)
+Defined in: [src/Common/IPC.ts:768](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L768)
 
 The app locale value.
 
@@ -43,7 +45,7 @@ The app locale value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppTheme/"><code>AppTheme</code></a></span>
 
-Defined in: [src/Common/IPC.ts:770](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L770)
+Defined in: [src/Common/IPC.ts:770](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L770)
 
 The app theme value.
 
@@ -55,7 +57,7 @@ The app theme value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowPreference/"><code>AppWindowPreference</code></a></span>
 
-Defined in: [src/Common/IPC.ts:732](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L732)
+Defined in: [src/Common/IPC.ts:732](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L732)
 
 Startup app size and monitor selection.
 
@@ -67,7 +69,7 @@ Startup app size and monitor selection.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowLastPosition/"><code>AppWindowLastPosition</code></a></span>
 
-Defined in: [src/Common/IPC.ts:734](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L734)
+Defined in: [src/Common/IPC.ts:734](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L734)
 
 Last normal app position, recorded on shutdown.
 
@@ -79,7 +81,7 @@ Last normal app position, recorded on shutdown.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:752](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L752)
+Defined in: [src/Common/IPC.ts:752](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L752)
 
 Whether the automatic updates option is enabled.
 
@@ -91,7 +93,7 @@ Whether the automatic updates option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/UserBrowserProfile/"><code>readonly UserBrowserProfile[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:784](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L784)
+Defined in: [src/Common/IPC.ts:784](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L784)
 
 The browser profiles value.
 
@@ -103,7 +105,7 @@ The browser profiles value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:748](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L748)
+Defined in: [src/Common/IPC.ts:748](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L748)
 
 Whether the close menu on escape option is enabled.
 
@@ -115,7 +117,7 @@ Whether the close menu on escape option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:750](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L750)
+Defined in: [src/Common/IPC.ts:750](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L750)
 
 Whether the close menu on outside click option is enabled.
 
@@ -127,7 +129,7 @@ Whether the close menu on outside click option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:756](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L756)
+Defined in: [src/Common/IPC.ts:756](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L756)
 
 The default site ID value.
 
@@ -139,7 +141,7 @@ The default site ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:764](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L764)
+Defined in: [src/Common/IPC.ts:764](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L764)
 
 Opens the Main-process Node Inspector while development mode is enabled.
 
@@ -151,7 +153,7 @@ Opens the Main-process Node Inspector while development mode is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:766](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L766)
+Defined in: [src/Common/IPC.ts:766](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L766)
 
 Loopback-only Inspector port used by VS Code and compatible debuggers.
 
@@ -163,7 +165,7 @@ Loopback-only Inspector port used by VS Code and compatible debuggers.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:762](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L762)
+Defined in: [src/Common/IPC.ts:762](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L762)
 
 Enables trusted local Bundle projects and the in-app development host.
 
@@ -175,7 +177,7 @@ Enables trusted local Bundle projects and the in-app development host.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/DevToolsMode/"><code>DevToolsMode</code></a></span>
 
-Defined in: [src/Common/IPC.ts:758](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L758)
+Defined in: [src/Common/IPC.ts:758](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L758)
 
 The dev tools mode value.
 
@@ -187,7 +189,7 @@ The dev tools mode value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/GraphicsMode/"><code>GraphicsMode</code></a></span>
 
-Defined in: [src/Common/IPC.ts:744](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L744)
+Defined in: [src/Common/IPC.ts:744](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L744)
 
 Selects native GPU, capture-compatible GPU, or process-wide software rendering.
 
@@ -199,7 +201,7 @@ Selects native GPU, capture-compatible GPU, or process-wide software rendering.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:740](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L740)
+Defined in: [src/Common/IPC.ts:740](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L740)
 
 Time available to choose a site after selecting a menu category.
 
@@ -211,7 +213,7 @@ Time available to choose a site after selecting a menu category.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:738](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L738)
+Defined in: [src/Common/IPC.ts:738](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L738)
 
 Enables two-step category and site numeric navigation in the menu.
 
@@ -223,7 +225,7 @@ Enables two-step category and site numeric navigation in the menu.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:742](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L742)
+Defined in: [src/Common/IPC.ts:742](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L742)
 
 Keeps site selection active until selection, cancellation, or menu dismissal.
 
@@ -235,7 +237,7 @@ Keeps site selection active until selection, cancellation, or menu dismissal.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/LogLevelPreference/"><code>LogLevelPreference</code></a></span>
 
-Defined in: [src/Common/IPC.ts:802](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L802)
+Defined in: [src/Common/IPC.ts:802](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L802)
 
 The log level value.
 
@@ -247,7 +249,7 @@ The log level value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/LogSourcePreference/"><code>LogSourcePreference</code></a></span>
 
-Defined in: [src/Common/IPC.ts:804](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L804)
+Defined in: [src/Common/IPC.ts:804](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L804)
 
 Registered source IDs written to the log, or every source.
 
@@ -259,7 +261,7 @@ Registered source IDs written to the log, or every source.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:790](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L790)
+Defined in: [src/Common/IPC.ts:790](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L790)
 
 Category ids in the order selected by the user. Unknown ids are ignored.
 
@@ -271,7 +273,7 @@ Category ids in the order selected by the user. Unknown ids are ignored.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:792](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L792)
+Defined in: [src/Common/IPC.ts:792](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L792)
 
 Site ids in the order selected by the user, applied within each category.
 
@@ -283,7 +285,7 @@ Site ids in the order selected by the user, applied within each category.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:760](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L760)
+Defined in: [src/Common/IPC.ts:760](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L760)
 
 Opens site DevTools at startup and reconnects it when the active site changes.
 
@@ -295,7 +297,7 @@ Opens site DevTools at startup and reconnects it when the active site changes.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:746](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L746)
+Defined in: [src/Common/IPC.ts:746](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L746)
 
 Whether the open menu on startup option is enabled.
 
@@ -307,7 +309,7 @@ Whether the open menu on startup option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPicturePlacementPreference/"><code>PictureInPicturePlacementPreference</code></a></span>
 
-Defined in: [src/Common/IPC.ts:772](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L772)
+Defined in: [src/Common/IPC.ts:772](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L772)
 
 The picture in picture placement value.
 
@@ -319,7 +321,7 @@ The picture in picture placement value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureSizePreference/"><code>PictureInPictureSizePreference</code></a></span>
 
-Defined in: [src/Common/IPC.ts:774](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L774)
+Defined in: [src/Common/IPC.ts:774](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L774)
 
 The picture in picture portrait size value.
 
@@ -331,7 +333,7 @@ The picture in picture portrait size value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureSizePreference/"><code>PictureInPictureSizePreference</code></a></span>
 
-Defined in: [src/Common/IPC.ts:776](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L776)
+Defined in: [src/Common/IPC.ts:776](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L776)
 
 The picture in picture size value.
 
@@ -343,7 +345,7 @@ The picture in picture size value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:778](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L778)
+Defined in: [src/Common/IPC.ts:778](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L778)
 
 Shared subtitle multiplier for Provider-managed picture in picture.
 
@@ -355,7 +357,7 @@ Shared subtitle multiplier for Provider-managed picture in picture.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/ScopedLocale/"><code>Readonly&lt;Record&lt;string, ScopedLocale&gt;&gt;</code></a></span>
 
-Defined in: [src/Common/IPC.ts:780](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L780)
+Defined in: [src/Common/IPC.ts:780](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L780)
 
 #### Deprecated
 
@@ -369,7 +371,7 @@ Locale overrides are cleared when global preferences are saved.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/ProviderSettingRecord/"><code>Readonly&lt;Record&lt;string, ProviderSettingRecord&gt;&gt;</code></a></span>
 
-Defined in: [src/Common/IPC.ts:788](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L788)
+Defined in: [src/Common/IPC.ts:788](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L788)
 
 App-persisted values, namespaced by Provider id for Bundle extensibility.
 
@@ -381,7 +383,7 @@ App-persisted values, namespaced by Provider id for Bundle extensibility.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-Defined in: [src/Common/IPC.ts:806](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L806)
+Defined in: [src/Common/IPC.ts:806](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L806)
 
 The shortcuts value.
 
@@ -393,7 +395,7 @@ The shortcuts value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-Defined in: [src/Common/IPC.ts:786](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L786)
+Defined in: [src/Common/IPC.ts:786](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L786)
 
 Values are "isolated", user:<id>, or plugin:<plugin-id>:<profile-id>.
 
@@ -405,7 +407,7 @@ Values are "isolated", user:<id>, or plugin:<plugin-id>:<profile-id>.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/ScopedLocale/"><code>Readonly&lt;Record&lt;string, ScopedLocale&gt;&gt;</code></a></span>
 
-Defined in: [src/Common/IPC.ts:782](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L782)
+Defined in: [src/Common/IPC.ts:782](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L782)
 
 #### Deprecated
 
@@ -419,7 +421,7 @@ Locale overrides are cleared when global preferences are saved.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/BuildConfig/type-aliases/ReleaseChannel/"><code>ReleaseChannel</code></a></span>
 
-Defined in: [src/Common/IPC.ts:754](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L754)
+Defined in: [src/Common/IPC.ts:754](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L754)
 
 The update channel value.
 
@@ -431,7 +433,7 @@ The update channel value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoControlsLayout/"><code>VideoControlsLayout</code></a></span>
 
-Defined in: [src/Common/IPC.ts:798](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L798)
+Defined in: [src/Common/IPC.ts:798](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L798)
 
 Inline controls reserve space below video; overlay controls float and auto-hide.
 
@@ -443,7 +445,7 @@ Inline controls reserve space below video; overlay controls float and auto-hide.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:796](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L796)
+Defined in: [src/Common/IPC.ts:796](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L796)
 
 Delay before overlay Video controls disappear, expressed in seconds.
 
@@ -455,7 +457,7 @@ Delay before overlay Video controls disappear, expressed in seconds.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:794](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L794)
+Defined in: [src/Common/IPC.ts:794](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L794)
 
 Base distance used by the Video view's backward/forward seek shortcuts.
 
@@ -467,6 +469,6 @@ Base distance used by the Video view's backward/forward seek shortcuts.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:800](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L800)
+Defined in: [src/Common/IPC.ts:800](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L800)
 
 Last volume selected in the Video view, from 0 through 100.

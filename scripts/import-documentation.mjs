@@ -84,6 +84,7 @@ function run(command, args, options = {}) {
     cwd: options.cwd ?? siteRoot,
     encoding: 'utf8',
     stdio: options.quiet ? 'pipe' : 'inherit',
+    env: { ...process.env, ...options.env },
   });
 
   if (result.status !== 0) {
@@ -203,7 +204,7 @@ function extractDescription(markdown) {
   const blocks = markdown.trim().split(/\n\s*\n/);
   for (const block of blocks) {
     const trimmed = block.trim();
-    if (!trimmed || /^(?:#|>|[-*+]\s|\d+\.\s|```|\||<)/.test(trimmed)) continue;
+    if (!trimmed || /^(?:#|>|[-*+]\s|\d+\.\s|```|\||<|Defined in:|정의 위치:)/.test(trimmed)) continue;
     const description = stripMarkdown(trimmed);
     if (description) return description;
   }
@@ -887,19 +888,16 @@ function normalizeRepositoryUrl(remote) {
     .replace(/\.git$/, '');
 }
 
-function runTypeDoc({ entryPoints, output, repositoryUrl, sourceRef, sourceRoot, tsconfig }) {
+function runTypeDoc({ entryPoints, output, repositoryUrl, sourceRef, sourceRoot, tsconfig, translationFile }) {
   if (entryPoints.length === 0) return;
-  const sourcePathPrefix = entryPoints.length === 1
-    && path.relative(sourceRoot, entryPoints[0]).replaceAll(path.sep, '/') === 'typescript_src'
-    ? 'typescript_src/'
-    : '';
   const sourceOptions = sourceRef === 'working-tree' || !repositoryUrl
     ? ['--disableSources']
     : [
         '--disableGit',
         '--basePath', sourceRoot,
+        '--displayBasePath', sourceRoot,
         '--gitRevision', sourceRef,
-        '--sourceLinkTemplate', `${repositoryUrl}/blob/{gitRevision}/${sourcePathPrefix}{path}#L{line}`,
+        '--sourceLinkTemplate', `${repositoryUrl}/blob/{gitRevision}/{path}#L{line}`,
       ];
   run(process.execPath, [
     typedocRunner,
@@ -909,6 +907,7 @@ function runTypeDoc({ entryPoints, output, repositoryUrl, sourceRef, sourceRoot,
     '--tsconfig', tsconfig,
     '--plugin', siteRequire.resolve('typedoc-plugin-markdown'),
     '--plugin', siteRequire.resolve('typedoc-plugin-missing-exports'),
+    ...(translationFile ? ['--plugin', path.join(siteRoot, 'scripts/typedoc-localize.mjs')] : []),
     '--out', output,
     '--readme', 'none',
     '--excludePrivate', 'false',
@@ -920,7 +919,7 @@ function runTypeDoc({ entryPoints, output, repositoryUrl, sourceRef, sourceRoot,
     '--validation.notDocumented', 'false',
     '--validation.invalidLink', 'false',
     '--validation.notExported', 'false',
-  ], { cwd: sourceRoot });
+  ], { cwd: sourceRoot, env: translationFile ? { KAWAI_DOC_TRANSLATIONS_FILE: translationFile } : {} });
 }
 
 async function updateManifest(versionEntry, makeDefault) {
@@ -1121,6 +1120,42 @@ async function main() {
           siteApiVersion,
           sourceRef: options.ref,
         });
+        const translationFile = path.join(preparedSource.root, 'docs/Developer/Documentation/Translations/site-api.ko.json');
+        if (await exists(translationFile)) {
+          const koreanOutput = path.join(siteApiOutput, 'i18n/ko');
+          runTypeDoc({
+            entryPoints: [siteApiEntryPoint],
+            output: koreanOutput,
+            repositoryUrl,
+            sourceRef: options.ref,
+            sourceRoot: preparedSource.root,
+            tsconfig,
+            translationFile,
+          });
+          await normalizeTypeDocOutput(koreanOutput);
+          await createApiCatalog({
+            appVersion,
+            channel: options.channel,
+            section: 'site-api',
+            sectionRoot: koreanOutput,
+          });
+          counts['site-api'] += await prepareMarkdownSection({
+            appVersion,
+            channel: options.channel,
+            section: 'site-api',
+            sectionRoot: koreanOutput,
+            siteApiVersion,
+            sourceRef: options.ref,
+          });
+          for (const file of await listFiles(koreanOutput, (file) => file.endsWith('.md'))) {
+            const markdown = await readFile(file, 'utf8');
+            const localized = markdown.replaceAll(
+              `/api/${options.channel}/${appVersion}/site-api/`,
+              `/api/${options.channel}/${appVersion}/site-api/i18n/ko/`,
+            ).replaceAll('Defined in:', '정의 위치:');
+            await writeFile(file, localized);
+          }
+        }
       }
 
       await annotateApiPropertyTypes(incomingRoot, options.channel, appVersion);

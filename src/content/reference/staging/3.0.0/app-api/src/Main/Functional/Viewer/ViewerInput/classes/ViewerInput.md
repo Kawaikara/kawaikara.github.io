@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Viewer/ViewerInput.ts:37"
+description: "Owns input state and lifecycle independently of application composition."
 displayPath: "Main/Functional/Viewer/ViewerInput"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Viewer/ViewerInput/classes/ViewerInput.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:37](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L37)
+
 Owns input state and lifecycle independently of application composition.
 
 ## Constructors
@@ -19,7 +21,7 @@ Owns input state and lifecycle independently of application composition.
 
 > **new ViewerInput**(`host`, `logging`): `ViewerInput`
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:41](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L41)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L41)
 
 Connects only the capabilities used by this owner.
 
@@ -49,7 +51,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;number&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:49](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L49)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L49)
 
 The editing web contents IDs value.
 
@@ -59,7 +61,7 @@ The editing web contents IDs value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerInput/interfaces/ViewerInputHost/"><code>ViewerInputHost</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:42](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L42)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:42](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L42)
 
 Cross-feature capabilities.
 
@@ -71,7 +73,7 @@ Cross-feature capabilities.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:39](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L39)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:39](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L39)
 
 Feature logger.
 
@@ -83,7 +85,7 @@ Feature logger.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:43](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L43)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:43](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L43)
 
 Renderer logging service.
 
@@ -95,7 +97,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>(input, editing) =&gt; boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:90](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L90)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:90](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L90)
 
 Callback used to handle shortcut handler.
 
@@ -121,7 +123,7 @@ Callback used to handle shortcut handler.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>(url) =&gt; (() =&gt; Promise&lt;boolean&gt;) | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:65](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L65)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:65](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L65)
 
 Captures the current Provider's explicit Space action, independent of page button focus.
 
@@ -143,7 +145,7 @@ Captures the current Provider's explicit Space action, independent of page butto
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>(url) =&gt; &quot;menu&quot; | &quot;controls&quot;</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:62](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L62)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L62)
 
 Resolves the active Provider's route policy on every key, including SPA navigation.
 
@@ -165,7 +167,7 @@ Resolves the active Provider's route policy on every key, including SPA navigati
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code>Map&lt;number, boolean&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:52](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L52)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:52](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L52)
 
 Page controls currently owning Tab traversal, separate from text-editing shortcuts.
 
@@ -175,7 +177,7 @@ Page controls currently owning Tab traversal, separate from text-editing shortcu
 
 > **connectWindowInput**(`contents`, `surface`): () => `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:143](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L143)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:143](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L143)
 
 Connects a surface to live state without embedding key interpretation here.
 
@@ -199,7 +201,7 @@ Connects a surface to live state without embedding key interpretation here.
 
 > **dispatchWindowInput**(`surface`, `action`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:120](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L120)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:120](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L120)
 
 Applies semantic actions after the input adapter has resolved key policy.
 
@@ -223,7 +225,7 @@ Applies semantic actions after the input adapter has resolved key policy.
 
 > `private` **isEditingSurface**(`contents`, `surface`): `boolean`
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:78](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L78)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:78](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L78)
 
 A host renderer may receive keys while an editor in its retained site view owns focus.
 
@@ -247,7 +249,7 @@ A host renderer may receive keys while an editor in its retained site view owns 
 
 > `private` **resolvePageTabNavigation**(`contents`): `boolean` \| `undefined`
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:68](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L68)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:68](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L68)
 
 Editors always retain traversal; player buttons may yield to the App menu.
 
@@ -267,7 +269,7 @@ Editors always retain traversal; player buttons may yield to the App menu.
 
 > **setEditingState**(`webContentsId`, `editing`): `boolean`
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:100](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L100)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:100](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L100)
 
 Sets the editing state.
 
@@ -291,7 +293,7 @@ Sets the editing state.
 
 > **setShortcutHandler**(`handler`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:93](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L93)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:93](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L93)
 
 Sets the shortcut handler.
 
@@ -311,7 +313,7 @@ Sets the shortcut handler.
 
 > **setTabNavigationState**(`webContentsId`, `active`): `boolean`
 
-Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:55](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Viewer/ViewerInput.ts#L55)
+Defined in: [src/Main/Functional/Viewer/ViewerInput.ts:55](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerInput.ts#L55)
 
 Accepts navigation state only from the current remote site surface.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/ExternalApps/ExternalAppDescriptor.ts:82"
+description: "Binds grants to the complete declaration, including optional permissions and action requirements."
 displayPath: "Main/Functional/ExternalApps/ExternalAppDescriptor"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppDescriptor/functions/externalAppFingerprint.md"
 symbolKind: "Function"
 ---
 > **externalAppFingerprint**(`descriptor`): `string`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppDescriptor.ts:82](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/ExternalApps/ExternalAppDescriptor.ts#L82)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppDescriptor.ts:82](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppDescriptor.ts#L82)
 
 Binds grants to the complete declaration, including optional permissions and action requirements.
 

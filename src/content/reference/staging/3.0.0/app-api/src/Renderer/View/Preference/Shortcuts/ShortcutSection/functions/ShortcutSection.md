@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Shortcuts/ShortcutSection.tsx:9"
+description: "Performs the shortcut section operation."
 displayPath: "Renderer/View/Preference/Shortcuts/ShortcutSection"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Shortcuts/ShortcutSection/functions/ShortcutSection.md"
 symbolKind: "Function"
 ---
 > **ShortcutSection**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutSection.tsx:9](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Shortcuts/ShortcutSection.tsx#L9)
+Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutSection.tsx:9](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Shortcuts/ShortcutSection.tsx#L9)
 
 Performs the shortcut section operation.
 

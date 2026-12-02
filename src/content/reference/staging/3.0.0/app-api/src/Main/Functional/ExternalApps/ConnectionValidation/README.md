@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/ExternalApps/ConnectionValidation module."
 displayPath: "Main/Functional/ExternalApps/ConnectionValidation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/ExternalApps/ConnectionValidation/README.md"
 symbolKind: "Module"
 ---

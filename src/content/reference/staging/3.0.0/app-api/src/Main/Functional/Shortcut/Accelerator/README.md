@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Shortcut/Accelerator module."
 displayPath: "Main/Functional/Shortcut/Accelerator"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Shortcut/Accelerator/README.md"
 symbolKind: "Module"
 ---

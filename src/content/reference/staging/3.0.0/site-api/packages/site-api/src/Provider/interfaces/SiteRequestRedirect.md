@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Provider"
-description: "Defined in: packages/site-api/src/Provider.ts:361"
+description: "Describes the site request redirect contract."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Provider/interfaces/SiteRequestRedirect.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/Provider.ts:364](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L364)
+
 Describes the site request redirect contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the site request redirect contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:363](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L363)
+Defined in: [packages/site-api/src/Provider.ts:366](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L366)
 
 Whether the cancel option is enabled.
 
@@ -31,6 +33,6 @@ Whether the cancel option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:365](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L365)
+Defined in: [packages/site-api/src/Provider.ts:368](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L368)
 
 The redirect URL value.

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:48"
+description: "Host-owned Plugin execution for exactly one Provider activation."
 displayPath: "Main/Functional/Bundle/Plugin/PluginRuntime"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Plugin/PluginRuntime/classes/PluginRuntime.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:48](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L48)
+
 Host-owned Plugin execution for exactly one Provider activation.
 
 ## Constructors
@@ -19,7 +21,7 @@ Host-owned Plugin execution for exactly one Provider activation.
 
 > **new PluginRuntime**(`source`, `provider`): `PluginRuntime`
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:69](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L69)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:69](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L69)
 
 Scope all registrations to the host Provider's permission set.
 
@@ -49,7 +51,7 @@ Canonical identity and granted permissions.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/PluginActionRegistration/"><code>Map&lt;string, PluginActionRegistration&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:56](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L56)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L56)
 
 Only one Plugin can own a given action id.
 
@@ -59,7 +61,7 @@ Only one Plugin can own a given action id.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/ActivePlugin/"><code>Map&lt;string, ActivePlugin&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:52](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L52)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:52](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L52)
 
 Reverse-order shutdown uses insertion order.
 
@@ -71,7 +73,7 @@ Reverse-order shutdown uses insertion order.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/CapabilityRegistry/"><code>CapabilityRegistry</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:66](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L66)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:66](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L66)
 
 Facade supplied to Provider code and App consumers.
 
@@ -83,7 +85,7 @@ Facade supplied to Provider code and App consumers.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;Promise&lt;void&gt;&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:62](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L62)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L62)
 
 Plugin failures can finish teardown asynchronously without retaining authority.
 
@@ -95,7 +97,7 @@ Plugin failures can finish teardown asynchronously without retaining authority.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderMetadata/"><code>ProviderMetadata</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:73](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L73)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:73](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L73)
 
 Canonical identity and granted permissions.
 
@@ -107,7 +109,7 @@ Canonical identity and granted permissions.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/Disposable/"><code>Disposable[]</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:60](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L60)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L60)
 
 Provider-owned capability registrations.
 
@@ -119,7 +121,7 @@ Provider-owned capability registrations.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/CapabilityRegistry/classes/ScopedCapabilityRegistry/"><code>ScopedCapabilityRegistry</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:50](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L50)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L50)
 
 Versioned Provider/Plugin descriptor contracts.
 
@@ -131,7 +133,7 @@ Versioned Provider/Plugin descriptor contracts.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/PluginRequestRegistration/"><code>Set&lt;PluginRequestRegistration&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:58](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L58)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:58](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L58)
 
 Stable registration order breaks equal-priority ties.
 
@@ -143,7 +145,7 @@ Stable registration order breaks equal-priority ties.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:64](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L64)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:64](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L64)
 
 Retired runtimes cannot be revived by a queued settings save.
 
@@ -155,7 +157,7 @@ Retired runtimes cannot be revived by a queued settings save.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteContext/"><code>SiteContext</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:71](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L71)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:71](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L71)
 
 Permission-filtered services from the active Provider.
 
@@ -167,7 +169,7 @@ Permission-filtered services from the active Provider.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/InternalDeclarations/interfaces/PluginRuntimeState/"><code>Map&lt;string, PluginRuntimeState&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:54](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L54)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L54)
 
 Execution status is separate from the user's enabled preference.
 
@@ -177,7 +179,7 @@ Execution status is separate from the user's enabled preference.
 
 > `private` **createScope**(`registration`, `settings`): [`PluginScope`](/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginScope/classes/PluginScope/)
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:131](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L131)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:131](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L131)
 
 Grants only Provider-authorized services and owns all Plugin registrations.
 
@@ -201,7 +203,7 @@ Grants only Provider-authorized services and owns all Plugin registrations.
 
 > `private` **deactivate**(`id`, `entry`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:323](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L323)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:323](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L323)
 
 Cleanup failure cannot stop other Plugins from releasing their resources.
 
@@ -225,7 +227,7 @@ Cleanup failure cannot stop other Plugins from releasing their resources.
 
 > `private` **fail**(`id`, `error`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:335](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L335)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:335](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L335)
 
 Keep failed activations isolated from the Provider while exposing diagnostic status.
 
@@ -249,7 +251,7 @@ Keep failed activations isolated from the Provider while exposing diagnostic sta
 
 > **handleAction**(`id`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:227](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L227)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:227](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L227)
 
 Handle Plugin actions first; unknown IDs remain Provider-owned.
 
@@ -269,7 +271,7 @@ Handle Plugin actions first; unknown IDs remain Provider-owned.
 
 > **listStates**(): [`PluginRuntimeState`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/InternalDeclarations/interfaces/PluginRuntimeState/)[]
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:280](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L280)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:280](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L280)
 
 Snapshots are safe to expose through the existing Bundle runtime IPC.
 
@@ -283,7 +285,7 @@ Snapshots are safe to expose through the existing Bundle runtime IPC.
 
 > **retire**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:285](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L285)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:285](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L285)
 
 Synchronously revoke all authority, then await captured reverse-order deactivation.
 
@@ -297,7 +299,7 @@ Synchronously revoke all authority, then await captured reverse-order deactivati
 
 > `private` **start**(`registration`, `settings`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:194](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L194)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:194](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L194)
 
 Publishes activation only if this instance still owns its scope after awaiting user code.
 
@@ -321,7 +323,7 @@ Publishes activation only if this instance still owns its scope after awaiting u
 
 > `private` **stop**(`id`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:314](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L314)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:314](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L314)
 
 Disabling removes registrations before any user-supplied async cleanup.
 
@@ -341,7 +343,7 @@ Disabling removes registrations before any user-supplied async cleanup.
 
 > **sync**(`registrations`, `settings`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:90](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L90)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:90](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L90)
 
 Apply desired state; only changed live settings notify active Plugins.
 
@@ -365,7 +367,7 @@ readonly [`RegisteredRuntimePlugin`](/api/staging/3.0.0/app/Main/Functional/Bund
 
 > `private` **trackCleanup**(`task`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:348](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L348)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:348](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L348)
 
 Retain cleanup promises until settled so retirement can drain outstanding work.
 
@@ -385,7 +387,7 @@ Retain cleanup promises until settled so retirement can drain outstanding work.
 
 > **transformRequest**(`request`, `base?`): [`SiteRequestRedirect`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteRequestRedirect/) \| `undefined`
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:239](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L239)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:239](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L239)
 
 Cancellation overrides every redirect; equal priorities preserve registration order.
 

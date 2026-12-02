@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/DefaultVideoApp.ts:17"
+description: "Whether native default-video-app settings are available."
 displayPath: "Main/Platform/DefaultVideoApp"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/DefaultVideoApp/variables/canConfigureDefaultVideoApp.md"
 symbolKind: "Variable"
 ---
 > `const` **canConfigureDefaultVideoApp**: () => `boolean` = `implementation.canConfigureDefaultVideoApp`
 
-Defined in: [src/Main/Platform/DefaultVideoApp.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/DefaultVideoApp.ts#L17)
+Defined in: [src/Main/Platform/DefaultVideoApp.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/DefaultVideoApp.ts#L17)
 
 Whether native default-video-app settings are available.
 

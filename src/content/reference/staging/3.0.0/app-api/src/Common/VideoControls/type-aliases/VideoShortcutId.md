@@ -4,15 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/VideoControls.ts:37"
+description: "Defines the video shortcut ID type."
 displayPath: "Common/VideoControls"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/VideoControls/type-aliases/VideoShortcutId.md"
 symbolKind: "Type Alias"
 ---
 > **VideoShortcutId** = *typeof* [`VIDEO_SHORTCUTS`](/api/staging/3.0.0/app/Common/VideoControls/variables/VIDEO_SHORTCUTS/)\[`number`\]\[`"id"`\]
 
-Defined in: [src/Common/VideoControls.ts:37](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/VideoControls.ts#L37)
+Defined in: [src/Common/VideoControls.ts:37](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/VideoControls.ts#L37)
 
 Defines the video shortcut ID type.

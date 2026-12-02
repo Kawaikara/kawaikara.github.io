@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:282"
+description: "Describes the plugin view panel info contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/PluginViewPanelInfo.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:282](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L282)
+
 Describes the plugin view panel info contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the plugin view panel info contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>{ kind: &quot;internal&quot;; viewId: string; } | { html: string; kind: &quot;html&quot;; }</code></a></span>
 
-Defined in: [src/Common/IPC.ts:290](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L290)
+Defined in: [src/Common/IPC.ts:290](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L290)
 
 The content value.
 
@@ -75,7 +77,7 @@ The kind value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:284](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L284)
+Defined in: [src/Common/IPC.ts:284](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L284)
 
 Runtime identity composed from owner id and its locally scoped panel id.
 
@@ -87,7 +89,7 @@ Runtime identity composed from owner id and its locally scoped panel id.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:288](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L288)
+Defined in: [src/Common/IPC.ts:288](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L288)
 
 The order value.
 
@@ -99,6 +101,6 @@ The order value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/type-aliases/ProviderLocalizedText/"><code>ProviderLocalizedText</code></a></span>
 
-Defined in: [src/Common/IPC.ts:286](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L286)
+Defined in: [src/Common/IPC.ts:286](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L286)
 
 The title value.

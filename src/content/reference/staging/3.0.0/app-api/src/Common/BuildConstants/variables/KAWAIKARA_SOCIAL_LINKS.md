@@ -4,15 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/BuildConstants.d.ts:17"
+description: "Public project/community destinations resolved and validated during the build."
 displayPath: "Common/BuildConstants"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/BuildConstants/variables/KAWAIKARA_SOCIAL_LINKS.md"
 symbolKind: "Variable"
 ---
 > `const` **\_\_KAWAIKARA\_SOCIAL\_LINKS\_\_**: `Readonly`\<`Record`\<[`ApplicationLinkId`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLinkId/), `string`\>\>
 
-Defined in: [src/Common/BuildConstants.d.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/BuildConstants.d.ts#L17)
+Defined in: [src/Common/BuildConstants.d.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/BuildConstants.d.ts#L17)
 
 Public project/community destinations resolved and validated during the build.

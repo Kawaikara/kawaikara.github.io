@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/SubtitleScaleControl.tsx:5"
+description: "Shared percentage-based typography preference control."
 displayPath: "Renderer/View/Preference/SubtitleScaleControl"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/SubtitleScaleControl/interfaces/SubtitleScaleControlProps.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:5](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/SubtitleScaleControl.tsx#L5)
+
 Shared percentage-based typography preference control.
 
 ## Properties
@@ -21,7 +23,7 @@ Shared percentage-based typography preference control.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:9](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/SubtitleScaleControl.tsx#L9)
+Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:9](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/SubtitleScaleControl.tsx#L9)
 
 Explain the scope and original-size default.
 
@@ -31,7 +33,7 @@ Explain the scope and original-size default.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:15](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/SubtitleScaleControl.tsx#L15)
+Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/SubtitleScaleControl.tsx#L15)
 
 Disable while preferences are saving.
 
@@ -43,7 +45,7 @@ Disable while preferences are saving.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:7](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/SubtitleScaleControl.tsx#L7)
+Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:7](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/SubtitleScaleControl.tsx#L7)
 
 Accessible setting title.
 
@@ -55,7 +57,7 @@ Accessible setting title.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(scale) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/SubtitleScaleControl.tsx#L17)
+Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/SubtitleScaleControl.tsx#L17)
 
 Persist the next absolute font multiplier.
 
@@ -77,7 +79,7 @@ Persist the next absolute font multiplier.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:11](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/SubtitleScaleControl.tsx#L11)
+Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/SubtitleScaleControl.tsx#L11)
 
 Localized supported-range warning; {min}/{max} come from the shared limits.
 
@@ -89,6 +91,6 @@ Localized supported-range warning; {min}/{max} come from the shared limits.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/SubtitleScaleControl.tsx#L13)
+Defined in: [src/Renderer/View/Preference/SubtitleScaleControl.tsx:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/SubtitleScaleControl.tsx#L13)
 
 Absolute font multiplier, not a pixel size.

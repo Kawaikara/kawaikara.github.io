@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Linux/Updates module."
 displayPath: "Main/Platform/Linux/Updates"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Linux/Updates/README.md"
 symbolKind: "Module"
 ---

@@ -7,253 +7,253 @@ category: "Source API · categories"
 description: "Modules and symbols in the Common area of Source API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/common"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "categories/common.md"
 symbolKind: "Reference"
 ---
 ## Classes
 
-- [VideoDirectoryHistory](/api/staging/3.0.0/app/Common/VideoDirectoryHistory/classes/VideoDirectoryHistory/) — Defined in: src/Common/VideoDirectoryHistory.ts:11
+- [VideoDirectoryHistory](/api/staging/3.0.0/app/Common/VideoDirectoryHistory/classes/VideoDirectoryHistory/) — Keeps successful folder visits and advances only after a destination loads.
 
 ## Interfaces
 
-- [ApplicationDataLocation](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationDataLocation/) — Defined in: src/Common/IPC.ts:554
-- [ApplicationInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationInfo/) — Defined in: src/Common/IPC.ts:564
-- [ApplicationLogDeleteResult](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogDeleteResult/) — Defined in: src/Common/IPC.ts:1148
-- [ApplicationLogDocument](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogDocument/) — Defined in: src/Common/IPC.ts:1123
-- [ApplicationLogEntry](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogEntry/) — Defined in: src/Common/IPC.ts:1107
-- [ApplicationLogFileReference](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileReference/) — Defined in: src/Common/IPC.ts:1097
-- [ApplicationLogFileSummary](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileSummary/) — Defined in: src/Common/IPC.ts:1067
-- [ApplicationLogGroupSummary](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogGroupSummary/) — Defined in: src/Common/IPC.ts:1083
-- [ApplicationLogImportFailure](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogImportFailure/) — Defined in: src/Common/IPC.ts:1164
-- [ApplicationLogMetadata](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogMetadata/) — Defined in: src/Common/IPC.ts:1039
-- [ApplicationLogRuntimeMetadata](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogRuntimeMetadata/) — Defined in: src/Common/IPC.ts:1027
-- [ApplicationLogSourceDefinition](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogSourceDefinition/) — Defined in: src/Common/IPC.ts:1017
-- [ApplicationUpdateCheckResult](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdateCheckResult/) — Defined in: src/Common/IPC.ts:636
-- [ApplicationUpdatePanelState](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/) — Defined in: src/Common/IPC.ts:674
-- [ApplicationUpdateProgress](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdateProgress/) — Defined in: src/Common/IPC.ts:662
-- [AppShortcutDefinition](/api/staging/3.0.0/app/Common/AppShortcuts/interfaces/AppShortcutDefinition/) — Defined in: src/Common/AppShortcuts.ts:2
-- [AppWindowDisplay](/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowDisplay/) — Defined in: src/Common/AppWindow.ts:152
-- [AppWindowLastPosition](/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowLastPosition/) — Defined in: src/Common/AppWindow.ts:64
-- [AppWindowPreference](/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowPreference/) — Defined in: src/Common/AppWindow.ts:48
-- [BrowserProfileInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/BrowserProfileInfo/) — Defined in: src/Common/IPC.ts:339
-- [BundleInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/) — Defined in: src/Common/IPC.ts:398
-- [BundleRuntimeInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleRuntimeInfo/) — Defined in: src/Common/IPC.ts:367
-- [DeveloperYouTubeStatus](/api/staging/3.0.0/app/Common/IPC/interfaces/DeveloperYouTubeStatus/) — Defined in: src/Common/IPC.ts:619
-- [DevelopmentBundleProjectInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentBundleProjectInfo/) — Defined in: src/Common/IPC.ts:476
-- [DevelopmentDebuggerInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentDebuggerInfo/) — Defined in: src/Common/IPC.ts:500
-- [DevelopmentState](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentState/) — Defined in: src/Common/IPC.ts:516
-- [DirectoryHistoryTarget](/api/staging/3.0.0/app/Common/VideoDirectoryHistory/interfaces/DirectoryHistoryTarget/) — Defined in: src/Common/VideoDirectoryHistory.ts:5
-- [DisplayInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/DisplayInfo/) — Defined in: src/Common/IPC.ts:592
-- [DistributionArtifact](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionArtifact/) — Defined in: src/Common/ExternalAppDistribution.ts:26
-- [DistributionConnection](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionConnection/) — Defined in: src/Common/ExternalAppDistribution.ts:15
-- [DistributionPreview](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionPreview/) — Defined in: src/Common/ExternalAppDistribution.ts:69
-- [DistributionTarget](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionTarget/) — Defined in: src/Common/ExternalAppDistribution.ts:35
-- [ExternalAppApproval](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppApproval/) — Defined in: src/Common/ExternalApps.ts:32
-- [ExternalAppDistribution](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/ExternalAppDistribution/) — Defined in: src/Common/ExternalAppDistribution.ts:50
-- [ExternalAppDistributionApi](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/ExternalAppDistributionApi/) — Defined in: src/Common/ExternalAppDistribution.ts:93
-- [ExternalAppProvider](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppProvider/) — Defined in: src/Common/ExternalApps.ts:12
-- [ExternalAppProviderGrant](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppProviderGrant/) — Defined in: src/Common/ExternalApps.ts:19
-- [ExternalAppRegistration](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppRegistration/) — Defined in: src/Common/ExternalApps.ts:45
-- [ExternalAppSettingsState](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppSettingsState/) — Defined in: src/Common/ExternalApps.ts:60
-- [ExternalAppSetupRequest](/api/staging/3.0.0/app/Common/ExternalAppResources/interfaces/ExternalAppSetupRequest/) — Defined in: src/Common/ExternalAppResources.ts:18
-- [IpcChannelTree](/api/staging/3.0.0/app/Common/IPC/interfaces/IpcChannelTree/) — Defined in: src/Common/IPC.ts:35
-- [KawaikaraRendererApi](/api/staging/3.0.0/app/Common/IPC/interfaces/KawaikaraRendererApi/) — Defined in: src/Common/IPC.ts:1214
-- [KawaikaraVideoApi](/api/staging/3.0.0/app/Common/IPC/interfaces/KawaikaraVideoApi/) — Defined in: src/Common/IPC.ts:1564
-- [LogViewerHostState](/api/staging/3.0.0/app/Common/LogViewer/interfaces/LogViewerHostState/) — Defined in: src/Common/LogViewer.ts:4
-- [NativeKeyboardModifiers](/api/staging/3.0.0/app/Common/KeyboardInput/InternalDeclarations/interfaces/NativeKeyboardModifiers/) — Defined in: src/Common/KeyboardInput.ts:13
-- [PictureInPictureLastPlacement](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureLastPlacement/) — Defined in: src/Common/PictureInPicture.ts:126
-- [PictureInPictureMonitorPreference](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureMonitorPreference/) — Defined in: src/Common/PictureInPicture.ts:118
-- [PictureInPicturePlacementPreference](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPicturePlacementPreference/) — Defined in: src/Common/PictureInPicture.ts:140
-- [PictureInPictureResult](/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/) — Defined in: src/Common/IPC.ts:238
-- [PictureInPictureSizePreference](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureSizePreference/) — Defined in: src/Common/PictureInPicture.ts:87
-- [PluginViewPanelInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/PluginViewPanelInfo/) — Defined in: src/Common/IPC.ts:282
-- [PreferenceState](/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceState/) — Defined in: src/Common/IPC.ts:730
-- [PreferenceUpdateOptions](/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceUpdateOptions/) — Defined in: src/Common/IPC.ts:813
-- [ProviderActionShortcutInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/ProviderActionShortcutInfo/) — Defined in: src/Common/IPC.ts:306
-- [ProviderBooleanSettingDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderBooleanSettingDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:89
-- [ProviderItemListSettingDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderItemListSettingDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:98
-- [ProviderRuntimeInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/ProviderRuntimeInfo/) — Defined in: src/Common/IPC.ts:320
-- [ProviderSelectSettingDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderSelectSettingDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:105
-- [ProviderSettingCategoryDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderSettingCategoryDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:123
-- [ProviderSettingDescriptorBase](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderSettingDescriptorBase/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:80
-- [ShortFormVideoShortcutDefinition](/api/staging/3.0.0/app/Common/ShortFormVideo/interfaces/ShortFormVideoShortcutDefinition/) — Defined in: src/Common/ShortFormVideo.ts:2
-- [SiteMenuItem](/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/) — Defined in: src/Common/IPC.ts:246
-- [SiteNavigationState](/api/staging/3.0.0/app/Common/IPC/interfaces/SiteNavigationState/) — Defined in: src/Common/IPC.ts:1206
-- [SiteTransitionState](/api/staging/3.0.0/app/Common/SiteTransition/interfaces/SiteTransitionState/) — Defined in: src/Common/SiteTransition.ts:2
-- [UserBrowserProfile](/api/staging/3.0.0/app/Common/IPC/interfaces/UserBrowserProfile/) — Defined in: src/Common/IPC.ts:357
-- [VideoDirectoryEntry](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryEntry/) — Defined in: src/Common/IPC.ts:913
-- [VideoDirectoryListing](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryListing/) — Defined in: src/Common/IPC.ts:927
-- [VideoLibraryApi](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryApi/) — Defined in: src/Common/IPC.ts:962
-- [VideoLibraryFolder](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryFolder/) — Defined in: src/Common/IPC.ts:875
-- [VideoLibraryLocation](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryLocation/) — Defined in: src/Common/IPC.ts:865
-- [VideoLibrarySnapshot](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibrarySnapshot/) — Defined in: src/Common/IPC.ts:899
-- [VideoLibraryVideo](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryVideo/) — Defined in: src/Common/IPC.ts:887
-- [VideoPlaybackCapabilities](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoPlaybackCapabilities/) — Defined in: src/Common/IPC.ts:988
-- [VideoPresentationState](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoPresentationState/) — Defined in: src/Common/IPC.ts:832
-- [VideoShortcutDefinition](/api/staging/3.0.0/app/Common/VideoControls/interfaces/VideoShortcutDefinition/) — Defined in: src/Common/VideoControls.ts:2
+- [ApplicationDataLocation](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationDataLocation/) — Describes the Windows next-launch data-root capability.
+- [ApplicationInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationInfo/) — Main-resolved application information.
+- [ApplicationLogDeleteResult](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogDeleteResult/) — Describes the result of deleting selected log files.
+- [ApplicationLogDocument](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogDocument/) — Describes an application log document.
+- [ApplicationLogEntry](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogEntry/) — Describes a parsed application log entry.
+- [ApplicationLogFileReference](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileReference/) — Identifies one log file selected for an operation.
+- [ApplicationLogFileSummary](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileSummary/) — Describes an application log file summary.
+- [ApplicationLogGroupSummary](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogGroupSummary/) — Describes one external log import group.
+- [ApplicationLogImportFailure](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogImportFailure/) — Describes one rejected external log import.
+- [ApplicationLogMetadata](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogMetadata/) — Describes the trusted metadata header of a Kawaikara log.
+- [ApplicationLogRuntimeMetadata](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogRuntimeMetadata/) — Describes the runtime versions captured for a log session.
+- [ApplicationLogSourceDefinition](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogSourceDefinition/) — Describes one registered application log source.
+- [ApplicationUpdateCheckResult](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdateCheckResult/) — Describes the application update check result contract.
+- [ApplicationUpdatePanelState](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/) — Describes the application update panel state contract.
+- [ApplicationUpdateProgress](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdateProgress/) — Describes the application update progress contract.
+- [AppShortcutDefinition](/api/staging/3.0.0/app/Common/AppShortcuts/interfaces/AppShortcutDefinition/) — Describes the app shortcut definition contract.
+- [AppWindowDisplay](/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowDisplay/) — Minimal display geometry shared by startup placement and its tests.
+- [AppWindowLastPosition](/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowLastPosition/) — Last normal-window position; stored separately from editable startup settings.
+- [AppWindowPreference](/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowPreference/) — Startup-only window settings, independent of PiP and live window resizing.
+- [BrowserProfileInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/BrowserProfileInfo/) — Describes the browser profile info contract.
+- [BundleInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/) — Describes the bundle info contract.
+- [BundleRuntimeInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleRuntimeInfo/) — Describes the bundle runtime info contract.
+- [DeveloperYouTubeStatus](/api/staging/3.0.0/app/Common/IPC/interfaces/DeveloperYouTubeStatus/) — Describes the developer you tube status contract.
+- [DevelopmentBundleProjectInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentBundleProjectInfo/) — Describes the development bundle project info contract.
+- [DevelopmentDebuggerInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentDebuggerInfo/) — Describes the development debugger info contract.
+- [DevelopmentState](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentState/) — Describes the development state contract.
+- [DirectoryHistoryTarget](/api/staging/3.0.0/app/Common/VideoDirectoryHistory/interfaces/DirectoryHistoryTarget/) — A destination; undefined represents the library's Computer page.
+- [DisplayInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/DisplayInfo/) — Describes the display info contract.
+- [DistributionArtifact](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionArtifact/) — Downloadable release artifact for one target.
+- [DistributionConnection](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionConnection/) — Connection information is advisory; adapters and permissions remain locally registered.
+- [DistributionPreview](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionPreview/) — Safe renderer preview; source metadata does not declare installation/liveness.
+- [DistributionTarget](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionTarget/) — One platform/architecture variant, optionally providing instructions only.
+- [ExternalAppApproval](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppApproval/) — Settings-only registration prompt; no cookies or native paths are exposed.
+- [ExternalAppDistribution](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/ExternalAppDistribution/) — Public, data-only document independent of registration/permission declarations.
+- [ExternalAppDistributionApi](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/ExternalAppDistributionApi/) — Trusted application UI bridge; all action URLs are resolved by Main.
+- [ExternalAppProvider](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppProvider/) — Main-owned Provider identity, never supplied by the external application.
+- [ExternalAppProviderGrant](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppProviderGrant/) — Durable authorization for one Provider/app pair.
+- [ExternalAppRegistration](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppRegistration/) — Persisted registration metadata visible to application settings.
+- [ExternalAppSettingsState](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppSettingsState/) — Settings snapshot of registered applications and the next approval prompt.
+- [ExternalAppSetupRequest](/api/staging/3.0.0/app/Common/ExternalAppResources/interfaces/ExternalAppSetupRequest/) — Trusted Main-to-overlay request. Presentation does not grant executable or installer authority.
+- [IpcChannelTree](/api/staging/3.0.0/app/Common/IPC/interfaces/IpcChannelTree/) — Describes the IPC channel tree contract.
+- [KawaikaraRendererApi](/api/staging/3.0.0/app/Common/IPC/interfaces/KawaikaraRendererApi/) — Describes the Kawaikara renderer API contract.
+- [KawaikaraVideoApi](/api/staging/3.0.0/app/Common/IPC/interfaces/KawaikaraVideoApi/) — Describes the Kawaikara video API contract.
+- [LogViewerHostState](/api/staging/3.0.0/app/Common/LogViewer/interfaces/LogViewerHostState/) — Native presentation of the single retained log renderer.
+- [NativeKeyboardModifiers](/api/staging/3.0.0/app/Common/KeyboardInput/InternalDeclarations/interfaces/NativeKeyboardModifiers/) — Native modifier flags without a dependency on the Electron runtime or its global types.
+- [PictureInPictureLastPlacement](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureLastPlacement/) — Describes the picture in picture last placement contract.
+- [PictureInPictureMonitorPreference](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureMonitorPreference/) — Describes the picture in picture monitor preference contract.
+- [PictureInPicturePlacementPreference](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPicturePlacementPreference/) — Describes the picture in picture placement preference contract.
+- [PictureInPictureResult](/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/) — Describes the picture in picture result contract.
+- [PictureInPictureSizePreference](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureSizePreference/) — Describes the picture in picture size preference contract.
+- [PluginViewPanelInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/PluginViewPanelInfo/) — Describes the plugin view panel info contract.
+- [PreferenceState](/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceState/) — Describes the preference state contract.
+- [PreferenceUpdateOptions](/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceUpdateOptions/) — Describes the preference update options contract.
+- [ProviderActionShortcutInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/ProviderActionShortcutInfo/) — Describes the provider action shortcut info contract.
+- [ProviderBooleanSettingDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderBooleanSettingDescriptor/) — Describes the provider boolean setting descriptor contract.
+- [ProviderItemListSettingDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderItemListSettingDescriptor/) — Describes the provider item list setting descriptor contract.
+- [ProviderRuntimeInfo](/api/staging/3.0.0/app/Common/IPC/interfaces/ProviderRuntimeInfo/) — Describes the provider runtime info contract.
+- [ProviderSelectSettingDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderSelectSettingDescriptor/) — Defines the provider setting descriptor type.
+- [ProviderSettingCategoryDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderSettingCategoryDescriptor/) — Describes the provider setting category descriptor contract.
+- [ProviderSettingDescriptorBase](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/interfaces/ProviderSettingDescriptorBase/) — Describes the provider setting descriptor base contract.
+- [ShortFormVideoShortcutDefinition](/api/staging/3.0.0/app/Common/ShortFormVideo/interfaces/ShortFormVideoShortcutDefinition/) — Describes the short form video shortcut definition contract.
+- [SiteMenuItem](/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/) — Describes the site menu item contract.
+- [SiteNavigationState](/api/staging/3.0.0/app/Common/IPC/interfaces/SiteNavigationState/) — Describes the active site's bounded navigation state.
+- [SiteTransitionState](/api/staging/3.0.0/app/Common/SiteTransition/interfaces/SiteTransitionState/) — Application-owned feedback for queued Provider activation and native handoff.
+- [UserBrowserProfile](/api/staging/3.0.0/app/Common/IPC/interfaces/UserBrowserProfile/) — Describes the user browser profile contract.
+- [VideoDirectoryEntry](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryEntry/) — Describes the video directory entry contract.
+- [VideoDirectoryListing](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryListing/) — Describes the video directory listing contract.
+- [VideoLibraryApi](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryApi/) — Describes the video library API contract.
+- [VideoLibraryFolder](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryFolder/) — Describes the video library folder contract.
+- [VideoLibraryLocation](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryLocation/) — Describes the video library location contract.
+- [VideoLibrarySnapshot](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibrarySnapshot/) — Describes the video library snapshot contract.
+- [VideoLibraryVideo](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryVideo/) — Describes the video library video contract.
+- [VideoPlaybackCapabilities](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoPlaybackCapabilities/) — Describes the video playback capabilities contract.
+- [VideoPresentationState](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoPresentationState/) — Describes the video presentation state contract.
+- [VideoShortcutDefinition](/api/staging/3.0.0/app/Common/VideoControls/interfaces/VideoShortcutDefinition/) — Describes the video shortcut definition contract.
 
 ## Functions
 
-- [containsLineBreak()](/api/staging/3.0.0/app/Common/TextValidation/functions/containsLineBreak/) — Defined in: src/Common/TextValidation.ts:49
-- [fitAppWindowPreference()](/api/staging/3.0.0/app/Common/AppWindow/functions/fitAppWindowPreference/) — Defined in: src/Common/AppWindow.ts:268
-- [getAppWindowSizeLimits()](/api/staging/3.0.0/app/Common/AppWindow/functions/getAppWindowSizeLimits/) — Defined in: src/Common/AppWindow.ts:252
-- [getKawaiShortcutIndex()](/api/staging/3.0.0/app/Common/KawaiShortcut/functions/getKawaiShortcutIndex/) — Defined in: src/Common/KawaiShortcut.ts:22
-- [getKawaiShortcutKey()](/api/staging/3.0.0/app/Common/KawaiShortcut/functions/getKawaiShortcutKey/) — Defined in: src/Common/KawaiShortcut.ts:15
-- [hasHttpScheme()](/api/staging/3.0.0/app/Common/TextValidation/functions/hasHttpScheme/) — Defined in: src/Common/TextValidation.ts:79
-- [hasHttpsScheme()](/api/staging/3.0.0/app/Common/TextValidation/functions/hasHttpsScheme/) — Defined in: src/Common/TextValidation.ts:19
-- [hasKeyboardModifiers()](/api/staging/3.0.0/app/Common/KeyboardInput/functions/hasKeyboardModifiers/) — Defined in: src/Common/KeyboardInput.ts:8
-- [hasNativeKeyboardModifiers()](/api/staging/3.0.0/app/Common/KeyboardInput/functions/hasNativeKeyboardModifiers/) — Defined in: src/Common/KeyboardInput.ts:25
-- [hasSingleOpenTarget()](/api/staging/3.0.0/app/Common/UrlValidation/functions/hasSingleOpenTarget/) — Defined in: src/Common/UrlValidation.ts:20
-- [hasUrlCredentials()](/api/staging/3.0.0/app/Common/UrlValidation/functions/hasUrlCredentials/) — Defined in: src/Common/UrlValidation.ts:10
-- [hasUrlScheme()](/api/staging/3.0.0/app/Common/TextValidation/functions/hasUrlScheme/) — Defined in: src/Common/TextValidation.ts:54
-- [hasWindowsDrivePrefix()](/api/staging/3.0.0/app/Common/TextValidation/functions/hasWindowsDrivePrefix/) — Defined in: src/Common/TextValidation.ts:24
-- [isApplePlatformName()](/api/staging/3.0.0/app/Common/TextValidation/functions/isApplePlatformName/) — Defined in: src/Common/TextValidation.ts:89
-- [isAppLocale()](/api/staging/3.0.0/app/Common/PreferenceValidation/functions/isAppLocale/) — Defined in: src/Common/PreferenceValidation.ts:24
-- [isAppTheme()](/api/staging/3.0.0/app/Common/PreferenceValidation/functions/isAppTheme/) — Defined in: src/Common/PreferenceValidation.ts:34
-- [isBoundedArray()](/api/staging/3.0.0/app/Common/Validation/functions/isBoundedArray/) — Defined in: src/Common/Validation.ts:48
-- [isBoundedString()](/api/staging/3.0.0/app/Common/Validation/functions/isBoundedString/) — Defined in: src/Common/Validation.ts:7
-- [isBundleIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isBundleIdentifier/) — Defined in: src/Common/TextValidation.ts:9
-- [isConnectionInstanceId()](/api/staging/3.0.0/app/Common/TextValidation/functions/isConnectionInstanceId/) — Defined in: src/Common/TextValidation.ts:59
-- [isCredentialFreeHttpsUrl()](/api/staging/3.0.0/app/Common/UrlValidation/functions/isCredentialFreeHttpsUrl/) — Defined in: src/Common/UrlValidation.ts:15
-- [isCredentialFreeLoopbackHttpUrl()](/api/staging/3.0.0/app/Common/UrlValidation/functions/isCredentialFreeLoopbackHttpUrl/) — Defined in: src/Common/UrlValidation.ts:4
-- [isDevToolsMode()](/api/staging/3.0.0/app/Common/PreferenceValidation/functions/isDevToolsMode/) — Defined in: src/Common/PreferenceValidation.ts:29
-- [isDigitKeyCode()](/api/staging/3.0.0/app/Common/TextValidation/functions/isDigitKeyCode/) — Defined in: src/Common/TextValidation.ts:74
-- [isDistributionAppId()](/api/staging/3.0.0/app/Common/TextValidation/functions/isDistributionAppId/) — Defined in: src/Common/TextValidation.ts:69
-- [isExternalAppSourceUrl()](/api/staging/3.0.0/app/Common/ExternalAppResources/functions/isExternalAppSourceUrl/) — Defined in: src/Common/ExternalAppResources.ts:2
-- [isFiniteNumber()](/api/staging/3.0.0/app/Common/Validation/functions/isFiniteNumber/) — Defined in: src/Common/Validation.ts:2
-- [isGraphicsMode()](/api/staging/3.0.0/app/Common/PreferenceValidation/functions/isGraphicsMode/) — Defined in: src/Common/PreferenceValidation.ts:39
-- [isInitialKeyDown()](/api/staging/3.0.0/app/Common/KeyboardInput/functions/isInitialKeyDown/) — Defined in: src/Common/KeyboardInput.ts:50
-- [isInjectionIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isInjectionIdentifier/) — Defined in: src/Common/TextValidation.ts:34
-- [isIntegerInRange()](/api/staging/3.0.0/app/Common/Validation/functions/isIntegerInRange/) — Defined in: src/Common/Validation.ts:38
-- [isLiteralFileExtension()](/api/staging/3.0.0/app/Common/TextValidation/functions/isLiteralFileExtension/) — Defined in: src/Common/TextValidation.ts:39
-- [isLowercaseHex256()](/api/staging/3.0.0/app/Common/TextValidation/functions/isLowercaseHex256/) — Defined in: src/Common/TextValidation.ts:64
-- [isNonBlankString()](/api/staging/3.0.0/app/Common/Validation/functions/isNonBlankString/) — Defined in: src/Common/Validation.ts:15
-- [isObject()](/api/staging/3.0.0/app/Common/Validation/functions/isObject/) — Defined in: src/Common/Validation.ts:28
-- [isPlainSpaceInput()](/api/staging/3.0.0/app/Common/KeyboardInput/functions/isPlainSpaceInput/) — Defined in: src/Common/KeyboardInput.ts:32
-- [isPointerOutsideBounds()](/api/staging/3.0.0/app/Common/PointerInput/functions/isPointerOutsideBounds/) — Defined in: src/Common/PointerInput.ts:4
-- [isPositiveFiniteNumber()](/api/staging/3.0.0/app/Common/Validation/functions/isPositiveFiniteNumber/) — Defined in: src/Common/Validation.ts:33
-- [isProviderActionIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isProviderActionIdentifier/) — Defined in: src/Common/TextValidation.ts:44
-- [isProviderIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isProviderIdentifier/) — Defined in: src/Common/TextValidation.ts:14
-- [isRecord()](/api/staging/3.0.0/app/Common/Validation/functions/isRecord/) — Defined in: src/Common/Validation.ts:23
-- [isReleaseChannel()](/api/staging/3.0.0/app/Common/BuildConfig/functions/isReleaseChannel/) — Defined in: src/Common/BuildConfig.ts:31
-- [isResourceIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isResourceIdentifier/) — Defined in: src/Common/TextValidation.ts:29
-- [isStringArray()](/api/staging/3.0.0/app/Common/Validation/functions/isStringArray/) — Defined in: src/Common/Validation.ts:61
-- [isWindowsDriveAbsolutePath()](/api/staging/3.0.0/app/Common/TextValidation/functions/isWindowsDriveAbsolutePath/) — Defined in: src/Common/TextValidation.ts:84
-- [resolveAppWindowBounds()](/api/staging/3.0.0/app/Common/AppWindow/functions/resolveAppWindowBounds/) — Defined in: src/Common/AppWindow.ts:169
-- [resolveAppWindowDisplay()](/api/staging/3.0.0/app/Common/AppWindow/functions/resolveAppWindowDisplay/) — Defined in: src/Common/AppWindow.ts:230
-- [resolvePictureInPictureSize()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/resolvePictureInPictureSize/) — Defined in: src/Common/PictureInPicture.ts:176
-- [selectLocalizedReleaseNotes()](/api/staging/3.0.0/app/Common/ReleaseNotes/functions/selectLocalizedReleaseNotes/) — Defined in: src/Common/ReleaseNotes.ts:9
-- [toUpdaterChannel()](/api/staging/3.0.0/app/Common/BuildConfig/functions/toUpdaterChannel/) — Defined in: src/Common/BuildConfig.ts:36
-- [validateAppWindow()](/api/staging/3.0.0/app/Common/AppWindow/functions/validateAppWindow/) — Defined in: src/Common/AppWindow.ts:88
-- [validateAppWindowLastPosition()](/api/staging/3.0.0/app/Common/AppWindow/functions/validateAppWindowLastPosition/) — Defined in: src/Common/AppWindow.ts:128
-- [validateKawaiShortcutDelaySeconds()](/api/staging/3.0.0/app/Common/KawaiShortcut/functions/validateKawaiShortcutDelaySeconds/) — Defined in: src/Common/KawaiShortcut.ts:29
-- [validatePictureInPicturePlacement()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/validatePictureInPicturePlacement/) — Defined in: src/Common/PictureInPicture.ts:293
-- [validatePictureInPicturePortraitSize()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/validatePictureInPicturePortraitSize/) — Defined in: src/Common/PictureInPicture.ts:243
-- [validatePictureInPictureSize()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/validatePictureInPictureSize/) — Defined in: src/Common/PictureInPicture.ts:232
-- [validatePictureInPictureSubtitleScale()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/validatePictureInPictureSubtitleScale/) — Defined in: src/Common/PictureInPicture.ts:17
+- [containsLineBreak()](/api/staging/3.0.0/app/Common/TextValidation/functions/containsLineBreak/) — Detects CR or LF characters that cannot appear in a single HTTP header.
+- [fitAppWindowPreference()](/api/staging/3.0.0/app/Common/AppWindow/functions/fitAppWindowPreference/) — Normalizes a saved or displayed preset against the current monitor topology.
+- [getAppWindowSizeLimits()](/api/staging/3.0.0/app/Common/AppWindow/functions/getAppWindowSizeLimits/) — Computes input limits from the OS work area in logical pixels.
+- [getKawaiShortcutIndex()](/api/staging/3.0.0/app/Common/KawaiShortcut/functions/getKawaiShortcutIndex/) — Returns the zero-based site position assigned to a numeric key.
+- [getKawaiShortcutKey()](/api/staging/3.0.0/app/Common/KawaiShortcut/functions/getKawaiShortcutKey/) — Returns the one-key label assigned to a zero-based site position.
+- [hasHttpScheme()](/api/staging/3.0.0/app/Common/TextValidation/functions/hasHttpScheme/) — Detects an HTTP or HTTPS prefix; destination validation remains the caller's responsibility.
+- [hasHttpsScheme()](/api/staging/3.0.0/app/Common/TextValidation/functions/hasHttpsScheme/) — Detects the HTTPS prefix case-insensitively; does not validate the remainder of the URL.
+- [hasKeyboardModifiers()](/api/staging/3.0.0/app/Common/KeyboardInput/functions/hasKeyboardModifiers/) — True when a DOM/React shortcut is modified; does not inspect key, repeat or composition.
+- [hasNativeKeyboardModifiers()](/api/staging/3.0.0/app/Common/KeyboardInput/functions/hasNativeKeyboardModifiers/) — True when a native Electron shortcut is modified; does not inspect event type.
+- [hasSingleOpenTarget()](/api/staging/3.0.0/app/Common/UrlValidation/functions/hasSingleOpenTarget/) — Recognizes the open route and its unique target parameter; scheme and credentials remain caller policy.
+- [hasUrlCredentials()](/api/staging/3.0.0/app/Common/UrlValidation/functions/hasUrlCredentials/) — Detects embedded user information independently of protocol and destination policy.
+- [hasUrlScheme()](/api/staging/3.0.0/app/Common/TextValidation/functions/hasUrlScheme/) — Detects a leading URI scheme; does not validate the destination or URL policy.
+- [hasWindowsDrivePrefix()](/api/staging/3.0.0/app/Common/TextValidation/functions/hasWindowsDrivePrefix/) — Detects a Windows drive prefix, including drive-relative paths.
+- [isApplePlatformName()](/api/staging/3.0.0/app/Common/TextValidation/functions/isApplePlatformName/) — Recognizes Apple desktop and mobile platform labels used for shortcut presentation.
+- [isAppLocale()](/api/staging/3.0.0/app/Common/PreferenceValidation/functions/isAppLocale/) — Accepts an application locale without coercion or Provider locale extensions.
+- [isAppTheme()](/api/staging/3.0.0/app/Common/PreferenceValidation/functions/isAppTheme/) — Accepts a persisted application theme without coercing external input.
+- [isBoundedArray()](/api/staging/3.0.0/app/Common/Validation/functions/isBoundedArray/) — Checks array cardinality without inspecting or copying its elements.
+- [isBoundedString()](/api/staging/3.0.0/app/Common/Validation/functions/isBoundedString/) — Accepts strings up to the inclusive size limit; empty and whitespace strings are allowed.
+- [isBundleIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isBundleIdentifier/) — Recognizes the bounded Bundle/profile identifier syntax; colons are excluded.
+- [isConnectionInstanceId()](/api/staging/3.0.0/app/Common/TextValidation/functions/isConnectionInstanceId/) — Recognizes the protocol's 36-character hex/hyphen instance IDs; this is not strict UUID validation.
+- [isCredentialFreeHttpsUrl()](/api/staging/3.0.0/app/Common/UrlValidation/functions/isCredentialFreeHttpsUrl/) — Accepts HTTPS without embedded credentials or a non-default port; does not authorize hosts.
+- [isCredentialFreeLoopbackHttpUrl()](/api/staging/3.0.0/app/Common/UrlValidation/functions/isCredentialFreeLoopbackHttpUrl/) — Matches explicit IPv4 loopback HTTP endpoints without URL credentials. Paths, ports, query parameters and fragments remain the caller's policy.
+- [isDevToolsMode()](/api/staging/3.0.0/app/Common/PreferenceValidation/functions/isDevToolsMode/) — Accepts only Electron's supported DevTools docking modes.
+- [isDigitKeyCode()](/api/staging/3.0.0/app/Common/TextValidation/functions/isDigitKeyCode/) — Recognizes DOM keyboard codes for the top-row digits.
+- [isDistributionAppId()](/api/staging/3.0.0/app/Common/TextValidation/functions/isDistributionAppId/) — Recognizes lowercase dot/dash-separated distribution app identifiers.
+- [isExternalAppSourceUrl()](/api/staging/3.0.0/app/Common/ExternalAppResources/functions/isExternalAppSourceUrl/) — Validates only the safe transport envelope, never downloader support policy.
+- [isFiniteNumber()](/api/staging/3.0.0/app/Common/Validation/functions/isFiniteNumber/) — Accepts finite numeric data without coercing strings, null, NaN or infinities.
+- [isGraphicsMode()](/api/staging/3.0.0/app/Common/PreferenceValidation/functions/isGraphicsMode/) — Accepts only graphics modes supported by startup and preference updates.
+- [isInitialKeyDown()](/api/staging/3.0.0/app/Common/KeyboardInput/functions/isInitialKeyDown/) — Recognizes a single physical key press, excluding repeats and IME composition.
+- [isInjectionIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isInjectionIdentifier/) — Recognizes the bounded identity used to register page injections.
+- [isIntegerInRange()](/api/staging/3.0.0/app/Common/Validation/functions/isIntegerInRange/) — Checks inclusive integer bounds without coercing external values.
+- [isLiteralFileExtension()](/api/staging/3.0.0/app/Common/TextValidation/functions/isLiteralFileExtension/) — Recognizes a dot followed by one to sixteen lowercase alphanumeric extension characters.
+- [isLowercaseHex256()](/api/staging/3.0.0/app/Common/TextValidation/functions/isLowercaseHex256/) — Recognizes a 64-character lowercase hex token or SHA-256 digest without coercion policies.
+- [isNonBlankString()](/api/staging/3.0.0/app/Common/Validation/functions/isNonBlankString/) — Requires visible text while applying the size limit to the original, untrimmed string.
+- [isObject()](/api/staging/3.0.0/app/Common/Validation/functions/isObject/) — Narrows non-null objects without rejecting arrays or requiring a plain prototype.
+- [isPlainSpaceInput()](/api/staging/3.0.0/app/Common/KeyboardInput/functions/isPlainSpaceInput/) — Recognizes unmodified Space across Electron key aliases, excluding composition.
+- [isPointerOutsideBounds()](/api/staging/3.0.0/app/Common/PointerInput/functions/isPointerOutsideBounds/) — True only beyond the rectangle edges; an edge itself remains inside. Uses DOM client coordinates for both React and native pointer events.
+- [isPositiveFiniteNumber()](/api/staging/3.0.0/app/Common/Validation/functions/isPositiveFiniteNumber/) — Checks finite, strictly positive measurements without accepting numeric strings.
+- [isProviderActionIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isProviderActionIdentifier/) — Recognizes bounded Provider action names, including colon-separated namespaces.
+- [isProviderIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isProviderIdentifier/) — Recognizes Provider and setting identifiers, including colon-separated namespaces.
+- [isRecord()](/api/staging/3.0.0/app/Common/Validation/functions/isRecord/) — Accepts non-null objects other than arrays; does not require a plain prototype.
+- [isReleaseChannel()](/api/staging/3.0.0/app/Common/BuildConfig/functions/isReleaseChannel/) — Determines whether the release channel condition applies.
+- [isResourceIdentifier()](/api/staging/3.0.0/app/Common/TextValidation/functions/isResourceIdentifier/) — Recognizes the bounded identity used for Bundle resource declarations.
+- [isStringArray()](/api/staging/3.0.0/app/Common/Validation/functions/isStringArray/) — Accepts arrays of strings, including empty arrays and empty strings.
+- [isWindowsDriveAbsolutePath()](/api/staging/3.0.0/app/Common/TextValidation/functions/isWindowsDriveAbsolutePath/) — Detects a drive letter followed by a backslash; does not check path containment.
+- [resolveAppWindowBounds()](/api/staging/3.0.0/app/Common/AppWindow/functions/resolveAppWindowBounds/) — Restores a visible startup window, falling back to the primary monitor.
+- [resolveAppWindowDisplay()](/api/staging/3.0.0/app/Common/AppWindow/functions/resolveAppWindowDisplay/) — Resolves the same target monitor in the renderer, save handler and startup.
+- [resolvePictureInPictureSize()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/resolvePictureInPictureSize/) — Resolves the picture in picture size.
+- [selectLocalizedReleaseNotes()](/api/staging/3.0.0/app/Common/ReleaseNotes/functions/selectLocalizedReleaseNotes/) — Selects one release language; untranslated releases fall back to English.
+- [toUpdaterChannel()](/api/staging/3.0.0/app/Common/BuildConfig/functions/toUpdaterChannel/) — Performs the to updater channel operation.
+- [validateAppWindow()](/api/staging/3.0.0/app/Common/AppWindow/functions/validateAppWindow/) — Rejects malformed values and clamps both manual dimensions.
+- [validateAppWindowLastPosition()](/api/staging/3.0.0/app/Common/AppWindow/functions/validateAppWindowLastPosition/) — Validates persisted placement without rejecting negative multi-monitor coordinates.
+- [validateKawaiShortcutDelaySeconds()](/api/staging/3.0.0/app/Common/KawaiShortcut/functions/validateKawaiShortcutDelaySeconds/) — Validates the Kawai Shortcut selection window.
+- [validatePictureInPicturePlacement()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/validatePictureInPicturePlacement/) — Validates the picture in picture placement.
+- [validatePictureInPicturePortraitSize()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/validatePictureInPicturePortraitSize/) — Validates the picture in picture portrait size.
+- [validatePictureInPictureSize()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/validatePictureInPictureSize/) — Validates the picture in picture size.
+- [validatePictureInPictureSubtitleScale()](/api/staging/3.0.0/app/Common/PictureInPicture/functions/validatePictureInPictureSubtitleScale/) — Reject invalid persisted values and clamp finite values to the supported range.
 
 ## Type Aliases
 
-- [ApplicationDataActionResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationDataActionResult/) — Defined in: src/Common/IPC.ts:539
-- [ApplicationLinkId](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLinkId/) — Defined in: src/Common/IPC.ts:612
-- [ApplicationLogExportResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogExportResult/) — Defined in: src/Common/IPC.ts:1135
-- [ApplicationLogImportFailureReason](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportFailureReason/) — Defined in: src/Common/IPC.ts:1156
-- [ApplicationLogImportResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportResult/) — Defined in: src/Common/IPC.ts:1189
-- [ApplicationLogImportSelection](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportSelection/) — Defined in: src/Common/IPC.ts:1172
-- [ApplicationLogLevel](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogLevel/) — Defined in: src/Common/IPC.ts:1004
-- [ApplicationLogRepository](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogRepository/) — Defined in: src/Common/IPC.ts:1014
-- [ApplicationLogSourceId](/api/staging/3.0.0/app/Common/Logging/type-aliases/ApplicationLogSourceId/) — Defined in: src/Common/Logging.ts:83
-- [ApplicationLogSourceKey](/api/staging/3.0.0/app/Common/Logging/type-aliases/ApplicationLogSourceKey/) — Defined in: src/Common/Logging.ts:80
-- [ApplicationUpdatePhase](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationUpdatePhase/) — Defined in: src/Common/IPC.ts:650
-- [AppLocale](/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/) — Defined in: src/Common/IPC.ts:700
-- [AppTheme](/api/staging/3.0.0/app/Common/IPC/type-aliases/AppTheme/) — Defined in: src/Common/IPC.ts:702
-- [BrowserProfileSource](/api/staging/3.0.0/app/Common/IPC/type-aliases/BrowserProfileSource/) — Defined in: src/Common/IPC.ts:336
-- [BundleInstallResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleInstallResult/) — Defined in: src/Common/IPC.ts:428
-- [BundleRemoveResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleRemoveResult/) — Defined in: src/Common/IPC.ts:454
-- [BundleSource](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleSource/) — Defined in: src/Common/IPC.ts:395
-- [BundleStatus](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleStatus/) — Defined in: src/Common/IPC.ts:393
-- [BundleUpdateResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleUpdateResult/) — Defined in: src/Common/IPC.ts:441
-- [DevelopmentBundleAttachResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/DevelopmentBundleAttachResult/) — Defined in: src/Common/IPC.ts:526
-- [DevelopmentBundleStatus](/api/staging/3.0.0/app/Common/IPC/type-aliases/DevelopmentBundleStatus/) — Defined in: src/Common/IPC.ts:467
-- [DevToolsMode](/api/staging/3.0.0/app/Common/IPC/type-aliases/DevToolsMode/) — Defined in: src/Common/IPC.ts:706
-- [DirectoryNavigationDirection](/api/staging/3.0.0/app/Common/VideoDirectoryHistory/type-aliases/DirectoryNavigationDirection/) — Defined in: src/Common/VideoDirectoryHistory.ts:2
-- [DistributionActionResult](/api/staging/3.0.0/app/Common/ExternalAppDistribution/type-aliases/DistributionActionResult/) — Defined in: src/Common/ExternalAppDistribution.ts:86
-- [DistributionFormat](/api/staging/3.0.0/app/Common/ExternalAppDistribution/type-aliases/DistributionFormat/) — Defined in: src/Common/ExternalAppDistribution.ts:4
-- [DistributionPlatform](/api/staging/3.0.0/app/Common/ExternalAppDistribution/type-aliases/DistributionPlatform/) — Defined in: src/Common/ExternalAppDistribution.ts:2
-- [ExternalAppCallbackDescriptor](/api/staging/3.0.0/app/Common/ExternalApps/type-aliases/ExternalAppCallbackDescriptor/) — Defined in: src/Common/ExternalApps.ts:93
-- [ExternalAppCookiePolicy](/api/staging/3.0.0/app/Common/ExternalApps/type-aliases/ExternalAppCookiePolicy/) — Defined in: src/Common/ExternalApps.ts:9
-- [ExternalAppPermissionChoices](/api/staging/3.0.0/app/Common/ExternalApps/type-aliases/ExternalAppPermissionChoices/) — Defined in: src/Common/ExternalApps.ts:4
-- [FileDropResult](/api/staging/3.0.0/app/Common/DragDrop/type-aliases/FileDropResult/) — Defined in: src/Common/DragDrop.ts:2
-- [GraphicsMode](/api/staging/3.0.0/app/Common/IPC/type-aliases/GraphicsMode/) — Defined in: src/Common/IPC.ts:704
-- [IpcChannel](/api/staging/3.0.0/app/Common/IPC/type-aliases/IpcChannel/) — Defined in: src/Common/IPC.ts:211
-- [IpcChannelName](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/type-aliases/IpcChannelName/) — Defined in: src/Common/IPC.ts:32
-- [IpcChannels](/api/staging/3.0.0/app/Common/IPC/type-aliases/IpcChannels/) — Defined in: src/Common/IPC.ts:214
-- [KeyboardModifiers](/api/staging/3.0.0/app/Common/KeyboardInput/InternalDeclarations/type-aliases/KeyboardModifiers/) — Defined in: src/Common/KeyboardInput.ts:2
-- [LeafValues\](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/type-aliases/LeafValues/) — Defined in: src/Common/IPC.ts:204
-- [LogLevelPreference](/api/staging/3.0.0/app/Common/IPC/type-aliases/LogLevelPreference/) — Defined in: src/Common/IPC.ts:710
-- [LogSourcePreference](/api/staging/3.0.0/app/Common/IPC/type-aliases/LogSourcePreference/) — Defined in: src/Common/IPC.ts:719
-- [LogViewerCommand](/api/staging/3.0.0/app/Common/LogViewer/type-aliases/LogViewerCommand/) — Defined in: src/Common/LogViewer.ts:16
-- [OverlayView](/api/staging/3.0.0/app/Common/IPC/type-aliases/OverlayView/) — Defined in: src/Common/IPC.ts:217
-- [PictureInPictureMode](/api/staging/3.0.0/app/Common/IPC/type-aliases/PictureInPictureMode/) — Defined in: src/Common/IPC.ts:235
-- [PictureInPictureMonitorMode](/api/staging/3.0.0/app/Common/PictureInPicture/type-aliases/PictureInPictureMonitorMode/) — Defined in: src/Common/PictureInPicture.ts:110
-- [PictureInPicturePosition](/api/staging/3.0.0/app/Common/PictureInPicture/type-aliases/PictureInPicturePosition/) — Defined in: src/Common/PictureInPicture.ts:106
-- [PictureInPictureSizePreset](/api/staging/3.0.0/app/Common/PictureInPicture/type-aliases/PictureInPictureSizePreset/) — Defined in: src/Common/PictureInPicture.ts:82
-- [PictureInPictureStatus](/api/staging/3.0.0/app/Common/IPC/type-aliases/PictureInPictureStatus/) — Defined in: src/Common/IPC.ts:225
-- [PreferencePatch](/api/staging/3.0.0/app/Common/IPC/type-aliases/PreferencePatch/) — Defined in: src/Common/IPC.ts:810
-- [ProviderLocalizedText](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/type-aliases/ProviderLocalizedText/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:67
-- [ProviderSettingDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/type-aliases/ProviderSettingDescriptor/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:121
-- [ProviderSettingRecord](/api/staging/3.0.0/app/Common/IPC/type-aliases/ProviderSettingRecord/) — Defined in: src/Common/IPC.ts:725
-- [ProviderSettingValue](/api/staging/3.0.0/app/Common/IPC/type-aliases/ProviderSettingValue/) — Defined in: src/Common/IPC.ts:723
-- [ReleaseChannel](/api/staging/3.0.0/app/Common/BuildConfig/type-aliases/ReleaseChannel/) — Defined in: src/Common/BuildConfig.ts:2
-- [ScopedLocale](/api/staging/3.0.0/app/Common/IPC/type-aliases/ScopedLocale/) — Defined in: src/Common/IPC.ts:721
-- [SiteAddressOpenResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/SiteAddressOpenResult/) — Defined in: src/Common/IPC.ts:819
-- [UpdateCheckStatus](/api/staging/3.0.0/app/Common/IPC/type-aliases/UpdateCheckStatus/) — Defined in: src/Common/IPC.ts:629
-- [VideoControlsLayout](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoControlsLayout/) — Defined in: src/Common/IPC.ts:708
-- [VideoOpenRequest](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoOpenRequest/) — Defined in: src/Common/IPC.ts:842
-- [VideoPathOpenResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoPathOpenResult/) — Defined in: src/Common/IPC.ts:939
-- [VideoShortcutId](/api/staging/3.0.0/app/Common/VideoControls/type-aliases/VideoShortcutId/) — Defined in: src/Common/VideoControls.ts:37
+- [ApplicationDataActionResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationDataActionResult/) — Defines the application data action result type.
+- [ApplicationLinkId](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLinkId/) — Defines the application link ID type.
+- [ApplicationLogExportResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogExportResult/) — Describes the application log export result.
+- [ApplicationLogImportFailureReason](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportFailureReason/) — Defines an external log import failure reason.
+- [ApplicationLogImportResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportResult/) — Describes the external log import result.
+- [ApplicationLogImportSelection](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportSelection/) — Describes a pending external log file selection.
+- [ApplicationLogLevel](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogLevel/) — Defines the application log level type.
+- [ApplicationLogRepository](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogRepository/) — Defines an application log repository type.
+- [ApplicationLogSourceId](/api/staging/3.0.0/app/Common/Logging/type-aliases/ApplicationLogSourceId/) — Defines a stable application log source ID.
+- [ApplicationLogSourceKey](/api/staging/3.0.0/app/Common/Logging/type-aliases/ApplicationLogSourceKey/) — Defines a registered application log source key.
+- [ApplicationUpdatePhase](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationUpdatePhase/) — Defines the application update phase type.
+- [AppLocale](/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/) — Defines the app locale type.
+- [AppTheme](/api/staging/3.0.0/app/Common/IPC/type-aliases/AppTheme/) — Defines the app theme type.
+- [BrowserProfileSource](/api/staging/3.0.0/app/Common/IPC/type-aliases/BrowserProfileSource/) — Defines the browser profile source type.
+- [BundleInstallResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleInstallResult/) — Defines the bundle install result type.
+- [BundleRemoveResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleRemoveResult/) — Defines the bundle remove result type.
+- [BundleSource](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleSource/) — Defines the bundle source type.
+- [BundleStatus](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleStatus/) — Defines the bundle status type.
+- [BundleUpdateResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleUpdateResult/) — Defines the bundle update result type.
+- [DevelopmentBundleAttachResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/DevelopmentBundleAttachResult/) — Defines the development bundle attach result type.
+- [DevelopmentBundleStatus](/api/staging/3.0.0/app/Common/IPC/type-aliases/DevelopmentBundleStatus/) — Defines the development bundle status type.
+- [DevToolsMode](/api/staging/3.0.0/app/Common/IPC/type-aliases/DevToolsMode/) — Defines the dev tools mode type.
+- [DirectoryNavigationDirection](/api/staging/3.0.0/app/Common/VideoDirectoryHistory/type-aliases/DirectoryNavigationDirection/) — A local-library navigation command, unrelated to web-document history.
+- [DistributionActionResult](/api/staging/3.0.0/app/Common/ExternalAppDistribution/type-aliases/DistributionActionResult/) — Installed confirms a verified test copy only; no outcome implies pairing or authorization.
+- [DistributionFormat](/api/staging/3.0.0/app/Common/ExternalAppDistribution/type-aliases/DistributionFormat/) — Artifact formats describe data, never commands or executable arguments.
+- [DistributionPlatform](/api/staging/3.0.0/app/Common/ExternalAppDistribution/type-aliases/DistributionPlatform/) — Supported target operating systems in a public distribution descriptor.
+- [ExternalAppCallbackDescriptor](/api/staging/3.0.0/app/Common/ExternalApps/type-aliases/ExternalAppCallbackDescriptor/) — Shared SDK callback capability; retained as a host-side type alias.
+- [ExternalAppCookiePolicy](/api/staging/3.0.0/app/Common/ExternalApps/type-aliases/ExternalAppCookiePolicy/) — Remembered policy for one Provider's cookie access.
+- [ExternalAppPermissionChoices](/api/staging/3.0.0/app/Common/ExternalApps/type-aliases/ExternalAppPermissionChoices/) — Explicit per-permission approval; once is scoped to the invocation and never a durable grant.
+- [FileDropResult](/api/staging/3.0.0/app/Common/DragDrop/type-aliases/FileDropResult/) — Safe routing summary returned to the app-owned drop UI, without file paths.
+- [GraphicsMode](/api/staging/3.0.0/app/Common/IPC/type-aliases/GraphicsMode/) — Defines the graphics mode type.
+- [IpcChannel](/api/staging/3.0.0/app/Common/IPC/type-aliases/IpcChannel/) — Union of every registered IPC channel literal.
+- [IpcChannelName](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/type-aliases/IpcChannelName/) — Defines the IPC channel name type.
+- [IpcChannels](/api/staging/3.0.0/app/Common/IPC/type-aliases/IpcChannels/) — Namespace-shaped type when consumers need the complete channel tree.
+- [KeyboardModifiers](/api/staging/3.0.0/app/Common/KeyboardInput/InternalDeclarations/type-aliases/KeyboardModifiers/) — Modifier flags shared by DOM and React keyboard events.
+- [LeafValues\](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/type-aliases/LeafValues/) — Defines the leaf values type.
+- [LogLevelPreference](/api/staging/3.0.0/app/Common/IPC/type-aliases/LogLevelPreference/) — Defines the log level preference type.
+- [LogSourcePreference](/api/staging/3.0.0/app/Common/IPC/type-aliases/LogSourcePreference/) — Defines which registered sources are written to the application log.
+- [LogViewerCommand](/api/staging/3.0.0/app/Common/LogViewer/type-aliases/LogViewerCommand/) — Commands available only to the app-owned overlay and log renderer.
+- [OverlayView](/api/staging/3.0.0/app/Common/IPC/type-aliases/OverlayView/) — Defines the overlay view type.
+- [PictureInPictureMode](/api/staging/3.0.0/app/Common/IPC/type-aliases/PictureInPictureMode/) — Defines the picture in picture mode type.
+- [PictureInPictureMonitorMode](/api/staging/3.0.0/app/Common/PictureInPicture/type-aliases/PictureInPictureMonitorMode/) — Defines the picture in picture monitor mode type.
+- [PictureInPicturePosition](/api/staging/3.0.0/app/Common/PictureInPicture/type-aliases/PictureInPicturePosition/) — Defines the picture in picture position type.
+- [PictureInPictureSizePreset](/api/staging/3.0.0/app/Common/PictureInPicture/type-aliases/PictureInPictureSizePreset/) — Defines the picture in picture size preset type.
+- [PictureInPictureStatus](/api/staging/3.0.0/app/Common/IPC/type-aliases/PictureInPictureStatus/) — Defines the picture in picture status type.
+- [PreferencePatch](/api/staging/3.0.0/app/Common/IPC/type-aliases/PreferencePatch/) — Defines the preference patch type.
+- [ProviderLocalizedText](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/type-aliases/ProviderLocalizedText/) — Defines the provider localized text type.
+- [ProviderSettingDescriptor](/api/staging/3.0.0/app/Common/IPC/InternalDeclarations/type-aliases/ProviderSettingDescriptor/) — Supported Provider and Plugin preference controls.
+- [ProviderSettingRecord](/api/staging/3.0.0/app/Common/IPC/type-aliases/ProviderSettingRecord/) — Defines the provider setting record type.
+- [ProviderSettingValue](/api/staging/3.0.0/app/Common/IPC/type-aliases/ProviderSettingValue/) — Defines the provider setting value type.
+- [ReleaseChannel](/api/staging/3.0.0/app/Common/BuildConfig/type-aliases/ReleaseChannel/) — Defines the release channel type.
+- [ScopedLocale](/api/staging/3.0.0/app/Common/IPC/type-aliases/ScopedLocale/) — Kept for preference-file compatibility. The global app locale is authoritative.
+- [SiteAddressOpenResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/SiteAddressOpenResult/) — Defines the site address open result type.
+- [UpdateCheckStatus](/api/staging/3.0.0/app/Common/IPC/type-aliases/UpdateCheckStatus/) — Defines the update check status type.
+- [VideoControlsLayout](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoControlsLayout/) — Defines the video controls layout type.
+- [VideoOpenRequest](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoOpenRequest/) — Defines the video open request type.
+- [VideoPathOpenResult](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoPathOpenResult/) — Defines the video path open result type.
+- [VideoShortcutId](/api/staging/3.0.0/app/Common/VideoControls/type-aliases/VideoShortcutId/) — Defines the video shortcut ID type.
 
 ## Variables
 
-- [__KAWAIKARA_BUILD_CHANNEL__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_BUILD_CHANNEL/) — Defined in: src/Common/BuildConstants.d.ts:21
-- [__KAWAIKARA_DISCORD_APP_ID__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_DISCORD_APP_ID/) — Defined in: src/Common/BuildConstants.d.ts:25
-- [__KAWAIKARA_DISTRIBUTION_BUILD__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_DISTRIBUTION_BUILD/) — Defined in: src/Common/BuildConstants.d.ts:23
-- [__KAWAIKARA_EXTERNAL_APP_INSTALL_TEST_ROOT__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_EXTERNAL_APP_INSTALL_TEST_ROOT/) — Defined in: src/Common/BuildConstants.d.ts:13
-- [__KAWAIKARA_EXTERNAL_APP_TEST_DIRECTORY__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_EXTERNAL_APP_TEST_DIRECTORY/) — Defined in: src/Common/BuildConstants.d.ts:15
-- [__KAWAIKARA_EXTERNAL_APP_TESTING__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_EXTERNAL_APP_TESTING/) — Defined in: src/Common/BuildConstants.d.ts:11
-- [__KAWAIKARA_SOCIAL_LINKS__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_SOCIAL_LINKS/) — Defined in: src/Common/BuildConstants.d.ts:17
-- [__KAWAIKARA_UPDATE_TEST_PROFILE__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_UPDATE_TEST_PROFILE/) — Defined in: src/Common/BuildConstants.d.ts:27
-- [APP_SHORTCUTS](/api/staging/3.0.0/app/Common/AppShortcuts/variables/APP_SHORTCUTS/) — Defined in: src/Common/AppShortcuts.ts:10
-- [APP_WINDOW_SIZE_LIMITS](/api/staging/3.0.0/app/Common/AppWindow/variables/APP_WINDOW_SIZE_LIMITS/) — Defined in: src/Common/AppWindow.ts:40
-- [APP_WINDOW_SIZE_PRESETS](/api/staging/3.0.0/app/Common/AppWindow/variables/APP_WINDOW_SIZE_PRESETS/) — Defined in: src/Common/AppWindow.ts:8
-- [APPLICATION_LOG_SOURCE_IDS](/api/staging/3.0.0/app/Common/Logging/variables/APPLICATION_LOG_SOURCE_IDS/) — Defined in: src/Common/Logging.ts:87
-- [APPLICATION_LOG_SOURCES](/api/staging/3.0.0/app/Common/Logging/variables/APPLICATION_LOG_SOURCES/) — Defined in: src/Common/Logging.ts:14
-- [DEFAULT_APP_WINDOW](/api/staging/3.0.0/app/Common/AppWindow/variables/DEFAULT_APP_WINDOW/) — Defined in: src/Common/AppWindow.ts:80
-- [DEFAULT_KAWAI_SHORTCUT_DELAY_SECONDS](/api/staging/3.0.0/app/Common/KawaiShortcut/variables/DEFAULT_KAWAI_SHORTCUT_DELAY_SECONDS/) — Defined in: src/Common/KawaiShortcut.ts:3
-- [DEFAULT_PICTURE_IN_PICTURE_PLACEMENT](/api/staging/3.0.0/app/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_PLACEMENT/) — Defined in: src/Common/PictureInPicture.ts:167
-- [DEFAULT_PICTURE_IN_PICTURE_PORTRAIT_SIZE](/api/staging/3.0.0/app/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_PORTRAIT_SIZE/) — Defined in: src/Common/PictureInPicture.ts:159
-- [DEFAULT_PICTURE_IN_PICTURE_SIZE](/api/staging/3.0.0/app/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_SIZE/) — Defined in: src/Common/PictureInPicture.ts:152
-- [DEFAULT_PICTURE_IN_PICTURE_SUBTITLE_SCALE](/api/staging/3.0.0/app/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_SUBTITLE_SCALE/) — Defined in: src/Common/PictureInPicture.ts:4
-- [DEFAULT_VIDEO_SEEK_SECONDS](/api/staging/3.0.0/app/Common/VideoControls/variables/DEFAULT_VIDEO_SEEK_SECONDS/) — Defined in: src/Common/VideoControls.ts:10
-- [IPC_CHANNELS](/api/staging/3.0.0/app/Common/IPC/variables/IPC_CHANNELS/) — Defined in: src/Common/IPC.ts:45
-- [MAX_KAWAI_SHORTCUT_DELAY_SECONDS](/api/staging/3.0.0/app/Common/KawaiShortcut/variables/MAX_KAWAI_SHORTCUT_DELAY_SECONDS/) — Defined in: src/Common/KawaiShortcut.ts:9
-- [MAX_KAWAI_SHORTCUT_SITES](/api/staging/3.0.0/app/Common/KawaiShortcut/variables/MAX_KAWAI_SHORTCUT_SITES/) — Defined in: src/Common/KawaiShortcut.ts:12
-- [MAX_VIDEO_SEEK_SECONDS](/api/staging/3.0.0/app/Common/VideoControls/variables/MAX_VIDEO_SEEK_SECONDS/) — Defined in: src/Common/VideoControls.ts:14
-- [MIN_KAWAI_SHORTCUT_DELAY_SECONDS](/api/staging/3.0.0/app/Common/KawaiShortcut/variables/MIN_KAWAI_SHORTCUT_DELAY_SECONDS/) — Defined in: src/Common/KawaiShortcut.ts:6
-- [MIN_VIDEO_SEEK_SECONDS](/api/staging/3.0.0/app/Common/VideoControls/variables/MIN_VIDEO_SEEK_SECONDS/) — Defined in: src/Common/VideoControls.ts:12
-- [PICTURE_IN_PICTURE_AUTOMATIC_MINIMUM](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_AUTOMATIC_MINIMUM/) — Defined in: src/Common/PictureInPicture.ts:36
-- [PICTURE_IN_PICTURE_PORTRAIT_SIZE_LIMITS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_PORTRAIT_SIZE_LIMITS/) — Defined in: src/Common/PictureInPicture.ts:58
-- [PICTURE_IN_PICTURE_PORTRAIT_SIZE_PRESETS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_PORTRAIT_SIZE_PRESETS/) — Defined in: src/Common/PictureInPicture.ts:66
-- [PICTURE_IN_PICTURE_POSITIONS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_POSITIONS/) — Defined in: src/Common/PictureInPicture.ts:97
-- [PICTURE_IN_PICTURE_SIZE_LIMITS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_SIZE_LIMITS/) — Defined in: src/Common/PictureInPicture.ts:28
-- [PICTURE_IN_PICTURE_SIZE_PRESETS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_SIZE_PRESETS/) — Defined in: src/Common/PictureInPicture.ts:42
-- [PICTURE_IN_PICTURE_SUBTITLE_SCALE_LIMITS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_SUBTITLE_SCALE_LIMITS/) — Defined in: src/Common/PictureInPicture.ts:7
-- [SHORT_FORM_VIDEO_AUTO_ADVANCE_SETTING](/api/staging/3.0.0/app/Common/ShortFormVideo/variables/SHORT_FORM_VIDEO_AUTO_ADVANCE_SETTING/) — Defined in: src/Common/ShortFormVideo.ts:10
-- [SHORT_FORM_VIDEO_BANNED_PUBLISHERS_SETTING](/api/staging/3.0.0/app/Common/ShortFormVideo/variables/SHORT_FORM_VIDEO_BANNED_PUBLISHERS_SETTING/) — Defined in: src/Common/ShortFormVideo.ts:13
-- [SHORT_FORM_VIDEO_SHORTCUTS](/api/staging/3.0.0/app/Common/ShortFormVideo/variables/SHORT_FORM_VIDEO_SHORTCUTS/) — Defined in: src/Common/ShortFormVideo.ts:20
-- [UPDATE_REPOSITORIES](/api/staging/3.0.0/app/Common/BuildConfig/variables/UPDATE_REPOSITORIES/) — Defined in: src/Common/BuildConfig.ts:5
-- [VIDEO_SHORTCUTS](/api/staging/3.0.0/app/Common/VideoControls/variables/VIDEO_SHORTCUTS/) — Defined in: src/Common/VideoControls.ts:17
+- [__KAWAIKARA_BUILD_CHANNEL__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_BUILD_CHANNEL/) — The immutable release/update channel selected by the packager.
+- [__KAWAIKARA_DISCORD_APP_ID__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_DISCORD_APP_ID/) — Public Discord application ID; an empty string disables Rich Presence.
+- [__KAWAIKARA_DISTRIBUTION_BUILD__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_DISTRIBUTION_BUILD/) — Whether this is an installable distribution rather than a local dev build.
+- [__KAWAIKARA_EXTERNAL_APP_INSTALL_TEST_ROOT__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_EXTERNAL_APP_INSTALL_TEST_ROOT/) — Isolated installation-test root; omitted from Stable artifacts.
+- [__KAWAIKARA_EXTERNAL_APP_TEST_DIRECTORY__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_EXTERNAL_APP_TEST_DIRECTORY/) — Repository-local development rendezvous root; null and unused in Stable.
+- [__KAWAIKARA_EXTERNAL_APP_TESTING__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_EXTERNAL_APP_TESTING/) — External-app test transport and local fixtures; compiled out of Stable.
+- [__KAWAIKARA_SOCIAL_LINKS__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_SOCIAL_LINKS/) — Public project/community destinations resolved and validated during the build.
+- [__KAWAIKARA_UPDATE_TEST_PROFILE__](/api/staging/3.0.0/app/Common/BuildConstants/variables/KAWAIKARA_UPDATE_TEST_PROFILE/) — Isolated update-test settings; always null in normal builds.
+- [APP_SHORTCUTS](/api/staging/3.0.0/app/Common/AppShortcuts/variables/APP_SHORTCUTS/) — App-owned shortcuts live in src; site-owned defaults live in @site metadata.
+- [APP_WINDOW_SIZE_LIMITS](/api/staging/3.0.0/app/Common/AppWindow/variables/APP_WINDOW_SIZE_LIMITS/) — Shared limits for manual input and native startup bounds.
+- [APP_WINDOW_SIZE_PRESETS](/api/staging/3.0.0/app/Common/AppWindow/variables/APP_WINDOW_SIZE_PRESETS/) — Startup presets retained from the original main-branch window manager.
+- [APPLICATION_LOG_SOURCE_IDS](/api/staging/3.0.0/app/Common/Logging/variables/APPLICATION_LOG_SOURCE_IDS/) — Every stable application log source ID.
+- [APPLICATION_LOG_SOURCES](/api/staging/3.0.0/app/Common/Logging/variables/APPLICATION_LOG_SOURCES/) — Every application-owned source that can be selected in logging preferences.
+- [DEFAULT_APP_WINDOW](/api/staging/3.0.0/app/Common/AppWindow/variables/DEFAULT_APP_WINDOW/) — Default app size and monitor policy.
+- [DEFAULT_KAWAI_SHORTCUT_DELAY_SECONDS](/api/staging/3.0.0/app/Common/KawaiShortcut/variables/DEFAULT_KAWAI_SHORTCUT_DELAY_SECONDS/) — Defines the default Kawai Shortcut selection window in seconds.
+- [DEFAULT_PICTURE_IN_PICTURE_PLACEMENT](/api/staging/3.0.0/app/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_PLACEMENT/) — Defines the shared default picture in picture placement constant.
+- [DEFAULT_PICTURE_IN_PICTURE_PORTRAIT_SIZE](/api/staging/3.0.0/app/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_PORTRAIT_SIZE/) — Defines the shared default picture in picture portrait size constant.
+- [DEFAULT_PICTURE_IN_PICTURE_SIZE](/api/staging/3.0.0/app/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_SIZE/) — Defines the shared default picture in picture size constant.
+- [DEFAULT_PICTURE_IN_PICTURE_SUBTITLE_SCALE](/api/staging/3.0.0/app/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_SUBTITLE_SCALE/) — Common subtitle multiplier; original site typography is preserved at 100%.
+- [DEFAULT_VIDEO_SEEK_SECONDS](/api/staging/3.0.0/app/Common/VideoControls/variables/DEFAULT_VIDEO_SEEK_SECONDS/) — Defines the shared default video seek seconds constant.
+- [IPC_CHANNELS](/api/staging/3.0.0/app/Common/IPC/variables/IPC_CHANNELS/) — Defines the shared IPC channels constant.
+- [MAX_KAWAI_SHORTCUT_DELAY_SECONDS](/api/staging/3.0.0/app/Common/KawaiShortcut/variables/MAX_KAWAI_SHORTCUT_DELAY_SECONDS/) — Defines the maximum Kawai Shortcut selection window in seconds.
+- [MAX_KAWAI_SHORTCUT_SITES](/api/staging/3.0.0/app/Common/KawaiShortcut/variables/MAX_KAWAI_SHORTCUT_SITES/) — Defines the number of sites addressable by one numeric key (1-9, then 0).
+- [MAX_VIDEO_SEEK_SECONDS](/api/staging/3.0.0/app/Common/VideoControls/variables/MAX_VIDEO_SEEK_SECONDS/) — Defines the shared max video seek seconds constant.
+- [MIN_KAWAI_SHORTCUT_DELAY_SECONDS](/api/staging/3.0.0/app/Common/KawaiShortcut/variables/MIN_KAWAI_SHORTCUT_DELAY_SECONDS/) — Defines the minimum Kawai Shortcut selection window in seconds.
+- [MIN_VIDEO_SEEK_SECONDS](/api/staging/3.0.0/app/Common/VideoControls/variables/MIN_VIDEO_SEEK_SECONDS/) — Defines the shared min video seek seconds constant.
+- [PICTURE_IN_PICTURE_AUTOMATIC_MINIMUM](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_AUTOMATIC_MINIMUM/) — Defines the shared picture in picture automatic minimum constant.
+- [PICTURE_IN_PICTURE_PORTRAIT_SIZE_LIMITS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_PORTRAIT_SIZE_LIMITS/) — Defines the shared picture in picture portrait size limits constant.
+- [PICTURE_IN_PICTURE_PORTRAIT_SIZE_PRESETS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_PORTRAIT_SIZE_PRESETS/) — Defines the shared picture in picture portrait size presets constant.
+- [PICTURE_IN_PICTURE_POSITIONS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_POSITIONS/) — Defines the shared picture in picture positions constant.
+- [PICTURE_IN_PICTURE_SIZE_LIMITS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_SIZE_LIMITS/) — Defines the shared picture in picture size limits constant.
+- [PICTURE_IN_PICTURE_SIZE_PRESETS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_SIZE_PRESETS/) — Defines the shared picture in picture size presets constant.
+- [PICTURE_IN_PICTURE_SUBTITLE_SCALE_LIMITS](/api/staging/3.0.0/app/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_SUBTITLE_SCALE_LIMITS/) — Common subtitle size preference bounds.
+- [SHORT_FORM_VIDEO_AUTO_ADVANCE_SETTING](/api/staging/3.0.0/app/Common/ShortFormVideo/variables/SHORT_FORM_VIDEO_AUTO_ADVANCE_SETTING/) — Mirrors the Provider API contract without importing CommonJS into Vite UI.
+- [SHORT_FORM_VIDEO_BANNED_PUBLISHERS_SETTING](/api/staging/3.0.0/app/Common/ShortFormVideo/variables/SHORT_FORM_VIDEO_BANNED_PUBLISHERS_SETTING/) — Defines the shared short form video banned publishers setting constant.
+- [SHORT_FORM_VIDEO_SHORTCUTS](/api/staging/3.0.0/app/Common/ShortFormVideo/variables/SHORT_FORM_VIDEO_SHORTCUTS/) — These bindings target whichever supported short-form Provider is active. They become global only while Kawaikara's unified PiP window is active.
+- [UPDATE_REPOSITORIES](/api/staging/3.0.0/app/Common/BuildConfig/variables/UPDATE_REPOSITORIES/) — Defines the shared update repositories constant.
+- [VIDEO_SHORTCUTS](/api/staging/3.0.0/app/Common/VideoControls/variables/VIDEO_SHORTCUTS/) — Defines the shared video shortcuts constant.
 
 ## Modules
 

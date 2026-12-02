@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/Presentation.ts:72"
+description: "Returns the chromium error message."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/getChromiumErrorMessage.md"
 symbolKind: "Function"
 ---
 > **getChromiumErrorMessage**(`reason`, `labels`): `string`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:72](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Presentation.ts#L72)
+Defined in: [src/Renderer/View/Video/Presentation.ts:72](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Presentation.ts#L72)
 
 Returns the chromium error message.
 

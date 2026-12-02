@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:49"
+description: "Resolves application defaults and Provider selector declarations."
 displayPath: "Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/functions/createPagePictureInPicturePolicyScript.md"
 symbolKind: "Function"
 ---
 > **createPagePictureInPicturePolicyScript**(`options?`): `string`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:49](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L49)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L49)
 
 Resolves application defaults and Provider selector declarations.
 

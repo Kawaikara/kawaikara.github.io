@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Inject/RendererFrames module."
 displayPath: "Main/Inject/RendererFrames"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Inject/RendererFrames/README.md"
 symbolKind: "Module"
 ---

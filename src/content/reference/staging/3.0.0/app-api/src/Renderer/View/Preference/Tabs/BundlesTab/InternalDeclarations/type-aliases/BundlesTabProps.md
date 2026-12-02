@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Tabs/BundlesTab.tsx:27"
+description: "Inputs shared by the BundlesTab composition and its local sections."
 displayPath: "Renderer/View/Preference/Tabs/BundlesTab/InternalDeclarations"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Tabs/BundlesTab/InternalDeclarations/type-aliases/BundlesTabProps.md"
 symbolKind: "Type Alias"
 ---
 > **BundlesTabProps** = `object`
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:27](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L27)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L27)
 
 Inputs shared by the BundlesTab composition and its local sections.
 
@@ -25,7 +25,7 @@ Inputs shared by the BundlesTab composition and its local sections.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:29](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L29)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L29)
 
 The action bundle ID value.
 
@@ -35,7 +35,7 @@ The action bundle ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:31](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L31)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L31)
 
 The activation token value.
 
@@ -47,7 +47,7 @@ The activation token value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/"><code>readonly BundleInfo[]</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:33](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L33)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L33)
 
 The bundles value.
 
@@ -59,7 +59,7 @@ The bundles value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:35](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L35)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:35](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L35)
 
 Whether the installing option is enabled.
 
@@ -71,7 +71,7 @@ Whether the installing option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/AppMessages/"><code>AppMessages</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:37](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L37)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:37](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L37)
 
 The messages value.
 
@@ -83,7 +83,7 @@ The messages value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:39](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L39)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:39](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L39)
 
 The notice value.
 
@@ -95,7 +95,7 @@ The notice value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:47](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L47)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:47](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L47)
 
 Callback used to handle on install.
 
@@ -111,7 +111,7 @@ Callback used to handle on install.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(bundle) =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:49](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L49)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L49)
 
 Callback used to handle on remove bundle.
 
@@ -133,7 +133,7 @@ Callback used to handle on remove bundle.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(patch) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:53](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L53)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:53](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L53)
 
 Callback used to handle on update.
 
@@ -155,7 +155,7 @@ Callback used to handle on update.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(bundle) =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:51](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L51)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:51](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L51)
 
 Callback used to handle on update bundle.
 
@@ -177,7 +177,7 @@ Callback used to handle on update bundle.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceState/"><code>PreferenceState</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:41](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L41)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L41)
 
 The preferences value.
 
@@ -189,7 +189,7 @@ The preferences value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/BundleRuntimeInfo/"><code>readonly BundleRuntimeInfo[]</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:43](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L43)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:43](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L43)
 
 The runtime bundles value.
 
@@ -201,6 +201,6 @@ The runtime bundles value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:45](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/BundlesTab.tsx#L45)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:45](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L45)
 
 Whether the saving option is enabled.

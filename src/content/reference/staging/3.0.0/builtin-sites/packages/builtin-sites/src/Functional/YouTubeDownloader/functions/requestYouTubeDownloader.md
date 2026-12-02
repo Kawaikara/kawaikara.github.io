@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Built-in Sites · Functional"
-description: "Defined in: packages/builtin-sites/src/Functional/YouTubeDownloader.ts:13"
+description: "Requests the companion-owned open function through a resource-scoped host facade."
 displayPath: "Functional/YouTubeDownloader"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Functional/YouTubeDownloader/functions/requestYouTubeDownloader.md"
 symbolKind: "Function"
 ---
 > **requestYouTubeDownloader**(`context`, `appId`): `Promise`\<[`ProviderDownloadResult`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/ProviderDownloadResult/)\>
 
-Defined in: [packages/builtin-sites/src/Functional/YouTubeDownloader.ts:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Functional/YouTubeDownloader.ts#L13)
+Defined in: [packages/builtin-sites/src/Functional/YouTubeDownloader.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Functional/YouTubeDownloader.ts#L13)
 
 Requests the companion-owned open function through a resource-scoped host facade.
 

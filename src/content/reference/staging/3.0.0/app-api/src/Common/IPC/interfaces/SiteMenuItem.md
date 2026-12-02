@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:246"
+description: "Describes the site menu item contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/SiteMenuItem.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:246](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L246)
+
 Describes the site menu item contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the site menu item contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ProviderActionShortcutInfo/"><code>readonly ProviderActionShortcutInfo[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:266](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L266)
+Defined in: [src/Common/IPC.ts:266](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L266)
 
 The action shortcuts value.
 
@@ -31,7 +33,7 @@ The action shortcuts value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:254](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L254)
+Defined in: [src/Common/IPC.ts:254](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L254)
 
 The address hosts value.
 
@@ -43,7 +45,7 @@ The address hosts value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:250](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L250)
+Defined in: [src/Common/IPC.ts:250](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L250)
 
 The bundle ID value.
 
@@ -55,7 +57,7 @@ The bundle ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:256](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L256)
+Defined in: [src/Common/IPC.ts:256](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L256)
 
 The category value.
 
@@ -67,7 +69,7 @@ The category value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:272](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L272)
+Defined in: [src/Common/IPC.ts:272](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L272)
 
 The default browser profile ID value.
 
@@ -79,7 +81,7 @@ The default browser profile ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:270](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L270)
+Defined in: [src/Common/IPC.ts:270](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L270)
 
 The default locale value.
 
@@ -91,7 +93,7 @@ The default locale value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:264](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L264)
+Defined in: [src/Common/IPC.ts:264](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L264)
 
 The default shortcut value.
 
@@ -103,7 +105,7 @@ The default shortcut value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:274](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L274)
+Defined in: [src/Common/IPC.ts:274](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L274)
 
 Whether the DRM option is enabled.
 
@@ -115,7 +117,7 @@ Whether the DRM option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:258](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L258)
+Defined in: [src/Common/IPC.ts:258](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L258)
 
 The icon value.
 
@@ -127,7 +129,7 @@ The icon value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:248](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L248)
+Defined in: [src/Common/IPC.ts:248](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L248)
 
 The ID value.
 
@@ -139,7 +141,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:278](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L278)
+Defined in: [src/Common/IPC.ts:278](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L278)
 
 Whether the current option is enabled.
 
@@ -151,7 +153,7 @@ Whether the current option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:262](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L262)
+Defined in: [src/Common/IPC.ts:262](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L262)
 
 The order value.
 
@@ -163,7 +165,7 @@ The order value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/PluginViewPanelInfo/"><code>readonly PluginViewPanelInfo[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:260](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L260)
+Defined in: [src/Common/IPC.ts:260](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L260)
 
 The panels value.
 
@@ -175,7 +177,7 @@ The panels value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:276](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L276)
+Defined in: [src/Common/IPC.ts:276](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L276)
 
 Whether the picture in picture enabled option is enabled.
 
@@ -187,7 +189,7 @@ Whether the picture in picture enabled option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:268](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L268)
+Defined in: [src/Common/IPC.ts:268](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L268)
 
 The supported locales value.
 
@@ -199,6 +201,6 @@ The supported locales value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:252](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L252)
+Defined in: [src/Common/IPC.ts:252](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L252)
 
 The title value.

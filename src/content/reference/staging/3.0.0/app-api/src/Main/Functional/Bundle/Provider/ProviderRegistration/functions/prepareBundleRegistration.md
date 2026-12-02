@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/ProviderRegistration.ts:56"
+description: "Validates a complete Bundle and prepares its registry changes without committing them."
 displayPath: "Main/Functional/Bundle/Provider/ProviderRegistration"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderRegistration/functions/prepareBundleRegistration.md"
 symbolKind: "Function"
 ---
 > **prepareBundleRegistration**(`bundle`, `registry`): [`PreparedBundleRegistration`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderRegistration/interfaces/PreparedBundleRegistration/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderRegistration.ts:56](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderRegistration.ts#L56)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderRegistration.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderRegistration.ts#L56)
 
 Validates a complete Bundle and prepares its registry changes without committing them.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:19"
+description: "Performs the app info tab operation."
 displayPath: "Renderer/View/Preference/Tabs/AppInfoTab"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Tabs/AppInfoTab/functions/AppInfoTab.md"
 symbolKind: "Function"
 ---
 > **AppInfoTab**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/AppInfoTab.tsx#L19)
+Defined in: [src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/AppInfoTab.tsx#L19)
 
 Performs the app info tab operation.
 

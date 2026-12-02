@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/Presentation.ts:231"
+description: "Resolves the slider position for live playback, finite ranges and unavailable timelines."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/getTimelinePosition.md"
 symbolKind: "Function"
 ---
 > **getTimelinePosition**(`range`, `time`, `isHls`, `followingLive`): `number`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:231](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Presentation.ts#L231)
+Defined in: [src/Renderer/View/Video/Presentation.ts:231](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Presentation.ts#L231)
 
 Resolves the slider position for live playback, finite ranges and unavailable timelines.
 

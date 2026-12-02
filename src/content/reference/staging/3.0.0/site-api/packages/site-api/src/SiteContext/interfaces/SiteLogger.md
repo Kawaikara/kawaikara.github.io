@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteContext"
-description: "Defined in: packages/site-api/src/SiteContext.ts:198"
+description: "Describes the site logger contract."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteContext/interfaces/SiteLogger.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/SiteContext.ts:247](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L247)
+
 Describes the site logger contract.
 
 ## Methods
@@ -19,9 +21,10 @@ Describes the site logger contract.
 
 > **debug**(`message`, ...`args`): `void`
 
-Defined in: [packages/site-api/src/SiteContext.ts:200](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L200)
+Defined in: [packages/site-api/src/SiteContext.ts:252](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L252)
 
-Performs the debug operation.
+Record diagnostic details under this integration’s log scope at debug level.
+Keep arguments small and omit credentials, cookies and full injected source.
 
 #### Parameters
 
@@ -41,9 +44,10 @@ Performs the debug operation.
 
 > **error**(`message`, ...`args`): `void`
 
-Defined in: [packages/site-api/src/SiteContext.ts:206](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L206)
+Defined in: [packages/site-api/src/SiteContext.ts:267](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L267)
 
-Performs the error operation.
+Record a failed operation under this integration’s log scope. This does not
+replace throwing or returning a failure when the caller needs that outcome.
 
 #### Parameters
 
@@ -65,9 +69,10 @@ Performs the error operation.
 
 > **info**(`message`, ...`args`): `void`
 
-Defined in: [packages/site-api/src/SiteContext.ts:202](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L202)
+Defined in: [packages/site-api/src/SiteContext.ts:257](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L257)
 
-Performs the info operation.
+Record a normal lifecycle or user-action milestone under this integration’s log
+scope. Do not log every animation frame or repeated polling iteration.
 
 #### Parameters
 
@@ -89,9 +94,10 @@ Performs the info operation.
 
 > **warn**(`message`, ...`args`): `void`
 
-Defined in: [packages/site-api/src/SiteContext.ts:204](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteContext.ts#L204)
+Defined in: [packages/site-api/src/SiteContext.ts:262](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L262)
 
-Performs the warn operation.
+Record a recoverable failure or degraded feature with useful operation context.
+Logging does not throw or retry the operation on the caller’s behalf.
 
 #### Parameters
 

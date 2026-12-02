@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:36"
+description: "Installed policy operations owned by one Provider activation."
 displayPath: "Main/Functional/Bundle/Provider/ProviderPagePolicy"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderPagePolicy/interfaces/ProviderPagePolicy.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts#L36)
+
 Installed policy operations owned by one Provider activation.
 
 ## Properties
@@ -21,7 +23,7 @@ Installed policy operations owned by one Provider activation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/Disposable/"><code>Disposable</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:38](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts#L38)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts#L38)
 
 Releases the registered page script.
 
@@ -31,7 +33,7 @@ Releases the registered page script.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>() =&gt; Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:40](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts#L40)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:40](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts#L40)
 
 Applies the policy after the Provider document has loaded.
 

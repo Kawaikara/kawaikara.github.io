@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:67"
+description: "Capabilities used by ProviderSiteHost; values are resolved from their owner at dispatch time."
 displayPath: "Main/Functional/Bundle/Provider/ProviderSiteHost"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderSiteHost/interfaces/ProviderSiteHostHost.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:67](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L67)
+
 Capabilities used by ProviderSiteHost; values are resolved from their owner at dispatch time.
 
 ## Properties
@@ -21,7 +23,7 @@ Capabilities used by ProviderSiteHost; values are resolved from their owner at d
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/"><code>AppLocale</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:136](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L136)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:136](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L136)
 
 Reads appLocale from its owner.
 
@@ -31,7 +33,7 @@ Reads appLocale from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppTheme/"><code>AppTheme</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:140](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L140)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:140](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L140)
 
 Reads appTheme from its owner.
 
@@ -43,7 +45,7 @@ Reads appTheme from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:115](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L115)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:115](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L115)
 
 Reads appTitle from its owner.
 
@@ -55,7 +57,7 @@ Reads appTitle from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:100](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L100)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:100](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L100)
 
 Requests areViewerRequestsAccepted from its owner.
 
@@ -71,7 +73,7 @@ Requests areViewerRequestsAccepted from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:81](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L81)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:81](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L81)
 
 Requests assertViewerRequestsAccepted from its owner.
 
@@ -87,7 +89,7 @@ Requests assertViewerRequestsAccepted from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(inspectedContents, windowLookupAttempt?) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:119](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L119)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:119](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L119)
 
 Requests configureDevToolsWebContents from its owner.
 
@@ -113,7 +115,7 @@ Requests configureDevToolsWebContents from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(contents, surface) =&gt; () =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:95](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L95)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:95](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L95)
 
 Requests connectWindowInput from its owner.
 
@@ -139,7 +141,7 @@ Requests connectWindowInput from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoOpenRequest/"><code>VideoOpenRequest | null</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:132](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L132)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:132](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L132)
 
 Reads currentVideoOpenRequest from its owner.
 
@@ -151,7 +153,7 @@ Reads currentVideoOpenRequest from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Rectangle | undefined</code></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:130](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L130)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:130](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L130)
 
 Reads detachedDevToolsBounds from its owner.
 
@@ -163,7 +165,7 @@ Reads detachedDevToolsBounds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/DevToolsMode/"><code>DevToolsMode</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:128](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L128)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L128)
 
 Reads devToolsMode from its owner.
 
@@ -175,7 +177,7 @@ Reads devToolsMode from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;number&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:113](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L113)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:113](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L113)
 
 Reads editingWebContentsIds from its owner.
 
@@ -187,7 +189,7 @@ Reads editingWebContentsIds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>(notify?) =&gt; Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:109](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L109)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:109](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L109)
 
 Requests exitPictureInPictureForTransition from its owner.
 
@@ -209,7 +211,7 @@ Requests exitPictureInPictureForTransition from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:93](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L93)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:93](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L93)
 
 Requests focusUnderlyingLogViewer from its owner.
 
@@ -225,7 +227,7 @@ Requests focusUnderlyingLogViewer from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:87](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L87)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:87](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L87)
 
 Requests getViewerSurfaceColor from its owner.
 
@@ -241,7 +243,7 @@ Requests getViewerSurfaceColor from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:79](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L79)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:79](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L79)
 
 Reads internalVideoVisible from its owner.
 
@@ -253,7 +255,7 @@ Reads internalVideoVisible from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:117](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L117)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:117](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L117)
 
 Reads keepSiteDevToolsOpen from its owner.
 
@@ -265,7 +267,7 @@ Reads keepSiteDevToolsOpen from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/DetachableWindowSurface/classes/DetachableWindowSurface/"><code>DetachableWindowSurface</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:91](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L91)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:91](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L91)
 
 Reads logViewer from its owner.
 
@@ -277,7 +279,7 @@ Reads logViewer from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(activate) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:126](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L126)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:126](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L126)
 
 Requests openActiveSiteDevTools from its owner.
 
@@ -299,7 +301,7 @@ Requests openActiveSiteDevTools from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:124](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L124)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:124](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L124)
 
 Reads openDevToolsOnInitialSite from its owner.
 
@@ -311,7 +313,7 @@ Reads openDevToolsOnInitialSite from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/UnifiedPictureInPictureManager/classes/UnifiedPictureInPictureManager/"><code>UnifiedPictureInPictureManager</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:75](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L75)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:75](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L75)
 
 Reads pictureInPicture from its owner.
 
@@ -323,7 +325,7 @@ Reads pictureInPicture from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>(() =&gt; readonly string[]) | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:71](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L71)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:71](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L71)
 
 Reads pictureInPictureContentOverlaySelectors from its owner.
 
@@ -335,7 +337,7 @@ Reads pictureInPictureContentOverlaySelectors from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>((url) =&gt; boolean) | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:69](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L69)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:69](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L69)
 
 Reads pictureInPictureGuard from its owner.
 
@@ -347,7 +349,7 @@ Reads pictureInPictureGuard from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>() =&gt; Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:85](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L85)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:85](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L85)
 
 Requests prepareForSiteActivation from its owner.
 
@@ -363,7 +365,7 @@ Requests prepareForSiteActivation from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>() =&gt; Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:134](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L134)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:134](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L134)
 
 Requests presentInternalVideo from its owner.
 
@@ -379,7 +381,7 @@ Requests presentInternalVideo from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; WebContents</code></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:77](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L77)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:77](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L77)
 
 Requests requireActiveViewerWebContents from its owner.
 
@@ -395,7 +397,7 @@ Requests requireActiveViewerWebContents from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; BrowserWindow</code></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:83](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L83)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:83](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L83)
 
 Requests requireViewerWindow from its owner.
 
@@ -411,7 +413,7 @@ Requests requireViewerWindow from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(contents, reason) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:104](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L104)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:104](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L104)
 
 Requests revealActiveSiteView from its owner.
 
@@ -437,7 +439,7 @@ Requests revealActiveSiteView from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:89](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L89)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:89](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L89)
 
 Requests syncOverlayBounds from its owner.
 
@@ -453,7 +455,7 @@ Requests syncOverlayBounds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:138](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L138)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:138](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L138)
 
 Reads systemLocale from its owner.
 
@@ -465,6 +467,6 @@ Reads systemLocale from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>BrowserWindow | undefined</code></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:102](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L102)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:102](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L102)
 
 Reads viewerWindow from its owner.

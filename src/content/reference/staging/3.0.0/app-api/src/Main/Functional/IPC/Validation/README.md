@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Re-exports isDevToolsMode"
 displayPath: "Main/Functional/IPC/Validation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/IPC/Validation/README.md"
 symbolKind: "Module"
 ---

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogTransport.ts:27"
+description: "Configures electron-log once for this process and creates the exclusive session file."
 displayPath: "Main/Functional/Logging/LogTransport"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogTransport/functions/initializeLogTransport.md"
 symbolKind: "Function"
 ---
 > **initializeLogTransport**(`logFilePath`, `logFileName`, `metadata`, `isSourceEnabled`): `void`
 
-Defined in: [src/Main/Functional/Logging/LogTransport.ts:27](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogTransport.ts#L27)
+Defined in: [src/Main/Functional/Logging/LogTransport.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogTransport.ts#L27)
 
 Configures electron-log once for this process and creates the exclusive session file.
 

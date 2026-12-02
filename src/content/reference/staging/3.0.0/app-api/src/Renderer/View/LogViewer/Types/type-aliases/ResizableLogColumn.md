@@ -4,15 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/Types.ts:19"
+description: "Defines a resizable log column."
 displayPath: "Renderer/View/LogViewer/Types"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/Types/type-aliases/ResizableLogColumn.md"
 symbolKind: "Type Alias"
 ---
 > **ResizableLogColumn** = `"time"` \| `"level"` \| `"location"`
 
-Defined in: [src/Renderer/View/LogViewer/Types.ts:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/Types.ts#L19)
+Defined in: [src/Renderer/View/LogViewer/Types.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Types.ts#L19)
 
 Defines a resizable log column.

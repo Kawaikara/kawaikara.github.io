@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Browsers module."
 displayPath: "Main/Platform/Browsers"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Browsers/README.md"
 symbolKind: "Module"
 ---

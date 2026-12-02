@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/LogDeleteDialog.tsx:13"
+description: "Describes the log deletion confirmation props contract."
 displayPath: "Renderer/View/LogViewer/LogDeleteDialog"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/LogDeleteDialog/interfaces/LogDeleteDialogProps.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogDeleteDialog.tsx#L13)
+
 Describes the log deletion confirmation props contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the log deletion confirmation props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogDeleteDialog.tsx#L17)
+Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogDeleteDialog.tsx#L17)
 
 Whether deletion is running.
 
@@ -31,7 +33,7 @@ Whether deletion is running.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:15](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogDeleteDialog.tsx#L15)
+Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogDeleteDialog.tsx#L15)
 
 The selected log count value.
 
@@ -43,7 +45,7 @@ The selected log count value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/LogViewerMessages/"><code>LogViewerMessages</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogDeleteDialog.tsx#L19)
+Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogDeleteDialog.tsx#L19)
 
 The localized messages value.
 
@@ -55,7 +57,7 @@ The localized messages value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:21](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogDeleteDialog.tsx#L21)
+Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogDeleteDialog.tsx#L21)
 
 Callback used to cancel deletion.
 
@@ -71,7 +73,7 @@ Callback used to cancel deletion.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:23](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/LogDeleteDialog.tsx#L23)
+Defined in: [src/Renderer/View/LogViewer/LogDeleteDialog.tsx:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogDeleteDialog.tsx#L23)
 
 Callback used to confirm deletion.
 

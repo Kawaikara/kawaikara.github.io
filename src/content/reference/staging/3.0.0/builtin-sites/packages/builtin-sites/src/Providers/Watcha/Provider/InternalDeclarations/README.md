@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Watcha/Provider/InternalDeclarations module."
 displayPath: "Providers/Watcha/Provider/InternalDeclarations"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/Watcha/Provider/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

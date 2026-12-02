@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · VideoEffects"
-description: "Defined in: packages/site-api/src/VideoEffects.ts:11"
+description: "Trusted Bundle descriptor executed beside the source video, never across frame IPC."
 displayPath: "VideoEffects"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/VideoEffects/interfaces/VideoEffectDescriptor.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/VideoEffects.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/VideoEffects.ts#L11)
+
 Trusted Bundle descriptor executed beside the source video, never across frame IPC.
 
 ## Properties
@@ -21,7 +23,7 @@ Trusted Bundle descriptor executed beside the source video, never across frame I
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string | { execution?: &quot;page&quot; | &quot;worker&quot;; gzipBase64: string; scale?: number; }</code></a></span>
 
-Defined in: [packages/site-api/src/VideoEffects.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/VideoEffects.ts#L17)
+Defined in: [packages/site-api/src/VideoEffects.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/VideoEffects.ts#L17)
 
 Async (video, canvas, options) factory returning { render(): Promise<void>, dispose(): void | Promise<void> }.
 
@@ -65,7 +67,7 @@ Worker output dimensions relative to input (1–4, default 2).
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/VideoEffects.ts:13](https://github.com/fabyday/kawaikara/blob/8d72d56/VideoEffects.ts#L13)
+Defined in: [packages/site-api/src/VideoEffects.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/VideoEffects.ts#L13)
 
 Namespaced effect identity.
 
@@ -77,7 +79,7 @@ Namespaced effect identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string | number | boolean&gt;&gt;</code></a></span>
 
-Defined in: [packages/site-api/src/VideoEffects.ts:28](https://github.com/fabyday/kawaikara/blob/8d72d56/VideoEffects.ts#L28)
+Defined in: [packages/site-api/src/VideoEffects.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/VideoEffects.ts#L28)
 
 Small, flat settings snapshot passed to the factory; App does not interpret effect-specific keys.
 
@@ -89,6 +91,6 @@ Small, flat settings snapshot passed to the factory; App does not interpret effe
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/VideoEffects.ts:15](https://github.com/fabyday/kawaikara/blob/8d72d56/VideoEffects.ts#L15)
+Defined in: [packages/site-api/src/VideoEffects.ts:15](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/VideoEffects.ts#L15)
 
 Page-world function expression returning an eligible HTMLVideoElement or null. Plugin owns policy.

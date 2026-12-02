@@ -4,15 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/App/UserDataPaths.ts:121"
+description: "Defines the user data reset mode type."
 displayPath: "Main/Functional/App/UserDataPaths"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/App/UserDataPaths/type-aliases/UserDataResetMode.md"
 symbolKind: "Type Alias"
 ---
 > **UserDataResetMode** = `"cache"` \| `"application"`
 
-Defined in: [src/Main/Functional/App/UserDataPaths.ts:121](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/App/UserDataPaths.ts#L121)
+Defined in: [src/Main/Functional/App/UserDataPaths.ts:121](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/App/UserDataPaths.ts#L121)
 
 Defines the user data reset mode type.

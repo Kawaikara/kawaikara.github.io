@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx:32"
+description: "Performs the video library menu panel operation."
 displayPath: "Renderer/View/Menu/VideoLibraryMenuPanel"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Menu/VideoLibraryMenuPanel/functions/VideoLibraryMenuPanel.md"
 symbolKind: "Function"
 ---
 > **VideoLibraryMenuPanel**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Menu/VideoLibraryMenuPanel.tsx#L32)
+Defined in: [src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx#L32)
 
 Performs the video library menu panel operation.
 

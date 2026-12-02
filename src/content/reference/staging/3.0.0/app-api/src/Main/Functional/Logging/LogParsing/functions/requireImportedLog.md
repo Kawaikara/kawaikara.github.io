@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogParsing.ts:299"
+description: "Requires one parsed imported log to use the bounded log schema."
 displayPath: "Main/Functional/Logging/LogParsing"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogParsing/functions/requireImportedLog.md"
 symbolKind: "Function"
 ---
 > **requireImportedLog**(`contents`): `object`
 
-Defined in: [src/Main/Functional/Logging/LogParsing.ts:299](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogParsing.ts#L299)
+Defined in: [src/Main/Functional/Logging/LogParsing.ts:299](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogParsing.ts#L299)
 
 Requires one parsed imported log to use the bounded log schema.
 

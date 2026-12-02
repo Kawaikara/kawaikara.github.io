@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/ProviderSettingDescriptors.ts:16"
+description: "Validates declarations in source order and indexes types for short-form capability references."
 displayPath: "Main/Functional/Bundle/Provider/ProviderSettingDescriptors"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderSettingDescriptors/functions/validateProviderSettingDescriptors.md"
 symbolKind: "Function"
 ---
 > **validateProviderSettingDescriptors**(`metadata`): `Map`\<`string`, `"boolean"` \| `"item-list"` \| `"select"`\>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSettingDescriptors.ts:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderSettingDescriptors.ts#L16)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSettingDescriptors.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderSettingDescriptors.ts#L16)
 
 Validates declarations in source order and indexes types for short-form capability references.
 

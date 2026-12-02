@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/DistributionInstaller.ts:16"
+description: "Records download provenance while retaining the OS's normal security checks."
 displayPath: "Main/Platform/DistributionInstaller"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/DistributionInstaller/variables/markDownloadedFile.md"
 symbolKind: "Variable"
 ---
 > `const` **markDownloadedFile**: (`_file`, `_source`) => `Promise`\<`void`\> = `implementation.markDownloadedFile`
 
-Defined in: [src/Main/Platform/DistributionInstaller.ts:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/DistributionInstaller.ts#L16)
+Defined in: [src/Main/Platform/DistributionInstaller.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/DistributionInstaller.ts#L16)
 
 Records download provenance while retaining the OS's normal security checks.
 

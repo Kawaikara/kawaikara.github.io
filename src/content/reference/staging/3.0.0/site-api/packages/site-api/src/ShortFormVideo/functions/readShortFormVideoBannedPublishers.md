@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · ShortFormVideo"
-description: "Defined in: packages/site-api/src/ShortFormVideo.ts:93"
+description: "Return the standard blocked-publisher setting when it is an array; otherwise return an empty array. This does not validate individual array items or copy a stored array."
 displayPath: "ShortFormVideo"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/ShortFormVideo/functions/readShortFormVideoBannedPublishers.md"
 symbolKind: "Function"
 ---
 > **readShortFormVideoBannedPublishers**(`settings`): readonly [`ProviderSettingListItem`](/api/staging/3.0.0/site-api/Provider/interfaces/ProviderSettingListItem/)[]
 
-Defined in: [packages/site-api/src/ShortFormVideo.ts:93](https://github.com/fabyday/kawaikara/blob/8d72d56/ShortFormVideo.ts#L93)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:105](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ShortFormVideo.ts#L105)
 
-Reads the short form video banned publishers.
+Return the standard blocked-publisher setting when it is an array; otherwise
+return an empty array. This does not validate individual array items or copy a
+stored array.
 
 ## Parameters
 

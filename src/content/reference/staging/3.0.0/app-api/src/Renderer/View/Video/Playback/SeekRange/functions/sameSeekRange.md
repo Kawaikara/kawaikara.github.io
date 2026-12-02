@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/Playback/SeekRange.ts:73"
+description: "Performs the same seek range operation."
 displayPath: "Renderer/View/Video/Playback/SeekRange"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/Playback/SeekRange/functions/sameSeekRange.md"
 symbolKind: "Function"
 ---
 > **sameSeekRange**(`left`, `right`): `boolean`
 
-Defined in: [src/Renderer/View/Video/Playback/SeekRange.ts:73](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Playback/SeekRange.ts#L73)
+Defined in: [src/Renderer/View/Video/Playback/SeekRange.ts:73](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/SeekRange.ts#L73)
 
 Performs the same seek range operation.
 

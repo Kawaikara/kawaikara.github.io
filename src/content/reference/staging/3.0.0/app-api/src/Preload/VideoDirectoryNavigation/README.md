@@ -7,7 +7,7 @@ category: "Source API · Preload"
 description: "Declarations and symbol index for the Preload/VideoDirectoryNavigation module."
 displayPath: "Preload/VideoDirectoryNavigation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Preload/VideoDirectoryNavigation/README.md"
 symbolKind: "Module"
 ---

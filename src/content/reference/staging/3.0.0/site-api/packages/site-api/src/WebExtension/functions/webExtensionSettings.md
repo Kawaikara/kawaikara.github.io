@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · WebExtension"
-description: "Defined in: packages/site-api/src/WebExtension.ts:454"
+description: "Validates browser-selected values and applies Provider defaults."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/WebExtension/functions/webExtensionSettings.md"
 symbolKind: "Function"
 ---
 > **webExtensionSettings**(`provider`, `value`): `Record`\<`string`, `boolean`\>
 
-Defined in: [packages/site-api/src/WebExtension.ts:454](https://github.com/fabyday/kawaikara/blob/8d72d56/WebExtension.ts#L454)
+Defined in: [packages/site-api/src/WebExtension.ts:454](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L454)
 
 Validates browser-selected values and applies Provider defaults.
 

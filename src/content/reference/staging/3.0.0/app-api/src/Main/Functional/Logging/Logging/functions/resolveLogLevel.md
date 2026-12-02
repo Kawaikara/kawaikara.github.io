@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/Logging.ts:97"
+description: "Resolves the log level."
 displayPath: "Main/Functional/Logging/Logging"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/Logging/functions/resolveLogLevel.md"
 symbolKind: "Function"
 ---
 > **resolveLogLevel**(): `"info"` \| `"error"` \| `"warn"` \| `"verbose"` \| `"debug"` \| `"silly"`
 
-Defined in: [src/Main/Functional/Logging/Logging.ts:97](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/Logging.ts#L97)
+Defined in: [src/Main/Functional/Logging/Logging.ts:97](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/Logging.ts#L97)
 
 Resolves the log level.
 

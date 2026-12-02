@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Menu/MenuAddressBar.tsx:51"
+description: "Renders the MenuAddressBar section of this View."
 displayPath: "Renderer/View/Menu/MenuAddressBar"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Menu/MenuAddressBar/functions/MenuAddressBar.md"
 symbolKind: "Function"
 ---
 > **MenuAddressBar**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Menu/MenuAddressBar.tsx:51](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Menu/MenuAddressBar.tsx#L51)
+Defined in: [src/Renderer/View/Menu/MenuAddressBar.tsx:51](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/MenuAddressBar.tsx#L51)
 
 Renders the MenuAddressBar section of this View.
 

@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Video/VideoController.ts:77"
+description: "Owns video state and lifecycle independently of application composition."
 displayPath: "Main/Functional/Video/VideoController"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Video/VideoController/classes/VideoController.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Functional/Video/VideoController.ts:77](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L77)
+
 Owns video state and lifecycle independently of application composition.
 
 ## Constructors
@@ -19,7 +21,7 @@ Owns video state and lifecycle independently of application composition.
 
 > **new VideoController**(`host`, `logging`): `VideoController`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:81](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L81)
+Defined in: [src/Main/Functional/Video/VideoController.ts:81](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L81)
 
 Connects only the capabilities used by this owner.
 
@@ -49,7 +51,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoOpenRequest/"><code>VideoOpenRequest | null</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:116](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L116)
+Defined in: [src/Main/Functional/Video/VideoController.ts:116](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L116)
 
 The current video open request value.
 
@@ -59,7 +61,7 @@ The current video open request value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Video/VideoController/interfaces/VideoControllerHost/"><code>VideoControllerHost</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:82](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L82)
+Defined in: [src/Main/Functional/Video/VideoController.ts:82](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L82)
 
 Cross-feature capabilities.
 
@@ -71,7 +73,7 @@ Cross-feature capabilities.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/VideoPresentationState/"><code>VideoPresentationState</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:108](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L108)
+Defined in: [src/Main/Functional/Video/VideoController.ts:108](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L108)
 
 The internal video presentation value.
 
@@ -83,7 +85,7 @@ The internal video presentation value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:122](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L122)
+Defined in: [src/Main/Functional/Video/VideoController.ts:122](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L122)
 
 The last local video open request value.
 
@@ -135,7 +137,7 @@ The URL value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:79](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L79)
+Defined in: [src/Main/Functional/Video/VideoController.ts:79](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L79)
 
 Feature logger.
 
@@ -147,7 +149,7 @@ Feature logger.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:83](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L83)
+Defined in: [src/Main/Functional/Video/VideoController.ts:83](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L83)
 
 Renderer logging service.
 
@@ -159,7 +161,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoOpenRequest/"><code>VideoOpenRequest</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:119](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L119)
+Defined in: [src/Main/Functional/Video/VideoController.ts:119](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L119)
 
 The pending video open request value.
 
@@ -171,7 +173,7 @@ The pending video open request value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Video/VideoPlaybackRuntime/classes/VideoPlaybackRuntime/"><code>VideoPlaybackRuntime</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:99](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L99)
+Defined in: [src/Main/Functional/Video/VideoController.ts:99](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L99)
 
 Native playback owns decoding and recovery independently of window state.
 
@@ -183,7 +185,7 @@ Native playback owns decoding and recovery independently of window state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebContentsView</code></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:102](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L102)
+Defined in: [src/Main/Functional/Video/VideoController.ts:102](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L102)
 
 The retained internal Video renderer.
 
@@ -195,7 +197,7 @@ The retained internal Video renderer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;WebContentsView&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:105](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L105)
+Defined in: [src/Main/Functional/Video/VideoController.ts:105](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L105)
 
 The in-flight Video renderer load.
 
@@ -205,7 +207,7 @@ The in-flight Video renderer load.
 
 > **activateVideoOpenRequest**(`webContentsId`, `request`): `boolean`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:220](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L220)
+Defined in: [src/Main/Functional/Video/VideoController.ts:220](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L220)
 
 Performs the activate video open request operation.
 
@@ -257,7 +259,7 @@ The URL value.
 
 > **disposeVideoPlayback**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:557](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L557)
+Defined in: [src/Main/Functional/Video/VideoController.ts:557](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L557)
 
 Releases native playback even when detaching the retained renderer fails.
 
@@ -271,7 +273,7 @@ Releases native playback even when detaching the retained renderer fails.
 
 > **ensureVideoView**(): `Promise`\<`WebContentsView`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:343](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L343)
+Defined in: [src/Main/Functional/Video/VideoController.ts:343](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L343)
 
 Creates one persistent Video renderer without creating a native window.
 
@@ -285,7 +287,7 @@ Creates one persistent Video renderer without creating a native window.
 
 > **focusInternalVideoView**(): `void`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:437](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L437)
+Defined in: [src/Main/Functional/Video/VideoController.ts:437](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L437)
 
 Gives keyboard focus back to the persistent internal Video child.
 
@@ -299,7 +301,7 @@ Gives keyboard focus back to the persistent internal Video child.
 
 > `private` **getActiveVideoView**(): `WebContentsView` \| `undefined`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:420](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L420)
+Defined in: [src/Main/Functional/Video/VideoController.ts:420](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L420)
 
 A renderer may publish state only while the retained Video surface is active and alive.
 
@@ -313,7 +315,7 @@ A renderer may publish state only while the retained Video surface is active and
 
 > **getCurrentVideoOpenRequest**(): [`VideoOpenRequest`](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoOpenRequest/) \| `null`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:215](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L215)
+Defined in: [src/Main/Functional/Video/VideoController.ts:215](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L215)
 
 Returns the current video open request.
 
@@ -327,7 +329,7 @@ Returns the current video open request.
 
 > **getVideoPlaybackCapabilities**(): [`VideoPlaybackCapabilities`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoPlaybackCapabilities/)
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:210](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L210)
+Defined in: [src/Main/Functional/Video/VideoController.ts:210](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L210)
 
 Returns the video playback capabilities.
 
@@ -341,7 +343,7 @@ Returns the video playback capabilities.
 
 > **navigateVideoDirectory**(`direction`): `void`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:315](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L315)
+Defined in: [src/Main/Functional/Video/VideoController.ts:315](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L315)
 
 Routes physical browser commands to folders, never to video.html history.
 
@@ -361,7 +363,7 @@ Routes physical browser commands to folders, never to video.html history.
 
 > **notifyVideoPlaybackRendererReady**(`webContentsId`): `void`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:243](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L243)
+Defined in: [src/Main/Functional/Video/VideoController.ts:243](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L243)
 
 Records that a Video playback renderer completed initialization.
 
@@ -381,7 +383,7 @@ Records that a Video playback renderer completed initialization.
 
 > **prepareInternalVideoView**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:248](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L248)
+Defined in: [src/Main/Functional/Video/VideoController.ts:248](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L248)
 
 Warms the persistent Windows Video surface before its first activation.
 
@@ -395,7 +397,7 @@ Warms the persistent Windows Video surface before its first activation.
 
 > **presentInternalVideo**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:465](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L465)
+Defined in: [src/Main/Functional/Video/VideoController.ts:465](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L465)
 
 Presents the retained video renderer, consuming only an explicit pending request.
 
@@ -409,7 +411,7 @@ Presents the retained video renderer, consuming only an explicit pending request
 
 > **presentQueuedVideoOpenRequest**(): `boolean`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:283](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L283)
+Defined in: [src/Main/Functional/Video/VideoController.ts:283](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L283)
 
 Delivers a queued request to an already active Video view.
 
@@ -423,7 +425,7 @@ Delivers a queued request to an already active Video view.
 
 > **queueDroppedVideoFiles**(`value`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:131](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L131)
+Defined in: [src/Main/Functional/Video/VideoController.ts:131](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L131)
 
 Performs the queue dropped video files operation.
 
@@ -443,7 +445,7 @@ Performs the queue dropped video files operation.
 
 > **queueVideoOpenRequest**(`request`): `void`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:276](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L276)
+Defined in: [src/Main/Functional/Video/VideoController.ts:276](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L276)
 
 Performs the queue video open request operation.
 
@@ -463,7 +465,7 @@ Performs the queue video open request operation.
 
 > **recoverVideoAfterFailedUpdate**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:506](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L506)
+Defined in: [src/Main/Functional/Video/VideoController.ts:506](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L506)
 
 Rebuilds playback resources after a failed installer launch.
 
@@ -477,7 +479,7 @@ Rebuilds playback resources after a failed installer launch.
 
 > **recoverVideoPlaybackRenderer**(`webContentsId`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:238](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L238)
+Defined in: [src/Main/Functional/Video/VideoController.ts:238](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L238)
 
 Performs the recover video playback renderer operation.
 
@@ -497,7 +499,7 @@ Performs the recover video playback renderer operation.
 
 > **releaseVideoForUpdate**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:536](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L536)
+Defined in: [src/Main/Functional/Video/VideoController.ts:536](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L536)
 
 Releases the renderer before native teardown, retaining the current open request for recovery.
 
@@ -511,7 +513,7 @@ Releases the renderer before native teardown, retaining the current open request
 
 > **replaceVideoPlaybackView**(`video`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:258](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L258)
+Defined in: [src/Main/Functional/Video/VideoController.ts:258](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L258)
 
 Recreates the Video view with the software renderer.
 
@@ -531,7 +533,7 @@ Recreates the Video view with the software renderer.
 
 > **requireVideoView**(): `WebContentsView`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:428](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L428)
+Defined in: [src/Main/Functional/Video/VideoController.ts:428](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L428)
 
 Returns the retained Video view.
 
@@ -545,7 +547,7 @@ Returns the retained Video view.
 
 > **selectLocalVideo**(): `Promise`\<[`VideoOpenRequest`](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoOpenRequest/) \| `null`\>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:170](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L170)
+Defined in: [src/Main/Functional/Video/VideoController.ts:170](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L170)
 
 Selects the local video.
 
@@ -559,7 +561,7 @@ Selects the local video.
 
 > **setInternalVideoPresentation**(`webContentsId`, `value`): `boolean`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:296](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L296)
+Defined in: [src/Main/Functional/Video/VideoController.ts:296](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L296)
 
 Sets the internal video presentation.
 
@@ -583,7 +585,7 @@ Sets the internal video presentation.
 
 > **setInternalVideoSiteVisibility**(`video`, `visible`): `void`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:451](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L451)
+Defined in: [src/Main/Functional/Video/VideoController.ts:451](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L451)
 
 Shows the retained Video renderer within the Viewer window.
 
@@ -607,7 +609,7 @@ Shows the retained Video renderer within the Viewer window.
 
 > **stopVideoInitialization**(): `void`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:553](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L553)
+Defined in: [src/Main/Functional/Video/VideoController.ts:553](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L553)
 
 Cancels renderer initialization without changing the selected content.
 
@@ -621,7 +623,7 @@ Cancels renderer initialization without changing the selected content.
 
 > **syncVideoViewBounds**(): `void`
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:331](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Video/VideoController.ts#L331)
+Defined in: [src/Main/Functional/Video/VideoController.ts:331](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoController.ts#L331)
 
 Sizes the retained Video renderer in its current native host.
 

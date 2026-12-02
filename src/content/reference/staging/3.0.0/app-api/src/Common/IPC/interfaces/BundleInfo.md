@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/IPC.ts:398"
+description: "Describes the bundle info contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/IPC/interfaces/BundleInfo.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/IPC.ts:398](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L398)
+
 Describes the bundle info contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the bundle info contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:404](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L404)
+Defined in: [src/Common/IPC.ts:404](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L404)
 
 The description value.
 
@@ -31,7 +33,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:424](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L424)
+Defined in: [src/Common/IPC.ts:424](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L424)
 
 The error value.
 
@@ -43,7 +45,7 @@ The error value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:400](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L400)
+Defined in: [src/Common/IPC.ts:400](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L400)
 
 The ID value.
 
@@ -55,7 +57,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#unknown"><code>&quot;bundle&quot; | &quot;unknown&quot;</code></a></span>
 
-Defined in: [src/Common/IPC.ts:412](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L412)
+Defined in: [src/Common/IPC.ts:412](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L412)
 
 The kind value.
 
@@ -67,7 +69,7 @@ The kind value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:402](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L402)
+Defined in: [src/Common/IPC.ts:402](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L402)
 
 The name value.
 
@@ -79,7 +81,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:422](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L422)
+Defined in: [src/Common/IPC.ts:422](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L422)
 
 The permissions value.
 
@@ -91,7 +93,7 @@ The permissions value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:420](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L420)
+Defined in: [src/Common/IPC.ts:420](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L420)
 
 The plugin count value.
 
@@ -103,7 +105,7 @@ The plugin count value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:418](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L418)
+Defined in: [src/Common/IPC.ts:418](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L418)
 
 The provider count value.
 
@@ -115,7 +117,7 @@ The provider count value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleSource/"><code>BundleSource</code></a></span>
 
-Defined in: [src/Common/IPC.ts:414](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L414)
+Defined in: [src/Common/IPC.ts:414](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L414)
 
 The source value.
 
@@ -127,7 +129,7 @@ The source value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleStatus/"><code>BundleStatus</code></a></span>
 
-Defined in: [src/Common/IPC.ts:416](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L416)
+Defined in: [src/Common/IPC.ts:416](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L416)
 
 The status value.
 
@@ -139,7 +141,7 @@ The status value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:408](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L408)
+Defined in: [src/Common/IPC.ts:408](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L408)
 
 Whether the Bundle top-level manifest provides an update source.
 
@@ -151,7 +153,7 @@ Whether the Bundle top-level manifest provides an update source.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:410](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L410)
+Defined in: [src/Common/IPC.ts:410](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L410)
 
 #### Deprecated
 
@@ -165,6 +167,6 @@ Use updatable. Resolver-based updates do not expose a URL.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:406](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/IPC.ts#L406)
+Defined in: [src/Common/IPC.ts:406](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L406)
 
 The version value.

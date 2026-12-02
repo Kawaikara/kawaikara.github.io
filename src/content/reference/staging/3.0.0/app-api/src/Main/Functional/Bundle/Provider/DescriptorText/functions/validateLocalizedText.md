@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/DescriptorText.ts:13"
+description: "Validates the localized text."
 displayPath: "Main/Functional/Bundle/Provider/DescriptorText"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/DescriptorText/functions/validateLocalizedText.md"
 symbolKind: "Function"
 ---
 > **validateLocalizedText**(`value`, `label`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/DescriptorText.ts:13](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/DescriptorText.ts#L13)
+Defined in: [src/Main/Functional/Bundle/Provider/DescriptorText.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/DescriptorText.ts#L13)
 
 Validates the localized text.
 

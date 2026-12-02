@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Window/DetachableWindowSurface.ts:13"
+description: "App-owned renderer configuration, independent of its feature's IPC or state."
 displayPath: "Main/Functional/Window/DetachableWindowSurface"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Window/DetachableWindowSurface/interfaces/DetachableWindowSurfaceOptions.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L13)
+
 App-owned renderer configuration, independent of its feature's IPC or state.
 
 ## Properties
@@ -21,7 +23,7 @@ App-owned renderer configuration, independent of its feature's IPC or state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; string</code></a></span>
 
-Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:36](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/DetachableWindowSurface.ts#L36)
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L36)
 
 Resolves the current detached-window background at creation.
 
@@ -35,7 +37,7 @@ Resolves the current detached-window background at creation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:23](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/DetachableWindowSurface.ts#L23)
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L23)
 
 Absolute path to the app-owned renderer document.
 
@@ -47,7 +49,7 @@ Absolute path to the app-owned renderer document.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/DetachableWindowSurface.ts#L19)
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L19)
 
 Restores input to the screen underneath after an embedded close.
 
@@ -63,7 +65,7 @@ Restores input to the screen underneath after an embedded close.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(contents) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:40](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/DetachableWindowSurface.ts#L40)
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:40](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L40)
 
 Delegates native close requests to the feature's own confirmation policy.
 
@@ -85,7 +87,7 @@ Delegates native close requests to the feature's own confirmation policy.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(contents, detached) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:38](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/DetachableWindowSurface.ts#L38)
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L38)
 
 Updates the feature's renderer state before and after native reparenting.
 
@@ -111,7 +113,7 @@ Updates the feature's renderer state before and after native reparenting.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; BrowserWindow</code></span>
 
-Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/DetachableWindowSurface.ts#L17)
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L17)
 
 Main window that hosts the embedded surface.
 
@@ -127,7 +129,7 @@ Main window that hosts the embedded surface.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:21](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/DetachableWindowSurface.ts#L21)
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L21)
 
 Absolute path to the app-owned preload.
 
@@ -139,7 +141,7 @@ Absolute path to the app-owned preload.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:15](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/DetachableWindowSurface.ts#L15)
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L15)
 
 Retain the loaded shell while closed; the feature must suspend its UI through state updates.
 
@@ -151,7 +153,7 @@ Retain the loaded shell while closed; the feature must suspend its UI through st
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:25](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Window/DetachableWindowSurface.ts#L25)
+Defined in: [src/Main/Functional/Window/DetachableWindowSurface.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/DetachableWindowSurface.ts#L25)
 
 Initial and minimum detached sizes, clamped to the current display.
 

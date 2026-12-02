@@ -7,7 +7,7 @@ category: "APP Design · BundleAuthoring"
 description: "Build an installable .kawai Bundle using the public @kawaikara/site-api contract. You do not need to modify Kawaikara's application code."
 displayPath: "BundleAuthoring"
 section: "app-design"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "BundleAuthoring/README.md"
 symbolKind: "Guide"
 ---
@@ -21,6 +21,8 @@ symbolKind: "Guide"
 2. [Page scripts and settings](/docs/staging/3.0.0/app/BundleAuthoring/PageAndSettings/): execution boundaries, injection, settings and cleanup.
 3. [Plugins and playback](/docs/staging/3.0.0/app/BundleAuthoring/PluginsAndPlayback/): optional features, actions, TAB, Space and PiP.
 4. [Testing and release](/docs/staging/3.0.0/app/BundleAuthoring/TestingAndRelease/): debugging, validation, distribution and documentation publishing.
+
+5. [Provider and page lifecycle](/docs/staging/3.0.0/app/BundleAuthoring/Lifecycle/): call order, repeated hooks, failures and retirement.
 
 ## Choose the right extension unit
 

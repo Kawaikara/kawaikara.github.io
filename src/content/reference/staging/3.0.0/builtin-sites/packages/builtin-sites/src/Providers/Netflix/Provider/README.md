@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Netflix/Provider module."
 displayPath: "Providers/Netflix/Provider"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/Netflix/Provider/README.md"
 symbolKind: "Module"
 ---

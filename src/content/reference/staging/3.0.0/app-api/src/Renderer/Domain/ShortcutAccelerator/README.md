@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/Domain/ShortcutAccelerator module."
 displayPath: "Renderer/Domain/ShortcutAccelerator"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/Domain/ShortcutAccelerator/README.md"
 symbolKind: "Module"
 ---

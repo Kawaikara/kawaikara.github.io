@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Locale"
-description: "Defined in: packages/site-api/src/Locale.ts:17"
+description: "Describes the provider locale contract."
 displayPath: "Locale"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Locale/interfaces/ProviderLocale.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/Locale.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Locale.ts#L17)
+
 Describes the provider locale contract.
 
 ## Type Parameters
@@ -25,7 +27,7 @@ Describes the provider locale contract.
 
 > **resolve**(`locale`, `key`, `defaultLocale?`): `string`
 
-Defined in: [packages/site-api/src/Locale.ts:21](https://github.com/fabyday/kawaikara/blob/8d72d56/Locale.ts#L21)
+Defined in: [packages/site-api/src/Locale.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Locale.ts#L21)
 
 Resolves one message for page injection and other runtime behavior.
 
@@ -51,7 +53,7 @@ Resolves one message for page injection and other runtime behavior.
 
 > **text**(`key`): [`ProviderLocalizedText`](/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderLocalizedText/)
 
-Defined in: [packages/site-api/src/Locale.ts:19](https://github.com/fabyday/kawaikara/blob/8d72d56/Locale.ts#L19)
+Defined in: [packages/site-api/src/Locale.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Locale.ts#L19)
 
 Returns the locale map consumed by Provider presentation descriptors.
 

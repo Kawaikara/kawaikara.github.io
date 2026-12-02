@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/LogViewer/Hooks/useLogViewerState.ts:17"
+description: "Coordinates log viewer state behavior for this View."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogViewerState"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogViewerState/functions/useLogViewerState.md"
 symbolKind: "Function"
 ---
 > **useLogViewerState**(): `object`
 
-Defined in: [src/Renderer/View/LogViewer/Hooks/useLogViewerState.ts:17](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/LogViewer/Hooks/useLogViewerState.ts#L17)
+Defined in: [src/Renderer/View/LogViewer/Hooks/useLogViewerState.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Hooks/useLogViewerState.ts#L17)
 
 Coordinates log viewer state behavior for this View.
 

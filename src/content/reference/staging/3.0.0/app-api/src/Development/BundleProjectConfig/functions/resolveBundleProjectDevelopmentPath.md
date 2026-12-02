@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Development"
-description: "Defined in: src/Development/BundleProjectConfig.ts:115"
+description: "Resolves the bundle project development path."
 displayPath: "Development/BundleProjectConfig"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Development/BundleProjectConfig/functions/resolveBundleProjectDevelopmentPath.md"
 symbolKind: "Function"
 ---
 > **resolveBundleProjectDevelopmentPath**(`projectPath`, `outputDirectory?`): `string`
 
-Defined in: [src/Development/BundleProjectConfig.ts:115](https://github.com/fabyday/kawaikara/blob/8d72d56/Development/BundleProjectConfig.ts#L115)
+Defined in: [src/Development/BundleProjectConfig.ts:115](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Development/BundleProjectConfig.ts#L115)
 
 Resolves the bundle project development path.
 

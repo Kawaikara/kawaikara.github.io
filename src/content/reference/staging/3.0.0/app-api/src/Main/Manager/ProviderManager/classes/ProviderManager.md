@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Manager/ProviderManager.ts:82"
+description: "Registers Providers and manages their activation, context, and Plugins."
 displayPath: "Main/Manager/ProviderManager"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Manager/ProviderManager/classes/ProviderManager.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Manager/ProviderManager.ts:82](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L82)
+
 Registers Providers and manages their activation, context, and Plugins.
 
 ## Constructors
@@ -19,7 +21,7 @@ Registers Providers and manages their activation, context, and Plugins.
 
 > **new ProviderManager**(`createContext`, `getPreferences`, `getCurrentAddress`, `onTransition?`, `externalApps?`, `readExternalCookies?`): `ProviderManager`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:138](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L138)
+Defined in: [src/Main/Manager/ProviderManager.ts:138](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L138)
 
 Creates an empty registry and its serialized Provider activation coordinator.
 
@@ -80,7 +82,7 @@ The application owns this manager and requests disposal during shutdown.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteContext/"><code>SiteContext</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:1015](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L1015)
+Defined in: [src/Main/Manager/ProviderManager.ts:1015](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L1015)
 
 Whether the active context option is enabled.
 
@@ -90,7 +92,7 @@ Whether the active context option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredBundle/"><code>Map&lt;string, RegisteredBundle&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:88](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L88)
+Defined in: [src/Main/Manager/ProviderManager.ts:88](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L88)
 
 The bundles value.
 
@@ -102,7 +104,7 @@ The bundles value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/type-aliases/SiteContextFactory/"><code>SiteContextFactory</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:140](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L140)
+Defined in: [src/Main/Manager/ProviderManager.ts:140](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L140)
 
 Runtime-context factory invoked with the selected profile and permissions.
 
@@ -114,7 +116,7 @@ Runtime-context factory invoked with the selected profile and permissions.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>() =&gt; Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:122](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L122)
+Defined in: [src/Main/Manager/ProviderManager.ts:122](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L122)
 
 Revokes Provider authority and begins its captured login cancellation.
 
@@ -130,7 +132,7 @@ Revokes Provider authority and begins its captured login cancellation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLocaleContext/"><code>SiteLocaleContext</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:103](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L103)
+Defined in: [src/Main/Manager/ProviderManager.ts:103](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L103)
 
 The current locale value.
 
@@ -142,7 +144,7 @@ The current locale value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SitePagePipeline/"><code>SitePagePipeline</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:107](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L107)
+Defined in: [src/Main/Manager/ProviderManager.ts:107](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L107)
 
 The current page pipeline value.
 
@@ -154,7 +156,7 @@ The current page pipeline value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/Disposable/"><code>Disposable[]</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:111](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L111)
+Defined in: [src/Main/Manager/ProviderManager.ts:111](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L111)
 
 The current page policy disposables value.
 
@@ -166,7 +168,7 @@ The current page policy disposables value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Plugin/PluginRuntime/classes/PluginRuntime/"><code>PluginRuntime</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:97](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L97)
+Defined in: [src/Main/Manager/ProviderManager.ts:97](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L97)
 
 Plugin authority belongs to one Provider activation, never a global singleton.
 
@@ -178,7 +180,7 @@ Plugin authority belongs to one Provider activation, never a global singleton.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractProvider/"><code>AbstractProvider</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:95](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L95)
+Defined in: [src/Main/Manager/ProviderManager.ts:95](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L95)
 
 The current provider value.
 
@@ -190,7 +192,7 @@ The current provider value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderSettings/"><code>ProviderSettings</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:99](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L99)
+Defined in: [src/Main/Manager/ProviderManager.ts:99](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L99)
 
 Snapshot actually applied to the current instance, not the preference draft.
 
@@ -202,7 +204,7 @@ Snapshot actually applied to the current instance, not the preference draft.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/SiteRuntimeProfile/"><code>SiteRuntimeProfile</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:105](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L105)
+Defined in: [src/Main/Manager/ProviderManager.ts:105](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L105)
 
 The current runtime value.
 
@@ -214,7 +216,7 @@ The current runtime value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/Disposable/"><code>Disposable[]</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:109](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L109)
+Defined in: [src/Main/Manager/ProviderManager.ts:109](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L109)
 
 The current runtime disposables value.
 
@@ -226,7 +228,7 @@ The current runtime disposables value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:101](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L101)
+Defined in: [src/Main/Manager/ProviderManager.ts:101](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L101)
 
 The current site ID value.
 
@@ -238,7 +240,7 @@ The current site ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/DragDropManager/classes/DragDropManager/"><code>DragDropManager</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:84](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L84)
+Defined in: [src/Main/Manager/ProviderManager.ts:84](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L84)
 
 Drop discovery includes inactive Providers and follows Bundle ownership.
 
@@ -250,7 +252,7 @@ Drop discovery includes inactive Providers and follows Bundle ownership.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/ExternalAppManager/classes/ExternalAppManager/"><code>ExternalAppManager</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:150](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L150)
+Defined in: [src/Main/Manager/ProviderManager.ts:150](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L150)
 
 Narrow external-app facade supplied by application composition.
 
@@ -262,7 +264,7 @@ Narrow external-app facade supplied by application composition.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; string</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:144](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L144)
+Defined in: [src/Main/Manager/ProviderManager.ts:144](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L144)
 
 Reads the active document address for transition recovery.
 
@@ -278,7 +280,7 @@ Reads the active document address for transition recovery.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceState/"><code>() =&gt; PreferenceState</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:142](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L142)
+Defined in: [src/Main/Manager/ProviderManager.ts:142](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L142)
 
 Reads current preferences rather than capturing a stale startup snapshot.
 
@@ -294,7 +296,7 @@ Reads current preferences rather than capturing a stale startup snapshot.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(state) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:146](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L146)
+Defined in: [src/Main/Manager/ProviderManager.ts:146](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L146)
 
 Reports queued activation independently of captured outgoing teardown.
 
@@ -316,7 +318,7 @@ Reports queued activation independently of captured outgoing teardown.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/BrowserProfileInfo/"><code>Map&lt;string, BrowserProfileInfo&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:113](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L113)
+Defined in: [src/Main/Manager/ProviderManager.ts:113](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L113)
 
 The plugin browser profiles value.
 
@@ -328,7 +330,7 @@ The plugin browser profiles value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppCookie/"><code>(partition, url) =&gt; Promise&lt;readonly ExternalAppCookie[]&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:152](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L152)
+Defined in: [src/Main/Manager/ProviderManager.ts:152](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L152)
 
 Injected resource reader; native cookie/session implementation stays outside the manager.
 
@@ -354,7 +356,7 @@ Injected resource reader; native cookie/session implementation stays outside the
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;Promise&lt;void&gt;&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:120](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L120)
+Defined in: [src/Main/Manager/ProviderManager.ts:120](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L120)
 
 Outgoing cleanup tasks hold snapshots, never the successor's mutable fields.
 
@@ -366,7 +368,7 @@ Outgoing cleanup tasks hold snapshots, never the successor's mutable fields.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredRuntimePlugin/"><code>Map&lt;string, RegisteredRuntimePlugin&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:90](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L90)
+Defined in: [src/Main/Manager/ProviderManager.ts:90](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L90)
 
 The runtime plugins value.
 
@@ -378,7 +380,7 @@ The runtime plugins value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredProvider/"><code>Map&lt;string, RegisteredProvider&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:86](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L86)
+Defined in: [src/Main/Manager/ProviderManager.ts:86](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L86)
 
 The sites value.
 
@@ -390,7 +392,7 @@ The sites value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:118](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L118)
+Defined in: [src/Main/Manager/ProviderManager.ts:118](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L118)
 
 Serializes Provider teardown and activation across every caller.
 
@@ -402,7 +404,7 @@ Serializes Provider teardown and activation across every caller.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;() =&gt; void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:281](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L281)
+Defined in: [src/Main/Manager/ProviderManager.ts:281](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L281)
 
 Observers see committed registration changes, including temporary removal during replacement.
 
@@ -414,7 +416,7 @@ Observers see committed registration changes, including temporary removal during
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:291](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L291)
+Defined in: [src/Main/Manager/ProviderManager.ts:291](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L291)
 
 Replacement temporarily unregisters Providers; permission scopes are reconciled at commit.
 
@@ -424,7 +426,7 @@ Replacement temporarily unregisters Providers; permission scopes are reconciled 
 
 > `private` **activatePlugins**(`registration`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:870](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L870)
+Defined in: [src/Main/Manager/ProviderManager.ts:870](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L870)
 
 Performs the activate plugins operation.
 
@@ -444,7 +446,7 @@ Performs the activate plugins operation.
 
 > **allowNavigation**(`url`): `boolean`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:727](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L727)
+Defined in: [src/Main/Manager/ProviderManager.ts:727](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L727)
 
 Performs the allow navigation operation.
 
@@ -464,7 +466,7 @@ Performs the allow navigation operation.
 
 > **allowPictureInPicture**(`url`): `boolean`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:788](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L788)
+Defined in: [src/Main/Manager/ProviderManager.ts:788](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L788)
 
 Performs the allow picture in picture operation.
 
@@ -484,7 +486,7 @@ Performs the allow picture in picture operation.
 
 > **applyCurrentProviderSettings**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:581](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L581)
+Defined in: [src/Main/Manager/ProviderManager.ts:581](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L581)
 
 Applies saved settings to the activation that was current when this request began.
 
@@ -507,7 +509,7 @@ Provider and Plugin runtime. Errors propagate; this method does not persist the 
 
 > **beginWebExtensionUpdate**(): () => `void`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:293](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L293)
+Defined in: [src/Main/Manager/ProviderManager.ts:293](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L293)
 
 Defers grant pruning across a transactional Bundle replacement or its rollback.
 
@@ -521,7 +523,7 @@ Defers grant pruning across a transactional Bundle replacement or its rollback.
 
 > `private` **catalogContext**(): [`ProviderCatalogContext`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderCatalog/interfaces/ProviderCatalogContext/)
 
-Defined in: [src/Main/Manager/ProviderManager.ts:364](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L364)
+Defined in: [src/Main/Manager/ProviderManager.ts:364](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L364)
 
 Captures one consistent preference/runtime snapshot for a catalog projection.
 
@@ -535,7 +537,7 @@ Captures one consistent preference/runtime snapshot for a catalog projection.
 
 > **createPictureInPictureSubtitleController**(`session`): [`PictureInPictureSubtitleController`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureSubtitleController/) \| `Promise`\<[`PictureInPictureSubtitleController`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureSubtitleController/) \| `undefined`\> \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:807](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L807)
+Defined in: [src/Main/Manager/ProviderManager.ts:807](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L807)
 
 Resolve Provider behavior while preserving the existing page permission boundary.
 
@@ -555,7 +557,7 @@ Resolve Provider behavior while preserving the existing page permission boundary
 
 > `private` **currentProviderContext**(): [`SiteContext`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteContext/)
 
-Defined in: [src/Main/Manager/ProviderManager.ts:1018](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L1018)
+Defined in: [src/Main/Manager/ProviderManager.ts:1018](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L1018)
 
 Performs the current provider context operation.
 
@@ -569,7 +571,7 @@ Performs the current provider context operation.
 
 > `private` **currentProviderHasPermission**(`permission`): `boolean`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:845](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L845)
+Defined in: [src/Main/Manager/ProviderManager.ts:845](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L845)
 
 Performs the current provider has permission operation.
 
@@ -589,7 +591,7 @@ Performs the current provider has permission operation.
 
 > **dispose**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:855](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L855)
+Defined in: [src/Main/Manager/ProviderManager.ts:855](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L855)
 
 Releases the operation.
 
@@ -603,7 +605,7 @@ Releases the operation.
 
 > `private` **disposeCurrentPagePolicy**(): `void`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:985](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L985)
+Defined in: [src/Main/Manager/ProviderManager.ts:985](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L985)
 
 Releases the current page policy.
 
@@ -617,7 +619,7 @@ Releases the current page policy.
 
 > `private` **disposeCurrentRuntimeServices**(): `void`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:960](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L960)
+Defined in: [src/Main/Manager/ProviderManager.ts:960](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L960)
 
 Releases the current runtime services.
 
@@ -631,7 +633,7 @@ Releases the current runtime services.
 
 > `private` **drainRetiredSiteCleanups**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:946](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L946)
+Defined in: [src/Main/Manager/ProviderManager.ts:946](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L946)
 
 Shutdown, Bundle removal, and storage resets still require complete cleanup.
 
@@ -645,7 +647,7 @@ Shutdown, Bundle removal, and storage resets still require complete cleanup.
 
 > `private` **findBrowserProfile**(`id`, `preferences`): [`BrowserProfileInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BrowserProfileInfo/) \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:1007](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L1007)
+Defined in: [src/Main/Manager/ProviderManager.ts:1007](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L1007)
 
 Resolves a profile from the current registry.
 
@@ -669,7 +671,7 @@ Resolves a profile from the current registry.
 
 > **getActiveProviderId**(): `string` \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:400](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L400)
+Defined in: [src/Main/Manager/ProviderManager.ts:400](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L400)
 
 Current drop target for Local registrations; menu layers do not change it.
 
@@ -683,7 +685,7 @@ Current drop target for Local registrations; menu layers do not change it.
 
 > **getCurrentShortFormVideoDescriptor**(): [`ShortFormVideoDescriptor`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ShortFormVideoDescriptor/) \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:553](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L553)
+Defined in: [src/Main/Manager/ProviderManager.ts:553](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L553)
 
 Returns the current short form video descriptor.
 
@@ -697,7 +699,7 @@ Returns the current short form video descriptor.
 
 > **getCurrentShortFormVideoPublisher**(): `Promise`\<[`ShortFormVideoPublisher`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ShortFormVideoPublisher/) \| `undefined`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:561](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L561)
+Defined in: [src/Main/Manager/ProviderManager.ts:561](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L561)
 
 Returns the current short form video publisher.
 
@@ -711,7 +713,7 @@ Returns the current short form video publisher.
 
 > **getCurrentSiteId**(): `string` \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:548](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L548)
+Defined in: [src/Main/Manager/ProviderManager.ts:548](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L548)
 
 Returns the current site ID.
 
@@ -725,7 +727,7 @@ Returns the current site ID.
 
 > **getPictureInPictureContentOverlaySelectors**(): readonly `string`[]
 
-Defined in: [src/Main/Manager/ProviderManager.ts:798](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L798)
+Defined in: [src/Main/Manager/ProviderManager.ts:798](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L798)
 
 Returns the picture in picture content overlay selectors.
 
@@ -739,7 +741,7 @@ readonly `string`[]
 
 > `private` **getProviderSettings**(`providerId`): [`ProviderSettings`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderSettings/)
 
-Defined in: [src/Main/Manager/ProviderManager.ts:720](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L720)
+Defined in: [src/Main/Manager/ProviderManager.ts:720](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L720)
 
 Returns the provider settings.
 
@@ -759,7 +761,7 @@ Returns the provider settings.
 
 > **getTabNavigationPolicy**(`url`): `"menu"` \| `"controls"`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:757](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L757)
+Defined in: [src/Main/Manager/ProviderManager.ts:757](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L757)
 
 Reads the active Provider's route policy without letting old or faulty bundles break input.
 
@@ -779,7 +781,7 @@ Reads the active Provider's route policy without letting old or faulty bundles b
 
 > **handleAction**(`action`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:713](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L713)
+Defined in: [src/Main/Manager/ProviderManager.ts:713](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L713)
 
 Handles the action.
 
@@ -799,7 +801,7 @@ Handles the action.
 
 > **handleWebExtensionAction**(`providerId`, `request`): `Promise`\<`void` \| [`WebExtensionResult`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionResult/)\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:320](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L320)
+Defined in: [src/Main/Manager/ProviderManager.ts:320](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L320)
 
 Routes only a declared custom browser action to its registered desktop Provider.
 
@@ -823,7 +825,7 @@ Routes only a declared custom browser action to its registered desktop Provider.
 
 > **has**(`id`): `boolean`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:840](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L840)
+Defined in: [src/Main/Manager/ProviderManager.ts:840](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L840)
 
 Determines whether the unnamed declaration condition applies.
 
@@ -843,7 +845,7 @@ Determines whether the unnamed declaration condition applies.
 
 > `private` **installBrowserIdentity**(`context`, `metadata`): `void`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:951](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L951)
+Defined in: [src/Main/Manager/ProviderManager.ts:951](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L951)
 
 Retains the browser identity subscription for the current activation.
 
@@ -867,7 +869,7 @@ Retains the browser identity subscription for the current activation.
 
 > `private` **installPagePictureInPicturePolicy**(`context`, `metadata`): () => `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:973](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L973)
+Defined in: [src/Main/Manager/ProviderManager.ts:973](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L973)
 
 Replaces the activation-owned page policy and returns its refresh operation.
 
@@ -891,7 +893,7 @@ Replaces the activation-owned page policy and returns its refresh operation.
 
 > **isCurrentSite**(`id`): `boolean`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:395](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L395)
+Defined in: [src/Main/Manager/ProviderManager.ts:395](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L395)
 
 Determines whether the current site condition applies.
 
@@ -911,7 +913,7 @@ Determines whether the current site condition applies.
 
 > **listBrowserDataPartitions**(): `string`[]
 
-Defined in: [src/Main/Manager/ProviderManager.ts:669](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L669)
+Defined in: [src/Main/Manager/ProviderManager.ts:669](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L669)
 
 Lists known partitions without activating their Providers.
 
@@ -925,7 +927,7 @@ Lists known partitions without activating their Providers.
 
 > **listBundles**(): [`BundleRuntimeInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleRuntimeInfo/)[]
 
-Defined in: [src/Main/Manager/ProviderManager.ts:387](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L387)
+Defined in: [src/Main/Manager/ProviderManager.ts:387](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L387)
 
 Returns the Bundle settings catalog for the current committed registry.
 
@@ -947,7 +949,7 @@ Providers or persist settings; consumers must treat the result as read-only.
 
 > **listExternalAppProviders**(): `object`[]
 
-Defined in: [src/Main/Manager/ProviderManager.ts:310](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L310)
+Defined in: [src/Main/Manager/ProviderManager.ts:310](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L310)
 
 Lists current manifest-declared external app consumers for trusted settings.
 
@@ -959,7 +961,7 @@ Lists current manifest-declared external app consumers for trusted settings.
 
 > **listMenuItems**(): [`SiteMenuItem`](/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/)[]
 
-Defined in: [src/Main/Manager/ProviderManager.ts:359](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L359)
+Defined in: [src/Main/Manager/ProviderManager.ts:359](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L359)
 
 Projects the current registry into visible menu items.
 
@@ -973,7 +975,7 @@ Projects the current registry into visible menu items.
 
 > **listWebExtensionProviders**(): [`WebExtensionProvider`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/WebExtensionProvider/)[]
 
-Defined in: [src/Main/Manager/ProviderManager.ts:315](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L315)
+Defined in: [src/Main/Manager/ProviderManager.ts:315](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L315)
 
 Publishes static browser declarations without activating Providers.
 
@@ -987,7 +989,7 @@ Publishes static browser declarations without activating Providers.
 
 > **load**(`id`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:415](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L415)
+Defined in: [src/Main/Manager/ProviderManager.ts:415](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L415)
 
 Queues activation of a registered Provider behind earlier requested transitions.
 
@@ -1022,7 +1024,7 @@ loading/ready/failed states through the transition callback.
 
 > `private` **loadRegisteredSite**(`id`, `registration`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:460](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L460)
+Defined in: [src/Main/Manager/ProviderManager.ts:460](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L460)
 
 Activates the next Provider without waiting for captured outgoing async cleanup.
 
@@ -1046,7 +1048,7 @@ Activates the next Provider without waiting for captured outgoing async cleanup.
 
 > `private` **loadSite**(`id`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:420](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L420)
+Defined in: [src/Main/Manager/ProviderManager.ts:420](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L420)
 
 Loads one Provider while the site transition queue is held.
 
@@ -1066,7 +1068,7 @@ Loads one Provider while the site transition queue is held.
 
 > `private` **notifyWebExtensionChanges**(): `void`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:304](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L304)
+Defined in: [src/Main/Manager/ProviderManager.ts:304](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L304)
 
 Announces only the settled registry, preserving consent for selector-only updates.
 
@@ -1080,7 +1082,7 @@ Announces only the settled registry, preserving consent for selector-only update
 
 > **openUrl**(`id`, `url`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:532](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L532)
+Defined in: [src/Main/Manager/ProviderManager.ts:532](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L532)
 
 Activates a Provider and navigates it while holding the site transition queue.
 
@@ -1119,7 +1121,7 @@ Call resolveAddress() first when starting from untrusted user address input.
 
 > `private` **pluginsFor**(`providerId`): [`RegisteredRuntimePlugin`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredRuntimePlugin/)[]
 
-Defined in: [src/Main/Manager/ProviderManager.ts:880](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L880)
+Defined in: [src/Main/Manager/ProviderManager.ts:880](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L880)
 
 All attached Plugins use the same physical/declared scope resolution.
 
@@ -1139,7 +1141,7 @@ All attached Plugins use the same physical/declared scope resolution.
 
 > **refreshCurrentBrowserProfile**(): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:625](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L625)
+Defined in: [src/Main/Manager/ProviderManager.ts:625](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L625)
 
 Performs the refresh current browser profile operation.
 
@@ -1153,7 +1155,7 @@ Performs the refresh current browser profile operation.
 
 > **registerBundle**(`bundle`): `void`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:168](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L168)
+Defined in: [src/Main/Manager/ProviderManager.ts:168](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L168)
 
 Validates a loaded Bundle and commits its Provider, Plugin and profile registrations.
 
@@ -1186,7 +1188,7 @@ for install rollback rather than assuming subscriber errors roll back automatica
 
 > **requestDownload**(`providerId`, `url`): `Promise`\<[`ProviderDownloadDispatchResult`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderDownloads/interfaces/ProviderDownloadDispatchResult/)\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:343](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L343)
+Defined in: [src/Main/Manager/ProviderManager.ts:343](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L343)
 
 Dispatches a declared download to the Provider without activating or constructing it.
 
@@ -1220,7 +1222,7 @@ For missing declarations/services, mismatched hosts, or handler/transport failur
 
 > **resolveAddress**(`value`): [`ResolvedSiteAddress`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/ResolvedSiteAddress/) \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:740](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L740)
+Defined in: [src/Main/Manager/ProviderManager.ts:740](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L740)
 
 Resolves input against the hosts declared by all registered Providers.
 
@@ -1249,7 +1251,7 @@ nor activates the selected Provider.
 
 > `private` **resolveBrowserProfile**(`registration`): [`SiteRuntimeProfile`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/SiteRuntimeProfile/)
 
-Defined in: [src/Main/Manager/ProviderManager.ts:996](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L996)
+Defined in: [src/Main/Manager/ProviderManager.ts:996](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L996)
 
 Selects the runtime using current preferences and registered profiles.
 
@@ -1269,7 +1271,7 @@ Selects the runtime using current preferences and registered profiles.
 
 > **resolveBrowserProfileDataTarget**(`profileId`): [`BrowserDataTarget`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/BrowserDataTarget/) \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:637](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L637)
+Defined in: [src/Main/Manager/ProviderManager.ts:637](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L637)
 
 Resolves the browser profile data target.
 
@@ -1289,7 +1291,7 @@ Resolves the browser profile data target.
 
 > **resolveIsolatedSiteDataTarget**(`siteId`): [`BrowserDataTarget`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/BrowserDataTarget/) \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:654](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L654)
+Defined in: [src/Main/Manager/ProviderManager.ts:654](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L654)
 
 Resolves the isolated site data target.
 
@@ -1309,7 +1311,7 @@ Resolves the isolated site data target.
 
 > `private` **resolveLocales**(`registration`): [`SiteLocaleContext`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLocaleContext/)
 
-Defined in: [src/Main/Manager/ProviderManager.ts:1024](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L1024)
+Defined in: [src/Main/Manager/ProviderManager.ts:1024](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L1024)
 
 Resolves locale choices from the current preference and Bundle declarations.
 
@@ -1329,7 +1331,7 @@ Resolves locale choices from the current preference and Bundle declarations.
 
 > **resolveNewWindowPolicy**(`url`): [`NewWindowPolicy`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/NewWindowPolicy/)
 
-Defined in: [src/Main/Manager/ProviderManager.ts:707](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L707)
+Defined in: [src/Main/Manager/ProviderManager.ts:707](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L707)
 
 Resolves the new window policy.
 
@@ -1349,7 +1351,7 @@ Resolves the new window policy.
 
 > **resolveSpaceKeyAction**(`url`): (() => `Promise`\<`boolean`\>) \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:769](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L769)
+Defined in: [src/Main/Manager/ProviderManager.ts:769](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L769)
 
 Captures a Provider-owned playback action; retired Providers cannot execute queued commands.
 
@@ -1369,7 +1371,7 @@ Captures a Provider-owned playback action; retired Providers cannot execute queu
 
 > `private` **retireCurrent**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:893](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L893)
+Defined in: [src/Main/Manager/ProviderManager.ts:893](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L893)
 
 Releases app-owned policy authority immediately, then retires captured instances.
 
@@ -1383,7 +1385,7 @@ Releases app-owned policy authority immediately, then retires captured instances
 
 > **rollbackBundleRegistration**(`bundleId`): `void`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:207](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L207)
+Defined in: [src/Main/Manager/ProviderManager.ts:207](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L207)
 
 Removes one Bundle's registrations and recomposes settings on remaining Providers.
 
@@ -1411,7 +1413,7 @@ Call unregisterBundle() for normal removal or use it after a safe install rollba
 
 > `private` **runSiteTransition**\<`T`\>(`operation`): `Promise`\<`T`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:860](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L860)
+Defined in: [src/Main/Manager/ProviderManager.ts:860](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L860)
 
 Runs a site transition after every previously requested transition.
 
@@ -1437,7 +1439,7 @@ Runs a site transition after every previously requested transition.
 
 > **subscribeWebExtensions**(`listener`): () => `void`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:283](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L283)
+Defined in: [src/Main/Manager/ProviderManager.ts:283](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L283)
 
 Subscribes the external catalog without activating a Provider instance.
 
@@ -1457,7 +1459,7 @@ Subscribes the external catalog without activating a Provider instance.
 
 > **transformRequest**(`details`): [`SiteRequestRedirect`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteRequestRedirect/) \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:745](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L745)
+Defined in: [src/Main/Manager/ProviderManager.ts:745](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L745)
 
 Performs the transform request operation.
 
@@ -1477,7 +1479,7 @@ Performs the transform request operation.
 
 > **transformRequestHeaders**(`details`): [`SiteRequestHeaders`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SiteRequestHeaders/) \| `undefined`
 
-Defined in: [src/Main/Manager/ProviderManager.ts:821](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L821)
+Defined in: [src/Main/Manager/ProviderManager.ts:821](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L821)
 
 Performs the transform request headers operation.
 
@@ -1497,7 +1499,7 @@ Performs the transform request headers operation.
 
 > `private` **unloadCurrent**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:887](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L887)
+Defined in: [src/Main/Manager/ProviderManager.ts:887](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L887)
 
 Performs the unload current operation.
 
@@ -1511,7 +1513,7 @@ Performs the unload current operation.
 
 > **unregisterBundle**(`bundleId`): `Promise`\<\{ `activeSiteId?`: `string`; `activeUrl?`: `string`; \}\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:246](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L246)
+Defined in: [src/Main/Manager/ProviderManager.ts:246](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L246)
 
 Serializes Bundle removal with Provider transitions and outstanding retirement cleanup.
 
@@ -1542,7 +1544,7 @@ Cleanup failures reject the operation before registry removal completes.
 
 > **withPartitionSuspended**\<`T`\>(`partition`, `operation`): `Promise`\<`T`\>
 
-Defined in: [src/Main/Manager/ProviderManager.ts:687](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Manager/ProviderManager.ts#L687)
+Defined in: [src/Main/Manager/ProviderManager.ts:687](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ProviderManager.ts#L687)
 
 Runs a storage operation with any Provider using that partition temporarily unloaded.
 

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Update/UpdatePresentation.ts:18"
+description: "Returns the phase copy."
 displayPath: "Renderer/View/Update/UpdatePresentation"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Update/UpdatePresentation/functions/getPhaseCopy.md"
 symbolKind: "Function"
 ---
 > **getPhaseCopy**(`state`, `labels`): \{ `description`: `string`; `title`: `string`; \} \| \{ `description`: `undefined`; `title`: `string`; \}
 
-Defined in: [src/Renderer/View/Update/UpdatePresentation.ts:18](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Update/UpdatePresentation.ts#L18)
+Defined in: [src/Renderer/View/Update/UpdatePresentation.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/UpdatePresentation.ts#L18)
 
 Returns the phase copy.
 

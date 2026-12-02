@@ -4,15 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Provider"
-description: "Defined in: packages/site-api/src/Provider.ts:369"
+description: "Defines the site request headers type."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Provider/type-aliases/SiteRequestHeaders.md"
 symbolKind: "Type Alias"
 ---
 > **SiteRequestHeaders** = `Record`\<`string`, `string`\>
 
-Defined in: [packages/site-api/src/Provider.ts:369](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L369)
+Defined in: [packages/site-api/src/Provider.ts:372](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L372)
 
 Defines the site request headers type.

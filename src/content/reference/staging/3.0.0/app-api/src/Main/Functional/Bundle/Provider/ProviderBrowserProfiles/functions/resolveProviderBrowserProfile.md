@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:96"
+description: "Selects the storage runtime for a Provider using the current profile assignment."
 displayPath: "Main/Functional/Bundle/Provider/ProviderBrowserProfiles"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/resolveProviderBrowserProfile.md"
 symbolKind: "Function"
 ---
 > **resolveProviderBrowserProfile**(`registration`, `preferences`, `profiles`): [`SiteRuntimeProfile`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/SiteRuntimeProfile/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:96](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts#L96)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:96](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts#L96)
 
 Selects the storage runtime for a Provider using the current profile assignment.
 

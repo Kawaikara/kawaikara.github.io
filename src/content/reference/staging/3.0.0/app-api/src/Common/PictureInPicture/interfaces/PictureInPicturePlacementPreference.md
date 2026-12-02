@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/PictureInPicture.ts:140"
+description: "Describes the picture in picture placement preference contract."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/PictureInPicture/interfaces/PictureInPicturePlacementPreference.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Common/PictureInPicture.ts:140](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L140)
+
 Describes the picture in picture placement preference contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the picture in picture placement preference contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/PictureInPicture.ts:148](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/PictureInPicture.ts#L148)
+Defined in: [src/Common/PictureInPicture.ts:148](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L148)
 
 Whether a completed drag springs to the corner of its current quadrant.
 
@@ -31,7 +33,7 @@ Whether a completed drag springs to the corner of its current quadrant.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureLastPlacement/"><code>PictureInPictureLastPlacement</code></a></span>
 
-Defined in: [src/Common/PictureInPicture.ts:146](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/PictureInPicture.ts#L146)
+Defined in: [src/Common/PictureInPicture.ts:146](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L146)
 
 The last placement value.
 
@@ -43,7 +45,7 @@ The last placement value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureMonitorPreference/"><code>PictureInPictureMonitorPreference</code></a></span>
 
-Defined in: [src/Common/PictureInPicture.ts:144](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/PictureInPicture.ts#L144)
+Defined in: [src/Common/PictureInPicture.ts:144](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L144)
 
 The monitor value.
 
@@ -55,6 +57,6 @@ The monitor value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;top-left&quot; | &quot;top-right&quot; | &quot;bottom-left&quot; | &quot;bottom-right&quot; | &quot;last&quot;</code></span>
 
-Defined in: [src/Common/PictureInPicture.ts:142](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/PictureInPicture.ts#L142)
+Defined in: [src/Common/PictureInPicture.ts:142](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L142)
 
 The position value.

@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Bundles/ProviderItemListSetting.tsx:8"
+description: "Performs the provider item list setting operation."
 displayPath: "Renderer/View/Preference/Bundles/ProviderItemListSetting"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Bundles/ProviderItemListSetting/functions/ProviderItemListSetting.md"
 symbolKind: "Function"
 ---
 > **ProviderItemListSetting**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Bundles/ProviderItemListSetting.tsx:8](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Bundles/ProviderItemListSetting.tsx#L8)
+Defined in: [src/Renderer/View/Preference/Bundles/ProviderItemListSetting.tsx:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Bundles/ProviderItemListSetting.tsx#L8)
 
 Performs the provider item list setting operation.
 

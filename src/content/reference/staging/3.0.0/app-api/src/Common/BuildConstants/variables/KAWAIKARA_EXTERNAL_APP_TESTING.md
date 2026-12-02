@@ -4,15 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Common"
-description: "Defined in: src/Common/BuildConstants.d.ts:11"
+description: "External-app test transport and local fixtures; compiled out of Stable."
 displayPath: "Common/BuildConstants"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Common/BuildConstants/variables/KAWAIKARA_EXTERNAL_APP_TESTING.md"
 symbolKind: "Variable"
 ---
 > `const` **\_\_KAWAIKARA\_EXTERNAL\_APP\_TESTING\_\_**: `boolean`
 
-Defined in: [src/Common/BuildConstants.d.ts:11](https://github.com/fabyday/kawaikara/blob/8d72d56/Common/BuildConstants.d.ts#L11)
+Defined in: [src/Common/BuildConstants.d.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/BuildConstants.d.ts#L11)
 
 External-app test transport and local fixtures; compiled out of Stable.

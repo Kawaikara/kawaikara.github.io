@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Video/Browser/LocationSection.tsx:4"
+description: "Performs the location section operation."
 displayPath: "Renderer/View/Video/Browser/LocationSection"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Video/Browser/LocationSection/functions/LocationSection.md"
 symbolKind: "Function"
 ---
 > **LocationSection**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Video/Browser/LocationSection.tsx:4](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Video/Browser/LocationSection.tsx#L4)
+Defined in: [src/Renderer/View/Video/Browser/LocationSection.tsx:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/LocationSection.tsx#L4)
 
 Performs the location section operation.
 

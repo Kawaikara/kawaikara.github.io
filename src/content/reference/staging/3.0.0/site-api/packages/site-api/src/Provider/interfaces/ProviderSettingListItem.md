@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Provider"
-description: "Defined in: packages/site-api/src/Provider.ts:106"
+description: "Describes the provider setting list item contract."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/Provider/interfaces/ProviderSettingListItem.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/Provider.ts:106](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L106)
+
 Describes the provider setting list item contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the provider setting list item contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:112](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L112)
+Defined in: [packages/site-api/src/Provider.ts:112](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L112)
 
 The description value.
 
@@ -31,7 +33,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:108](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L108)
+Defined in: [packages/site-api/src/Provider.ts:108](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L108)
 
 The ID value.
 
@@ -43,7 +45,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:114](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L114)
+Defined in: [packages/site-api/src/Provider.ts:114](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L114)
 
 The image URL value.
 
@@ -55,6 +57,6 @@ The image URL value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:110](https://github.com/fabyday/kawaikara/blob/8d72d56/Provider.ts#L110)
+Defined in: [packages/site-api/src/Provider.ts:110](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L110)
 
 The label value.

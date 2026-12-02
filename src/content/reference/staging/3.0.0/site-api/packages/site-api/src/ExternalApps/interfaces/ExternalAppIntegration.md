@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · ExternalApps"
-description: "Defined in: packages/site-api/src/ExternalApps.ts:129"
+description: "Provider-owned adapter for an external application's protocol. The host supplies discovery, native launch, callbacks and resource permissions. Only code shipped in the loaded Bundle implements this contract; manifests never supply executable code."
 displayPath: "ExternalApps"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/ExternalApps/interfaces/ExternalAppIntegration.md"
 symbolKind: "Interface"
 ---
+Defined in: [packages/site-api/src/ExternalApps.ts:129](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L129)
+
 Provider-owned adapter for an external application's protocol.
 The host supplies discovery, native launch, callbacks and resource permissions.
 Only code shipped in the loaded Bundle implements this contract; manifests never supply executable code.
@@ -23,7 +25,7 @@ Only code shipped in the loaded Bundle implements this contract; manifests never
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/ExternalApps/interfaces/ExternalAppDescriptor/"><code>ExternalAppDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/ExternalApps.ts:131](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L131)
+Defined in: [packages/site-api/src/ExternalApps.ts:131](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L131)
 
 Application-owned identity, actions and permission requirements.
 
@@ -33,7 +35,7 @@ Application-owned identity, actions and permission requirements.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/ExternalApps.ts:133](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L133)
+Defined in: [packages/site-api/src/ExternalApps.ts:133](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L133)
 
 Registered custom URL scheme; http, file and other general-purpose schemes are forbidden.
 
@@ -43,7 +45,7 @@ Registered custom URL scheme; http, file and other general-purpose schemes are f
 
 > **createLaunchUrl**(`request`, `context`): `string`
 
-Defined in: [packages/site-api/src/ExternalApps.ts:141](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L141)
+Defined in: [packages/site-api/src/ExternalApps.ts:141](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L141)
 
 Serializes an app-specific request using only scoped host resources.
 
@@ -77,7 +79,7 @@ Invalid app-specific parameters or denied host access.
 
 > `optional` **onEvent**(`value`, `requestId`): `boolean`
 
-Defined in: [packages/site-api/src/ExternalApps.ts:152](https://github.com/fabyday/kawaikara/blob/8d72d56/ExternalApps.ts#L152)
+Defined in: [packages/site-api/src/ExternalApps.ts:152](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L152)
 
 Validates authenticated app-specific events; the host does not interpret their payload.
 

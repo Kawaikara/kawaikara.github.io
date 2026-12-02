@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Runtime module."
 displayPath: "Main/Platform/Runtime"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/Runtime/README.md"
 symbolKind: "Module"
 ---

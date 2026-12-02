@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Functional/Logging/LogTransport.ts:72"
+description: "Returns a logger registered for an application class or call location."
 displayPath: "Main/Functional/Logging/LogTransport"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Functional/Logging/LogTransport/functions/createScopedLogger.md"
 symbolKind: "Function"
 ---
 > **createScopedLogger**(`source`, `location?`): `LogFunctions`
 
-Defined in: [src/Main/Functional/Logging/LogTransport.ts:72](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Functional/Logging/LogTransport.ts#L72)
+Defined in: [src/Main/Functional/Logging/LogTransport.ts:72](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogTransport.ts#L72)
 
 Returns a logger registered for an application class or call location.
 

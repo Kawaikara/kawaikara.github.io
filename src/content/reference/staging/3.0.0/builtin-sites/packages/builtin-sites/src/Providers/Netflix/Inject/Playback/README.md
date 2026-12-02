@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Netflix/Inject/Playback module."
 displayPath: "Providers/Netflix/Inject/Playback"
 section: "builtin-sites"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/builtin-sites/src/Providers/Netflix/Inject/Playback/README.md"
 symbolKind: "Module"
 ---

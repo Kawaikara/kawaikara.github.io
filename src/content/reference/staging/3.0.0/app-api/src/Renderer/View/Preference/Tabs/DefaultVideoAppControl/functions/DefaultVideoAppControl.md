@@ -4,16 +4,16 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx:6"
+description: "A platform capability-driven row; association ownership and consent stay outside Renderer."
 displayPath: "Renderer/View/Preference/Tabs/DefaultVideoAppControl"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Tabs/DefaultVideoAppControl/functions/DefaultVideoAppControl.md"
 symbolKind: "Function"
 ---
 > **DefaultVideoAppControl**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx:6](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx#L6)
+Defined in: [src/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx#L6)
 
 A platform capability-driven row; association ownership and consent stay outside Renderer.
 

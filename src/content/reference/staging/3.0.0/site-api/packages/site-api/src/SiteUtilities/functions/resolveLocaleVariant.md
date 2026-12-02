@@ -4,18 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · SiteUtilities"
-description: "Defined in: packages/site-api/src/SiteUtilities.ts:113"
+description: "Select the ko or ja variant from the locale’s case-insensitive language subtag, accepting hyphen and underscore separators. Missing variants and all other languages use default. Values are returned by reference, not copied."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "packages/site-api/src/SiteUtilities/functions/resolveLocaleVariant.md"
 symbolKind: "Function"
 ---
 > **resolveLocaleVariant**\<`T`\>(`locale`, `variants`): `T`
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:113](https://github.com/fabyday/kawaikara/blob/8d72d56/SiteUtilities.ts#L113)
+Defined in: [packages/site-api/src/SiteUtilities.ts:138](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteUtilities.ts#L138)
 
-Resolves the locale variant.
+Select the ko or ja variant from the locale’s case-insensitive language subtag,
+accepting hyphen and underscore separators. Missing variants and all other
+languages use default. Values are returned by reference, not copied.
 
 ## Type Parameters
 

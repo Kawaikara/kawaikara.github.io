@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Main"
-description: "Defined in: src/Main/Platform/FullscreenMonitor.ts:26"
+description: "No-op implementation for platforms whose native window policy handles fullscreen."
 displayPath: "Main/Platform/FullscreenMonitor"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Main/Platform/FullscreenMonitor/classes/UnsupportedExternalFullscreenMonitor.md"
 symbolKind: "Class"
 ---
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L26)
+
 No-op implementation for platforms whose native window policy handles fullscreen.
 
 ## Implements
@@ -35,7 +37,7 @@ No-op implementation for platforms whose native window policy handles fullscreen
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>false</code></span>
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:30](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/FullscreenMonitor.ts#L30)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L30)
 
 Whether this platform requires explicit external fullscreen monitoring.
 
@@ -49,7 +51,7 @@ Whether this platform requires explicit external fullscreen monitoring.
 
 > **getYieldTarget**(`_applicationWindow`): `string` \| `undefined`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:53](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/FullscreenMonitor.ts#L53)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:53](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L53)
 
 Native platform window policy needs no explicit restacking anchor.
 
@@ -71,7 +73,7 @@ Native platform window policy needs no explicit restacking anchor.
 
 > **isAlwaysOnTopApplied**(`_applicationWindow`): `boolean` \| `undefined`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:46](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/FullscreenMonitor.ts#L46)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:46](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L46)
 
 Returns no platform state when explicit monitoring is unsupported.
 
@@ -95,7 +97,7 @@ Returns no platform state when explicit monitoring is unsupported.
 
 > **refresh**(`_applicationWindow`): `boolean`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:41](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/FullscreenMonitor.ts#L41)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L41)
 
 Re-evaluates and returns the current state.
 
@@ -119,7 +121,7 @@ Re-evaluates and returns the current state.
 
 > **start**(`_applicationWindow`, `_onChanged`): `boolean`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:33](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/FullscreenMonitor.ts#L33)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L33)
 
 Starts monitoring and returns the current state.
 
@@ -147,7 +149,7 @@ Starts monitoring and returns the current state.
 
 > **stop**(): `void`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:58](https://github.com/fabyday/kawaikara/blob/8d72d56/Main/Platform/FullscreenMonitor.ts#L58)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:58](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L58)
 
 Stops monitoring and releases native resources.
 

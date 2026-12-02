@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/Types.ts:60"
+description: "Describes the preference action policy contract."
 displayPath: "Renderer/View/Preference/Types"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/Types/interfaces/PreferenceActionPolicy.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/Preference/Types.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L60)
+
 Describes the preference action policy contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the preference action policy contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Renderer/View/Preference/Types/type-aliases/PreferenceActionCompletion/"><code>PreferenceActionCompletion</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:64](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L64)
+Defined in: [src/Renderer/View/Preference/Types.ts:64](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L64)
 
 The completion value.
 
@@ -31,6 +33,6 @@ The completion value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Renderer/View/Preference/Types/type-aliases/PreferenceActionSavePolicy/"><code>PreferenceActionSavePolicy</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:62](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/Types.ts#L62)
+Defined in: [src/Renderer/View/Preference/Types.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L62)
 
 The save value.

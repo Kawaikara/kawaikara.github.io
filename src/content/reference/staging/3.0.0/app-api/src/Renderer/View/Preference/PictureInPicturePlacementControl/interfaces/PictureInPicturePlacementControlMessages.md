@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Source API · Renderer"
-description: "Defined in: src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:10"
+description: "Describes the picture in picture placement control messages contract."
 displayPath: "Renderer/View/Preference/PictureInPicturePlacementControl"
 section: "app-api"
-sourceRef: "8d72d56"
+sourceRef: "5170c4d"
 sourcePath: "src/Renderer/View/Preference/PictureInPicturePlacementControl/interfaces/PictureInPicturePlacementControlMessages.md"
 symbolKind: "Interface"
 ---
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L10)
+
 Describes the picture in picture placement control messages contract.
 
 ## Properties
@@ -21,7 +23,7 @@ Describes the picture in picture placement control messages contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:38](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L38)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L38)
 
 The automatic alignment toggle label.
 
@@ -31,7 +33,7 @@ The automatic alignment toggle label.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:40](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L40)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:40](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L40)
 
 Explains snapping after a drag.
 
@@ -43,7 +45,7 @@ Explains snapping after a drag.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:12](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L12)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L12)
 
 The bottom left value.
 
@@ -55,7 +57,7 @@ The bottom left value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:14](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L14)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L14)
 
 The bottom right value.
 
@@ -67,7 +69,7 @@ The bottom right value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:16](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L16)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L16)
 
 The current display value.
 
@@ -79,7 +81,7 @@ The current display value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:18](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L18)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L18)
 
 The display value.
 
@@ -91,7 +93,7 @@ The display value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:20](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L20)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L20)
 
 The last display value.
 
@@ -103,7 +105,7 @@ The last display value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:22](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L22)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L22)
 
 The last position value.
 
@@ -115,7 +117,7 @@ The last position value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:24](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L24)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L24)
 
 The monitor value.
 
@@ -127,7 +129,7 @@ The monitor value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:26](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L26)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L26)
 
 The monitor description value.
 
@@ -139,7 +141,7 @@ The monitor description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:28](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L28)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L28)
 
 The position value.
 
@@ -151,7 +153,7 @@ The position value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:30](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L30)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L30)
 
 The position description value.
 
@@ -163,7 +165,7 @@ The position description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:32](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L32)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L32)
 
 The primary value.
 
@@ -175,7 +177,7 @@ The primary value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:34](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L34)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:34](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L34)
 
 The top left value.
 
@@ -187,6 +189,6 @@ The top left value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:36](https://github.com/fabyday/kawaikara/blob/8d72d56/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L36)
+Defined in: [src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPicturePlacementControl.tsx#L36)
 
 The top right value.
