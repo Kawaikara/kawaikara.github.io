@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/DependencyInjection/ManagerContainer/InternalDeclarations module."
 displayPath: "Main/DependencyInjection/ManagerContainer/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/DependencyInjection/ManagerContainer/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

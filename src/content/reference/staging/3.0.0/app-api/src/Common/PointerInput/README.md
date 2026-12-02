@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/PointerInput module."
 displayPath: "Common/PointerInput"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/PointerInput/README.md"
 symbolKind: "Module"
 ---

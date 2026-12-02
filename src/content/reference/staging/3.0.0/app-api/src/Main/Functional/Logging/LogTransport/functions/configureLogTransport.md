@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Applies the environment override before the user-configured file logging threshold."
 displayPath: "Main/Functional/Logging/LogTransport"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogTransport/functions/configureLogTransport.md"
 symbolKind: "Function"
 ---
 > **configureLogTransport**(`level`): `void`
 
-Defined in: [src/Main/Functional/Logging/LogTransport.ts:100](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogTransport.ts#L100)
+Defined in: [src/Main/Functional/Logging/LogTransport.ts:100](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogTransport.ts#L100)
 
 Applies the environment override before the user-configured file logging threshold.
 

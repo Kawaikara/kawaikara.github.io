@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Creates the ordered site groups."
 displayPath: "Renderer/Domain/MenuOrder"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/Domain/MenuOrder/functions/createOrderedSiteGroups.md"
 symbolKind: "Function"
 ---
 > **createOrderedSiteGroups**(`sites`, `preferences?`): [`SiteMenuGroup`](/api/staging/3.0.0/app/Renderer/Domain/MenuOrder/type-aliases/SiteMenuGroup/)[]
 
-Defined in: [src/Renderer/Domain/MenuOrder.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Domain/MenuOrder.ts#L11)
+Defined in: [src/Renderer/Domain/MenuOrder.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Domain/MenuOrder.ts#L11)
 
 Creates the ordered site groups.
 

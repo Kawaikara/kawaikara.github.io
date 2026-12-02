@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates address navigation behavior for this View."
 displayPath: "Renderer/View/Menu/Hooks/useAddressNavigation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Menu/Hooks/useAddressNavigation/functions/useAddressNavigation.md"
 symbolKind: "Function"
 ---
 > **useAddressNavigation**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Menu/Hooks/useAddressNavigation.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/Hooks/useAddressNavigation.ts#L26)
+Defined in: [src/Renderer/View/Menu/Hooks/useAddressNavigation.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/Hooks/useAddressNavigation.ts#L26)
 
 Coordinates address navigation behavior for this View.
 

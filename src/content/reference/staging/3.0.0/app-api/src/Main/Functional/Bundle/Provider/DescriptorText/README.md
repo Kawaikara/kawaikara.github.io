@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Bundle/Provider/DescriptorText module."
 displayPath: "Main/Functional/Bundle/Provider/DescriptorText"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Provider/DescriptorText/README.md"
 symbolKind: "Module"
 ---

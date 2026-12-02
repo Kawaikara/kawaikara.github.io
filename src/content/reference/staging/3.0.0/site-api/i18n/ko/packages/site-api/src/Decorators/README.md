@@ -7,7 +7,7 @@ category: "Site API · Decorators"
 description: "Declarations and symbol index for the Decorators module."
 displayPath: "Decorators"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Decorators/README.md"
 symbolKind: "Module"
 ---

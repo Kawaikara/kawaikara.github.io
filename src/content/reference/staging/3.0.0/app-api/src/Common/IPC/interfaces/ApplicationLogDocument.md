@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes an application log document."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/IPC/interfaces/ApplicationLogDocument.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:1123](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1123)
+Defined in: [src/Common/IPC.ts:1123](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L1123)
 
 Describes an application log document.
 
@@ -23,7 +23,7 @@ Describes an application log document.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogEntry/"><code>readonly ApplicationLogEntry[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1129](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1129)
+Defined in: [src/Common/IPC.ts:1129](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L1129)
 
 The parsed entries value.
 
@@ -33,7 +33,7 @@ The parsed entries value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileSummary/"><code>ApplicationLogFileSummary</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1125](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1125)
+Defined in: [src/Common/IPC.ts:1125](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L1125)
 
 The source file summary value.
 
@@ -45,7 +45,7 @@ The source file summary value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogMetadata/"><code>ApplicationLogMetadata</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1127](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1127)
+Defined in: [src/Common/IPC.ts:1127](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L1127)
 
 The validated Kawaikara metadata header, when present.
 
@@ -57,6 +57,6 @@ The validated Kawaikara metadata header, when present.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:1131](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L1131)
+Defined in: [src/Common/IPC.ts:1131](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L1131)
 
 Whether older entries were omitted to keep rendering responsive.

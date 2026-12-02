@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the picture in picture last placement contract."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/PictureInPicture/interfaces/PictureInPictureLastPlacement.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/PictureInPicture.ts:126](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L126)
+Defined in: [src/Common/PictureInPicture.ts:126](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L126)
 
 Describes the picture in picture last placement contract.
 
@@ -23,7 +23,7 @@ Describes the picture in picture last placement contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/PictureInPicture.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L128)
+Defined in: [src/Common/PictureInPicture.ts:128](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L128)
 
 The display ID value.
 
@@ -33,7 +33,7 @@ The display ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/PictureInPicture.ts:134](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L134)
+Defined in: [src/Common/PictureInPicture.ts:134](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L134)
 
 Exact DIP coordinates for same-monitor restoration; absent in older preferences.
 
@@ -45,7 +45,7 @@ Exact DIP coordinates for same-monitor restoration; absent in older preferences.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/PictureInPicture.ts:130](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L130)
+Defined in: [src/Common/PictureInPicture.ts:130](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L130)
 
 The x ratio value.
 
@@ -57,7 +57,7 @@ The x ratio value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/PictureInPicture.ts:136](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L136)
+Defined in: [src/Common/PictureInPicture.ts:136](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L136)
 
 Exact vertical DIP coordinate.
 
@@ -69,6 +69,6 @@ Exact vertical DIP coordinate.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/PictureInPicture.ts:132](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L132)
+Defined in: [src/Common/PictureInPicture.ts:132](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L132)
 
 The y ratio value.

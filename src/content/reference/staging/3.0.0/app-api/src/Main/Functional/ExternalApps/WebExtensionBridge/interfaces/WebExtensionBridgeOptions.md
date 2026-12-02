@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Desktop dependencies, kept separate from the transport for tests and reuse."
 displayPath: "Main/Functional/ExternalApps/WebExtensionBridge"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/WebExtensionBridge/interfaces/WebExtensionBridgeOptions.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:61](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L61)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:61](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L61)
 
 Desktop dependencies, kept separate from the transport for tests and reuse.
 
@@ -23,7 +23,7 @@ Desktop dependencies, kept separate from the transport for tests and reuse.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:73](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L73)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:73](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L73)
 
 Authenticated instance details; never exposed by public discovery.
 
@@ -81,7 +81,7 @@ The version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:65](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L65)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L65)
 
 Whether the development option is enabled.
 
@@ -93,7 +93,7 @@ Whether the development option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string | null</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:71](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L71)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:71](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L71)
 
 Null when this runtime cannot be launched by the OS (unpackaged macOS/Linux).
 
@@ -105,7 +105,7 @@ Null when this runtime cannot be launched by the OS (unpackaged macOS/Linux).
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:63](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L63)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:63](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L63)
 
 Credential file inside the current desktop profile.
 
@@ -115,7 +115,7 @@ Credential file inside the current desktop profile.
 
 > **confirm**(`detail`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:99](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L99)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:99](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L99)
 
 Confirms pairing or a scoped permission request in trusted desktop UI.
 
@@ -135,7 +135,7 @@ Confirms pairing or a scoped permission request in trusted desktop UI.
 
 > **execute**(`providerId`, `action`, `url`, `settings`): `Promise`\<`void` \| [`WebExtensionResult`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/WebExtensionResult/)\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:92](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L92)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:92](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L92)
 
 Performs the desktop operation after current authorization is checked.
 
@@ -167,7 +167,7 @@ Performs the desktop operation after current authorization is checked.
 
 > `optional` **focus**(): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:88](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L88)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:88](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L88)
 
 Focuses the authenticated running app without an OS protocol round trip.
 
@@ -181,7 +181,7 @@ Focuses the authenticated running app without an OS protocol round trip.
 
 > `optional` **pageImage**(): `Promise`\<`Buffer`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:69](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L69)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:69](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L69)
 
 Performs the page image operation.
 
@@ -195,7 +195,7 @@ Performs the page image operation.
 
 > `optional` **pageLabels**(): [`ConnectionPageLabels`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ConnectionPage/interfaces/ConnectionPageLabels/)
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:67](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L67)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:67](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L67)
 
 Performs the page labels operation.
 
@@ -209,7 +209,7 @@ Performs the page labels operation.
 
 > **providers**(): [`WebExtensionProvider`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/WebExtensionProvider/)[]
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:90](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L90)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:90](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L90)
 
 Reads all currently installed Provider declarations.
 

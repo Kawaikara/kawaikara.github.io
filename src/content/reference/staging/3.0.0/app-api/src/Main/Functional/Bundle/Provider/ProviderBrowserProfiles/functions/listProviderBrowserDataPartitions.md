@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Enumerates known storage partitions for browser-data operations."
 displayPath: "Main/Functional/Bundle/Provider/ProviderBrowserProfiles"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/listProviderBrowserDataPartitions.md"
 symbolKind: "Function"
 ---
 > **listProviderBrowserDataPartitions**(`providers`, `preferences`, `profiles`): `string`[]
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:134](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts#L134)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:134](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts#L134)
 
 Enumerates known storage partitions for browser-data operations.
 

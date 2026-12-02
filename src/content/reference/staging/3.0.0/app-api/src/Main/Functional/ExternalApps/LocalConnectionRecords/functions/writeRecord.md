@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Local protocol v1. Both applications keep this module compatible; no page data is stored here."
 displayPath: "Main/Functional/ExternalApps/LocalConnectionRecords"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/LocalConnectionRecords/functions/writeRecord.md"
 symbolKind: "Function"
 ---
 > **writeRecord**(`file`, `value`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/LocalConnectionRecords.ts#L17)
+Defined in: [src/Main/Functional/ExternalApps/LocalConnectionRecords.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/LocalConnectionRecords.ts#L17)
 
 Local protocol v1. Both applications keep this module compatible; no page data is stored here.
 

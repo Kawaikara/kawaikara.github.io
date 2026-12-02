@@ -7,7 +7,7 @@ category: "Site API · categories"
 description: "Modules and symbols in the Functions area of Site API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/functions"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/functions.md"
 symbolKind: "Reference"
 ---
@@ -18,7 +18,7 @@ symbolKind: "Reference"
 - [createExternalLoginFlow()](/api/staging/3.0.0/site-api/i18n/ko/ExternalLoginFlow/functions/createExternalLoginFlow/) — 로그인 버튼 연결을 page pipeline에 등록하고 중복 로그인 방지·완료 후 재주입·진단을 관리합니다. script-injection이 없으면 오류입니다. 반환한 flow를 subscriptions에 등록해 페이지 hook을 정리하세요. dispose는 등록을 해제하며 이미 시작한 로그인 Promise를 강제로 중단하지 않습니다.
 - [createGitHubReleaseBundleUpdateResolver()](/api/staging/3.0.0/site-api/i18n/ko/BundleUpdates/functions/createGitHubReleaseBundleUpdateResolver/) — 인증정보 없이 GitHub Releases를 조회하는 Bundle 업데이트 resolver를 만듭니다. 채널별 저장소의 최근 20개 중 첫 비초안 릴리스를 선택하며 stable에서는 prerelease도 제외합니다. 지정 자산이 없거나 HTTP 요청이 실패하면 예외입니다. 반환값은 다운로드 URL이며 설치까지 수행하지 않습니다.
 - [createLoginControlInjection()](/api/staging/3.0.0/site-api/i18n/ko/SiteUtilities/functions/createLoginControlInjection/) — 페이지의 로그인 버튼을 외부 로그인 action에 연결할 스크립트를 만듭니다. createExternalLoginFlow가 활성 Provider의 SitePagePipeline에 등록합니다. Netflix·CoupangPlay Provider도 이 flow를 만들며 내부 installLoginControl을 직접 실행하지 않습니다.
-- [defineBundle()](/api/staging/3.0.0/site-api/i18n/ko/Plugin/functions/defineBundle/) — kind를 bundle로 설정하고 생략한 plugins를 빈 배열로 채운 Bundle 정의를 만듭니다. Provider가 없으면 오류입니다. 소유 컬렉션을 복사·동결하지만 설치 시 manifest와 권한에 대한 전체 검증은 별도로 수행됩니다.
+- [defineBundle()](/api/staging/3.0.0/site-api/i18n/ko/Plugin/functions/defineBundle/) — kind를 bundle로 설정하고 생략한 plugins를 빈 배열로 채운 Bundle 정의를 만듭니다. Provider와 Plugin이 모두 없으면 오류입니다. 소유 컬렉션을 복사·동결하지만 설치 시 manifest와 권한에 대한 전체 검증은 별도로 수행됩니다.
 - [defineCapability()](/api/staging/3.0.0/site-api/i18n/ko/PluginAPI/functions/defineCapability/) — 메서드로만 구성된 서비스 계약 token을 만듭니다. 빈 id나 1 이상 정수가 아닌 version은 오류이며 결과는 동결됩니다. 실제 구현은 등록하지 않으므로 capabilities.provide를 별도로 호출해야 합니다.
 - [definePlugin()](/api/staging/3.0.0/site-api/i18n/ko/Plugin/functions/definePlugin/) — 코드로 Bundle을 구성할 때 사용할 동결된 Plugin 정의를 만듭니다. manifest와 providerIds 배열을 복사합니다. Plugin을 생성·활성화하거나 manifest 전체를 검증하지는 않습니다.
 - [defineProvider()](/api/staging/3.0.0/site-api/i18n/ko/Plugin/functions/defineProvider/) — Provider 생성자, manifest, 번역 문구, 자식 Plugin을 동결된 정의로 묶습니다. 소유 배열과 번역 사전을 복사합니다. Viewer를 열거나 설치 파일을 검증하지 않습니다.
@@ -32,7 +32,7 @@ symbolKind: "Reference"
 - [isBrowserLocaleKey()](/api/staging/3.0.0/site-api/i18n/ko/TextValidation/functions/isBrowserLocaleKey/) — 브라우저 라벨의 locale key 형식을 검사합니다. adapter가 허용하는 형식 검사이며 BCP 47 전체 유효성 검사가 아닙니다.
 - [isBrowserProviderHost()](/api/staging/3.0.0/site-api/i18n/ko/TextValidation/functions/isBrowserProviderHost/) — 브라우저 카탈로그의 호스트가 소문자 다중 도메인 형식인지 검사합니다. 마지막 라벨은 영문 263자입니다. DNS 존재 여부는 조회하지 않습니다.
 - [isBrowserProviderId()](/api/staging/3.0.0/site-api/i18n/ko/TextValidation/functions/isBrowserProviderId/) — 브라우저 카탈로그의 Provider id가 영문·숫자로 시작하고 허용 문자만 사용하며 최대 160자인지 검사합니다.
-- [isBundleDefinition()](/api/staging/3.0.0/site-api/i18n/ko/Plugin/functions/isBundleDefinition/) — 코드로 구성한 Bundle을 얕게 판별합니다. kind, 비어 있지 않은 providers 배열, plugins 배열만 확인합니다. 내부 manifest·권한·버전·진입 파일은 검증하지 않으므로 설치 보안 검사에 사용하면 안 됩니다.
+- [isBundleDefinition()](/api/staging/3.0.0/site-api/i18n/ko/Plugin/functions/isBundleDefinition/) — 코드로 구성한 Bundle을 얕게 판별합니다. kind와 providers/plugins 배열을 확인하며 두 배열 중 하나에는 항목이 있어야 합니다. 내부 manifest·권한·버전·진입 파일은 검증하지 않으므로 설치 보안 검사에 사용하면 안 됩니다.
 - [isGitHubRepositoryPath()](/api/staging/3.0.0/site-api/i18n/ko/TextValidation/functions/isGitHubRepositoryPath/) — 추가 URL 경로 없이 영문·숫자·밑줄·점·하이픈으로 이루어진 owner/repository 형식인지 검사합니다. 저장소 존재 여부는 확인하지 않습니다.
 - [isProviderIcon()](/api/staging/3.0.0/site-api/i18n/ko/TextValidation/functions/isProviderIcon/) — 입력이 문자열이고 262144자 이하이며 지원 이미지 소스 접두사를 사용하는지 검사합니다. 실제 이미지 디코딩은 별도 책임입니다.
 - [isSiteLoginNavigation()](/api/staging/3.0.0/site-api/i18n/ko/SiteUtilities/functions/isSiteLoginNavigation/) — HTTP(S) 호스트와 pathname으로 로그인 이동을 판별합니다. 호스트는 앞의 www.를 무시하며 하위 도메인도 허용합니다. 경로는 완전 일치 또는 바로 뒤에 슬래시가 붙은 하위 경로만 일치합니다. 잘못된 URL과 다른 scheme은 false이며 query는 비교하지 않습니다.

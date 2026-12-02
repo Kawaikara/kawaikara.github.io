@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Activate the application when a user explicitly brings the viewer forward."
 displayPath: "Main/Platform/Windows/Presentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Windows/Presentation/functions/activateApplication.md"
 symbolKind: "Function"
 ---
 > **activateApplication**(): `void`
 
-Defined in: [src/Main/Platform/Windows/Presentation.ts:7](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Windows/Presentation.ts#L7)
+Defined in: [src/Main/Platform/Windows/Presentation.ts:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/Presentation.ts#L7)
 
 Activate the application when a user explicitly brings the viewer forward.
 

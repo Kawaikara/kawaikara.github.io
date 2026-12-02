@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the picture in picture size control messages contract."
 displayPath: "Renderer/View/Preference/PictureInPictureSizeControl"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/PictureInPictureSizeControl/interfaces/PictureInPictureSizeControlMessages.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L12)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L12)
 
 Describes the picture in picture size control messages contract.
 
@@ -23,7 +23,7 @@ Describes the picture in picture size control messages contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L14)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L14)
 
 The compact value.
 
@@ -33,7 +33,7 @@ The compact value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L16)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L16)
 
 The custom value.
 
@@ -45,7 +45,7 @@ The custom value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L18)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L18)
 
 The description value.
 
@@ -57,7 +57,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L20)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L20)
 
 The height value.
 
@@ -69,7 +69,7 @@ The height value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L22)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L22)
 
 The large value.
 
@@ -81,7 +81,7 @@ The large value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L24)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L24)
 
 The medium value.
 
@@ -93,7 +93,7 @@ The medium value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L26)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L26)
 
 The pixels value.
 
@@ -105,7 +105,7 @@ The pixels value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L28)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L28)
 
 The size value.
 
@@ -117,6 +117,6 @@ The size value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L30)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L30)
 
 The width value.

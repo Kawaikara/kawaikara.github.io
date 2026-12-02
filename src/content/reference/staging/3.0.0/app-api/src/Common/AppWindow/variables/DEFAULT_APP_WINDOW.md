@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Default app size and monitor policy."
 displayPath: "Common/AppWindow"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/AppWindow/variables/DEFAULT_APP_WINDOW.md"
 symbolKind: "Variable"
 ---
 > `const` **DEFAULT\_APP\_WINDOW**: [`AppWindowPreference`](/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowPreference/)
 
-Defined in: [src/Common/AppWindow.ts:80](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/AppWindow.ts#L80)
+Defined in: [src/Common/AppWindow.ts:80](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L80)
 
 Default app size and monitor policy.

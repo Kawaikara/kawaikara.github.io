@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Parses a trusted in-page video-size notification into an aspect ratio."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPicturePageResults"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults/functions/parseVideoSizeMessage.md"
 symbolKind: "Function"
 ---
 > **parseVideoSizeMessage**(`message`): `number` \| `undefined`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults.ts:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults.ts#L8)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPicturePageResults.ts#L8)
 
 Parses a trusted in-page video-size notification into an aspect ratio.
 

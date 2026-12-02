@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/WindowManager module."
 displayPath: "Main/Manager/WindowManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/WindowManager/README.md"
 symbolKind: "Module"
 ---

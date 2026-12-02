@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/ApplicationLifecycleManager module."
 displayPath: "Main/Manager/ApplicationLifecycleManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/ApplicationLifecycleManager/README.md"
 symbolKind: "Module"
 ---

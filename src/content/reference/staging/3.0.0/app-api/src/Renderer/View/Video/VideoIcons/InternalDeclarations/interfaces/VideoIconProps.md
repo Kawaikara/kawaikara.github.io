@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the Video view icon props contract."
 displayPath: "Renderer/View/Video/VideoIcons/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/VideoIcons/InternalDeclarations/interfaces/VideoIconProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Video/VideoIcons.tsx:2](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/VideoIcons.tsx#L2)
+Defined in: [src/Renderer/View/Video/VideoIcons.tsx:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/VideoIcons.tsx#L2)
 
 Describes the Video view icon props contract.
 
@@ -23,6 +23,6 @@ Describes the Video view icon props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Video/VideoIcons.tsx:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/VideoIcons.tsx#L4)
+Defined in: [src/Renderer/View/Video/VideoIcons.tsx:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/VideoIcons.tsx#L4)
 
 The optional class name.

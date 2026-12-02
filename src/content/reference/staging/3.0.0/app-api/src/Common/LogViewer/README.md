@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/LogViewer module."
 displayPath: "Common/LogViewer"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/LogViewer/README.md"
 symbolKind: "Module"
 ---

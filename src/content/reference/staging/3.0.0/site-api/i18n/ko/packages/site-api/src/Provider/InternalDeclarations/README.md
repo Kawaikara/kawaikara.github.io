@@ -7,7 +7,7 @@ category: "Site API · Provider"
 description: "Declarations and symbol index for the Provider/InternalDeclarations module."
 displayPath: "Provider/InternalDeclarations"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

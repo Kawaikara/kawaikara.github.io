@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Bundle/Provider/ScopedSiteContext module."
 displayPath: "Main/Functional/Bundle/Provider/ScopedSiteContext"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Provider/ScopedSiteContext/README.md"
 symbolKind: "Module"
 ---

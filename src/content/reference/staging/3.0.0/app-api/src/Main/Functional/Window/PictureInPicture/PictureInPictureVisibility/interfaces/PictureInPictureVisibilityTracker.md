@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "App-owned visibility subscription; no DOM hover/focus can override it."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureVisibility"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/interfaces/PictureInPictureVisibilityTracker.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L16)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L16)
 
 App-owned visibility subscription; no DOM hover/focus can override it.
 
@@ -21,7 +21,7 @@ App-owned visibility subscription; no DOM hover/focus can override it.
 
 > **dispose**(): `void`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L20)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L20)
 
 Removes polling and resets the consumer's visible state.
 
@@ -33,7 +33,7 @@ Removes polling and resets the consumer's visible state.
 
 > **sync**(): `void`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L18)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility.ts#L18)
 
 Reconciles current native pointer/window state immediately.
 

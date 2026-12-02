@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Connects an app-owned renderer's editing, title, and teardown lifecycle."
 displayPath: "Main/Functional/Window/ViewerWindowEvents"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/ViewerWindowEvents/functions/bindAppSurfaceEvents.md"
 symbolKind: "Function"
 ---
 > **bindAppSurfaceEvents**(`contents`, `events`): () => `void`
 
-Defined in: [src/Main/Functional/Window/ViewerWindowEvents.ts:66](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/ViewerWindowEvents.ts#L66)
+Defined in: [src/Main/Functional/Window/ViewerWindowEvents.ts:66](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/ViewerWindowEvents.ts#L66)
 
 Connects an app-owned renderer's editing, title, and teardown lifecycle.
 

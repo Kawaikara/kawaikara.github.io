@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the native PiP keyboard adapter without subscribing it to a renderer."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureInput"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureInput/functions/createPictureInPictureInputListener.md"
 symbolKind: "Function"
 ---
 > **createPictureInPictureInputListener**(`restore`, `togglePlayback?`): (`event`, `input`) => `void`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureInput.ts:134](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureInput.ts#L134)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureInput.ts:134](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureInput.ts#L134)
 
 Creates the native PiP keyboard adapter without subscribing it to a renderer.
 

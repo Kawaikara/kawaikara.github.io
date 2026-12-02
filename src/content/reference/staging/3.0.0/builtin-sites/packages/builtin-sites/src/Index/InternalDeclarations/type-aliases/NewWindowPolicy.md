@@ -7,12 +7,12 @@ category: "Built-in Sites · Index"
 description: "Defines the new window policy type."
 displayPath: "Index/InternalDeclarations"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Index/InternalDeclarations/type-aliases/NewWindowPolicy.md"
 symbolKind: "Type Alias"
 ---
 > **NewWindowPolicy** = `"external"` \| `"viewer"` \| `"popup"` \| `"deny"` \| `"default"`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:5](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts#L5)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/SiteContext.d.ts#L5)
 
 Defines the new window policy type.

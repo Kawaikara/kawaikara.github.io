@@ -137,6 +137,10 @@
             "title": "BundleAuthoring",
             "items": [
               {
+                "href": "/docs/staging/3.0.0/app/BundleAuthoring/",
+                "title": "Site API for Bundle Authors"
+              },
+              {
                 "href": "/docs/staging/3.0.0/app/BundleAuthoring/FirstBundle/",
                 "title": "Your First Bundle"
               },
@@ -157,8 +161,8 @@
                 "title": "Provider and Page Lifecycle"
               },
               {
-                "href": "/docs/staging/3.0.0/app/BundleAuthoring/",
-                "title": "Site API for Bundle Authors"
+                "href": "/docs/staging/3.0.0/app/BundleAuthoring/PluginOnlyBundle/",
+                "title": "A Plugin-only Bundle"
               }
             ]
           },
@@ -394,7 +398,7 @@
       },
       "sections": {
         "app-api": 1961,
-        "app-design": 48,
+        "app-design": 50,
         "builtin-sites": 213,
         "site-api": 394
       },
@@ -406,9 +410,9 @@
         }
       ],
       "siteApiVersion": "1.0.0",
-      "sourceCommit": "5170c4dd8bec14e85fabf7d818ccf239547f0977",
+      "sourceCommit": "e8b28d476a2dcbb2e1e239509e6a8bae55186487",
       "sourceDirty": false,
-      "sourceRef": "5170c4d",
+      "sourceRef": "e8b28d4",
       "version": "3.0.0"
     }
   ]

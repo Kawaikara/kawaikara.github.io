@@ -7,14 +7,14 @@ category: "Site API · categories"
 description: "Modules and symbols in the Interfaces area of Site API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/interfaces"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/interfaces.md"
 symbolKind: "Reference"
 ---
 ## Interfaces
 
 - [BundleBrowserProfileDescriptor](/api/staging/3.0.0/site-api/Plugin/interfaces/BundleBrowserProfileDescriptor/) — A persistent browser profile declared by one Bundle.
-- [BundleDefinition](/api/staging/3.0.0/site-api/Plugin/interfaces/BundleDefinition/) — The only installable extension unit. A Bundle must contain one or more Providers. Bundle-level Plugins may be global or filtered with providerIds.
+- [BundleDefinition](/api/staging/3.0.0/site-api/Plugin/interfaces/BundleDefinition/) — The installable extension unit. Contains Providers, root Plugins, or both; at least one is required. Root Plugins can extend Providers from other Bundles through providerIds, or apply to all Providers when no targets are declared.
 - [BundleLocaleDescriptor](/api/staging/3.0.0/site-api/Plugin/interfaces/BundleLocaleDescriptor/) — Describes the bundle locale descriptor contract.
 - [BundleManifest](/api/staging/3.0.0/site-api/Plugin/interfaces/BundleManifest/) — Filesystem metadata stored at the root of an installable Bundle.
 - [BundleUpdateContext](/api/staging/3.0.0/site-api/Plugin/interfaces/BundleUpdateContext/) — Values provided to a trusted Bundle update resolver when Update is clicked.

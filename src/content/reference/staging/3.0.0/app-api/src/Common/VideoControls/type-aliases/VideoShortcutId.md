@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Defines the video shortcut ID type."
 displayPath: "Common/VideoControls"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/VideoControls/type-aliases/VideoShortcutId.md"
 symbolKind: "Type Alias"
 ---
 > **VideoShortcutId** = *typeof* [`VIDEO_SHORTCUTS`](/api/staging/3.0.0/app/Common/VideoControls/variables/VIDEO_SHORTCUTS/)\[`number`\]\[`"id"`\]
 
-Defined in: [src/Common/VideoControls.ts:37](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/VideoControls.ts#L37)
+Defined in: [src/Common/VideoControls.ts:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/VideoControls.ts#L37)
 
 Defines the video shortcut ID type.

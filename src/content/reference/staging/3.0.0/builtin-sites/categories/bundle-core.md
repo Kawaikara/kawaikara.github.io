@@ -7,7 +7,7 @@ category: "Built-in Sites · categories"
 description: "Modules and symbols in the Bundle Core area of Built-in Sites. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/bundle-core"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/bundle-core.md"
 symbolKind: "Reference"
 ---
@@ -20,7 +20,7 @@ symbolKind: "Reference"
 ## Interfaces
 
 - [BundleBrowserProfileDescriptor](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/BundleBrowserProfileDescriptor/) — A persistent browser profile declared by one Bundle.
-- [BundleDefinition](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/BundleDefinition/) — The only installable extension unit. A Bundle must contain one or more Providers. Bundle-level Plugins may be global or filtered with providerIds.
+- [BundleDefinition](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/BundleDefinition/) — The installable extension unit. Contains Providers, root Plugins, or both; at least one is required. Root Plugins can extend Providers from other Bundles through providerIds, or apply to all Providers when no targets are declared.
 - [BundleLocaleDescriptor](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/BundleLocaleDescriptor/) — Describes the bundle locale descriptor contract.
 - [BundleUpdateContext](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/BundleUpdateContext/) — Values provided to a trusted Bundle update resolver when Update is clicked.
 - [CapabilityRegistry](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/CapabilityRegistry/) — Share contracts, never concrete Provider or Plugin class references.

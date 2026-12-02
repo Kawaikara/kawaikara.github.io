@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Runs the video shortcut."
 displayPath: "Renderer/View/Video/Playback/VideoShortcuts"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Playback/VideoShortcuts/functions/runVideoShortcut.md"
 symbolKind: "Function"
 ---
 > **runVideoShortcut**(`player`, `fallbackVideo`, `backend`, `state`, `shortcutId`, `seekSeconds`, `seekTo`): `Promise`\<`void`\>
 
-Defined in: [src/Renderer/View/Video/Playback/VideoShortcuts.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/VideoShortcuts.ts#L11)
+Defined in: [src/Renderer/View/Video/Playback/VideoShortcuts.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/VideoShortcuts.ts#L11)
 
 Runs the video shortcut.
 

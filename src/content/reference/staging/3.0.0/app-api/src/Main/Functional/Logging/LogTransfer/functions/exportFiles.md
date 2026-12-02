@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Exports selected validated logs through a localized native save dialog."
 displayPath: "Main/Functional/Logging/LogTransfer"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogTransfer/functions/exportFiles.md"
 symbolKind: "Function"
 ---
 > **exportFiles**(`state`, `metadata`, `deviceId`, `references`, `locale?`): `Promise`\<[`ApplicationLogExportResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogExportResult/)\>
 
-Defined in: [src/Main/Functional/Logging/LogTransfer.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogTransfer.ts#L56)
+Defined in: [src/Main/Functional/Logging/LogTransfer.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogTransfer.ts#L56)
 
 Exports selected validated logs through a localized native save dialog.
 

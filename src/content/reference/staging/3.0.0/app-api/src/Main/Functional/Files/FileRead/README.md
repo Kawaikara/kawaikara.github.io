@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Files/FileRead module."
 displayPath: "Main/Functional/Files/FileRead"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Files/FileRead/README.md"
 symbolKind: "Module"
 ---

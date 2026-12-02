@@ -7,11 +7,11 @@ category: "Site API · Provider"
 description: "Describes the provider boolean setting descriptor contract."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/interfaces/ProviderBooleanSettingDescriptor.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Provider.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L128)
+Defined in: [packages/site-api/src/Provider.ts:128](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L128)
 
 Describes the provider boolean setting descriptor contract.
 
@@ -27,7 +27,7 @@ Describes the provider boolean setting descriptor contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:133](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L133)
+Defined in: [packages/site-api/src/Provider.ts:133](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L133)
 
 Whether the default value option is enabled.
 
@@ -37,7 +37,7 @@ Whether the default value option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderLocalizedText/"><code>ProviderLocalizedText</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:124](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L124)
+Defined in: [packages/site-api/src/Provider.ts:124](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L124)
 
 The description value.
 
@@ -53,7 +53,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:120](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L120)
+Defined in: [packages/site-api/src/Provider.ts:120](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L120)
 
 The key value.
 
@@ -69,7 +69,7 @@ The key value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:135](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L135)
+Defined in: [packages/site-api/src/Provider.ts:135](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L135)
 
 Recreate the Provider and reload its page when this value changes.
 
@@ -81,7 +81,7 @@ Recreate the Provider and reload its page when this value changes.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderLocalizedText/"><code>ProviderLocalizedText</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:122](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L122)
+Defined in: [packages/site-api/src/Provider.ts:122](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L122)
 
 The title value.
 
@@ -97,6 +97,6 @@ The title value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>&quot;boolean&quot;</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:131](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L131)
+Defined in: [packages/site-api/src/Provider.ts:131](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L131)
 
 The type value.

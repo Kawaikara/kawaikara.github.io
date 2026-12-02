@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Inputs for the VideoPictureInPicture section."
 displayPath: "Renderer/View/Video/VideoPictureInPicture/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/VideoPictureInPicture/InternalDeclarations/type-aliases/VideoPictureInPictureProps.md"
 symbolKind: "Type Alias"
 ---
 > **VideoPictureInPictureProps** = `Pick`\<`ReturnType`\<*typeof* [`usePlaybackControls`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackControls/functions/usePlaybackControls/)\>, `"togglePlayback"`\> & `object`
 
-Defined in: [src/Renderer/View/Video/VideoPictureInPicture.tsx:7](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/VideoPictureInPicture.tsx#L7)
+Defined in: [src/Renderer/View/Video/VideoPictureInPicture.tsx:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/VideoPictureInPicture.tsx#L7)
 
 Inputs for the VideoPictureInPicture section.
 

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the graphics mode control operation."
 displayPath: "Renderer/View/Preference/GraphicsModeControl"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/GraphicsModeControl/functions/GraphicsModeControl.md"
 symbolKind: "Function"
 ---
 > **GraphicsModeControl**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/GraphicsModeControl.tsx:5](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/GraphicsModeControl.tsx#L5)
+Defined in: [src/Renderer/View/Preference/GraphicsModeControl.tsx:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/GraphicsModeControl.tsx#L5)
 
 Performs the graphics mode control operation.
 

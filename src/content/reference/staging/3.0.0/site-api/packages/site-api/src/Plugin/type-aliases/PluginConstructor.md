@@ -7,13 +7,13 @@ category: "Site API · Plugin"
 description: "Constructor used by the Plugin loader for each activation; receives only that activation’s scoped PluginContext."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Plugin/type-aliases/PluginConstructor.md"
 symbolKind: "Type Alias"
 ---
 > **PluginConstructor** = (`context`) => [`AbstractPlugin`](/api/staging/3.0.0/site-api/Plugin/classes/AbstractPlugin/)
 
-Defined in: [packages/site-api/src/Plugin.ts:186](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L186)
+Defined in: [packages/site-api/src/Plugin.ts:188](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L188)
 
 Constructor used by the Plugin loader for each activation; receives only that
 activation’s scoped PluginContext.

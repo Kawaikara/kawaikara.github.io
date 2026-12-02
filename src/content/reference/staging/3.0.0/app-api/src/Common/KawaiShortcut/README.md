@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/KawaiShortcut module."
 displayPath: "Common/KawaiShortcut"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/KawaiShortcut/README.md"
 symbolKind: "Module"
 ---

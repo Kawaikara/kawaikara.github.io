@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Reads the video seek range."
 displayPath: "Renderer/View/Video/Playback/SeekRange"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Playback/SeekRange/functions/readVideoSeekRange.md"
 symbolKind: "Function"
 ---
 > **readVideoSeekRange**(`video`, `hls?`): [`VideoSeekRange`](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/VideoSeekRange/) \| `undefined`
 
-Defined in: [src/Renderer/View/Video/Playback/SeekRange.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/SeekRange.ts#L38)
+Defined in: [src/Renderer/View/Video/Playback/SeekRange.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/SeekRange.ts#L38)
 
 Reads the video seek range.
 

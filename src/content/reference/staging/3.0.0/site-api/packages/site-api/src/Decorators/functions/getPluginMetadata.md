@@ -7,13 +7,13 @@ category: "Site API · Decorators"
 description: "Read the constructor metadata installed by @plugin, or undefined when no marker is found. This lookup does not validate the manifest or activate the Plugin."
 displayPath: "Decorators"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Decorators/functions/getPluginMetadata.md"
 symbolKind: "Function"
 ---
 > **getPluginMetadata**(`target`): [`PluginMetadata`](/api/staging/3.0.0/site-api/Plugin/interfaces/PluginMetadata/) \| `undefined`
 
-Defined in: [packages/site-api/src/Decorators.ts:78](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Decorators.ts#L78)
+Defined in: [packages/site-api/src/Decorators.ts:78](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Decorators.ts#L78)
 
 Read the constructor metadata installed by @plugin, or undefined when no marker
 is found. This lookup does not validate the manifest or activate the Plugin.

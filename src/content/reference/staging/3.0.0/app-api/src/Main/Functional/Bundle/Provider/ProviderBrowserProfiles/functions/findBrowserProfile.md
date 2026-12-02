@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Looks up a qualified user or Bundle browser profile."
 displayPath: "Main/Functional/Bundle/Provider/ProviderBrowserProfiles"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles/functions/findBrowserProfile.md"
 symbolKind: "Function"
 ---
 > **findBrowserProfile**(`id`, `preferences`, `profiles`): [`BrowserProfileInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BrowserProfileInfo/) \| `undefined`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:64](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts#L64)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderBrowserProfiles.ts#L64)
 
 Looks up a qualified user or Bundle browser profile.
 

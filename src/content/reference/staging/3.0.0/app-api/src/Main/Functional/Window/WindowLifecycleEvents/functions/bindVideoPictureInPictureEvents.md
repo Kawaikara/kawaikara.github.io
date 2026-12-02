@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Connects native PiP events to the existing placement and restore policies."
 displayPath: "Main/Functional/Window/WindowLifecycleEvents"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/WindowLifecycleEvents/functions/bindVideoPictureInPictureEvents.md"
 symbolKind: "Function"
 ---
 > **bindVideoPictureInPictureEvents**(`pip`, `events`): () => `void`
 
-Defined in: [src/Main/Functional/Window/WindowLifecycleEvents.ts:35](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/WindowLifecycleEvents.ts#L35)
+Defined in: [src/Main/Functional/Window/WindowLifecycleEvents.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowLifecycleEvents.ts#L35)
 
 Connects native PiP events to the existing placement and restore policies.
 

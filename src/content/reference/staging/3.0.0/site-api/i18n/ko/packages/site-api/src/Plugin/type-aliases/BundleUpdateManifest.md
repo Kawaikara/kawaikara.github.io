@@ -7,13 +7,13 @@ category: "Site API · Plugin"
 description: "최상위 Bundle manifest에 저장하는 업데이트 선언입니다."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Plugin/type-aliases/BundleUpdateManifest.md"
 symbolKind: "Type Alias"
 ---
 > **BundleUpdateManifest** = \{ `type`: `"archive"`; `url`: `string`; \} \| \{ `main`: `string`; `type`: `"resolver"`; \}
 
-정의 위치: [packages/site-api/src/Plugin.ts:69](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L69)
+정의 위치: [packages/site-api/src/Plugin.ts:69](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L69)
 
 최상위 Bundle manifest에 저장하는 업데이트 선언입니다.
 

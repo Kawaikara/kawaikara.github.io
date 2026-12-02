@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the app locale options operation."
 displayPath: "Renderer/View/Preference/Logic/PreferenceOptions"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Logic/PreferenceOptions/functions/appLocaleOptions.md"
 symbolKind: "Function"
 ---
 > **appLocaleOptions**(`messages`): `object`[]
 
-Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Logic/PreferenceOptions.ts#L4)
+Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/PreferenceOptions.ts#L4)
 
 Performs the app locale options operation.
 

@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/Component/RightArrowIcon module."
 displayPath: "Renderer/Component/RightArrowIcon"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/Component/RightArrowIcon/README.md"
 symbolKind: "Module"
 ---

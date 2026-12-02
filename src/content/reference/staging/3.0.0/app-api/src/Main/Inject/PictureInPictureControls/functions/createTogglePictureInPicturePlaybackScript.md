@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the toggle picture in picture playback script."
 displayPath: "Main/Inject/PictureInPictureControls"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Inject/PictureInPictureControls/functions/createTogglePictureInPicturePlaybackScript.md"
 symbolKind: "Function"
 ---
 > **createTogglePictureInPicturePlaybackScript**(): `string`
 
-Defined in: [src/Main/Inject/PictureInPictureControls.ts:205](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Inject/PictureInPictureControls.ts#L205)
+Defined in: [src/Main/Inject/PictureInPictureControls.ts:205](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Inject/PictureInPictureControls.ts#L205)
 
 Creates the toggle picture in picture playback script.
 

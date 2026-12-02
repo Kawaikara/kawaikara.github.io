@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns a logger registered for an application class or call location."
 displayPath: "Main/Functional/Logging/LogTransport"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogTransport/functions/createScopedLogger.md"
 symbolKind: "Function"
 ---
 > **createScopedLogger**(`source`, `location?`): `LogFunctions`
 
-Defined in: [src/Main/Functional/Logging/LogTransport.ts:72](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogTransport.ts#L72)
+Defined in: [src/Main/Functional/Logging/LogTransport.ts:72](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogTransport.ts#L72)
 
 Returns a logger registered for an application class or call location.
 

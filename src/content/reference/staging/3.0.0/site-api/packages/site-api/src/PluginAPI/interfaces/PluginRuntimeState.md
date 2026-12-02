@@ -7,11 +7,11 @@ category: "Site API · PluginAPI"
 description: "Actual execution state is independent from the persisted desired state."
 displayPath: "PluginAPI"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/PluginAPI/interfaces/PluginRuntimeState.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/PluginAPI.ts:100](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L100)
+Defined in: [packages/site-api/src/PluginAPI.ts:100](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PluginAPI.ts#L100)
 
 Actual execution state is independent from the persisted desired state.
 
@@ -23,7 +23,7 @@ Actual execution state is independent from the persisted desired state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/PluginAPI.ts:104](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L104)
+Defined in: [packages/site-api/src/PluginAPI.ts:104](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PluginAPI.ts#L104)
 
 Desired state for this Provider, even if activation failed.
 
@@ -33,7 +33,7 @@ Desired state for this Provider, even if activation failed.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/PluginAPI.ts:108](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L108)
+Defined in: [packages/site-api/src/PluginAPI.ts:108](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PluginAPI.ts#L108)
 
 Diagnostic text, never HTML.
 
@@ -45,7 +45,7 @@ Diagnostic text, never HTML.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/PluginAPI.ts:102](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L102)
+Defined in: [packages/site-api/src/PluginAPI.ts:102](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PluginAPI.ts#L102)
 
 Registered Plugin identity.
 
@@ -57,6 +57,6 @@ Registered Plugin identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;disabled&quot; | &quot;failed&quot; | &quot;active&quot; | &quot;inactive&quot;</code></span>
 
-Defined in: [packages/site-api/src/PluginAPI.ts:106](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PluginAPI.ts#L106)
+Defined in: [packages/site-api/src/PluginAPI.ts:106](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PluginAPI.ts#L106)
 
 Current App-managed execution state.

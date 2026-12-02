@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/UpdateLogger module."
 displayPath: "Main/Platform/UpdateLogger"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/UpdateLogger/README.md"
 symbolKind: "Module"
 ---

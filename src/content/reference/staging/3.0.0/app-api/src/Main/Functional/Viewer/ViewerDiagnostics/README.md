@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Viewer/ViewerDiagnostics module."
 displayPath: "Main/Functional/Viewer/ViewerDiagnostics"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Viewer/ViewerDiagnostics/README.md"
 symbolKind: "Module"
 ---

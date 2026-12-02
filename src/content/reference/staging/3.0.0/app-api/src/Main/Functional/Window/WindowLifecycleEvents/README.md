@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Window/WindowLifecycleEvents module."
 displayPath: "Main/Functional/Window/WindowLifecycleEvents"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/WindowLifecycleEvents/README.md"
 symbolKind: "Module"
 ---

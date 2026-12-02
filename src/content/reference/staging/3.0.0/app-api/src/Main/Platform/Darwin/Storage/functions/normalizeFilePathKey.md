@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Compare file paths using the platform's existing path-key policy."
 displayPath: "Main/Platform/Darwin/Storage"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/Storage/functions/normalizeFilePathKey.md"
 symbolKind: "Function"
 ---
 > **normalizeFilePathKey**(`value`): `string`
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:39](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/StorageDefaults.ts#L39)
+Defined in: [src/Main/Platform/StorageDefaults.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L39)
 
 Compare file paths using the platform's existing path-key policy.
 

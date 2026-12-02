@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Minimal scoped logger surface required by the callback receiver."
 displayPath: "Main/Functional/ExternalApps/ExternalAppCallbackServer"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppCallbackServer/interfaces/ExternalAppCallbackLogger.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L23)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L23)
 
 Minimal scoped logger surface required by the callback receiver.
 
@@ -21,7 +21,7 @@ Minimal scoped logger surface required by the callback receiver.
 
 > **error**(...`values`): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L25)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L25)
 
 Records a failed operation.
 
@@ -39,7 +39,7 @@ Records a failed operation.
 
 > **info**(...`values`): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L27)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L27)
 
 Records normal lifecycle information.
 
@@ -59,7 +59,7 @@ Records normal lifecycle information.
 
 > **warn**(...`values`): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L29)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L29)
 
 Records rejected or delayed callback behavior.
 

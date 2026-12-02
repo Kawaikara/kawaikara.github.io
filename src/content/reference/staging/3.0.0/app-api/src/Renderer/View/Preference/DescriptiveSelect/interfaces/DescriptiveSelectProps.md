@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the descriptive select props contract."
 displayPath: "Renderer/View/Preference/DescriptiveSelect"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/DescriptiveSelect/interfaces/DescriptiveSelectProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/DescriptiveSelect.tsx#L21)
+Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DescriptiveSelect.tsx#L21)
 
 Describes the descriptive select props contract.
 
@@ -23,7 +23,7 @@ Describes the descriptive select props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/DescriptiveSelect.tsx#L25)
+Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DescriptiveSelect.tsx#L25)
 
 The description value.
 
@@ -33,7 +33,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/DescriptiveSelect.tsx#L23)
+Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DescriptiveSelect.tsx#L23)
 
 Whether the disabled option is enabled.
 
@@ -45,7 +45,7 @@ Whether the disabled option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/DescriptiveSelect.tsx#L27)
+Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DescriptiveSelect.tsx#L27)
 
 The label value.
 
@@ -57,7 +57,7 @@ The label value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(value) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/DescriptiveSelect.tsx#L33)
+Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DescriptiveSelect.tsx#L33)
 
 Callback used to handle on value change.
 
@@ -79,7 +79,7 @@ Callback used to handle on value change.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Renderer/View/Preference/DescriptiveSelect/interfaces/DescriptiveSelectOption/"><code>readonly DescriptiveSelectOption[]</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/DescriptiveSelect.tsx#L29)
+Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DescriptiveSelect.tsx#L29)
 
 The options value.
 
@@ -91,6 +91,6 @@ The options value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/DescriptiveSelect.tsx#L31)
+Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DescriptiveSelect.tsx#L31)
 
 The value value.

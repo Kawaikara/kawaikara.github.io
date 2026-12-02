@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Darwin/UpdateStaging module."
 displayPath: "Main/Platform/Darwin/UpdateStaging"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/UpdateStaging/README.md"
 symbolKind: "Module"
 ---

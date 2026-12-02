@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the MPV source validation timeout ms constant."
 displayPath: "Renderer/View/Video/Playback/PlayerDefaults"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Playback/PlayerDefaults/variables/MPV_SOURCE_VALIDATION_TIMEOUT_MS.md"
 symbolKind: "Variable"
 ---
 > `const` **MPV\_SOURCE\_VALIDATION\_TIMEOUT\_MS**: `20000` = `20_000`
 
-Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L25)
+Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L25)
 
 Defines the MPV source validation timeout ms constant.

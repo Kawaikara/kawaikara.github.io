@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Deletes validated inactive files; active or invalid references are reported as skipped."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/deleteLogFiles.md"
 symbolKind: "Function"
 ---
 > **deleteLogFiles**(`state`, `references`): `Promise`\<[`ApplicationLogDeleteResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogDeleteResult/)\>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:278](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L278)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:278](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L278)
 
 Deletes validated inactive files; active or invalid references are reported as skipped.
 

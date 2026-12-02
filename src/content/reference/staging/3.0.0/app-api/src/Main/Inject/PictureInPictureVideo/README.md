@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Inject/PictureInPictureVideo module."
 displayPath: "Main/Inject/PictureInPictureVideo"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Inject/PictureInPictureVideo/README.md"
 symbolKind: "Module"
 ---

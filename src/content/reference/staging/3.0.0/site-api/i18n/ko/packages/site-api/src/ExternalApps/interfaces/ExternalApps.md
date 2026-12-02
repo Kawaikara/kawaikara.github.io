@@ -7,11 +7,11 @@ category: "Site API · ExternalApps"
 description: "Provider용 제한된 외부 앱 서비스입니다. 등록·설치·실행 파일 접근 권한은 없습니다."
 displayPath: "ExternalApps"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/ExternalApps/interfaces/ExternalApps.md"
 symbolKind: "Interface"
 ---
-정의 위치: [packages/site-api/src/ExternalApps.ts:83](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L83)
+정의 위치: [packages/site-api/src/ExternalApps.ts:83](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalApps.ts#L83)
 
 Provider용 제한된 외부 앱 서비스입니다. 등록·설치·실행 파일 접근 권한은 없습니다.
 
@@ -21,7 +21,7 @@ Provider용 제한된 외부 앱 서비스입니다. 등록·설치·실행 파�
 
 > **find**(`appId`): `Promise`\<[`ExternalAppInfo`](/api/staging/3.0.0/site-api/i18n/ko/ExternalApps/interfaces/ExternalAppInfo/) \| `undefined`\>
 
-정의 위치: [packages/site-api/src/ExternalApps.ts:90](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L90)
+정의 위치: [packages/site-api/src/ExternalApps.ts:90](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalApps.ts#L90)
 
 매 호출마다 앱 설치 상태를 다시 조회합니다.
 
@@ -47,7 +47,7 @@ Provider용 제한된 외부 앱 서비스입니다. 등록·설치·실행 파�
 
 > **request**(`appId`, `request`): `Promise`\<[`ExternalAppResult`](/api/staging/3.0.0/site-api/i18n/ko/ExternalApps/type-aliases/ExternalAppResult/)\>
 
-정의 위치: [packages/site-api/src/ExternalApps.ts:98](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L98)
+정의 위치: [packages/site-api/src/ExternalApps.ts:98](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalApps.ts#L98)
 
 사용 가능 여부를 다시 검증하고 버전이 있는 adapter action을 전달합니다.
 

@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Re-exports UpdatePanelProps"
 displayPath: "Renderer/View/Update/UpdatePanel"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Update/UpdatePanel/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Video/VideoIcons module."
 displayPath: "Renderer/View/Video/VideoIcons"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/VideoIcons/README.md"
 symbolKind: "Module"
 ---

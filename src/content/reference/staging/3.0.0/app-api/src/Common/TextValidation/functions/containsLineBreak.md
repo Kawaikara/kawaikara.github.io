@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Detects CR or LF characters that cannot appear in a single HTTP header."
 displayPath: "Common/TextValidation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/TextValidation/functions/containsLineBreak.md"
 symbolKind: "Function"
 ---
 > **containsLineBreak**(`value`): `boolean`
 
-Defined in: [src/Common/TextValidation.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/TextValidation.ts#L49)
+Defined in: [src/Common/TextValidation.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/TextValidation.ts#L49)
 
 Detects CR or LF characters that cannot appear in a single HTTP header.
 

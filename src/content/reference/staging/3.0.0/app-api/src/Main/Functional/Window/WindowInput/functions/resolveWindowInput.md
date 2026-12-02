@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves built-in key policy independently of Electron event registration."
 displayPath: "Main/Functional/Window/WindowInput"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/WindowInput/functions/resolveWindowInput.md"
 symbolKind: "Function"
 ---
 > **resolveWindowInput**(`input`, `state`): [`WindowInputIntent`](/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/type-aliases/WindowInputIntent/)
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:53](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/WindowInput.ts#L53)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:53](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L53)
 
 Resolves built-in key policy independently of Electron event registration.
 

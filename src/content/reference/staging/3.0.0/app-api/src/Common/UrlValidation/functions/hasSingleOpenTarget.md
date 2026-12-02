@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Recognizes the open route and its unique target parameter; scheme and credentials remain caller policy."
 displayPath: "Common/UrlValidation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/UrlValidation/functions/hasSingleOpenTarget.md"
 symbolKind: "Function"
 ---
 > **hasSingleOpenTarget**(`url`): `boolean`
 
-Defined in: [src/Common/UrlValidation.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/UrlValidation.ts#L20)
+Defined in: [src/Common/UrlValidation.ts:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/UrlValidation.ts#L20)
 
 Recognizes the open route and its unique target parameter; scheme and credentials remain caller policy.
 

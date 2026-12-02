@@ -7,11 +7,11 @@ category: "Site API · SiteContext"
 description: "Application-owned page pipeline. It centralizes document lifecycle retries, frame traversal, failure isolation, diagnostics, and teardown for Providers."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/SiteContext/interfaces/SitePagePipeline.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/SiteContext.ts:194](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L194)
+Defined in: [packages/site-api/src/SiteContext.ts:194](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L194)
 
 Application-owned page pipeline. It centralizes document lifecycle retries,
 frame traversal, failure isolation, diagnostics, and teardown for Providers.
@@ -22,7 +22,7 @@ frame traversal, failure isolation, diagnostics, and teardown for Providers.
 
 > **dispose**(): `void`
 
-Defined in: [packages/site-api/src/SiteContext.ts:243](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L243)
+Defined in: [packages/site-api/src/SiteContext.ts:243](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L243)
 
 **`Internal`**
 
@@ -36,7 +36,7 @@ Kawaikara owns the pipeline lifecycle.
 
 > **execute**\<`T`\>(`id`, `source`, `signal?`, `userGesture?`): `Promise`\<`T`\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:215](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L215)
+Defined in: [packages/site-api/src/SiteContext.ts:215](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L215)
 
 Execute a JavaScript source string once in the current main document and return
 its result. Logs and rethrows execution failures, inactive-view errors and
@@ -79,7 +79,7 @@ Preserve activation only for operations directly requested by a user, such as pl
 
 > **executeInAllFrames**\<`T`\>(`id`, `source`, `signal?`): `Promise`\<readonly `T`[]\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:228](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L228)
+Defined in: [packages/site-api/src/SiteContext.ts:228](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L228)
 
 Execute sequentially in the currently live main frame and descendant frames.
 Returns only successful results; individual frame failures are skipped and
@@ -116,7 +116,7 @@ operation. Results are not indexed by the original frame positions.
 
 > **on**(`phase`, `listener`): [`Disposable`](/api/staging/3.0.0/site-api/Disposable/interfaces/Disposable/)
 
-Defined in: [packages/site-api/src/SiteContext.ts:239](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L239)
+Defined in: [packages/site-api/src/SiteContext.ts:239](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L239)
 
 Subscribe to a page lifecycle signal and return an unsubscribe handle. Does not
 replay earlier events or observe every SPA route transition. The host does not
@@ -143,7 +143,7 @@ overlap.
 
 > **refresh**(`id`): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:208](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L208)
+Defined in: [packages/site-api/src/SiteContext.ts:208](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L208)
 
 Rebuild and rerun a registered injection in the current document/frame scope. An
 unknown id rejects. Source creation or page execution failures are logged by the
@@ -165,7 +165,7 @@ pipeline; successful promise resolution is not proof that a DOM change occurred.
 
 > **register**(`injection`): [`Disposable`](/api/staging/3.0.0/site-api/Disposable/interfaces/Disposable/)
 
-Defined in: [packages/site-api/src/SiteContext.ts:202](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L202)
+Defined in: [packages/site-api/src/SiteContext.ts:202](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L202)
 
 Register an injection under a unique id and attach the requested lifecycle
 hooks. Invalid ids, duplicate ids, empty/unknown phases and invalid frame scopes
@@ -189,7 +189,7 @@ registration.
 
 > **sendKeyPress**(`key`): `void`
 
-Defined in: [packages/site-api/src/SiteContext.ts:241](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L241)
+Defined in: [packages/site-api/src/SiteContext.ts:241](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L241)
 
 Send one trusted keyboard press to the active page.
 

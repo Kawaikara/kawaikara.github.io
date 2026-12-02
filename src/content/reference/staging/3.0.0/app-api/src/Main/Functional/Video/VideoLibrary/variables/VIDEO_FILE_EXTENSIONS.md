@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the shared video file extensions constant."
 displayPath: "Main/Functional/Video/VideoLibrary"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Video/VideoLibrary/variables/VIDEO_FILE_EXTENSIONS.md"
 symbolKind: "Variable"
 ---
 > `const` **VIDEO\_FILE\_EXTENSIONS**: `ReadonlySet`\<`string`\>
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoLibrary.ts#L28)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoLibrary.ts#L28)
 
 Defines the shared video file extensions constant.

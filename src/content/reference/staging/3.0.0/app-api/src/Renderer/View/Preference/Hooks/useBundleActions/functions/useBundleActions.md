@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates bundle actions behavior for this View."
 displayPath: "Renderer/View/Preference/Hooks/useBundleActions"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Hooks/useBundleActions/functions/useBundleActions.md"
 symbolKind: "Function"
 ---
 > **useBundleActions**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Preference/Hooks/useBundleActions.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Hooks/useBundleActions.ts#L18)
+Defined in: [src/Renderer/View/Preference/Hooks/useBundleActions.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Hooks/useBundleActions.ts#L18)
 
 Coordinates bundle actions behavior for this View.
 

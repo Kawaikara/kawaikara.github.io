@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Safe routing summary returned to the app-owned drop UI, without file paths."
 displayPath: "Common/DragDrop"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/DragDrop/type-aliases/FileDropResult.md"
 symbolKind: "Type Alias"
 ---
 > **FileDropResult** = \{ `status`: `"opened"` \| `"unsupported"` \| `"busy"`; \} \| \{ `providers`: readonly `object`[]; `status`: `"selection-required"`; \}
 
-Defined in: [src/Common/DragDrop.ts:2](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/DragDrop.ts#L2)
+Defined in: [src/Common/DragDrop.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/DragDrop.ts#L2)
 
 Safe routing summary returned to the app-owned drop UI, without file paths.
 

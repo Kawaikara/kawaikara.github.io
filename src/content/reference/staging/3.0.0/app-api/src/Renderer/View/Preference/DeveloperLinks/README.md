@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Preference/DeveloperLinks module."
 displayPath: "Renderer/View/Preference/DeveloperLinks"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/DeveloperLinks/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/ExternalApps/ExternalAppCallbackServer module."
 displayPath: "Main/Functional/ExternalApps/ExternalAppCallbackServer"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppCallbackServer/README.md"
 symbolKind: "Module"
 ---

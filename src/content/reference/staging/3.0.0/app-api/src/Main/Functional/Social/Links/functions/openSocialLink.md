@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Opens only known project/community links through the platform browser API."
 displayPath: "Main/Functional/Social/Links"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Social/Links/functions/openSocialLink.md"
 symbolKind: "Function"
 ---
 > **openSocialLink**(`id`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Social/Links.ts:9](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Social/Links.ts#L9)
+Defined in: [src/Main/Functional/Social/Links.ts:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Social/Links.ts#L9)
 
 Opens only known project/community links through the platform browser API.
 

@@ -7,11 +7,11 @@ category: "Site API · SiteContext"
 description: "Describes the site viewer contract."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/SiteContext/interfaces/SiteViewer.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/SiteContext.ts:152](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L152)
+Defined in: [packages/site-api/src/SiteContext.ts:152](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L152)
 
 Describes the site viewer contract.
 
@@ -21,7 +21,7 @@ Describes the site viewer contract.
 
 > **loadInternalView**(`viewId`): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:164](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L164)
+Defined in: [packages/site-api/src/SiteContext.ts:164](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L164)
 
 Open an App-owned internal view by its registered id. Requires internal-view
 permission; this is not a filesystem path or an arbitrary remote URL.
@@ -40,7 +40,7 @@ permission; this is not a filesystem path or an arbitrary remote URL.
 
 > **loadURL**(`url`): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:159](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L159)
+Defined in: [packages/site-api/src/SiteContext.ts:159](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L159)
 
 Navigate the Provider viewer to a URL using the host navigation service.
 Requires navigation permission. Resolves after the host load operation; a

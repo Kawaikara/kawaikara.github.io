@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/DependencyInjection/ManagerContainer module."
 displayPath: "Main/DependencyInjection/ManagerContainer"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/DependencyInjection/ManagerContainer/README.md"
 symbolKind: "Module"
 ---

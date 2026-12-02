@@ -7,11 +7,11 @@ category: "Built-in Sites · Providers"
 description: "Describes the CHZZK quality injection options contract."
 displayPath: "Providers/Chzzk/Inject/PlaybackCompatibility"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility/interfaces/ChzzkQualityInjectionOptions.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:243](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts#L243)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:243](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts#L243)
 
 Describes the CHZZK quality injection options contract.
 
@@ -23,7 +23,7 @@ Describes the CHZZK quality injection options contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:249](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts#L249)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:249](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts#L249)
 
 The disable bypass action URL value.
 
@@ -33,7 +33,7 @@ The disable bypass action URL value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:247](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts#L247)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:247](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts#L247)
 
 Whether the enable720 bypass action URL option is enabled.
 
@@ -45,6 +45,6 @@ Whether the enable720 bypass action URL option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:245](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts#L245)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts:245](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility.ts#L245)
 
 Whether the enable bypass action URL option is enabled.

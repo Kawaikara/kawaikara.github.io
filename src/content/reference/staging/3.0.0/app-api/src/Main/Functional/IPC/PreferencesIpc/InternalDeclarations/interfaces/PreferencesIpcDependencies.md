@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Dependencies used by preferences IPC only."
 displayPath: "Main/Functional/IPC/PreferencesIpc/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/IPC/PreferencesIpc/InternalDeclarations/interfaces/PreferencesIpcDependencies.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/PreferencesIpc.ts#L21)
+Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/PreferencesIpc.ts#L21)
 
 Dependencies used by preferences IPC only.
 
@@ -23,7 +23,7 @@ Dependencies used by preferences IPC only.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/BundleDevelopmentManager/classes/BundleDevelopmentManager/"><code>BundleDevelopmentManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/PreferencesIpc.ts#L38)
+Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/PreferencesIpc.ts#L38)
 
 Application-scoped development dependency.
 
@@ -33,7 +33,7 @@ Application-scoped development dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/PreferencesIpc.ts#L30)
+Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/PreferencesIpc.ts#L30)
 
 Application-scoped logging dependency.
 
@@ -45,7 +45,7 @@ Application-scoped logging dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/PreferenceManager/classes/PreferenceManager/"><code>PreferenceManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/PreferencesIpc.ts#L23)
+Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/PreferencesIpc.ts#L23)
 
 Application-scoped preferences dependency.
 
@@ -57,7 +57,7 @@ Application-scoped preferences dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/ShortcutManager/classes/ShortcutManager/"><code>ShortcutManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/PreferencesIpc.ts#L32)
+Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/PreferencesIpc.ts#L32)
 
 Application-scoped shortcuts dependency.
 
@@ -69,7 +69,7 @@ Application-scoped shortcuts dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/ProviderManager/classes/ProviderManager/"><code>ProviderManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/PreferencesIpc.ts#L34)
+Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/PreferencesIpc.ts#L34)
 
 Application-scoped sites dependency.
 
@@ -81,7 +81,7 @@ Application-scoped sites dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/UpdateManager/classes/UpdateManager/"><code>UpdateManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/PreferencesIpc.ts#L36)
+Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/PreferencesIpc.ts#L36)
 
 Application-scoped updates dependency.
 
@@ -93,6 +93,6 @@ Application-scoped updates dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerRuntime/interfaces/ViewerRuntime/"><code>Pick&lt;ViewerRuntime, &quot;diagnostics&quot; | &quot;pip&quot; | &quot;viewer&quot; | &quot;windows&quot;&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/PreferencesIpc.ts#L25)
+Defined in: [src/Main/Functional/IPC/PreferencesIpc.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/PreferencesIpc.ts#L25)
 
 Application-scoped viewerRuntime dependency.

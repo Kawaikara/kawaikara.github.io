@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Trusted invocation source, selected by Kawaikara rather than app-controlled parameters."
 displayPath: "Main/Functional/ExternalApps/ExternalAppAdapter"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppResource.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L26)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L26)
 
 Trusted invocation source, selected by Kawaikara rather than app-controlled parameters.
 
@@ -23,7 +23,7 @@ Trusted invocation source, selected by Kawaikara rather than app-controlled para
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppProvider/"><code>ExternalAppProvider</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L28)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L28)
 
 Main-selected Provider; absent resources cannot request Provider cookies.
 
@@ -33,7 +33,7 @@ Main-selected Provider; absent resources cannot request Provider cookies.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L30)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L30)
 
 Validated Provider URL for this one invocation.
 
@@ -43,7 +43,7 @@ Validated Provider URL for this one invocation.
 
 > **isActive**(): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L34)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L34)
 
 Revokes a saved resource when its Provider registration is replaced or removed.
 
@@ -57,7 +57,7 @@ Revokes a saved resource when its Provider registration is replaced or removed.
 
 > **readCookies**(): `Promise`\<readonly [`ExternalAppCookie`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppCookie/)[]\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L32)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L32)
 
 Reads only cookies applicable to this URL in the selected Provider profile.
 

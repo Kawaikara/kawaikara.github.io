@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the plugin view host operation."
 displayPath: "Renderer/View/Menu/PluginViewHost"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Menu/PluginViewHost/functions/PluginViewHost.md"
 symbolKind: "Function"
 ---
 > **PluginViewHost**(`__namedParameters`): `Element` \| `null`
 
-Defined in: [src/Renderer/View/Menu/PluginViewHost.tsx:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/PluginViewHost.tsx#L27)
+Defined in: [src/Renderer/View/Menu/PluginViewHost.tsx:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/PluginViewHost.tsx#L27)
 
 Performs the plugin view host operation.
 

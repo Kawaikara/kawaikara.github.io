@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Independent authority and registrations for exactly one Plugin activation."
 displayPath: "Main/Functional/Bundle/Plugin/PluginScope"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Plugin/PluginScope/classes/PluginScope.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L15)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L15)
 
 Independent authority and registrations for exactly one Plugin activation.
 
@@ -21,7 +21,7 @@ Independent authority and registrations for exactly one Plugin activation.
 
 > **new PluginScope**(`source`, `provider`, `metadata`, `values`, `registry`, `network`, `registerAction`): `PluginScope`
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L30)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L30)
 
 Construct facades without giving Plugins ownership of the Provider pipeline.
 
@@ -69,7 +69,7 @@ Declared settings boundary and diagnostic identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>AbortController</code></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L17)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L17)
 
 Cooperative cancellation for pending work.
 
@@ -79,7 +79,7 @@ Cooperative cancellation for pending work.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginContext/"><code>PluginContext</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L27)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L27)
 
 Plugin identity and permission-restricted facades.
 
@@ -91,7 +91,7 @@ Plugin identity and permission-restricted facades.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/Disposable/"><code>Set&lt;Disposable&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L19)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L19)
 
 Cleanup continues after individual failures.
 
@@ -103,7 +103,7 @@ Cleanup continues after individual failures.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;(settings) =&gt; void | Promise&lt;void&gt;&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L23)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L23)
 
 Active setting observers.
 
@@ -115,7 +115,7 @@ Active setting observers.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/InternalDeclarations/interfaces/PluginMetadata/"><code>PluginMetadata</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L34)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L34)
 
 Declared settings boundary and diagnostic identity.
 
@@ -127,7 +127,7 @@ Declared settings boundary and diagnostic identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderSettings/"><code>ProviderSettings</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L21)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L21)
 
 Saved values are cloned at the boundary.
 
@@ -137,7 +137,7 @@ Saved values are cloned at the boundary.
 
 > `private` **assertActive**(): `void`
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:367](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L367)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:367](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L367)
 
 One disabled Plugin cannot retain authority through its still-active Provider.
 
@@ -151,7 +151,7 @@ One disabled Plugin cannot retain authority through its still-active Provider.
 
 > **retire**(): `void`
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:285](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L285)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:285](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L285)
 
 Revoke now; caller may await Plugin.deactivate separately. Idempotent.
 
@@ -165,7 +165,7 @@ Revoke now; caller may await Plugin.deactivate separately. Idempotent.
 
 > `private` **run**\<`T`\>(`operation`): `Promise`\<`T`\>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:319](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L319)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:319](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L319)
 
 Fence both issuance and completion of asynchronous work.
 
@@ -191,7 +191,7 @@ Fence both issuance and completion of asynchronous work.
 
 > `private` **snapshot**(): [`ProviderSettings`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderSettings/)
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:327](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L327)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:327](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L327)
 
 Detached values include only this Plugin's declared keys and defaults.
 
@@ -205,7 +205,7 @@ Detached values include only this Plugin's declared keys and defaults.
 
 > `private` **track**\<`T`\>(`item`): `T`
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:300](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L300)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:300](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L300)
 
 Immediately dispose late registrations instead of leaking them.
 
@@ -231,7 +231,7 @@ Immediately dispose late registrations instead of leaking them.
 
 > **update**(`values`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:275](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L275)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginScope.ts:275](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginScope.ts#L275)
 
 Persisted values arrive from Main, never from direct Plugin writes.
 

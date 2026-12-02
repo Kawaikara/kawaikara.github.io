@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines a Kawai log archive validation error code."
 displayPath: "Main/Functional/Logging/LogArchive"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogArchive/type-aliases/KawaiLogArchiveErrorCode.md"
 symbolKind: "Type Alias"
 ---
 > **KawaiLogArchiveErrorCode** = `"invalid-format"` \| `"too-large"` \| `"unsafe-file"`
 
-Defined in: [src/Main/Functional/Logging/LogArchive.ts:93](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogArchive.ts#L93)
+Defined in: [src/Main/Functional/Logging/LogArchive.ts:93](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogArchive.ts#L93)
 
 Defines a Kawai log archive validation error code.

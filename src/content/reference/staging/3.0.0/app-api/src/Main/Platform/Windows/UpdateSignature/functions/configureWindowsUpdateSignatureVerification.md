@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Installs certificate-continuity verification without weakening normal Authenticode checks."
 displayPath: "Main/Platform/Windows/UpdateSignature"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Windows/UpdateSignature/functions/configureWindowsUpdateSignatureVerification.md"
 symbolKind: "Function"
 ---
 > **configureWindowsUpdateSignatureVerification**(`updater`, `currentExecutablePath`, `logger`): `void`
 
-Defined in: [src/Main/Platform/Windows/UpdateSignature.ts:77](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Windows/UpdateSignature.ts#L77)
+Defined in: [src/Main/Platform/Windows/UpdateSignature.ts:77](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/UpdateSignature.ts#L77)
 
 Installs certificate-continuity verification without weakening normal Authenticode checks.
 

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the development status label operation."
 displayPath: "Renderer/View/Preference/Tabs/DeveloperTab"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Tabs/DeveloperTab/functions/developmentStatusLabel.md"
 symbolKind: "Function"
 ---
 > **developmentStatusLabel**(`messages`, `status`): `string`
 
-Defined in: [src/Renderer/View/Preference/Tabs/DeveloperTab.tsx:381](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/DeveloperTab.tsx#L381)
+Defined in: [src/Renderer/View/Preference/Tabs/DeveloperTab.tsx:381](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/DeveloperTab.tsx#L381)
 
 Performs the development status label operation.
 

@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Update/UpdatePresentation module."
 displayPath: "Renderer/View/Update/UpdatePresentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Update/UpdatePresentation/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Handles the update provider setting."
 displayPath: "Renderer/View/Preference/Logic/ProviderSettings"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Logic/ProviderSettings/functions/onUpdateProviderSetting.md"
 symbolKind: "Function"
 ---
 > **onUpdateProviderSetting**(`preferences`, `providerId`, `key`, `value`, `onUpdate`): `void`
 
-Defined in: [src/Renderer/View/Preference/Logic/ProviderSettings.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Logic/ProviderSettings.ts#L23)
+Defined in: [src/Renderer/View/Preference/Logic/ProviderSettings.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/ProviderSettings.ts#L23)
 
 Handles the update provider setting.
 

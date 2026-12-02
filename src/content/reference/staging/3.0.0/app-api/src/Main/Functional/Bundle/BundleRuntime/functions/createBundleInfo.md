@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the bundle info."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/createBundleInfo.md"
 symbolKind: "Function"
 ---
 > **createBundleInfo**(`bundle`, `source`, `status`, `permissions?`): [`BundleInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/)
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:936](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L936)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:934](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L934)
 
 Creates the bundle info.
 

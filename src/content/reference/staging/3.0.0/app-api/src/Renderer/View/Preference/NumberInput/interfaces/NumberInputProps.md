@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the number input props contract."
 displayPath: "Renderer/View/Preference/NumberInput"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/NumberInput/interfaces/NumberInputProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L13)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L13)
 
 Describes the number input props contract.
 
@@ -27,7 +27,7 @@ Describes the number input props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L19)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L19)
 
 The container class name value.
 
@@ -37,7 +37,7 @@ The container class name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L21)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L21)
 
 The decrement label value.
 
@@ -49,7 +49,7 @@ The decrement label value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>ReactNode</code></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L23)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L23)
 
 The description value.
 
@@ -61,7 +61,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L25)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L25)
 
 The increment label value.
 
@@ -73,7 +73,7 @@ The increment label value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>ReactNode</code></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L27)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L27)
 
 The label value.
 
@@ -85,7 +85,7 @@ The label value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;inline&quot; | &quot;stacked&quot;</code></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L29)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L29)
 
 The layout value.
 
@@ -97,7 +97,7 @@ The layout value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L31)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L31)
 
 Commits each valid in-range draft while the user types.
 
@@ -109,7 +109,7 @@ Commits each valid in-range draft while the user types.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L33)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L33)
 
 The max value.
 
@@ -121,7 +121,7 @@ The max value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:35](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L35)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L35)
 
 The min value.
 
@@ -133,7 +133,7 @@ The min value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(value) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:37](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L37)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L37)
 
 Callback used to handle on value change.
 
@@ -155,7 +155,7 @@ Callback used to handle on value change.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:39](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L39)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L39)
 
 Reject out-of-range drafts with this message instead of silently clamping.
 
@@ -167,7 +167,7 @@ Reject out-of-range drafts with this message instead of silently clamping.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L41)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L41)
 
 The step value.
 
@@ -179,7 +179,7 @@ The step value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>ReactNode</code></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:43](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L43)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L43)
 
 The unit value.
 
@@ -191,6 +191,6 @@ The unit value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:45](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L45)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L45)
 
 The value value.

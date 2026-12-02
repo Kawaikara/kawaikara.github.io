@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reads the bundle manifest."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/readBundleManifest.md"
 symbolKind: "Function"
 ---
 > **readBundleManifest**(`rootPath`): `Promise`\<[`BundleManifest`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleManifest/)\>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:193](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L193)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:193](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L193)
 
 Reads the bundle manifest.
 

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Host API given to adapter functions; every call enforces current registration/grants."
 displayPath: "Main/Functional/ExternalApps/ExternalAppAdapter"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppHost.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L38)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L38)
 
 Host API given to adapter functions; every call enforces current registration/grants.
 
@@ -21,7 +21,7 @@ Host API given to adapter functions; every call enforces current registration/gr
 
 > **getCookies**(`permissionId`): `Promise`\<readonly [`ExternalAppCookie`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppCookie/)[]\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:46](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L46)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:46](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L46)
 
 Reads cookies under a declared cookies.read permission and rechecks after the read.
 
@@ -39,7 +39,7 @@ Reads cookies under a declared cookies.read permission and rechecks after the re
 
 > **getUrl**(`permissionId`): `string`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L44)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L44)
 
 Reads the invocation URL under a declared resource.url permission.
 
@@ -59,7 +59,7 @@ Reads the invocation URL under a declared resource.url permission.
 
 > **hasPermission**(`permissionId`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:42](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L42)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L42)
 
 Returns whether one declared permission is currently granted for this resource.
 
@@ -79,7 +79,7 @@ Returns whether one declared permission is currently granted for this resource.
 
 > **isActive**(): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:40](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L40)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppAdapter.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppAdapter.ts#L40)
 
 Checks whether this invocation registration and Provider scope remain current.
 

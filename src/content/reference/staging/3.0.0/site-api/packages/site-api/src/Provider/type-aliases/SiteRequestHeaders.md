@@ -7,12 +7,12 @@ category: "Site API · Provider"
 description: "Defines the site request headers type."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/type-aliases/SiteRequestHeaders.md"
 symbolKind: "Type Alias"
 ---
 > **SiteRequestHeaders** = `Record`\<`string`, `string`\>
 
-Defined in: [packages/site-api/src/Provider.ts:372](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L372)
+Defined in: [packages/site-api/src/Provider.ts:372](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L372)
 
 Defines the site request headers type.

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reject unavailable settings without opening another application."
 displayPath: "Main/Platform/Linux/DefaultVideoApp"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Linux/DefaultVideoApp/functions/openDefaultVideoAppSettings.md"
 symbolKind: "Function"
 ---
 > **openDefaultVideoAppSettings**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Linux/DefaultVideoApp.ts:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Linux/DefaultVideoApp.ts#L6)
+Defined in: [src/Main/Platform/Linux/DefaultVideoApp.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/DefaultVideoApp.ts#L6)
 
 Reject unavailable settings without opening another application.
 

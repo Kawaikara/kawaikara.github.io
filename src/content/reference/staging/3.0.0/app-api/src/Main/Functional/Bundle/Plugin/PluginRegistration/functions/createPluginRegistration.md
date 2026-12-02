@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates Plugin metadata against its manifest and resolves its registration scope."
 displayPath: "Main/Functional/Bundle/Plugin/PluginRegistration"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Plugin/PluginRegistration/functions/createPluginRegistration.md"
 symbolKind: "Function"
 ---
-> **createPluginRegistration**(`bundleId`, `definition`, `scopedProviderId?`): [`RegisteredRuntimePlugin`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredRuntimePlugin/)
+> **createPluginRegistration**(`bundleId`, `definition`, `permissions`, `scopedProviderId?`): [`RegisteredRuntimePlugin`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredRuntimePlugin/)
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRegistration.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Plugin/PluginRegistration.ts#L19)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRegistration.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginRegistration.ts#L24)
 
 Validates Plugin metadata against its manifest and resolves its registration scope.
 
@@ -30,6 +30,12 @@ Owning Bundle identifier, used for ownership and diagnostics.
 [`PluginDefinition`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginDefinition/)
 
 Loaded Plugin constructor and its manifest.
+
+### permissions
+
+readonly [`SitePermission`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SitePermission/)[]
+
+Permission ceiling granted to the Plugin-owning Bundle.
 
 ### scopedProviderId?
 

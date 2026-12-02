@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Video/VideoEffectsHost module."
 displayPath: "Main/Functional/Video/VideoEffectsHost"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Video/VideoEffectsHost/README.md"
 symbolKind: "Module"
 ---

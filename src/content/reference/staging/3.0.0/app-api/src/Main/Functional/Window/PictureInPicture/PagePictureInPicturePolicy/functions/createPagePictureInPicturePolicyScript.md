@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves application defaults and Provider selector declarations."
 displayPath: "Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/functions/createPagePictureInPicturePolicyScript.md"
 symbolKind: "Function"
 ---
 > **createPagePictureInPicturePolicyScript**(`options?`): `string`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L49)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L49)
 
 Resolves application defaults and Provider selector declarations.
 

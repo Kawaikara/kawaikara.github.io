@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the development state contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/IPC/interfaces/DevelopmentState.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:516](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L516)
+Defined in: [src/Common/IPC.ts:516](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L516)
 
 Describes the development state contract.
 
@@ -23,7 +23,7 @@ Describes the development state contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentDebuggerInfo/"><code>DevelopmentDebuggerInfo</code></a></span>
 
-Defined in: [src/Common/IPC.ts:520](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L520)
+Defined in: [src/Common/IPC.ts:520](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L520)
 
 The debugger value.
 
@@ -33,7 +33,7 @@ The debugger value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:518](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L518)
+Defined in: [src/Common/IPC.ts:518](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L518)
 
 Whether the enabled option is enabled.
 
@@ -45,6 +45,6 @@ Whether the enabled option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentBundleProjectInfo/"><code>readonly DevelopmentBundleProjectInfo[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:522](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L522)
+Defined in: [src/Common/IPC.ts:522](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L522)
 
 The projects value.

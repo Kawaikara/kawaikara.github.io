@@ -7,13 +7,13 @@ category: "Site API · ExternalApps"
 description: "accepted는 앱에 전달했다는 의미이며 백그라운드 작업 완료를 뜻하지 않습니다."
 displayPath: "ExternalApps"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/ExternalApps/type-aliases/ExternalAppResult.md"
 symbolKind: "Type Alias"
 ---
 > **ExternalAppResult** = \{ `accepted`: `true`; `requestId?`: `string`; `value?`: `unknown`; \} \| \{ `accepted`: `false`; `code`: `string`; `recoverable`: `boolean`; \}
 
-정의 위치: [packages/site-api/src/ExternalApps.ts:64](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L64)
+정의 위치: [packages/site-api/src/ExternalApps.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalApps.ts#L64)
 
 accepted는 앱에 전달했다는 의미이며 백그라운드 작업 완료를 뜻하지 않습니다.
 

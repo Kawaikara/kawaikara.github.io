@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Settings snapshot of registered applications and the next approval prompt."
 displayPath: "Common/ExternalApps"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/ExternalApps/interfaces/ExternalAppSettingsState.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/ExternalApps.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L60)
+Defined in: [src/Common/ExternalApps.ts:60](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L60)
 
 Settings snapshot of registered applications and the next approval prompt.
 
@@ -23,7 +23,7 @@ Settings snapshot of registered applications and the next approval prompt.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppApproval/"><code>ExternalAppApproval</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:80](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L80)
+Defined in: [src/Common/ExternalApps.ts:80](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L80)
 
 At most one prompt is shown; concurrent requests are serialized.
 
@@ -33,7 +33,7 @@ At most one prompt is shown; concurrent requests are serialized.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:64](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L64)
+Defined in: [src/Common/ExternalApps.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L64)
 
 Development-only liveness; absent in installed production applications.
 
@@ -45,7 +45,7 @@ Development-only liveness; absent in installed production applications.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>readonly object[]</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:66](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L66)
+Defined in: [src/Common/ExternalApps.ts:66](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L66)
 
 The connection candidates value.
 
@@ -57,7 +57,7 @@ The connection candidates value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppDescriptor/"><code>readonly ExternalAppDescriptor[]</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:89](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L89)
+Defined in: [src/Common/ExternalApps.ts:89](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L89)
 
 Available adapter declarations, containing no executable code or resource values.
 
@@ -69,7 +69,7 @@ Available adapter declarations, containing no executable code or resource values
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>readonly object[]</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:73](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L73)
+Defined in: [src/Common/ExternalApps.ts:73](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L73)
 
 The development value.
 
@@ -81,7 +81,7 @@ The development value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L62)
+Defined in: [src/Common/ExternalApps.ts:62](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L62)
 
 Validated cached PNG data URLs; no remote fetches in the Renderer.
 
@@ -93,7 +93,7 @@ Validated cached PNG data URLs; no remote fetches in the Renderer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppProvider/"><code>readonly ExternalAppProvider &amp; object[]</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:84](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L84)
+Defined in: [src/Common/ExternalApps.ts:84](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L84)
 
 Current Provider declarations; absent/unloaded Providers have no editable access.
 
@@ -105,6 +105,6 @@ Current Provider declarations; absent/unloaded Providers have no editable access
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppRegistration/"><code>readonly ExternalAppRegistration[]</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:82](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalApps.ts#L82)
+Defined in: [src/Common/ExternalApps.ts:82](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L82)
 
 Finalized registrations only.

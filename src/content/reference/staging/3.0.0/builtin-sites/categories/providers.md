@@ -7,7 +7,7 @@ category: "Built-in Sites · categories"
 description: "Modules and symbols in the Providers area of Built-in Sites. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/providers"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/providers.md"
 symbolKind: "Reference"
 ---

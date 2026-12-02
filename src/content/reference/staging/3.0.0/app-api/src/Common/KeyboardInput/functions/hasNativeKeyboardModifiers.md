@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "True when a native Electron shortcut is modified; does not inspect event type."
 displayPath: "Common/KeyboardInput"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/KeyboardInput/functions/hasNativeKeyboardModifiers.md"
 symbolKind: "Function"
 ---
 > **hasNativeKeyboardModifiers**(`input`): `boolean`
 
-Defined in: [src/Common/KeyboardInput.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KeyboardInput.ts#L25)
+Defined in: [src/Common/KeyboardInput.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/KeyboardInput.ts#L25)
 
 True when a native Electron shortcut is modified; does not inspect event type.
 

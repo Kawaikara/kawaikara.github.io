@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the bundle runtime info contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/IPC/interfaces/BundleRuntimeInfo.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:367](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L367)
+Defined in: [src/Common/IPC.ts:367](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L367)
 
 Describes the bundle runtime info contract.
 
@@ -23,7 +23,7 @@ Describes the bundle runtime info contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/BrowserProfileInfo/"><code>readonly BrowserProfileInfo[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:387](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L387)
+Defined in: [src/Common/IPC.ts:387](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L387)
 
 The browser profiles value.
 
@@ -33,7 +33,7 @@ The browser profiles value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:385](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L385)
+Defined in: [src/Common/IPC.ts:385](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L385)
 
 The default locale value.
 
@@ -45,7 +45,7 @@ The default locale value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:375](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L375)
+Defined in: [src/Common/IPC.ts:375](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L375)
 
 The description value.
 
@@ -57,7 +57,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:371](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L371)
+Defined in: [src/Common/IPC.ts:371](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L371)
 
 The ID value.
 
@@ -69,7 +69,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;bundle&quot;</code></span>
 
-Defined in: [src/Common/IPC.ts:369](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L369)
+Defined in: [src/Common/IPC.ts:369](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L369)
 
 The kind value.
 
@@ -81,7 +81,7 @@ The kind value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:373](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L373)
+Defined in: [src/Common/IPC.ts:373](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L373)
 
 The name value.
 
@@ -93,7 +93,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:381](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L381)
+Defined in: [src/Common/IPC.ts:381](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L381)
 
 The plugin count value.
 
@@ -105,7 +105,7 @@ The plugin count value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:379](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L379)
+Defined in: [src/Common/IPC.ts:379](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L379)
 
 The provider count value.
 
@@ -117,7 +117,7 @@ The provider count value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ProviderRuntimeInfo/"><code>readonly ProviderRuntimeInfo[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:389](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L389)
+Defined in: [src/Common/IPC.ts:389](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L389)
 
 The providers value.
 
@@ -129,7 +129,7 @@ The providers value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:383](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L383)
+Defined in: [src/Common/IPC.ts:383](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L383)
 
 The supported locales value.
 
@@ -141,6 +141,6 @@ The supported locales value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:377](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L377)
+Defined in: [src/Common/IPC.ts:377](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L377)
 
 The version value.

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Describes the video browser messages contract."
 displayPath: "Main/Functional/Localization/RendererMessages"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Localization/RendererMessages/interfaces/VideoBrowserMessages.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:910](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L910)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:910](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L910)
 
 Describes the video browser messages contract.
 
@@ -23,7 +23,7 @@ Describes the video browser messages contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:926](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L926)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:926](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L926)
 
 The add Kawaikara favorite value.
 
@@ -33,7 +33,7 @@ The add Kawaikara favorite value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:942](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L942)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:942](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L942)
 
 The address value.
 
@@ -45,7 +45,7 @@ The address value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:944](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L944)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:944](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L944)
 
 The address placeholder value.
 
@@ -57,7 +57,7 @@ The address placeholder value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:974](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L974)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:974](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L974)
 
 The close value.
 
@@ -69,7 +69,7 @@ The close value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:914](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L914)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:914](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L914)
 
 The computer value.
 
@@ -81,7 +81,7 @@ The computer value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:916](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L916)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:916](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L916)
 
 The description value.
 
@@ -93,7 +93,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:918](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L918)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:918](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L918)
 
 The drives value.
 
@@ -105,7 +105,7 @@ The drives value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:954](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L954)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:954](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L954)
 
 The empty description value.
 
@@ -117,7 +117,7 @@ The empty description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:952](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L952)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:952](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L952)
 
 The empty folder value.
 
@@ -129,7 +129,7 @@ The empty folder value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:930](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L930)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:930](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L930)
 
 The favorite failed value.
 
@@ -141,7 +141,7 @@ The favorite failed value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:920](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L920)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:920](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L920)
 
 The favorites value.
 
@@ -153,7 +153,7 @@ The favorites value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:936](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L936)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:936](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L936)
 
 The folder value.
 
@@ -165,7 +165,7 @@ The folder value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:966](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L966)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:966](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L966)
 
 The folder unavailable value.
 
@@ -177,7 +177,7 @@ The folder unavailable value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:946](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L946)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:946](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L946)
 
 The go value.
 
@@ -189,7 +189,7 @@ The go value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:972](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L972)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:972](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L972)
 
 The hls value.
 
@@ -201,7 +201,7 @@ The hls value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:938](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L938)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:938](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L938)
 
 The home value.
 
@@ -213,7 +213,7 @@ The home value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:922](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L922)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:922](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L922)
 
 The Kawaikara favorites value.
 
@@ -225,7 +225,7 @@ The Kawaikara favorites value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:912](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L912)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:912](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L912)
 
 The library value.
 
@@ -237,7 +237,7 @@ The library value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:932](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L932)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:932](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L932)
 
 The no drives value.
 
@@ -249,7 +249,7 @@ The no drives value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:934](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L934)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:934](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L934)
 
 The no favorites value.
 
@@ -261,7 +261,7 @@ The no favorites value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:924](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L924)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:924](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L924)
 
 The no Kawaikara favorites value.
 
@@ -273,7 +273,7 @@ The no Kawaikara favorites value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:958](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L958)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:958](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L958)
 
 The no search description value.
 
@@ -285,7 +285,7 @@ The no search description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:956](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L956)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:956](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L956)
 
 The no search results value.
 
@@ -297,7 +297,7 @@ The no search results value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:964](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L964)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:964](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L964)
 
 The path unavailable value.
 
@@ -309,7 +309,7 @@ The path unavailable value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:928](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L928)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:928](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L928)
 
 The remove Kawaikara favorite value.
 
@@ -321,7 +321,7 @@ The remove Kawaikara favorite value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:948](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L948)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:948](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L948)
 
 The search value.
 
@@ -333,7 +333,7 @@ The search value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:968](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L968)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:968](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L968)
 
 The search failed value.
 
@@ -345,7 +345,7 @@ The search failed value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:950](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L950)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:950](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L950)
 
 The search placeholder value.
 
@@ -357,7 +357,7 @@ The search placeholder value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:960](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L960)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:960](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L960)
 
 The select file value.
 
@@ -369,7 +369,7 @@ The select file value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:962](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L962)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:962](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L962)
 
 The select file description value.
 
@@ -381,7 +381,7 @@ The select file description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:970](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L970)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:970](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L970)
 
 The supported files value.
 
@@ -393,6 +393,6 @@ The supported files value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Localization/RendererMessages.ts:940](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/RendererMessages.ts#L940)
+Defined in: [src/Main/Functional/Localization/RendererMessages.ts:940](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/RendererMessages.ts#L940)
 
 The up value.

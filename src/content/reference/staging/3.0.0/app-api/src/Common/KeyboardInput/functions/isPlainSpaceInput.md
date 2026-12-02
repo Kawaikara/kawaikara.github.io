@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Recognizes unmodified Space across Electron key aliases, excluding composition."
 displayPath: "Common/KeyboardInput"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/KeyboardInput/functions/isPlainSpaceInput.md"
 symbolKind: "Function"
 ---
 > **isPlainSpaceInput**(`input`): `boolean`
 
-Defined in: [src/Common/KeyboardInput.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KeyboardInput.ts#L32)
+Defined in: [src/Common/KeyboardInput.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/KeyboardInput.ts#L32)
 
 Recognizes unmodified Space across Electron key aliases, excluding composition.
 

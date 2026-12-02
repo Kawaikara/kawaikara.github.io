@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Detects an HTTP or HTTPS prefix; destination validation remains the caller's responsibility."
 displayPath: "Common/TextValidation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/TextValidation/functions/hasHttpScheme.md"
 symbolKind: "Function"
 ---
 > **hasHttpScheme**(`value`): `boolean`
 
-Defined in: [src/Common/TextValidation.ts:79](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/TextValidation.ts#L79)
+Defined in: [src/Common/TextValidation.ts:79](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/TextValidation.ts#L79)
 
 Detects an HTTP or HTTPS prefix; destination validation remains the caller's responsibility.
 

@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Validates only the safe transport envelope, never downloader support policy."
 displayPath: "Common/ExternalAppResources"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/ExternalAppResources/functions/isExternalAppSourceUrl.md"
 symbolKind: "Function"
 ---
 > **isExternalAppSourceUrl**(`value`): `boolean`
 
-Defined in: [src/Common/ExternalAppResources.ts:2](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalAppResources.ts#L2)
+Defined in: [src/Common/ExternalAppResources.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalAppResources.ts#L2)
 
 Validates only the safe transport envelope, never downloader support policy.
 

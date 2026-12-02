@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the inspect plugin operation."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/inspectPlugin.md"
 symbolKind: "Function"
 ---
 > **inspectPlugin**(`ownerPath`, `relativeDirectory`): `Promise`\<[`InspectedPlugin`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedPlugin/)\>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:303](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L303)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:303](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L303)
 
 Performs the inspect plugin operation.
 

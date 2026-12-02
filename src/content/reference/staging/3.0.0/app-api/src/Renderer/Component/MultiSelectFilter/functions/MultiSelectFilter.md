@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders a compact checkbox-based multi-select control."
 displayPath: "Renderer/Component/MultiSelectFilter"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/Component/MultiSelectFilter/functions/MultiSelectFilter.md"
 symbolKind: "Function"
 ---
 > **MultiSelectFilter**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/Component/MultiSelectFilter.tsx:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/MultiSelectFilter.tsx#L41)
+Defined in: [src/Renderer/Component/MultiSelectFilter.tsx:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Component/MultiSelectFilter.tsx#L41)
 
 Renders a compact checkbox-based multi-select control.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Parses the video candidate."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/parseVideoCandidate.md"
 symbolKind: "Function"
 ---
 > **parseVideoCandidate**(`value`): [`ParsedVideoCandidate`](/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/interfaces/ParsedVideoCandidate/) \| `undefined`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:279](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L279)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:279](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L279)
 
 Parses the video candidate.
 

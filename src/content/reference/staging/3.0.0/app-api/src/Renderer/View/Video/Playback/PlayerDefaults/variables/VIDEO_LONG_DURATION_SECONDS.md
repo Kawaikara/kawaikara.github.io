@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the shared video long duration seconds constant."
 displayPath: "Renderer/View/Video/Playback/PlayerDefaults"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_LONG_DURATION_SECONDS.md"
 symbolKind: "Variable"
 ---
 > `const` **VIDEO\_LONG\_DURATION\_SECONDS**: `number`
 
-Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L16)
+Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L16)
 
 Defines the shared video long duration seconds constant.

@@ -7,13 +7,13 @@ category: "Built-in Sites · Providers"
 description: "Creates the you tube shorts injection script."
 displayPath: "Providers/YouTube/Inject/Shorts"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/YouTube/Inject/Shorts/functions/createYouTubeShortsInjectionScript.md"
 symbolKind: "Function"
 ---
 > **createYouTubeShortsInjectionScript**(`options`): `string`
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:892](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L892)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:892](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L892)
 
 Creates the you tube shorts injection script.
 

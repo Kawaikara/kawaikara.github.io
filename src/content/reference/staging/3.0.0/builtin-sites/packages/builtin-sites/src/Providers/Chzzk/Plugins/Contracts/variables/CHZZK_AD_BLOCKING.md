@@ -7,12 +7,12 @@ category: "Built-in Sites · Providers"
 description: "Optional coordination between Clips and ad blocking, without class references."
 displayPath: "Providers/Chzzk/Plugins/Contracts"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Plugins/Contracts/variables/CHZZK_AD_BLOCKING.md"
 symbolKind: "Variable"
 ---
 > `const` **CHZZK\_AD\_BLOCKING**: [`CapabilityToken`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/CapabilityToken/)\<\{ `skipActionUrl`: `string`; \}\>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Contracts.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Contracts.ts#L4)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Contracts.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Contracts.ts#L4)
 
 Optional coordination between Clips and ad blocking, without class references.

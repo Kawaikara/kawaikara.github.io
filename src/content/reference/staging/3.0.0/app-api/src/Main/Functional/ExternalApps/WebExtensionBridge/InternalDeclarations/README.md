@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations module."
 displayPath: "Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

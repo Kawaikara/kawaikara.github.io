@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the extract archive operation."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/extractArchive.md"
 symbolKind: "Function"
 ---
 > **extractArchive**(`archivePath`, `stagingPath`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:131](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L131)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:131](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L131)
 
 Performs the extract archive operation.
 

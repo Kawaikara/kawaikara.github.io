@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Defines the shared min video seek seconds constant."
 displayPath: "Common/VideoControls"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/VideoControls/variables/MIN_VIDEO_SEEK_SECONDS.md"
 symbolKind: "Variable"
 ---
 > `const` **MIN\_VIDEO\_SEEK\_SECONDS**: `1` = `1`
 
-Defined in: [src/Common/VideoControls.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/VideoControls.ts#L12)
+Defined in: [src/Common/VideoControls.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/VideoControls.ts#L12)
 
 Defines the shared min video seek seconds constant.

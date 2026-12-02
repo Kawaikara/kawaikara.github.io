@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Linux/Information module."
 displayPath: "Main/Platform/Linux/Information"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Linux/Information/README.md"
 symbolKind: "Module"
 ---

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Logging surface for native update verification."
 displayPath: "Main/Platform/UpdateLogger"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/UpdateLogger/interfaces/UpdateLogger.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Platform/UpdateLogger.ts:2](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/UpdateLogger.ts#L2)
+Defined in: [src/Main/Platform/UpdateLogger.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/UpdateLogger.ts#L2)
 
 Logging surface for native update verification.
 
@@ -21,7 +21,7 @@ Logging surface for native update verification.
 
 > **info**(`message`, `detail?`): `void`
 
-Defined in: [src/Main/Platform/UpdateLogger.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/UpdateLogger.ts#L4)
+Defined in: [src/Main/Platform/UpdateLogger.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/UpdateLogger.ts#L4)
 
 Records an accepted native verification fallback.
 
@@ -43,7 +43,7 @@ Records an accepted native verification fallback.
 
 > **warn**(`message`, `detail?`): `void`
 
-Defined in: [src/Main/Platform/UpdateLogger.ts:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/UpdateLogger.ts#L6)
+Defined in: [src/Main/Platform/UpdateLogger.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/UpdateLogger.ts#L6)
 
 Records failed native verification details.
 

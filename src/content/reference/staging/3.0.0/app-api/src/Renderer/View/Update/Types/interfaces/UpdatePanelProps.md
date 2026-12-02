@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the update panel props contract."
 displayPath: "Renderer/View/Update/Types"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Update/Types/interfaces/UpdatePanelProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Update/Types.ts:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L8)
+Defined in: [src/Renderer/View/Update/Types.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L8)
 
 Describes the update panel props contract.
 
@@ -23,7 +23,7 @@ Describes the update panel props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;status&quot; | &quot;release-notes&quot;</code></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L24)
+Defined in: [src/Renderer/View/Update/Types.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L24)
 
 The initial view value.
 
@@ -33,7 +33,7 @@ The initial view value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L12)
+Defined in: [src/Renderer/View/Update/Types.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L12)
 
 Copy resolved by Main, never a renderer-side language table.
 
@@ -45,7 +45,7 @@ Copy resolved by Main, never a renderer-side language table.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L14)
+Defined in: [src/Renderer/View/Update/Types.ts:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L14)
 
 The locale value.
 
@@ -57,7 +57,7 @@ The locale value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L16)
+Defined in: [src/Renderer/View/Update/Types.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L16)
 
 Callback used to handle on dismiss.
 
@@ -73,7 +73,7 @@ Callback used to handle on dismiss.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L18)
+Defined in: [src/Renderer/View/Update/Types.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L18)
 
 Callback used to handle on download.
 
@@ -89,7 +89,7 @@ Callback used to handle on download.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L20)
+Defined in: [src/Renderer/View/Update/Types.ts:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L20)
 
 Callback used to handle on install.
 
@@ -105,7 +105,7 @@ Callback used to handle on install.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L22)
+Defined in: [src/Renderer/View/Update/Types.ts:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L22)
 
 Callback used to handle on retry.
 
@@ -121,7 +121,7 @@ Callback used to handle on retry.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(view) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L28)
+Defined in: [src/Renderer/View/Update/Types.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L28)
 
 Callback used to handle on view change.
 
@@ -143,7 +143,7 @@ Callback used to handle on view change.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/"><code>ApplicationUpdatePanelState</code></a></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L10)
+Defined in: [src/Renderer/View/Update/Types.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L10)
 
 The state value.
 
@@ -155,6 +155,6 @@ The state value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;status&quot; | &quot;release-notes&quot;</code></span>
 
-Defined in: [src/Renderer/View/Update/Types.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/Types.ts#L26)
+Defined in: [src/Renderer/View/Update/Types.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/Types.ts#L26)
 
 The view value.

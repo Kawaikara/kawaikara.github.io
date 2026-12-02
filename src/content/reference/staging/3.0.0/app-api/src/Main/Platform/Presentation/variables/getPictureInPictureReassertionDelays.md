@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Delayed reassertions needed while native fullscreen Spaces settle."
 displayPath: "Main/Platform/Presentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Presentation/variables/getPictureInPictureReassertionDelays.md"
 symbolKind: "Variable"
 ---
 > `const` **getPictureInPictureReassertionDelays**: () => readonly `number`[] = `implementation.getPictureInPictureReassertionDelays`
 
-Defined in: [src/Main/Platform/Presentation.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Presentation.ts#L32)
+Defined in: [src/Main/Platform/Presentation.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Presentation.ts#L32)
 
 Delayed reassertions needed while native fullscreen Spaces settle.
 

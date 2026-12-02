@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Validates the Kawai Shortcut selection window."
 displayPath: "Common/KawaiShortcut"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/KawaiShortcut/functions/validateKawaiShortcutDelaySeconds.md"
 symbolKind: "Function"
 ---
 > **validateKawaiShortcutDelaySeconds**(`value`): `number`
 
-Defined in: [src/Common/KawaiShortcut.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KawaiShortcut.ts#L29)
+Defined in: [src/Common/KawaiShortcut.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/KawaiShortcut.ts#L29)
 
 Validates the Kawai Shortcut selection window.
 

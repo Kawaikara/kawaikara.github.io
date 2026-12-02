@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/PictureInPicture module."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/PictureInPicture/README.md"
 symbolKind: "Module"
 ---

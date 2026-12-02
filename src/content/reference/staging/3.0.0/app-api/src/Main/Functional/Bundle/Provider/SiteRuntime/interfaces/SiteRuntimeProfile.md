@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Describes the site runtime profile contract."
 displayPath: "Main/Functional/Bundle/Provider/SiteRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/SiteRuntimeProfile.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L54)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:57](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L57)
 
 Describes the site runtime profile contract.
 
@@ -23,7 +23,7 @@ Describes the site runtime profile contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L56)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:59](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L59)
 
 The ID value.
 
@@ -33,7 +33,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:58](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L58)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:61](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L61)
 
 The name value.
 
@@ -45,7 +45,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L60)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:63](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L63)
 
 The partition value.
 
@@ -57,7 +57,7 @@ The partition value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L62)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L65)
 
 Whether the persistent option is enabled.
 
@@ -69,6 +69,6 @@ Whether the persistent option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:64](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L64)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:67](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L67)
 
 The site ID value.

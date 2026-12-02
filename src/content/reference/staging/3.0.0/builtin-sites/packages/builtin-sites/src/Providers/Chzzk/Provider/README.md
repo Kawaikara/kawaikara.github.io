@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Chzzk/Provider module."
 displayPath: "Providers/Chzzk/Provider"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Provider/README.md"
 symbolKind: "Module"
 ---

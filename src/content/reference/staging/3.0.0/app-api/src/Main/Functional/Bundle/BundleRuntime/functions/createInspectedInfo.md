@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the inspected info."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/createInspectedInfo.md"
 symbolKind: "Function"
 ---
 > **createInspectedInfo**(`bundle`, `status`, `source`): [`BundleInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/)
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:964](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L964)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:962](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L962)
 
 Creates the inspected info.
 

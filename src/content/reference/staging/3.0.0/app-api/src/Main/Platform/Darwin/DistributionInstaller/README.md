@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Darwin/DistributionInstaller module."
 displayPath: "Main/Platform/Darwin/DistributionInstaller"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/DistributionInstaller/README.md"
 symbolKind: "Module"
 ---

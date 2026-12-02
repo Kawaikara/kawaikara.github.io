@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Accepts finite numeric data without coercing strings, null, NaN or infinities."
 displayPath: "Common/Validation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/Validation/functions/isFiniteNumber.md"
 symbolKind: "Function"
 ---
 > **isFiniteNumber**(`value`): `value is number`
 
-Defined in: [src/Common/Validation.ts:2](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/Validation.ts#L2)
+Defined in: [src/Common/Validation.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/Validation.ts#L2)
 
 Accepts finite numeric data without coercing strings, null, NaN or infinities.
 

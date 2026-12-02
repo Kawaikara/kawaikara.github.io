@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Defines the default Kawai Shortcut selection window in seconds."
 displayPath: "Common/KawaiShortcut"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/KawaiShortcut/variables/DEFAULT_KAWAI_SHORTCUT_DELAY_SECONDS.md"
 symbolKind: "Variable"
 ---
 > `const` **DEFAULT\_KAWAI\_SHORTCUT\_DELAY\_SECONDS**: `1` = `1`
 
-Defined in: [src/Common/KawaiShortcut.ts:3](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/KawaiShortcut.ts#L3)
+Defined in: [src/Common/KawaiShortcut.ts:3](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/KawaiShortcut.ts#L3)
 
 Defines the default Kawai Shortcut selection window in seconds.

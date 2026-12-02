@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/IPC/BundlesIpc module."
 displayPath: "Main/Functional/IPC/BundlesIpc"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/IPC/BundlesIpc/README.md"
 symbolKind: "Module"
 ---

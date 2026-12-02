@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the require path string operation."
 displayPath: "Main/Functional/IPC/Validation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/IPC/Validation/functions/requirePathString.md"
 symbolKind: "Function"
 ---
 > **requirePathString**(`value`): `string`
 
-Defined in: [src/Main/Functional/IPC/Validation.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/Validation.ts#L30)
+Defined in: [src/Main/Functional/IPC/Validation.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/Validation.ts#L30)
 
 Performs the require path string operation.
 

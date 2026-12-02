@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates video presentation behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/useVideoPresentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoPresentation/functions/useVideoPresentation.md"
 symbolKind: "Function"
 ---
 > **useVideoPresentation**(`__namedParameters`): `void`
 
-Defined in: [src/Renderer/View/Video/Hooks/useVideoPresentation.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Hooks/useVideoPresentation.ts#L11)
+Defined in: [src/Renderer/View/Video/Hooks/useVideoPresentation.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/useVideoPresentation.ts#L11)
 
 Coordinates video presentation behavior for this View.
 

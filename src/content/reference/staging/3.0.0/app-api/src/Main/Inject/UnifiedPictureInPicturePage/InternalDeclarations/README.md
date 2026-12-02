@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Inject/UnifiedPictureInPicturePage/InternalDeclarations module."
 displayPath: "Main/Inject/UnifiedPictureInPicturePage/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Inject/UnifiedPictureInPicturePage/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Returns an HLS source validation error message."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/getHlsPlaybackErrorMessage.md"
 symbolKind: "Function"
 ---
 > **getHlsPlaybackErrorMessage**(`reason`, `labels`): `string`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:83](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Presentation.ts#L83)
+Defined in: [src/Renderer/View/Video/Presentation.ts:83](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Presentation.ts#L83)
 
 Returns an HLS source validation error message.
 

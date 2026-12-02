@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the app shortcut definition contract."
 displayPath: "Common/AppShortcuts"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/AppShortcuts/interfaces/AppShortcutDefinition.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/AppShortcuts.ts:2](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/AppShortcuts.ts#L2)
+Defined in: [src/Common/AppShortcuts.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppShortcuts.ts#L2)
 
 Describes the app shortcut definition contract.
 
@@ -23,7 +23,7 @@ Describes the app shortcut definition contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/AppShortcuts.ts:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/AppShortcuts.ts#L6)
+Defined in: [src/Common/AppShortcuts.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppShortcuts.ts#L6)
 
 The default key value.
 
@@ -33,6 +33,6 @@ The default key value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/AppShortcuts.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/AppShortcuts.ts#L4)
+Defined in: [src/Common/AppShortcuts.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppShortcuts.ts#L4)
 
 The ID value.

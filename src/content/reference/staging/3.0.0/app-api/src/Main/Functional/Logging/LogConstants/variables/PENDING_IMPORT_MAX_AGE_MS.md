@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the maximum age of an unconfirmed import selection."
 displayPath: "Main/Functional/Logging/LogConstants"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogConstants/variables/PENDING_IMPORT_MAX_AGE_MS.md"
 symbolKind: "Variable"
 ---
 > `const` **PENDING\_IMPORT\_MAX\_AGE\_MS**: `number`
 
-Defined in: [src/Main/Functional/Logging/LogConstants.ts:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogConstants.ts#L41)
+Defined in: [src/Main/Functional/Logging/LogConstants.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogConstants.ts#L41)
 
 Defines the maximum age of an unconfirmed import selection.

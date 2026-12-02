@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Opens the chromium source."
 displayPath: "Renderer/View/Video/Playback/ChromiumSource"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Playback/ChromiumSource/functions/openChromiumSource.md"
 symbolKind: "Function"
 ---
 > **openChromiumSource**(`video`, `source`, `volume`, `onFatalError`, `labels`): [`ChromiumSourceHandle`](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/ChromiumSourceHandle/)
 
-Defined in: [src/Renderer/View/Video/Playback/ChromiumSource.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/ChromiumSource.ts#L11)
+Defined in: [src/Renderer/View/Video/Playback/ChromiumSource.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/ChromiumSource.ts#L11)
 
 Opens the chromium source.
 

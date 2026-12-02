@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves the application's JSON catalog only in Main."
 displayPath: "Main/Functional/Localization/Locale"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Localization/Locale/functions/getLocaleMessages.md"
 symbolKind: "Function"
 ---
 > **getLocaleMessages**(`locale`, `systemLocale`): `object`
 
-Defined in: [src/Main/Functional/Localization/Locale.ts:40](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Localization/Locale.ts#L40)
+Defined in: [src/Main/Functional/Localization/Locale.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Localization/Locale.ts#L40)
 
 Resolves the application's JSON catalog only in Main.
 

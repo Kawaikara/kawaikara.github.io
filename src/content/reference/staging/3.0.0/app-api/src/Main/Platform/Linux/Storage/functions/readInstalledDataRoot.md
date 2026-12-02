@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Standard profile locations do not use an installer-owned data locator."
 displayPath: "Main/Platform/Linux/Storage"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Linux/Storage/functions/readInstalledDataRoot.md"
 symbolKind: "Function"
 ---
 > **readInstalledDataRoot**(`appData`, `appId`, `productName`, `executablePath`): `string` \| `undefined`
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:3](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/StorageDefaults.ts#L3)
+Defined in: [src/Main/Platform/StorageDefaults.ts:3](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L3)
 
 Standard profile locations do not use an installer-owned data locator.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Parses electron-log output and joins structured continuation lines."
 displayPath: "Main/Functional/Logging/LogParsing"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogParsing/functions/parseLogEntries.md"
 symbolKind: "Function"
 ---
 > **parseLogEntries**(`value`): `object`
 
-Defined in: [src/Main/Functional/Logging/LogParsing.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogParsing.ts#L50)
+Defined in: [src/Main/Functional/Logging/LogParsing.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogParsing.ts#L50)
 
 Parses electron-log output and joins structured continuation lines.
 

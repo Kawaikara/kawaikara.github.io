@@ -7,12 +7,12 @@ category: "Site API · Provider"
 description: "Supported Provider and Plugin preference controls."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/type-aliases/ProviderSettingDescriptor.md"
 symbolKind: "Type Alias"
 ---
 > **ProviderSettingDescriptor** = [`ProviderBooleanSettingDescriptor`](/api/staging/3.0.0/site-api/Provider/interfaces/ProviderBooleanSettingDescriptor/) \| [`ProviderSelectSettingDescriptor`](/api/staging/3.0.0/site-api/Provider/interfaces/ProviderSelectSettingDescriptor/) \| [`ProviderItemListSettingDescriptor`](/api/staging/3.0.0/site-api/Provider/interfaces/ProviderItemListSettingDescriptor/)
 
-Defined in: [packages/site-api/src/Provider.ts:166](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L166)
+Defined in: [packages/site-api/src/Provider.ts:166](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L166)
 
 Supported Provider and Plugin preference controls.

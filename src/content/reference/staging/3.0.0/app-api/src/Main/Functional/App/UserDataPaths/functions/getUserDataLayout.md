@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns the user data layout."
 displayPath: "Main/Functional/App/UserDataPaths"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/App/UserDataPaths/functions/getUserDataLayout.md"
 symbolKind: "Function"
 ---
 > **getUserDataLayout**(): `object`
 
-Defined in: [src/Main/Functional/App/UserDataPaths.ts:184](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/App/UserDataPaths.ts#L184)
+Defined in: [src/Main/Functional/App/UserDataPaths.ts:184](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/UserDataPaths.ts#L184)
 
 Returns the user data layout.
 

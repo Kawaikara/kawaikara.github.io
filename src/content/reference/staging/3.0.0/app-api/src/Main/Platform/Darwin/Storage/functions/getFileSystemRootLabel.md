@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Keep the standard filesystem root label unchanged."
 displayPath: "Main/Platform/Darwin/Storage"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/Storage/functions/getFileSystemRootLabel.md"
 symbolKind: "Function"
 ---
 > **getFileSystemRootLabel**(`root`): `string`
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/StorageDefaults.ts#L44)
+Defined in: [src/Main/Platform/StorageDefaults.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L44)
 
 Keep the standard filesystem root label unchanged.
 

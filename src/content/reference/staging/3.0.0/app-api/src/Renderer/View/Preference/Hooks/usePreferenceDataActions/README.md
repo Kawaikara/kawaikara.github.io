@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Preference/Hooks/usePreferenceDataActions module."
 displayPath: "Renderer/View/Preference/Hooks/usePreferenceDataActions"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Hooks/usePreferenceDataActions/README.md"
 symbolKind: "Module"
 ---

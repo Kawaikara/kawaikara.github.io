@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Linux/ExternalFullscreenMonitor module."
 displayPath: "Main/Platform/Linux/ExternalFullscreenMonitor"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Linux/ExternalFullscreenMonitor/README.md"
 symbolKind: "Module"
 ---

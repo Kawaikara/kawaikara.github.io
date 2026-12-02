@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Windows/DefaultVideoApp module."
 displayPath: "Main/Platform/Windows/DefaultVideoApp"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Windows/DefaultVideoApp/README.md"
 symbolKind: "Module"
 ---

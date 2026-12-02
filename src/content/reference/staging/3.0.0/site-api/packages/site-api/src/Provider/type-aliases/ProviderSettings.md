@@ -7,12 +7,12 @@ category: "Site API · Provider"
 description: "Defines the provider settings type."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/type-aliases/ProviderSettings.md"
 symbolKind: "Type Alias"
 ---
 > **ProviderSettings** = `Readonly`\<`Record`\<`string`, [`ProviderSettingValue`](/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderSettingValue/)\>\>
 
-Defined in: [packages/site-api/src/Provider.ts:382](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L382)
+Defined in: [packages/site-api/src/Provider.ts:382](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L382)
 
 Defines the provider settings type.

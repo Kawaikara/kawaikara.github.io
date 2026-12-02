@@ -71,6 +71,10 @@ const referenceDescriptionKey = isReferenceOverview
         : undefined
   : undefined;
 const navigation = documentationVersion?.navigation ?? {};
+const bundleGroups = new Set(['BundleAuthoring', 'Plugins']);
+const designGroups = navigation['app-design'] ?? [];
+const bundleNavigation = designGroups.filter((group) => bundleGroups.has(group.title));
+const appNavigation = designGroups.filter((group) => !bundleGroups.has(group.title));
 const lifecycleGuide = navigation['app-design']?.flatMap((group) => group.items)
   .find((item) => item.href.endsWith('/BundleAuthoring/Lifecycle/'));
 const lifecycleHref = lifecycleGuide && documentationLocale === 'ko'
@@ -138,11 +142,27 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
           </ul>
         </section>
 
-        <section>
+        {bundleNavigation.length > 0 && <section data-bundle-navigation>
+          <h2 data-i18n="docs.layout.bundle">Bundle 개발</h2>
+          {bundleNavigation.map((group) => (
+            <div class="navigation-group">
+              <p data-i18n={group.title === 'BundleAuthoring' ? 'docs.layout.bundleGuide' : 'docs.layout.bundleReference'}>
+                {group.title === 'BundleAuthoring' ? '시작 가이드' : '상세 계약'}
+              </p>
+              <ul>
+                {group.items.map((item) => (
+                  <li><a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined} data-doc-i18n>{item.title}</a></li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </section>}
+
+        <section data-app-navigation>
           <h2>APP</h2>
-          {groupsFor('app-design').length > 0 ? (
+          {appNavigation.length > 0 ? (
             <ul>
-              {groupsFor('app-design').flatMap((group) => group.items).map((item) => (
+              {appNavigation.flatMap((group) => group.items).map((item) => (
                 <li><a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined} data-i18n={item.title === 'Overview' ? 'docs.api.overview.label' : undefined} data-doc-i18n>{item.title}</a></li>
               ))}
             </ul>
@@ -229,7 +249,7 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
                 data-i18n={isReferenceOverview ? 'docs.api.overview.label' : undefined}
                 data-doc-i18n
               >{referenceKind}</span>}
-              {referenceCategory && !isReferenceOverview && <span class="reference-category">{referenceCategory}</span>}
+              {referenceCategory && !isReferenceOverview && <span class="reference-category" data-doc-i18n>{referenceCategory}</span>}
             </div>
             <h1 data-doc-i18n>{referenceTitle}</h1>
             {referenceDescription && <p data-i18n={referenceDescriptionKey} data-doc-i18n>{referenceDescription}</p>}
@@ -278,7 +298,8 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
           startOnLoad: false,
           securityLevel: 'strict',
           theme: 'dark',
-          flowchart: { htmlLabels: true, curve: 'basis' },
+          flowchart: { htmlLabels: true, curve: 'basis', useMaxWidth: false },
+          sequence: { useMaxWidth: false },
           themeVariables: {
             background: '#0a090f',
             primaryColor: '#211d2d',
@@ -301,21 +322,23 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
         diagram.className = 'mermaid kc-mermaid';
         diagram.setAttribute('role', 'img');
         diagram.setAttribute('aria-label', '문서 흐름도');
+        diagram.tabIndex = 0;
         diagram.textContent = source;
         code.parentElement?.replaceWith(diagram);
         return diagram;
       });
 
-      await Promise.all(diagrams.map(async (diagram) => {
-        try {
-          await mermaid.run({ nodes: [diagram] });
-        } catch (error) {
-          console.error('Mermaid diagram rendering failed.', error);
-          const message = error instanceof Error ? `${error.name}: ${error.message}` : String(error);
+      try {
+        await mermaid.run({ nodes: diagrams });
+      } catch (error) {
+        console.error('Mermaid diagram rendering failed.', error);
+        const message = error instanceof Error ? `${error.name}: ${error.message}` : String(error);
+        for (const diagram of diagrams) {
+          if (diagram.querySelector('svg[viewBox]')) continue;
           diagram.classList.add('kc-mermaid--error');
           diagram.dataset.mermaidError = message;
         }
-      }));
+      }
     }
 
     if (!docsWindow.__kawaikaraMermaidRuntime) {
@@ -480,13 +503,14 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
     border: 1px solid var(--kc-border);
     border-radius: 1rem;
     display: flex;
-    justify-content: center;
+    justify-content: safe center;
     margin: 1.5rem 0 2.25rem;
     min-height: 10rem;
     overflow-x: auto;
     padding: clamp(1rem, 3vw, 2rem);
   }
-  .kc-prose .kc-mermaid svg { height: auto; max-width: 100%; }
+  .kc-prose .kc-mermaid svg { flex-shrink: 0; height: auto; max-width: none; }
+  .kc-prose .kc-mermaid:focus-visible { outline: 2px solid var(--kc-violet); outline-offset: 3px; }
   .kc-prose .kc-mermaid--error {
     color: #ff9a77;
     display: block;

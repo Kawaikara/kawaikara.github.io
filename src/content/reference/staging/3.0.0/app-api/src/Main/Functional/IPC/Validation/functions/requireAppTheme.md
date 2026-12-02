@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the require app theme operation."
 displayPath: "Main/Functional/IPC/Validation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/IPC/Validation/functions/requireAppTheme.md"
 symbolKind: "Function"
 ---
 > **requireAppTheme**(`value`): [`AppTheme`](/api/staging/3.0.0/app/Common/IPC/type-aliases/AppTheme/)
 
-Defined in: [src/Main/Functional/IPC/Validation.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/Validation.ts#L62)
+Defined in: [src/Main/Functional/IPC/Validation.ts:62](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/Validation.ts#L62)
 
 Performs the require app theme operation.
 

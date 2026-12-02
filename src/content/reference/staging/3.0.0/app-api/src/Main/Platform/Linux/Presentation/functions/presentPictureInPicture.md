@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Show PiP while respecting the platform's fullscreen activation policy."
 displayPath: "Main/Platform/Linux/Presentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Linux/Presentation/functions/presentPictureInPicture.md"
 symbolKind: "Function"
 ---
 > **presentPictureInPicture**(`window`, `content?`, `raise?`): `void`
 
-Defined in: [src/Main/Platform/Linux/Presentation.ts:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Linux/Presentation.ts#L31)
+Defined in: [src/Main/Platform/Linux/Presentation.ts:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Presentation.ts#L31)
 
 Show PiP while respecting the platform's fullscreen activation policy.
 

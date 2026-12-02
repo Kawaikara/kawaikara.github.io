@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Windows/DataLocation module."
 displayPath: "Main/Platform/Windows/DataLocation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Windows/DataLocation/README.md"
 symbolKind: "Module"
 ---

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Coordinates application data behavior."
 displayPath: "Main/Manager/ApplicationDataManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/ApplicationDataManager/classes/ApplicationDataManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L20)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L20)
 
 Coordinates application data behavior.
 
@@ -21,7 +21,7 @@ Coordinates application data behavior.
 
 > **new ApplicationDataManager**(`sites`): `ApplicationDataManager`
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L27)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L27)
 
 Creates an instance of ApplicationDataManager.
 
@@ -45,7 +45,7 @@ The sites value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L24)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L24)
 
 Serializes location pick/apply interactions.
 
@@ -55,7 +55,7 @@ Serializes location pick/apply interactions.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L22)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L22)
 
 The relaunch scheduled value.
 
@@ -67,7 +67,7 @@ The relaunch scheduled value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/ProviderManager/classes/ProviderManager/"><code>ProviderManager</code></a></span>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L29)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L29)
 
 The sites value.
 
@@ -77,7 +77,7 @@ The sites value.
 
 > **changeLocation**(`input`, `locale`): `Promise`\<[`ApplicationDataActionResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationDataActionResult/)\>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:51](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L51)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:51](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L51)
 
 Confirm the exact effective root, write the locator, then restart normally.
 
@@ -101,7 +101,7 @@ Confirm the exact effective root, write the locator, then restart normally.
 
 > **clearAllBrowserProfiles**(`locale`): `Promise`\<[`ApplicationDataActionResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationDataActionResult/)\>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:162](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L162)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:162](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L162)
 
 Clears the all browser profiles.
 
@@ -121,7 +121,7 @@ Clears the all browser profiles.
 
 > **clearApplicationCache**(`locale`): `Promise`\<[`ApplicationDataActionResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationDataActionResult/)\>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:140](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L140)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:140](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L140)
 
 Clears the application cache.
 
@@ -141,7 +141,7 @@ Clears the application cache.
 
 > **clearBrowserProfile**(`profileId`, `locale`): `Promise`\<[`ApplicationDataActionResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationDataActionResult/)\>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:98](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L98)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:98](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L98)
 
 Clears the browser profile.
 
@@ -165,7 +165,7 @@ Clears the browser profile.
 
 > **clearIsolatedSite**(`siteId`, `locale`): `Promise`\<[`ApplicationDataActionResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationDataActionResult/)\>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:118](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L118)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:118](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L118)
 
 Clears the isolated site.
 
@@ -189,7 +189,7 @@ Clears the isolated site.
 
 > **getLocation**(): [`ApplicationDataLocation`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationDataLocation/) \| `undefined`
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L33)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L33)
 
 Exposes Windows-only data storage capability to the app-owned UI.
 
@@ -203,7 +203,7 @@ Exposes Windows-only data storage capability to the app-owned UI.
 
 > **resetApplication**(`locale`): `Promise`\<[`ApplicationDataActionResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationDataActionResult/)\>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:181](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L181)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:181](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L181)
 
 Resets the application.
 
@@ -223,7 +223,7 @@ Resets the application.
 
 > `private` **scheduleRelaunch**(): `void`
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:197](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L197)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:197](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L197)
 
 Schedules the relaunch.
 
@@ -237,7 +237,7 @@ Schedules the relaunch.
 
 > **selectLocation**(`locale`): `Promise`\<`string` \| `undefined`\>
 
-Defined in: [src/Main/Manager/ApplicationDataManager.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ApplicationDataManager.ts#L38)
+Defined in: [src/Main/Manager/ApplicationDataManager.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ApplicationDataManager.ts#L38)
 
 Uses Explorer's folder picker without modifying any data.
 

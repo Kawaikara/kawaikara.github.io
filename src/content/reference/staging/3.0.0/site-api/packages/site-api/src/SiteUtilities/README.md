@@ -7,7 +7,7 @@ category: "Site API · SiteUtilities"
 description: "Declarations and symbol index for the SiteUtilities module."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/SiteUtilities/README.md"
 symbolKind: "Module"
 ---

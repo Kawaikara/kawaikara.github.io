@@ -7,7 +7,7 @@ category: "Source API · categories"
 description: "Modules and symbols in the Renderer area of Source API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/renderer"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/renderer.md"
 symbolKind: "Reference"
 ---
@@ -372,7 +372,7 @@ symbolKind: "Reference"
 - [VIDEO_LONG_SCRUB_PREVIEW_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_LONG_SCRUB_PREVIEW_INTERVAL_MS/) — Defines the shared video long scrub preview interval ms constant.
 - [VIDEO_SCRUB_PREVIEW_INTERVAL_MS](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_SCRUB_PREVIEW_INTERVAL_MS/) — Defines the shared video scrub preview interval ms constant.
 - [VIDEO_VOLUME_STEP](/api/staging/3.0.0/app/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_VOLUME_STEP/) — Defines the shared video volume step constant.
-- [Window](/api/staging/3.0.0/app/Renderer/Types/Global/variables/Window/) — Window
+- [Window](/api/staging/3.0.0/app/Renderer/Types/Global/variables/Window/)
 
 ## Modules
 

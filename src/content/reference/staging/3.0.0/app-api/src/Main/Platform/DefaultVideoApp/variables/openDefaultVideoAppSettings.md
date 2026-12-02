@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Open OS-owned consent settings for this installed application."
 displayPath: "Main/Platform/DefaultVideoApp"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/DefaultVideoApp/variables/openDefaultVideoAppSettings.md"
 symbolKind: "Variable"
 ---
 > `const` **openDefaultVideoAppSettings**: () => `Promise`\<`void`\> = `implementation.openDefaultVideoAppSettings`
 
-Defined in: [src/Main/Platform/DefaultVideoApp.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/DefaultVideoApp.ts#L21)
+Defined in: [src/Main/Platform/DefaultVideoApp.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/DefaultVideoApp.ts#L21)
 
 Open OS-owned consent settings for this installed application.
 

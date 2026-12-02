@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates an idle backing page that shows feedback only after activation fails."
 displayPath: "Main/Inject/SiteTransitionSurface"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Inject/SiteTransitionSurface/functions/createSiteTransitionSurfaceHtml.md"
 symbolKind: "Function"
 ---
 > **createSiteTransitionSurfaceHtml**(`theme`): `string`
 
-Defined in: [src/Main/Inject/SiteTransitionSurface.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Inject/SiteTransitionSurface.ts#L25)
+Defined in: [src/Main/Inject/SiteTransitionSurface.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Inject/SiteTransitionSurface.ts#L25)
 
 Creates an idle backing page that shows feedback only after activation fails.
 

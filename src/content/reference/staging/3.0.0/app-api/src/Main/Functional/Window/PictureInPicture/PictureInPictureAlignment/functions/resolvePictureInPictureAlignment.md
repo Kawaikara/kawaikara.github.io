@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Selects the corner using the PiP center, not the nearest edge or primary monitor."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureAlignment"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/functions/resolvePictureInPictureAlignment.md"
 symbolKind: "Function"
 ---
 > **resolvePictureInPictureAlignment**(`bounds`, `workArea`): `Rectangle`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts#L16)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts#L16)
 
 Selects the corner using the PiP center, not the nearest edge or primary monitor.
 

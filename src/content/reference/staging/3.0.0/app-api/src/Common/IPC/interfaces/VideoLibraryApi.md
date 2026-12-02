@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the video library API contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/IPC/interfaces/VideoLibraryApi.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:962](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L962)
+Defined in: [src/Common/IPC.ts:962](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L962)
 
 Describes the video library API contract.
 
@@ -21,7 +21,7 @@ Describes the video library API contract.
 
 > **getSnapshot**(): `Promise`\<[`VideoLibrarySnapshot`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibrarySnapshot/)\>
 
-Defined in: [src/Common/IPC.ts:964](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L964)
+Defined in: [src/Common/IPC.ts:964](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L964)
 
 Returns the snapshot.
 
@@ -33,7 +33,7 @@ Returns the snapshot.
 
 > **getThumbnail**(`path`): `Promise`\<`string` \| `undefined`\>
 
-Defined in: [src/Common/IPC.ts:984](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L984)
+Defined in: [src/Common/IPC.ts:984](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L984)
 
 Returns the thumbnail.
 
@@ -53,7 +53,7 @@ Returns the thumbnail.
 
 > **listDirectory**(`path`): `Promise`\<[`VideoDirectoryListing`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryListing/)\>
 
-Defined in: [src/Common/IPC.ts:966](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L966)
+Defined in: [src/Common/IPC.ts:966](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L966)
 
 Lists the directory.
 
@@ -73,7 +73,7 @@ Lists the directory.
 
 > **openItem**(`path`): `Promise`\<`void`\>
 
-Defined in: [src/Common/IPC.ts:982](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L982)
+Defined in: [src/Common/IPC.ts:982](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L982)
 
 Opens the item.
 
@@ -93,7 +93,7 @@ Opens the item.
 
 > **openPath**(`path`): `Promise`\<[`VideoPathOpenResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoPathOpenResult/)\>
 
-Defined in: [src/Common/IPC.ts:968](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L968)
+Defined in: [src/Common/IPC.ts:968](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L968)
 
 Opens the path.
 
@@ -113,7 +113,7 @@ Opens the path.
 
 > **removeFolder**(`path`): `Promise`\<[`VideoLibrarySnapshot`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibrarySnapshot/)\>
 
-Defined in: [src/Common/IPC.ts:980](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L980)
+Defined in: [src/Common/IPC.ts:980](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L980)
 
 Removes the folder.
 
@@ -133,7 +133,7 @@ Removes the folder.
 
 > **searchDirectory**(`path`, `query`): `Promise`\<[`VideoDirectoryEntry`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryEntry/)[]\>
 
-Defined in: [src/Common/IPC.ts:970](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L970)
+Defined in: [src/Common/IPC.ts:970](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L970)
 
 Performs the search directory operation.
 
@@ -157,7 +157,7 @@ Performs the search directory operation.
 
 > **setFolderPinned**(`path`, `pinned`): `Promise`\<[`VideoLibrarySnapshot`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibrarySnapshot/)\>
 
-Defined in: [src/Common/IPC.ts:975](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L975)
+Defined in: [src/Common/IPC.ts:975](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L975)
 
 Sets the folder pinned.
 

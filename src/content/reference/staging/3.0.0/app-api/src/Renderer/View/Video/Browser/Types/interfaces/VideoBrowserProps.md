@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the video browser props contract."
 displayPath: "Renderer/View/Video/Browser/Types"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Browser/Types/interfaces/VideoBrowserProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L19)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L19)
 
 Describes the video browser props contract.
 
@@ -23,7 +23,7 @@ Describes the video browser props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L29)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L29)
 
 The backend label value.
 
@@ -33,7 +33,7 @@ The backend label value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L31)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L31)
 
 The backend warning value.
 
@@ -45,7 +45,7 @@ The backend warning value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L27)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L27)
 
 Whether the close option is enabled.
 
@@ -57,7 +57,7 @@ Whether the close option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L21)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L21)
 
 The initial directory value.
 
@@ -69,7 +69,7 @@ The initial directory value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/VideoBrowserMessages/"><code>VideoBrowserMessages</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L23)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L23)
 
 The labels value.
 
@@ -81,7 +81,7 @@ The labels value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L33)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L33)
 
 Callback used to handle on close.
 
@@ -97,7 +97,7 @@ Callback used to handle on close.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:35](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L35)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L35)
 
 Callback used to handle on open hls.
 
@@ -113,7 +113,7 @@ Callback used to handle on open hls.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(request, directory) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:37](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L37)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L37)
 
 Callback used to handle on open video.
 
@@ -167,7 +167,7 @@ The URL value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoOpenRequest/"><code>() =&gt; Promise&lt;VideoOpenRequest | null&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:48](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L48)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L48)
 
 Callback used to handle on select file.
 
@@ -183,6 +183,6 @@ Callback used to handle on select file.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppTheme/"><code>AppTheme</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Browser/Types.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Browser/Types.ts#L25)
+Defined in: [src/Renderer/View/Video/Browser/Types.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/Types.ts#L25)
 
 The theme value.

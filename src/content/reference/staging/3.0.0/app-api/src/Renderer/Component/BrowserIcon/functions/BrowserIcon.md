@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Compact browser marks shared by connection actions and browser selection."
 displayPath: "Renderer/Component/BrowserIcon"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/Component/BrowserIcon/functions/BrowserIcon.md"
 symbolKind: "Function"
 ---
 > **BrowserIcon**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/Component/BrowserIcon.tsx:2](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/BrowserIcon.tsx#L2)
+Defined in: [src/Renderer/Component/BrowserIcon.tsx:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Component/BrowserIcon.tsx#L2)
 
 Compact browser marks shared by connection actions and browser selection.
 

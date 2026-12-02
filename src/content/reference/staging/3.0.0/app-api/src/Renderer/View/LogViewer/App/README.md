@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Re-exports LogViewerProps"
 displayPath: "Renderer/View/LogViewer/App"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/LogViewer/App/README.md"
 symbolKind: "Module"
 ---

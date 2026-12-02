@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the shared max path length constant."
 displayPath: "Main/Functional/Video/VideoLibrary"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Video/VideoLibrary/variables/MAX_PATH_LENGTH.md"
 symbolKind: "Variable"
 ---
 > `const` **MAX\_PATH\_LENGTH**: `4096` = `4_096`
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoLibrary.ts#L26)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoLibrary.ts#L26)
 
 Defines the shared max path length constant.

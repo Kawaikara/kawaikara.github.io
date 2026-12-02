@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Accepts an explicit loopback-only feed for packaged update testing."
 displayPath: "Main/Functional/Update/LocalUpdateFeed"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Update/LocalUpdateFeed/functions/resolveLocalUpdateFeed.md"
 symbolKind: "Function"
 ---
 > **resolveLocalUpdateFeed**(`value`): `string` \| `undefined`
 
-Defined in: [src/Main/Functional/Update/LocalUpdateFeed.ts:3](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Update/LocalUpdateFeed.ts#L3)
+Defined in: [src/Main/Functional/Update/LocalUpdateFeed.ts:3](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Update/LocalUpdateFeed.ts#L3)
 
 Accepts an explicit loopback-only feed for packaged update testing.
 

@@ -7,11 +7,11 @@ category: "Site API · PictureInPictureSubtitles"
 description: "앱이 소유하며 플레이어 frame에 한정된 기능입니다. Electron 객체나 원격 DOM 핸들을 노출하지 않습니다."
 displayPath: "PictureInPictureSubtitles"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/PictureInPictureSubtitles/interfaces/ProviderPictureInPictureSession.md"
 symbolKind: "Interface"
 ---
-정의 위치: [packages/site-api/src/PictureInPictureSubtitles.ts:42](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L42)
+정의 위치: [packages/site-api/src/PictureInPictureSubtitles.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L42)
 
 앱이 소유하며 플레이어 frame에 한정된 기능입니다. Electron 객체나 원격 DOM 핸들을 노출하지 않습니다.
 
@@ -23,7 +23,7 @@ symbolKind: "Interface"
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-정의 위치: [packages/site-api/src/PictureInPictureSubtitles.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L50)
+정의 위치: [packages/site-api/src/PictureInPictureSubtitles.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L50)
 
 사용자 페이지 스크립트에는 기존 script-injection 권한이 필요합니다.
 
@@ -55,7 +55,7 @@ symbolKind: "Interface"
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-정의 위치: [packages/site-api/src/PictureInPictureSubtitles.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L44)
+정의 위치: [packages/site-api/src/PictureInPictureSubtitles.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L44)
 
 실제 플레이어 frame의 URL입니다. Viewer의 URL과 다를 수 있습니다.
 
@@ -65,7 +65,7 @@ symbolKind: "Interface"
 
 > **createDomSubtitleController**(`options?`): [`PictureInPictureSubtitleController`](/api/staging/3.0.0/site-api/i18n/ko/PictureInPictureSubtitles/interfaces/PictureInPictureSubtitleController/)
 
-정의 위치: [packages/site-api/src/PictureInPictureSubtitles.ts:46](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L46)
+정의 위치: [packages/site-api/src/PictureInPictureSubtitles.ts:46](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L46)
 
 스타일 변경을 되돌릴 수 있는 표준 DOM·WebVTT 자막 adapter를 만듭니다. 앱이 PiP 종료 시 해제합니다.
 

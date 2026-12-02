@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reads the startup graphics mode."
 displayPath: "Main/Functional/App/Preferences"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/App/Preferences/functions/readStartupGraphicsMode.md"
 symbolKind: "Function"
 ---
 > **readStartupGraphicsMode**(`filePath`): [`GraphicsMode`](/api/staging/3.0.0/app/Common/IPC/type-aliases/GraphicsMode/)
 
-Defined in: [src/Main/Functional/App/Preferences.ts:211](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/App/Preferences.ts#L211)
+Defined in: [src/Main/Functional/App/Preferences.ts:211](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/Preferences.ts#L211)
 
 Reads the startup graphics mode.
 

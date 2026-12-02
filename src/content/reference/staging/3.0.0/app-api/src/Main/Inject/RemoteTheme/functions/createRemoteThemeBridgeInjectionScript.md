@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the remote theme bridge injection script."
 displayPath: "Main/Inject/RemoteTheme"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Inject/RemoteTheme/functions/createRemoteThemeBridgeInjectionScript.md"
 symbolKind: "Function"
 ---
 > **createRemoteThemeBridgeInjectionScript**(): `string`
 
-Defined in: [src/Main/Inject/RemoteTheme.ts:83](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Inject/RemoteTheme.ts#L83)
+Defined in: [src/Main/Inject/RemoteTheme.ts:83](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Inject/RemoteTheme.ts#L83)
 
 Creates the remote theme bridge injection script.
 

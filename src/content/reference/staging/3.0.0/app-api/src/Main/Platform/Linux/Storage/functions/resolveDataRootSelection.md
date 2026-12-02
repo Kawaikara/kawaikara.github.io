@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reject relocation when no native data-locator integration is available."
 displayPath: "Main/Platform/Linux/Storage"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Linux/Storage/functions/resolveDataRootSelection.md"
 symbolKind: "Function"
 ---
 > **resolveDataRootSelection**(`input`, `productName`, `executablePath`, `activeRoot`): `string`
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/StorageDefaults.ts#L13)
+Defined in: [src/Main/Platform/StorageDefaults.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L13)
 
 Reject relocation when no native data-locator integration is available.
 

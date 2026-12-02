@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Video/Browser/Types module."
 displayPath: "Renderer/View/Video/Browser/Types"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Browser/Types/README.md"
 symbolKind: "Module"
 ---

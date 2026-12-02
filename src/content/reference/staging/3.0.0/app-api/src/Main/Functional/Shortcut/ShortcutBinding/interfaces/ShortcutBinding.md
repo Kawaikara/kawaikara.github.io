@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "A feature-owned action exposed to the generic shortcut dispatcher."
 displayPath: "Main/Functional/Shortcut/ShortcutBinding"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Shortcut/ShortcutBinding/interfaces/ShortcutBinding.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Shortcut/ShortcutBinding.ts#L4)
+Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Shortcut/ShortcutBinding.ts#L4)
 
 A feature-owned action exposed to the generic shortcut dispatcher.
 
@@ -23,7 +23,7 @@ A feature-owned action exposed to the generic shortcut dispatcher.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Shortcut/ShortcutBinding.ts#L12)
+Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Shortcut/ShortcutBinding.ts#L12)
 
 Whether the action may run in an editor; false by default.
 
@@ -33,7 +33,7 @@ Whether the action may run in an editor; false by default.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Shortcut/ShortcutBinding.ts#L8)
+Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Shortcut/ShortcutBinding.ts#L8)
 
 Default Electron accelerator; an empty value leaves this action unbound.
 
@@ -45,7 +45,7 @@ Default Electron accelerator; an empty value leaves this action unbound.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Shortcut/ShortcutBinding.ts#L14)
+Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Shortcut/ShortcutBinding.ts#L14)
 
 Whether this binding currently needs OS-global registration.
 
@@ -57,7 +57,7 @@ Whether this binding currently needs OS-global registration.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:6](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Shortcut/ShortcutBinding.ts#L6)
+Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Shortcut/ShortcutBinding.ts#L6)
 
 Stable identity used for overrides and global-registration reconciliation.
 
@@ -69,7 +69,7 @@ Stable identity used for overrides and global-registration reconciliation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Shortcut/ShortcutBinding.ts#L10)
+Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Shortcut/ShortcutBinding.ts#L10)
 
 Whether held key-down events may invoke the action; false by default.
 
@@ -79,7 +79,7 @@ Whether held key-down events may invoke the action; false by default.
 
 > **run**(): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Shortcut/ShortcutBinding.ts#L16)
+Defined in: [src/Main/Functional/Shortcut/ShortcutBinding.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Shortcut/ShortcutBinding.ts#L16)
 
 Executes the feature action; the dispatcher catches synchronous and asynchronous failures.
 

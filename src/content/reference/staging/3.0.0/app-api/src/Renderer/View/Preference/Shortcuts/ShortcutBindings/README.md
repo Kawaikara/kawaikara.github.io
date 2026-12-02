@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Re-exports formatAccelerator"
 displayPath: "Renderer/View/Preference/Shortcuts/ShortcutBindings"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Shortcuts/ShortcutBindings/README.md"
 symbolKind: "Module"
 ---

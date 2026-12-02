@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/ExternalApps/DevelopmentConnection module."
 displayPath: "Main/Functional/ExternalApps/DevelopmentConnection"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/DevelopmentConnection/README.md"
 symbolKind: "Module"
 ---

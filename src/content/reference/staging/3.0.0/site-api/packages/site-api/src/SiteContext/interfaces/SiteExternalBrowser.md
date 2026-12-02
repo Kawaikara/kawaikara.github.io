@@ -7,11 +7,11 @@ category: "Site API · SiteContext"
 description: "Describes the site external browser contract."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/SiteContext/interfaces/SiteExternalBrowser.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/SiteContext.ts:76](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L76)
+Defined in: [packages/site-api/src/SiteContext.ts:76](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L76)
 
 Describes the site external browser contract.
 
@@ -21,7 +21,7 @@ Describes the site external browser contract.
 
 > **close**(): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:88](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L88)
+Defined in: [packages/site-api/src/SiteContext.ts:88](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L88)
 
 Ask the host to close the current temporary external-login browser and await its
 close operation. This is cleanup, not a way to report login success.
@@ -34,7 +34,7 @@ close operation. This is cleanup, not a way to report login success.
 
 > **login**(`options`): `Promise`\<[`ExternalLoginResult`](/api/staging/3.0.0/site-api/SiteContext/type-aliases/ExternalLoginResult/)\>
 
-Defined in: [packages/site-api/src/SiteContext.ts:83](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteContext.ts#L83)
+Defined in: [packages/site-api/src/SiteContext.ts:83](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L83)
 
 Open the temporary external-login browser and synchronize its completed cookies
 according to options. Resolves to completed or cancelled; setup, required-cookie

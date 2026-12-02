@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Whether the editing menu supports Control+Y for redo."
 displayPath: "Main/Platform/Keyboard"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Keyboard/variables/supportsRedoWithY.md"
 symbolKind: "Variable"
 ---
 > `const` **supportsRedoWithY**: () => `boolean` = `implementation.supportsRedoWithY`
 
-Defined in: [src/Main/Platform/Keyboard.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Keyboard.ts#L21)
+Defined in: [src/Main/Platform/Keyboard.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Keyboard.ts#L21)
 
 Whether the editing menu supports Control+Y for redo.
 

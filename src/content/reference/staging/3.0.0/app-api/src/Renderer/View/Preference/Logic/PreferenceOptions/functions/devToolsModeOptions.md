@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the dev tools mode options operation."
 displayPath: "Renderer/View/Preference/Logic/PreferenceOptions"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Logic/PreferenceOptions/functions/devToolsModeOptions.md"
 symbolKind: "Function"
 ---
 > **devToolsModeOptions**(`messages`): `object`[]
 
-Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:40](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Logic/PreferenceOptions.ts#L40)
+Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/PreferenceOptions.ts#L40)
 
 Performs the dev tools mode options operation.
 

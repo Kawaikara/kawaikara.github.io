@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Formats the observed URL."
 displayPath: "Main/Functional/External/ExternalBrowser"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/External/ExternalBrowser/functions/formatObservedUrl.md"
 symbolKind: "Function"
 ---
 > **formatObservedUrl**(`value`): `string`
 
-Defined in: [src/Main/Functional/External/ExternalBrowser.ts:77](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/External/ExternalBrowser.ts#L77)
+Defined in: [src/Main/Functional/External/ExternalBrowser.ts:77](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/External/ExternalBrowser.ts#L77)
 
 Formats the observed URL.
 

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Mutable per-session repository cache owned by LoggingManager; no event or transport state."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogRepository/interfaces/LogRepositoryState.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L54)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L54)
 
 Mutable per-session repository cache owned by LoggingManager; no event or transport state.
 
@@ -23,7 +23,7 @@ Mutable per-session repository cache owned by LoggingManager; no event or transp
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L60)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:60](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L60)
 
 Last parsed document, invalidated by filesystem identity and timestamps.
 
@@ -57,7 +57,7 @@ Absolute validated source path.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L56)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L56)
 
 Absolute app-owned log root.
 
@@ -69,6 +69,6 @@ Absolute app-owned log root.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:58](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L58)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L58)
 
 Active session file, protected from deletion.

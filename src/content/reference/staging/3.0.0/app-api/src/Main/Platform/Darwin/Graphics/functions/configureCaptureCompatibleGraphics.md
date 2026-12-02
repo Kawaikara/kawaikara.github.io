@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Apply capture-compatible native video overlay settings."
 displayPath: "Main/Platform/Darwin/Graphics"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/Graphics/functions/configureCaptureCompatibleGraphics.md"
 symbolKind: "Function"
 ---
 > **configureCaptureCompatibleGraphics**(): `void`
 
-Defined in: [src/Main/Platform/Darwin/Graphics.ts:3](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Darwin/Graphics.ts#L3)
+Defined in: [src/Main/Platform/Darwin/Graphics.ts:3](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/Graphics.ts#L3)
 
 Apply capture-compatible native video overlay settings.
 

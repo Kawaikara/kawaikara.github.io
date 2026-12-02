@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Coordinates external browser behavior."
 displayPath: "Main/Manager/ExternalBrowserManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/ExternalBrowserManager/classes/ExternalBrowserManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:37](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L37)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L37)
 
 Coordinates external browser behavior.
 
@@ -33,7 +33,7 @@ Coordinates external browser behavior.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/External/ExternalBrowser/interfaces/ActiveExternalLogin/"><code>ActiveExternalLogin</code></a></span>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:39](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L39)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L39)
 
 Whether the active login option is enabled.
 
@@ -43,7 +43,7 @@ Whether the active login option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L41)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L41)
 
 The browser cleanup value.
 
@@ -55,7 +55,7 @@ The browser cleanup value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:43](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L43)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L43)
 
 Credential import is atomic with respect to a native site handoff.
 
@@ -67,7 +67,7 @@ Credential import is atomic with respect to a native site handoff.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:45](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L45)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L45)
 
 The removed legacy browser state value.
 
@@ -77,7 +77,7 @@ The removed legacy browser state value.
 
 > `private` **assertRequiredCookies**(`cookies`, `requiredCookies`): `void`
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:738](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L738)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:738](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L738)
 
 Check essential cookie identity/presence without logging any credential values.
 
@@ -101,7 +101,7 @@ readonly [`SiteCookieMetadata`](/api/staging/3.0.0/app/Main/Functional/Bundle/Bu
 
 > `private` **autoActivateLoginControl**(`page`, `options`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:483](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L483)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:483](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L483)
 
 Performs the auto activate login control operation.
 
@@ -135,7 +135,7 @@ The selector value.
 
 > **cancelLogin**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:118](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L118)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:118](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L118)
 
 Settles authentication without waiting for process/profile cleanup.
 
@@ -149,7 +149,7 @@ Settles authentication without waiting for process/profile cleanup.
 
 > `private` **captureSettledCookies**(`browserContext`, `stabilityMs`): `Promise`\<`Cookie`[]\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:596](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L596)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:596](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L596)
 
 Performs the capture settled cookies operation.
 
@@ -173,7 +173,7 @@ Performs the capture settled cookies operation.
 
 > **close**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:112](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L112)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:112](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L112)
 
 Closes the operation.
 
@@ -187,7 +187,7 @@ Closes the operation.
 
 > `private` **launchBrowser**(`profilePath`): `Promise`\<`BrowserContext`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:125](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L125)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:125](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L125)
 
 Performs the launch browser operation.
 
@@ -207,7 +207,7 @@ Performs the launch browser operation.
 
 > **login**(`options`, `targetSession`, `targetWebContents`): `Promise`\<[`ExternalLoginResult`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalLoginResult/)\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:48](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L48)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L48)
 
 Performs the login operation.
 
@@ -235,7 +235,7 @@ Performs the login operation.
 
 > `private` **removeLegacyPersistentBrowserState**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:938](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L938)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:938](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L938)
 
 Removes the legacy persistent browser state.
 
@@ -249,7 +249,7 @@ Removes the legacy persistent browser state.
 
 > `private` **replaceSessionLogin**(`cookies`, `targetSession`, `targetWebContents`, `resetSessionOrigins?`, `replaceSessionCookies?`, `cookieImportMode?`, `requiredCookies?`, `strictCookieSynchronization?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:677](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L677)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:677](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L677)
 
 Replaces the session login.
 
@@ -297,7 +297,7 @@ readonly [`SiteCookieMetadata`](/api/staging/3.0.0/app/Main/Functional/Bundle/Bu
 
 > `private` **seedBrowserCookies**(`browserContext`, `targetSession`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:637](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L637)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:637](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L637)
 
 Performs the seed browser cookies operation.
 
@@ -321,7 +321,7 @@ Performs the seed browser cookies operation.
 
 > `private` **syncCookies**(`cookies`, `targetSession`, `targetWebContents`, `cookieImportMode`, `strict?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:548](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L548)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:548](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L548)
 
 Performs the sync cookies operation.
 
@@ -357,7 +357,7 @@ Performs the sync cookies operation.
 
 > `private` **syncPartitionedCookies**(`cookies`, `targetWebContents`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:897](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L897)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:897](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L897)
 
 Performs the sync partitioned cookies operation.
 
@@ -381,7 +381,7 @@ Performs the sync partitioned cookies operation.
 
 > `private` **toBrowserCookie**(`cookie`): `object`
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:863](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L863)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:863](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L863)
 
 Performs the to browser cookie operation.
 
@@ -401,7 +401,7 @@ Performs the to browser cookie operation.
 
 > `private` **toElectronCookie**(`cookie`, `cookieImportMode`): `CookiesSetDetails`
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:763](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L763)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:763](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L763)
 
 Performs the to Electron cookie operation.
 
@@ -425,7 +425,7 @@ Performs the to Electron cookie operation.
 
 > `private` **verifyCookieSynchronization**(`expectedCookies`, `targetSession`, `strict?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:801](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L801)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:801](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L801)
 
 Performs the verify cookie synchronization operation.
 
@@ -453,7 +453,7 @@ readonly `Cookie`[]
 
 > `private` **waitForLogin**(`browserContext`, `page`, `profilePath`, `completionPattern`, `startUrl`, `targetSession`, `targetWebContents`, `resetSessionOrigins?`, `replaceSessionCookies?`, `cookieImportMode?`, `awaitBrowserCleanup?`, `cookieSettleMs?`, `autoActivate?`, `requiredCookies?`, `strictCookieSynchronization?`): `Promise`\<[`ExternalLoginResult`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalLoginResult/)\>
 
-Defined in: [src/Main/Manager/ExternalBrowserManager.ts:149](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalBrowserManager.ts#L149)
+Defined in: [src/Main/Manager/ExternalBrowserManager.ts:149](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalBrowserManager.ts#L149)
 
 Waits for the for login.
 

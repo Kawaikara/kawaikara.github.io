@@ -7,11 +7,11 @@ category: "Site API · Provider"
 description: "Describes the plugin view panel descriptor contract."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/interfaces/PluginViewPanelDescriptor.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Provider.ts:69](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L69)
+Defined in: [packages/site-api/src/Provider.ts:69](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L69)
 
 Describes the plugin view panel descriptor contract.
 
@@ -23,7 +23,7 @@ Describes the plugin view panel descriptor contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/PluginViewPanelContent/"><code>PluginViewPanelContent</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:77](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L77)
+Defined in: [packages/site-api/src/Provider.ts:77](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L77)
 
 The content value.
 
@@ -33,7 +33,7 @@ The content value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:71](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L71)
+Defined in: [packages/site-api/src/Provider.ts:71](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L71)
 
 Stable id scoped to the owning Provider or Plugin.
 
@@ -45,7 +45,7 @@ Stable id scoped to the owning Provider or Plugin.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:75](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L75)
+Defined in: [packages/site-api/src/Provider.ts:75](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L75)
 
 The order value.
 
@@ -57,6 +57,6 @@ The order value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderLocalizedText/"><code>ProviderLocalizedText</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:73](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L73)
+Defined in: [packages/site-api/src/Provider.ts:73](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L73)
 
 Display title. Duplicate titles are allowed because selection uses the scoped id.

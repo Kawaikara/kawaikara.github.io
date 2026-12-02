@@ -200,10 +200,13 @@ function stripMarkdown(markdown) {
     .trim();
 }
 
+const navigationLinksOnly = /^(?:\[[^\]]+\]\([^)]+\)(?:\s*[·|]\s*)?)+$/;
+
 function extractDescription(markdown) {
   const blocks = markdown.trim().split(/\n\s*\n/);
   for (const block of blocks) {
     const trimmed = block.trim();
+    if (navigationLinksOnly.test(trimmed)) continue;
     if (!trimmed || /^(?:#|>|[-*+]\s|\d+\.\s|```|\||<|Defined in:|정의 위치:)/.test(trimmed)) continue;
     const description = stripMarkdown(trimmed);
     if (description) return description;
@@ -286,6 +289,9 @@ function sectionDescription(section) {
 
 function categoryFor(section, displayPath) {
   const first = displayPath.split('/').filter(Boolean)[0];
+  if (section === 'app-design' && ['BundleAuthoring', 'Plugins'].includes(first)) {
+    return 'Bundle Development';
+  }
   return first ? `${sectionLabel(section)} · ${first}` : sectionLabel(section);
 }
 
@@ -794,7 +800,16 @@ async function createDesignNavigation({ appVersion, channel, sectionRoot }) {
       const normalizedRight = rightOrder === -1 ? Number.MAX_SAFE_INTEGER : rightOrder;
       return normalizedLeft - normalizedRight || left.localeCompare(right);
     })
-    .map(([title, items]) => ({ title, items }));
+    .map(([title, items]) => ({
+      title,
+      items: title === 'BundleAuthoring'
+        ? items.sort((left, right) => {
+            const leftIsIndex = left.href.endsWith('/BundleAuthoring/');
+            const rightIsIndex = right.href.endsWith('/BundleAuthoring/');
+            return Number(rightIsIndex) - Number(leftIsIndex);
+          })
+        : items,
+    }));
 }
 
 function removeLeadingDescription(body, description) {

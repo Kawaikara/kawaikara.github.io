@@ -7,12 +7,12 @@ category: "Site API · ExternalApps"
 description: "Kawaikara-owned resources an external adapter may request."
 displayPath: "ExternalApps"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/ExternalApps/type-aliases/ExternalAppPermissionKind.md"
 symbolKind: "Type Alias"
 ---
 > **ExternalAppPermissionKind** = `"resource.url"` \| `"cookies.read"`
 
-Defined in: [packages/site-api/src/ExternalApps.ts:2](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalApps.ts#L2)
+Defined in: [packages/site-api/src/ExternalApps.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalApps.ts#L2)
 
 Kawaikara-owned resources an external adapter may request.

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the shortcut recorder operation."
 displayPath: "Renderer/View/Preference/Shortcuts/ShortcutRecorder"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Shortcuts/ShortcutRecorder/functions/ShortcutRecorder.md"
 symbolKind: "Function"
 ---
 > **ShortcutRecorder**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutRecorder.tsx:7](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Shortcuts/ShortcutRecorder.tsx#L7)
+Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutRecorder.tsx:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Shortcuts/ShortcutRecorder.tsx#L7)
 
 Performs the shortcut recorder operation.
 

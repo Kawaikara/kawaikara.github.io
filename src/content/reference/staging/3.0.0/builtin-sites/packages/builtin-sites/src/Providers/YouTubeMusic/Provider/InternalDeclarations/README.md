@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/YouTubeMusic/Provider/InternalDeclarations module."
 displayPath: "Providers/YouTubeMusic/Provider/InternalDeclarations"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/YouTubeMusic/Provider/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

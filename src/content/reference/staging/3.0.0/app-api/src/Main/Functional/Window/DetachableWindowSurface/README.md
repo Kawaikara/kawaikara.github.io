@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Window/DetachableWindowSurface module."
 displayPath: "Main/Functional/Window/DetachableWindowSurface"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/DetachableWindowSurface/README.md"
 symbolKind: "Module"
 ---

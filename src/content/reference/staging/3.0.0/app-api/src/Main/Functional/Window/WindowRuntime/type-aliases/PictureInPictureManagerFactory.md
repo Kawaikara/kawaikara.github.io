@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Defines the picture in picture manager factory type."
 displayPath: "Main/Functional/Window/WindowRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/WindowRuntime/type-aliases/PictureInPictureManagerFactory.md"
 symbolKind: "Type Alias"
 ---
 > **PictureInPictureManagerFactory** = (...`args`) => [`UnifiedPictureInPictureManager`](/api/staging/3.0.0/app/Main/Manager/UnifiedPictureInPictureManager/classes/UnifiedPictureInPictureManager/)
 
-Defined in: [src/Main/Functional/Window/WindowRuntime.ts:5](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/WindowRuntime.ts#L5)
+Defined in: [src/Main/Functional/Window/WindowRuntime.ts:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowRuntime.ts#L5)
 
 Defines the picture in picture manager factory type.
 

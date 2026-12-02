@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates video state behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/useVideoState"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState.md"
 symbolKind: "Function"
 ---
 > **useVideoState**(): `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/useVideoState.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Hooks/useVideoState.ts#L20)
+Defined in: [src/Renderer/View/Video/Hooks/useVideoState.ts:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/useVideoState.ts#L20)
 
 Coordinates video state behavior for this View.
 

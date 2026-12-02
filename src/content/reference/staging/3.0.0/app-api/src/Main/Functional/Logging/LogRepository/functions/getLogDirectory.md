@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns a validated application or external group log directory."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/getLogDirectory.md"
 symbolKind: "Function"
 ---
 > **getLogDirectory**(`state`, `repository`, `groupId?`): `Promise`\<`string`\>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:242](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L242)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:242](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L242)
 
 Returns a validated application or external group log directory.
 

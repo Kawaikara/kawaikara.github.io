@@ -7,11 +7,11 @@ category: "Site API · PictureInPictureSubtitles"
 description: "A Provider-owned adapter, created once per active PiP player frame."
 displayPath: "PictureInPictureSubtitles"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/PictureInPictureSubtitles/interfaces/PictureInPictureSubtitleController.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:2](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L2)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L2)
 
 A Provider-owned adapter, created once per active PiP player frame.
 
@@ -21,7 +21,7 @@ A Provider-owned adapter, created once per active PiP player frame.
 
 > **dispose**(): `void` \| `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:6](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L6)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L6)
 
 Restore changed styles and release observers/listeners. Must be idempotent.
 
@@ -33,7 +33,7 @@ Restore changed styles and release observers/listeners. Must be idempotent.
 
 > **setScale**(`scale`): `void` \| `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:4](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L4)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L4)
 
 Apply an absolute multiplier (1 = the player's original subtitle size).
 

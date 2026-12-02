@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns the window content view bounds."
 displayPath: "Main/Functional/Window/WebContentsViewTransfer"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/WebContentsViewTransfer/functions/getWindowContentViewBounds.md"
 symbolKind: "Function"
 ---
 > **getWindowContentViewBounds**(`window`): `Rectangle`
 
-Defined in: [src/Main/Functional/Window/WebContentsViewTransfer.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/WebContentsViewTransfer.ts#L56)
+Defined in: [src/Main/Functional/Window/WebContentsViewTransfer.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WebContentsViewTransfer.ts#L56)
 
 Returns the window content view bounds.
 

@@ -7,7 +7,7 @@ category: "APP Design · i18n"
 description: "English files in docs/Developer are the canonical App contributor documentation. Translations mirror the same relative path below i18n/:"
 displayPath: "i18n"
 section: "app-design"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "i18n/README.md"
 symbolKind: "Guide"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders plain text with every matching search segment highlighted."
 displayPath: "Renderer/View/LogViewer/HighlightedText"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/LogViewer/HighlightedText/functions/HighlightedText.md"
 symbolKind: "Function"
 ---
 > **HighlightedText**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/HighlightedText.tsx#L14)
+Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/HighlightedText.tsx#L14)
 
 Renders plain text with every matching search segment highlighted.
 

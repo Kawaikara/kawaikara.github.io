@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates overlay events behavior for this View."
 displayPath: "Renderer/View/Menu/Hooks/useOverlayEvents"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Menu/Hooks/useOverlayEvents/functions/useOverlayEvents.md"
 symbolKind: "Function"
 ---
 > **useOverlayEvents**(`__namedParameters`): `void`
 
-Defined in: [src/Renderer/View/Menu/Hooks/useOverlayEvents.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/Hooks/useOverlayEvents.ts#L44)
+Defined in: [src/Renderer/View/Menu/Hooks/useOverlayEvents.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/Hooks/useOverlayEvents.ts#L44)
 
 Coordinates overlay events behavior for this View.
 

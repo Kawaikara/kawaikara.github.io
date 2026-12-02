@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Describes the inspected provider contract."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedProvider.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:105](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L105)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:105](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L105)
 
 Describes the inspected provider contract.
 
@@ -23,7 +23,7 @@ Describes the inspected provider contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:107](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L107)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:107](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L107)
 
 The directory path value.
 
@@ -33,7 +33,7 @@ The directory path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, Readonly&lt;Record&lt;string, string&gt;&gt;&gt;&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:111](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L111)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:111](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L111)
 
 The localization value.
 
@@ -45,7 +45,7 @@ The localization value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderManifest/"><code>ProviderManifest</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:109](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L109)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:109](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L109)
 
 The manifest value.
 
@@ -57,6 +57,6 @@ The manifest value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedPlugin/"><code>readonly InspectedPlugin[]</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:113](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L113)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:113](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L113)
 
 The plugins value.

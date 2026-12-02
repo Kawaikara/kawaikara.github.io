@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "APP Design · ExternalApps"
-description: "한국어 · Developer documentation"
+description: "This guide documents the current dev implementation. Distribution schema and connection protocol versions remain 1; an app's product version and adapter revision are independent values."
 displayPath: "ExternalApps"
 section: "app-design"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "ExternalApps/README.md"
 symbolKind: "Guide"
 ---
+[한국어](/docs/staging/3.0.0/app/i18n/ko/ExternalApps/) · [Developer documentation](/docs/staging/3.0.0/app/)
+
 This guide documents the current `dev` implementation. Distribution schema and
 connection protocol versions remain **1**; an app's product version and adapter
 revision are independent values.

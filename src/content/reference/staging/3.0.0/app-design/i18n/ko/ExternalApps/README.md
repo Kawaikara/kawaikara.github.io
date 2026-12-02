@@ -4,13 +4,15 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "APP Design · ExternalApps"
-description: "English · 개발자 문서"
+description: "현재 dev 구현을 기준으로 합니다. 배포 manifest의 schemaVersion과 현재 연결 프로토콜 버전은 1을 유지합니다. 앱 자체 버전과 어댑터 revision은 별개입니다."
 displayPath: "ExternalApps"
 section: "app-design"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "i18n/ko/ExternalApps/README.md"
 symbolKind: "Guide"
 ---
+[English](/docs/staging/3.0.0/app/ExternalApps/) · [개발자 문서](/docs/staging/3.0.0/app/)
+
 현재 `dev` 구현을 기준으로 합니다. 배포 manifest의 `schemaVersion`과 현재 연결
 프로토콜 버전은 **1**을 유지합니다. 앱 자체 버전과 어댑터 `revision`은 별개입니다.
 

@@ -7,7 +7,7 @@ category: "Built-in Sites · categories"
 description: "Modules and symbols in the Injection area of Built-in Sites. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/injection"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/injection.md"
 symbolKind: "Reference"
 ---

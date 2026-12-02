@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Laftel/Provider module."
 displayPath: "Providers/Laftel/Provider"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/Laftel/Provider/README.md"
 symbolKind: "Module"
 ---

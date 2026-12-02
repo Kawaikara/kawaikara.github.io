@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Every stable application log source ID."
 displayPath: "Common/Logging"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/Logging/variables/APPLICATION_LOG_SOURCE_IDS.md"
 symbolKind: "Variable"
 ---
 > `const` **APPLICATION\_LOG\_SOURCE\_IDS**: readonly `string`[]
 
-Defined in: [src/Common/Logging.ts:87](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/Logging.ts#L87)
+Defined in: [src/Common/Logging.ts:87](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/Logging.ts#L87)
 
 Every stable application log source ID.

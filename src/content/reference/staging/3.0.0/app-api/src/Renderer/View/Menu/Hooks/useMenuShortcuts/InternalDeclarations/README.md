@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Menu/Hooks/useMenuShortcuts/InternalDeclarations module."
 displayPath: "Renderer/View/Menu/Hooks/useMenuShortcuts/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Menu/Hooks/useMenuShortcuts/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

@@ -7,11 +7,11 @@ category: "Built-in Sites · Providers"
 description: "Describes the site external login flow contract."
 displayPath: "Providers/Watcha/Provider/InternalDeclarations"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/Watcha/Provider/InternalDeclarations/interfaces/SiteExternalLoginFlow.md"
 symbolKind: "Interface"
 ---
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts#L17)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts#L17)
 
 Describes the site external login flow contract.
 
@@ -25,7 +25,7 @@ Describes the site external login flow contract.
 
 > **dispose**(): `void`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Disposable.d.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Disposable.d.ts#L10)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Disposable.d.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Disposable.d.ts#L10)
 
 Release resources owned by this registration. The concrete registration defines
 whether release is synchronous and whether errors propagate.
@@ -42,7 +42,7 @@ whether release is synchronous and whether errors propagate.
 
 > **handleAction**(`action`): `Promise`\<`boolean`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts#L24)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts#L24)
 
 Return false for unrelated action ids. For the configured login action, start
 external login and refresh its page bridge afterward; a repeated action while
@@ -65,7 +65,7 @@ failures propagate and always clear the pending flag.
 
 > **refresh**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts#L30)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/ExternalLoginFlow.d.ts#L30)
 
 Reapply the registered login-button bridge to the current document. The flow
 must still be registered; do not call after disposal. Uses the page pipeline’s

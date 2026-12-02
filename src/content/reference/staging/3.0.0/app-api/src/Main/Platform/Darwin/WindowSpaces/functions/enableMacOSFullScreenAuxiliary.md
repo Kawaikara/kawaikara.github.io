@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the enable mac OS full screen auxiliary operation."
 displayPath: "Main/Platform/Darwin/WindowSpaces"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/WindowSpaces/functions/enableMacOSFullScreenAuxiliary.md"
 symbolKind: "Function"
 ---
 > **enableMacOSFullScreenAuxiliary**(`window`): `void`
 
-Defined in: [src/Main/Platform/Darwin/WindowSpaces.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Darwin/WindowSpaces.ts#L21)
+Defined in: [src/Main/Platform/Darwin/WindowSpaces.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/WindowSpaces.ts#L21)
 
 Performs the enable mac OS full screen auxiliary operation.
 

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/ExternalBrowserManager module."
 displayPath: "Main/Manager/ExternalBrowserManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/ExternalBrowserManager/README.md"
 symbolKind: "Module"
 ---

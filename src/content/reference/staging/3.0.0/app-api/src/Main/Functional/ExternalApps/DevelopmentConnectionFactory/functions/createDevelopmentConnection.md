@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the test-only transport and isolates its grants, binding state and icons."
 displayPath: "Main/Functional/ExternalApps/DevelopmentConnectionFactory"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/DevelopmentConnectionFactory/functions/createDevelopmentConnection.md"
 symbolKind: "Function"
 ---
 > **createDevelopmentConnection**(`dataDirectory`): [`DevelopmentConnection`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/classes/DevelopmentConnection/)
 
-Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnectionFactory.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/DevelopmentConnectionFactory.ts#L12)
+Defined in: [src/Main/Functional/ExternalApps/DevelopmentConnectionFactory.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/DevelopmentConnectionFactory.ts#L12)
 
 Creates the test-only transport and isolates its grants, binding state and icons.
 

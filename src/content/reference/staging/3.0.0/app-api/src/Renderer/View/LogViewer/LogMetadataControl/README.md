@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Renames and re-exports ApplicationInfoControl"
 displayPath: "Renderer/View/LogViewer/LogMetadataControl"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/LogViewer/LogMetadataControl/README.md"
 symbolKind: "Module"
 ---

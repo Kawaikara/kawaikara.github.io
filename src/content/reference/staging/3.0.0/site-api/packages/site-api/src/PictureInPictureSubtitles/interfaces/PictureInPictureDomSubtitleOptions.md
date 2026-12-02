@@ -7,11 +7,11 @@ category: "Site API · PictureInPictureSubtitles"
 description: "Optional convenience adapter for DOM captions; custom controllers need not use it."
 displayPath: "PictureInPictureSubtitles"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/PictureInPictureSubtitles/interfaces/PictureInPictureDomSubtitleOptions.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L22)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L22)
 
 Optional convenience adapter for DOM captions; custom controllers need not use it.
 
@@ -23,7 +23,7 @@ Optional convenience adapter for DOM captions; custom controllers need not use i
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/PictureInPictureSubtitles/interfaces/PictureInPictureSubtitleAlignment/"><code>PictureInPictureSubtitleAlignment</code></a></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L30)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L30)
 
 Override only the specified axes; absent means the existing App alignment.
 
@@ -33,7 +33,7 @@ Override only the specified axes; absent means the existing App alignment.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L32)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L32)
 
 Actual caption windows to position, without rewriting their internal scrolling/clipping layers.
 
@@ -45,7 +45,7 @@ Actual caption windows to position, without rewriting their internal scrolling/c
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;preserve&quot; | &quot;horizontal-center&quot;</code></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L28)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L28)
 
 #### Deprecated
 
@@ -59,7 +59,7 @@ Use alignment; retained for older bundles and layout opt-outs.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L38)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L38)
 
 Native cue base size in CSS units; Chromium's default is approximately 5vh.
 
@@ -71,7 +71,7 @@ Native cue base size in CSS units; Chromium's default is approximately 5vh.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L36)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L36)
 
 Also resize/center native WebVTT cues on the active video (default: true).
 
@@ -83,7 +83,7 @@ Also resize/center native WebVTT cues on the active video (default: true).
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L24)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L24)
 
 Caption layers to retain in PiP, in addition to standard player selectors.
 
@@ -95,7 +95,7 @@ Caption layers to retain in PiP, in addition to standard player selectors.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;text&quot; | &quot;box&quot;</code></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L34)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L34)
 
 Resize text by default; box mode scales whole caption windows and preserves rolling buffers.
 
@@ -107,6 +107,6 @@ Resize text by default; box mode scales whole caption windows and preserves roll
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/PictureInPictureSubtitles.ts#L26)
+Defined in: [packages/site-api/src/PictureInPictureSubtitles.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PictureInPictureSubtitles.ts#L26)
 
 Explicit text targets, instead of automatically discovering caption text.

@@ -7,11 +7,11 @@ category: "Built-in Sites · Providers"
 description: "Optional quality rewriting and player quality menu integration."
 displayPath: "Providers/Chzzk/Plugins/Quality/Plugin"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin/classes/default.md"
 symbolKind: "Class"
 ---
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L19)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L19)
 
 Optional quality rewriting and player quality menu integration.
 
@@ -25,7 +25,7 @@ Optional quality rewriting and player quality menu integration.
 
 > **new default**(`context`): `ChzzkQualityPlugin`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:117](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L117)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:119](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L119)
 
 Creates an instance of AbstractPlugin.
 
@@ -53,7 +53,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PluginContext/"><code>PluginContext</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:113](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L113)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:115](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L115)
 
 The context value.
 
@@ -67,7 +67,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;1080p&quot; | &quot;720p&quot; | undefined</code></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L21)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L21)
 
 Preserve the initial 1080p behavior.
 
@@ -79,7 +79,7 @@ Preserve the initial 1080p behavior.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L23)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L23)
 
 Rate-limit repeated request diagnostics.
 
@@ -91,7 +91,7 @@ Rate-limit repeated request diagnostics.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/"><code>DisposableStore</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:115](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L115)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:117](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L117)
 
 The subscriptions value.
 
@@ -105,7 +105,7 @@ The subscriptions value.
 
 > **activate**(): `void`
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L25)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L25)
 
 Host owns registration, ordering, and revocation.
 
@@ -123,7 +123,7 @@ Host owns registration, ordering, and revocation.
 
 > **deactivate**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:135](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L135)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:137](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L137)
 
 Dispose registrations stored in subscriptions. Kawaikara has already revoked
 Plugin authority when cleanup begins, so do not initiate new privileged work
@@ -144,7 +144,7 @@ resources.
 
 > `private` **onBeforeRequest**(`details`): [`SiteRequestRedirect`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/SiteRequestRedirect/) \| `undefined`
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:59](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L59)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:59](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L59)
 
 Site-specific rewrite policy; Electron interception stays in App.
 
@@ -164,7 +164,7 @@ Site-specific rewrite policy; Electron interception stays in App.
 
 > `protected` **requirePage**(): [`PluginPageAPI`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/PluginPageAPI/)
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L128)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:130](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L130)
 
 Fail clearly when a Plugin requires a capability its Provider did not request.
 
@@ -182,7 +182,7 @@ Fail clearly when a Plugin requires a capability its Provider did not request.
 
 > `private` **setQualityBypassTarget**(`target`, `reason`): `void`
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:96](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L96)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts:96](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Quality/Plugin.ts#L96)
 
 Sets the quality bypass target.
 

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Renames and re-exports readWindowsDataRoot"
 displayPath: "Main/Platform/Windows/Storage"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Windows/Storage/README.md"
 symbolKind: "Module"
 ---

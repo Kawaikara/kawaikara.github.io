@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns whether a scoped message is enabled for the file transport."
 displayPath: "Main/Functional/Logging/LogTransport"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogTransport/functions/isLogSourceEnabled.md"
 symbolKind: "Function"
 ---
 > **isLogSourceEnabled**(`enabledSourceIds`, `scope?`): `boolean`
 
-Defined in: [src/Main/Functional/Logging/LogTransport.ts:85](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogTransport.ts#L85)
+Defined in: [src/Main/Functional/Logging/LogTransport.ts:85](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogTransport.ts#L85)
 
 Returns whether a scoped message is enabled for the file transport.
 

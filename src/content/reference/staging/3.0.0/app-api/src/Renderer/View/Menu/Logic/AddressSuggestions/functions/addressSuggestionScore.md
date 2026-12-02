@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the address suggestion score operation."
 displayPath: "Renderer/View/Menu/Logic/AddressSuggestions"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Menu/Logic/AddressSuggestions/functions/addressSuggestionScore.md"
 symbolKind: "Function"
 ---
 > **addressSuggestionScore**(`suggestion`, `query`): `number`
 
-Defined in: [src/Renderer/View/Menu/Logic/AddressSuggestions.ts:87](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/Logic/AddressSuggestions.ts#L87)
+Defined in: [src/Renderer/View/Menu/Logic/AddressSuggestions.ts:87](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/Logic/AddressSuggestions.ts#L87)
 
 Performs the address suggestion score operation.
 

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Resolves graphics warnings in their existing user-visible priority order."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/getVideoBackendWarning.md"
 symbolKind: "Function"
 ---
 > **getVideoBackendWarning**(`state`, `labels`): `string` \| `undefined`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:185](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Presentation.ts#L185)
+Defined in: [src/Renderer/View/Video/Presentation.ts:185](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Presentation.ts#L185)
 
 Resolves graphics warnings in their existing user-visible priority order.
 

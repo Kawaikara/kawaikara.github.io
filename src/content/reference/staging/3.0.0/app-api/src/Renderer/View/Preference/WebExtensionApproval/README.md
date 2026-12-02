@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Preference/WebExtensionApproval module."
 displayPath: "Renderer/View/Preference/WebExtensionApproval"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/WebExtensionApproval/README.md"
 symbolKind: "Module"
 ---

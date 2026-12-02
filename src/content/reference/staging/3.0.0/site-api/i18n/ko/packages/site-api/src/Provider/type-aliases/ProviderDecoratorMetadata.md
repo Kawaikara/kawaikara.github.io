@@ -7,13 +7,13 @@ category: "Site API · Provider"
 description: "코드가 소유하는 Provider descriptor입니다. 설치·탐색 메타데이터는 manifest에, 설정과 사이트별 실행 정책은 여기에 둡니다. 번역 문구는 Provider locale 리소스에서 가져옵니다."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/type-aliases/ProviderDecoratorMetadata.md"
 symbolKind: "Type Alias"
 ---
 > **ProviderDecoratorMetadata** = `Partial`\<`Omit`\<[`ProviderMetadata`](/api/staging/3.0.0/site-api/i18n/ko/Provider/interfaces/ProviderMetadata/), `"id"` \| `"title"` \| `"description"` \| `"permissions"` \| `"menu"` \| `"shortcut"` \| `"settings"` \| `"fileDrop"` \| `"webExtension"` \| `"externalApps"` \| `"externalAppManifests"`\>\> & `object`
 
-정의 위치: [packages/site-api/src/Provider.ts:294](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L294)
+정의 위치: [packages/site-api/src/Provider.ts:294](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L294)
 
 코드가 소유하는 Provider descriptor입니다. 설치·탐색 메타데이터는 manifest에, 설정과 사이트별 실행 정책은 여기에 둡니다. 번역 문구는 Provider locale 리소스에서 가져옵니다.
 

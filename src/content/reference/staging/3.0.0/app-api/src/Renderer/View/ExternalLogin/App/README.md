@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/ExternalLogin/App module."
 displayPath: "Renderer/View/ExternalLogin/App"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/ExternalLogin/App/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Built-in Sites · Providers"
 description: "Creates the CHZZK quality enhancement script."
 displayPath: "Providers/Chzzk/Inject/Quality"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Inject/Quality/functions/createChzzkQualityEnhancementScript.md"
 symbolKind: "Function"
 ---
 > **createChzzkQualityEnhancementScript**(`options`): `string`
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Quality.ts:665](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/Quality.ts#L665)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Quality.ts:665](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Inject/Quality.ts#L665)
 
 Creates the CHZZK quality enhancement script.
 

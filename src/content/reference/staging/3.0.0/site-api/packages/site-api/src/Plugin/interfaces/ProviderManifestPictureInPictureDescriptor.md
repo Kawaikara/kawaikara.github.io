@@ -7,11 +7,11 @@ category: "Site API · Plugin"
 description: "Manifest-owned PiP switch. Site-specific behavior belongs in @provider()."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Plugin/interfaces/ProviderManifestPictureInPictureDescriptor.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Plugin.ts:239](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L239)
+Defined in: [packages/site-api/src/Plugin.ts:241](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L241)
 
 Manifest-owned PiP switch. Site-specific behavior belongs in @provider().
 
@@ -23,6 +23,6 @@ Manifest-owned PiP switch. Site-specific behavior belongs in @provider().
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:241](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L241)
+Defined in: [packages/site-api/src/Plugin.ts:243](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L243)
 
 Whether the enabled option is enabled.

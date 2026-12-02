@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Defines the shared IPC channels constant."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/IPC/variables/IPC_CHANNELS.md"
 symbolKind: "Variable"
 ---
 > `const` **IPC\_CHANNELS**: `object`
 
-Defined in: [src/Common/IPC.ts:45](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L45)
+Defined in: [src/Common/IPC.ts:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L45)
 
 Defines the shared IPC channels constant.
 

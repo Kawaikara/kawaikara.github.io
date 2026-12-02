@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Returns the update status message."
 displayPath: "Renderer/View/Preference/Tabs/AppInfoTab"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Tabs/AppInfoTab/functions/getUpdateStatusMessage.md"
 symbolKind: "Function"
 ---
 > **getUpdateStatusMessage**(`messages`, `result?`): `string` \| `undefined`
 
-Defined in: [src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:243](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/AppInfoTab.tsx#L243)
+Defined in: [src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:243](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/AppInfoTab.tsx#L243)
 
 Returns the update status message.
 

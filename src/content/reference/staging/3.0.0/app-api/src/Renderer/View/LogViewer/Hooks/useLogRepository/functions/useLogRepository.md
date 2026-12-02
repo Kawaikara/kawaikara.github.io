@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates log repository behavior for this View."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogRepository"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogRepository/functions/useLogRepository.md"
 symbolKind: "Function"
 ---
 > **useLogRepository**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/LogViewer/Hooks/useLogRepository.ts:33](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/Hooks/useLogRepository.ts#L33)
+Defined in: [src/Renderer/View/LogViewer/Hooks/useLogRepository.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/Hooks/useLogRepository.ts#L33)
 
 Coordinates log repository behavior for this View.
 

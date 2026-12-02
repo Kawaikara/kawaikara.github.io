@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the video-library home icon."
 displayPath: "Renderer/View/Video/VideoIcons"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/VideoIcons/functions/VideoHomeIcon.md"
 symbolKind: "Function"
 ---
 > **VideoHomeIcon**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Video/VideoIcons.tsx:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/VideoIcons.tsx#L54)
+Defined in: [src/Renderer/View/Video/VideoIcons.tsx:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/VideoIcons.tsx#L54)
 
 Renders the video-library home icon.
 

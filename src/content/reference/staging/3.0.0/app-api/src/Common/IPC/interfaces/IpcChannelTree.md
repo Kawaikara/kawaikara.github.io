@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the IPC channel tree contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/IPC/interfaces/IpcChannelTree.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:35](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L35)
+Defined in: [src/Common/IPC.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L35)
 
 Describes the IPC channel tree contract.
 

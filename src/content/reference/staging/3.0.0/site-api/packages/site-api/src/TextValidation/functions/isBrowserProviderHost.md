@@ -7,13 +7,13 @@ category: "Site API · TextValidation"
 description: "Recognizes lowercase multi-label hosts accepted by browser catalogs."
 displayPath: "TextValidation"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/TextValidation/functions/isBrowserProviderHost.md"
 symbolKind: "Function"
 ---
 > **isBrowserProviderHost**(`value`): `boolean`
 
-Defined in: [packages/site-api/src/TextValidation.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/TextValidation.ts#L32)
+Defined in: [packages/site-api/src/TextValidation.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/TextValidation.ts#L32)
 
 Recognizes lowercase multi-label hosts accepted by browser catalogs.
 

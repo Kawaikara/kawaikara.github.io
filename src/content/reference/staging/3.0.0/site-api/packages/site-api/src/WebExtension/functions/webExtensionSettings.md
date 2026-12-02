@@ -7,13 +7,13 @@ category: "Site API · WebExtension"
 description: "Validates browser-selected values and applies Provider defaults."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/WebExtension/functions/webExtensionSettings.md"
 symbolKind: "Function"
 ---
 > **webExtensionSettings**(`provider`, `value`): `Record`\<`string`, `boolean`\>
 
-Defined in: [packages/site-api/src/WebExtension.ts:454](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L454)
+Defined in: [packages/site-api/src/WebExtension.ts:454](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L454)
 
 Validates browser-selected values and applies Provider defaults.
 

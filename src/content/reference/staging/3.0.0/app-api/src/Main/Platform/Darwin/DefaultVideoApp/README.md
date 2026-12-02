@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Darwin/DefaultVideoApp module."
 displayPath: "Main/Platform/Darwin/DefaultVideoApp"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/DefaultVideoApp/README.md"
 symbolKind: "Module"
 ---

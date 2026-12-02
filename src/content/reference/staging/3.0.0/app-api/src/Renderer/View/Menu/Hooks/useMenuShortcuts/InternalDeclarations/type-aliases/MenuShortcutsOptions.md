@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Inputs used by useMenuShortcuts."
 displayPath: "Renderer/View/Menu/Hooks/useMenuShortcuts/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Menu/Hooks/useMenuShortcuts/InternalDeclarations/type-aliases/MenuShortcutsOptions.md"
 symbolKind: "Type Alias"
 ---
 > **MenuShortcutsOptions** = `Pick`\<`ReturnType`\<*typeof* [`useMenuState`](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuState/functions/useMenuState/)\>, `"menuVisible"` \| `"view"` \| `"preferences"` \| `"shortcutTargetCategory"` \| `"kawaiShortcutPage"` \| `"categoryElements"` \| `"reduceMotion"` \| `"setShortcutTargetCategory"` \| `"setKawaiShortcutPage"` \| `"shortcutHighlightTimer"` \| `"kawaiShortcutActiveRef"` \| `"addressInputRef"`\> & `object`
 
-Defined in: [src/Renderer/View/Menu/Hooks/useMenuShortcuts.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/Hooks/useMenuShortcuts.ts#L24)
+Defined in: [src/Renderer/View/Menu/Hooks/useMenuShortcuts.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/Hooks/useMenuShortcuts.ts#L24)
 
 Inputs used by useMenuShortcuts.
 

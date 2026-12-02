@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/IPC/InternalDeclarations module."
 displayPath: "Common/IPC/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/IPC/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

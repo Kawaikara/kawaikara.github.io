@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves application, Bundle and Provider language choices for an activation."
 displayPath: "Main/Functional/Bundle/Provider/ProviderLocale"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderLocale/functions/resolveProviderLocales.md"
 symbolKind: "Function"
 ---
 > **resolveProviderLocales**(`appLocale`, `provider`, `bundle?`): [`SiteLocaleContext`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLocaleContext/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderLocale.ts:251](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderLocale.ts#L251)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderLocale.ts:251](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderLocale.ts#L251)
 
 Resolves application, Bundle and Provider language choices for an activation.
 

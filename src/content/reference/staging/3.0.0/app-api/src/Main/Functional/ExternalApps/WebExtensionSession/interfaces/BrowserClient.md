@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Independent authorization for one browser installation/profile."
 displayPath: "Main/Functional/ExternalApps/WebExtensionSession"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/WebExtensionSession/interfaces/BrowserClient.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L18)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L18)
 
 Independent authorization for one browser installation/profile.
 
@@ -23,7 +23,7 @@ Independent authorization for one browser installation/profile.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L22)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L22)
 
 The client value.
 
@@ -33,7 +33,7 @@ The client value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:32](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L32)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L32)
 
 The extension value.
 
@@ -125,7 +125,7 @@ The version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/Grant/"><code>Grant[]</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L28)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L28)
 
 The grants value.
 
@@ -137,7 +137,7 @@ The grants value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L20)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L20)
 
 The ID value.
 
@@ -149,7 +149,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L24)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L24)
 
 The instance value.
 
@@ -161,7 +161,7 @@ The instance value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L30)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L30)
 
 Whether the revoked option is enabled.
 
@@ -173,6 +173,6 @@ Whether the revoked option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L26)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionSession.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionSession.ts#L26)
 
 The token value.

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reject persistence without creating or moving profile data."
 displayPath: "Main/Platform/Darwin/Storage"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/Storage/functions/writeInstalledDataRoot.md"
 symbolKind: "Function"
 ---
 > **writeInstalledDataRoot**(`appData`, `appId`, `selected`, `activeRoot`, `executablePath`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/StorageDefaults.ts#L23)
+Defined in: [src/Main/Platform/StorageDefaults.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L23)
 
 Reject persistence without creating or moving profile data.
 

@@ -7,7 +7,7 @@ category: "Source API · Debug"
 description: "Declarations and symbol index for the Debug/MainProcessDebugger module."
 displayPath: "Debug/MainProcessDebugger"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Debug/MainProcessDebugger/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/ExternalApps/ExternalAppHost module."
 displayPath: "Main/Functional/ExternalApps/ExternalAppHost"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppHost/README.md"
 symbolKind: "Module"
 ---

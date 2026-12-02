@@ -7,13 +7,13 @@ category: "Site API · SiteUtilities"
 description: "Mutate the supplied header dictionary, reusing the first existing case-insensitive name when present. Does not send a request or validate header values; callers own the dictionary and destination policy."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/SiteUtilities/functions/setRequestHeader.md"
 symbolKind: "Function"
 ---
 > **setRequestHeader**(`headers`, `name`, `value`): `void`
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:101](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/SiteUtilities.ts#L101)
+Defined in: [packages/site-api/src/SiteUtilities.ts:101](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteUtilities.ts#L101)
 
 Mutate the supplied header dictionary, reusing the first existing
 case-insensitive name when present. Does not send a request or validate header

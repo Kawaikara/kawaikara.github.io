@@ -7,11 +7,11 @@ category: "Site API · ShortFormVideo"
 description: "Standard short-form capabilities understood by Kawaikara. Providers expose these once and the app supplies local/PiP shortcuts and preference storage."
 displayPath: "ShortFormVideo"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/ShortFormVideo/interfaces/ShortFormVideoDescriptor.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/ShortFormVideo.ts:45](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ShortFormVideo.ts#L45)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ShortFormVideo.ts#L45)
 
 Standard short-form capabilities understood by Kawaikara. Providers expose
 these once and the app supplies local/PiP shortcuts and preference storage.
@@ -24,7 +24,7 @@ these once and the app supplies local/PiP shortcuts and preference storage.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [packages/site-api/src/ShortFormVideo.ts:51](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ShortFormVideo.ts#L51)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:51](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ShortFormVideo.ts#L51)
 
 The auto advance value.
 
@@ -50,7 +50,7 @@ The setting key value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/ShortFormVideo.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ShortFormVideo.ts#L49)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ShortFormVideo.ts#L49)
 
 Whether the next option is enabled.
 
@@ -62,7 +62,7 @@ Whether the next option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/ShortFormVideo.ts:47](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ShortFormVideo.ts#L47)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ShortFormVideo.ts#L47)
 
 Whether the previous option is enabled.
 
@@ -74,7 +74,7 @@ Whether the previous option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [packages/site-api/src/ShortFormVideo.ts:58](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ShortFormVideo.ts#L58)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ShortFormVideo.ts#L58)
 
 The publisher ban value.
 

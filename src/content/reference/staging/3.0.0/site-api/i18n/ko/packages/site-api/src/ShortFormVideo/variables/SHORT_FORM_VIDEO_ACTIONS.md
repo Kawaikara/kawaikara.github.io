@@ -7,13 +7,13 @@ category: "Site API · ShortFormVideo"
 description: "숏폼 연동에서 Provider에 전달하는 표준 action 식별자 모음입니다."
 displayPath: "ShortFormVideo"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/ShortFormVideo/variables/SHORT_FORM_VIDEO_ACTIONS.md"
 symbolKind: "Variable"
 ---
 > `const` **SHORT\_FORM\_VIDEO\_ACTIONS**: `object`
 
-정의 위치: [packages/site-api/src/ShortFormVideo.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ShortFormVideo.ts#L10)
+정의 위치: [packages/site-api/src/ShortFormVideo.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ShortFormVideo.ts#L10)
 
 숏폼 연동에서 Provider에 전달하는 표준 action 식별자 모음입니다.
 

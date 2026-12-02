@@ -7,7 +7,7 @@ category: "Source API · Development"
 description: "Declarations and symbol index for the Development/BundleProjectBuilder module."
 displayPath: "Development/BundleProjectBuilder"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Development/BundleProjectBuilder/README.md"
 symbolKind: "Module"
 ---

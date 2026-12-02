@@ -7,7 +7,7 @@ category: "Built-in Sites · Index"
 description: "Declarations and symbol index for the Index/InternalDeclarations module."
 displayPath: "Index/InternalDeclarations"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Index/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

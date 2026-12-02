@@ -7,11 +7,11 @@ category: "Site API · ExternalLoginFlow"
 description: "로그인 action 처리와 페이지 버튼 연결 갱신·해제를 묶은 flow입니다."
 displayPath: "ExternalLoginFlow"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/ExternalLoginFlow/interfaces/SiteExternalLoginFlow.md"
 symbolKind: "Interface"
 ---
-정의 위치: [packages/site-api/src/ExternalLoginFlow.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalLoginFlow.ts#L20)
+정의 위치: [packages/site-api/src/ExternalLoginFlow.ts:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalLoginFlow.ts#L20)
 
 로그인 action 처리와 페이지 버튼 연결 갱신·해제를 묶은 flow입니다.
 
@@ -25,7 +25,7 @@ symbolKind: "Interface"
 
 > **dispose**(): `void`
 
-정의 위치: [packages/site-api/src/Disposable.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Disposable.ts#L10)
+정의 위치: [packages/site-api/src/Disposable.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Disposable.ts#L10)
 
 등록이 소유한 자원을 해제합니다. 동기 해제 여부와 오류 전파 방식은 각 구현의 계약을 확인해야 합니다.
 
@@ -41,7 +41,7 @@ symbolKind: "Interface"
 
 > **handleAction**(`action`): `Promise`\<`boolean`\>
 
-정의 위치: [packages/site-api/src/ExternalLoginFlow.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalLoginFlow.ts#L27)
+정의 위치: [packages/site-api/src/ExternalLoginFlow.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalLoginFlow.ts#L27)
 
 관련 없는 action이면 false를 반환합니다. 설정된 로그인 action이면 외부 로그인을 시작하고 이후 페이지 연결을 갱신합니다. 로그인 진행 중 반복 입력은 새 브라우저를 열지 않고 처리된 것으로 봅니다. 로그인 실패는 전파하며 진행 중 표시를 항상 해제합니다.
 
@@ -61,7 +61,7 @@ symbolKind: "Interface"
 
 > **refresh**(): `Promise`\<`void`\>
 
-정의 위치: [packages/site-api/src/ExternalLoginFlow.ts:33](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalLoginFlow.ts#L33)
+정의 위치: [packages/site-api/src/ExternalLoginFlow.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalLoginFlow.ts#L33)
 
 등록된 로그인 버튼 연결을 현재 문서에 다시 적용합니다. 해제 후에는 호출하지 마세요. 오류 처리는 page pipeline의 refresh 규칙을 따릅니다.
 

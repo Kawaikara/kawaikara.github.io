@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates without changing the currently running profile."
 displayPath: "Main/Functional/App/UserDataPaths"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/App/UserDataPaths/functions/resolveApplicationDataLocation.md"
 symbolKind: "Function"
 ---
 > **resolveApplicationDataLocation**(`input`): `string`
 
-Defined in: [src/Main/Functional/App/UserDataPaths.ts:93](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/App/UserDataPaths.ts#L93)
+Defined in: [src/Main/Functional/App/UserDataPaths.ts:93](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/UserDataPaths.ts#L93)
 
 Validates without changing the currently running profile.
 

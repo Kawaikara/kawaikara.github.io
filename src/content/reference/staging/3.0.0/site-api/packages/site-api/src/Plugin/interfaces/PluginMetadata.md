@@ -7,11 +7,11 @@ category: "Site API · Plugin"
 description: "Describes the plugin metadata contract."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Plugin/interfaces/PluginMetadata.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Plugin.ts:99](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L99)
+Defined in: [packages/site-api/src/Plugin.ts:99](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L99)
 
 Describes the plugin metadata contract.
 
@@ -23,7 +23,7 @@ Describes the plugin metadata contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/interfaces/ProviderBooleanSettingDescriptor/"><code>ProviderBooleanSettingDescriptor</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:101](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L101)
+Defined in: [packages/site-api/src/Plugin.ts:101](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L101)
 
 Localized activation switch; omitted keys default to plugins.<id>.enabled.
 
@@ -33,7 +33,7 @@ Localized activation switch; omitted keys default to plugins.<id>.enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:109](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L109)
+Defined in: [packages/site-api/src/Plugin.ts:109](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L109)
 
 The description value.
 
@@ -45,7 +45,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:105](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L105)
+Defined in: [packages/site-api/src/Plugin.ts:105](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L105)
 
 The ID value.
 
@@ -57,7 +57,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:107](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L107)
+Defined in: [packages/site-api/src/Plugin.ts:107](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L107)
 
 The name value.
 
@@ -69,7 +69,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/interfaces/PluginViewPanelDescriptor/"><code>readonly PluginViewPanelDescriptor[]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:113](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L113)
+Defined in: [packages/site-api/src/Plugin.ts:113](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L113)
 
 Sandboxed panels added to the selected Provider's shared PluginView area.
 
@@ -81,7 +81,7 @@ Sandboxed panels added to the selected Provider's shared PluginView area.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:111](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L111)
+Defined in: [packages/site-api/src/Plugin.ts:111](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L111)
 
 Omit to activate a Bundle-level Plugin for every Provider.
 
@@ -93,6 +93,6 @@ Omit to activate a Bundle-level Plugin for every Provider.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderSettingDescriptor/"><code>readonly ProviderSettingDescriptor[]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:103](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L103)
+Defined in: [packages/site-api/src/Plugin.ts:103](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L103)
 
 Plugin-owned settings, scoped by Provider; keys must be unique.

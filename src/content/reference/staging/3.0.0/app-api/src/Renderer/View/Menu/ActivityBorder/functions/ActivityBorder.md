@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "A short SVG stroke that follows a Menu item's measured outline."
 displayPath: "Renderer/View/Menu/ActivityBorder"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Menu/ActivityBorder/functions/ActivityBorder.md"
 symbolKind: "Function"
 ---
 > **ActivityBorder**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Menu/ActivityBorder.tsx:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/ActivityBorder.tsx#L27)
+Defined in: [src/Renderer/View/Menu/ActivityBorder.tsx:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/ActivityBorder.tsx#L27)
 
 A short SVG stroke that follows a Menu item's measured outline.
 

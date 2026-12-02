@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the video directory entry contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/IPC/interfaces/VideoDirectoryEntry.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:913](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L913)
+Defined in: [src/Common/IPC.ts:913](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L913)
 
 Describes the video directory entry contract.
 
@@ -23,7 +23,7 @@ Describes the video directory entry contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;video&quot; | &quot;directory&quot;</code></span>
 
-Defined in: [src/Common/IPC.ts:915](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L915)
+Defined in: [src/Common/IPC.ts:915](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L915)
 
 The kind value.
 
@@ -33,7 +33,7 @@ The kind value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:923](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L923)
+Defined in: [src/Common/IPC.ts:923](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L923)
 
 The modified at value.
 
@@ -45,7 +45,7 @@ The modified at value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:917](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L917)
+Defined in: [src/Common/IPC.ts:917](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L917)
 
 The name value.
 
@@ -57,7 +57,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:919](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L919)
+Defined in: [src/Common/IPC.ts:919](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L919)
 
 The path value.
 
@@ -69,6 +69,6 @@ The path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:921](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/IPC.ts#L921)
+Defined in: [src/Common/IPC.ts:921](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L921)
 
 The size value.

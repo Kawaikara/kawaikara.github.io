@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/LogViewer/Hooks/useLogRepository module."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogRepository"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogRepository/README.md"
 symbolKind: "Module"
 ---

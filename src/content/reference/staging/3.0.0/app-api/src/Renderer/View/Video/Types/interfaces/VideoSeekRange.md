@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the video seek range contract."
 displayPath: "Renderer/View/Video/Types"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Types/interfaces/VideoSeekRange.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Video/Types.ts:47](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Types.ts#L47)
+Defined in: [src/Renderer/View/Video/Types.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Types.ts#L47)
 
 Describes the video seek range contract.
 
@@ -23,7 +23,7 @@ Describes the video seek range contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Types.ts:51](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Types.ts#L51)
+Defined in: [src/Renderer/View/Video/Types.ts:51](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Types.ts#L51)
 
 The end value.
 
@@ -33,6 +33,6 @@ The end value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Renderer/View/Video/Types.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Types.ts#L49)
+Defined in: [src/Renderer/View/Video/Types.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Types.ts#L49)
 
 The start value.

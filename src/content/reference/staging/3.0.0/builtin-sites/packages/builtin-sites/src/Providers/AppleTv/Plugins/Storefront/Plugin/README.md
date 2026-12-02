@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/AppleTv/Plugins/Storefront/Plugin module."
 displayPath: "Providers/AppleTv/Plugins/Storefront/Plugin"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Preload"
 description: "Declarations and symbol index for the Preload/VideoDropOverlay module."
 displayPath: "Preload/VideoDropOverlay"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Preload/VideoDropOverlay/README.md"
 symbolKind: "Module"
 ---

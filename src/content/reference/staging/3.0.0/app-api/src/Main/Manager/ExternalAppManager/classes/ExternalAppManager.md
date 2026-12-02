@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Coordinates adapter registration and action dispatch; application functions belong to adapters."
 displayPath: "Main/Manager/ExternalAppManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/ExternalAppManager/classes/ExternalAppManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/ExternalAppManager.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L24)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L24)
 
 Coordinates adapter registration and action dispatch; application functions belong to adapters.
 
@@ -25,7 +25,7 @@ Coordinates adapter registration and action dispatch; application functions belo
 
 > **new ExternalAppManager**(`adapters`, `permissions`, `developmentConnection?`, `callbacks?`): `ExternalAppManager`
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L36)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L36)
 
 #### Parameters
 
@@ -69,7 +69,7 @@ Invalid or duplicate adapter identities/declarations.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppAdapter/"><code>Map&lt;string, ExternalAppAdapter&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L26)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L26)
 
 Candidates are not registered or authorized until consent completes.
 
@@ -79,7 +79,7 @@ Candidates are not registered or authorized until consent completes.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/DevelopmentConnection/classes/DevelopmentConnection/"><code>DevelopmentConnection</code></a></span>
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:40](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L40)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L40)
 
 The development connection value.
 
@@ -91,7 +91,7 @@ The development connection value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppPermissions/classes/ExternalAppPermissions/"><code>ExternalAppPermissions</code></a></span>
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L38)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L38)
 
 Registration/approval owner; no adapter receives this authority.
 
@@ -103,7 +103,7 @@ Registration/approval owner; no adapter receives this authority.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ProviderAppRegistry/classes/ProviderAppRegistry/"><code>ProviderAppRegistry</code></a></span>
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L29)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L29)
 
 Provider ownership prevents unloaded Bundles from leaving executable adapters behind.
 
@@ -113,7 +113,7 @@ Provider ownership prevents unloaded Bundles from leaving executable adapters be
 
 > **descriptors**(): [`ExternalAppDescriptor`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppDescriptor/)[]
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:85](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L85)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:85](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L85)
 
 Returns detached data declarations for trusted registration settings.
 
@@ -127,7 +127,7 @@ Returns detached data declarations for trusted registration settings.
 
 > **find**(`appId`, `providerId?`): `Promise`\<[`ExternalAppInfo`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppInfo/) \| `undefined`\>
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:92](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L92)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:92](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L92)
 
 Returns live installation metadata; discovery alone never finalizes registration.
 
@@ -155,7 +155,7 @@ Returns live installation metadata; discovery alone never finalizes registration
 
 > **forResource**(`resource`): [`ExternalApps`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalApps/)
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:275](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L275)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:275](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L275)
 
 Gives a Provider only find/request bound to its validated source and cookie profile.
 
@@ -175,7 +175,7 @@ Gives a Provider only find/request bound to its validated source and cookie prof
 
 > **offer**(`adapter`): `void`
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:55](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L55)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:55](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L55)
 
 Offers an app-owned adapter without granting its requested permissions.
 
@@ -201,7 +201,7 @@ Remote declarations must be bound to an authenticated transport before calling t
 
 > **offerProviders**(`providers`): `void`
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:69](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L69)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:69](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L69)
 
 Publishes validated Provider-owned integrations without granting permissions.
 
@@ -221,7 +221,7 @@ readonly [`ProviderAppRegistration`](/api/staging/3.0.0/app/Main/Functional/Exte
 
 > **register**(`appId`, `provider?`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:132](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L132)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:132](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L132)
 
 Requests permissions before final registration, even when the user approves an empty subset.
 
@@ -245,7 +245,7 @@ Requests permissions before final registration, even when the user approves an e
 
 > **removeProvider**(`providerId`): `void`
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:80](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L80)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:80](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L80)
 
 Withdraws executable adapters belonging to an unloaded Provider.
 
@@ -265,7 +265,7 @@ Withdraws executable adapters belonging to an unloaded Provider.
 
 > **request**(`appId`, `request`, `resource?`): `Promise`\<[`ExternalAppResult`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalAppResult/)\>
 
-Defined in: [src/Main/Manager/ExternalAppManager.ts:159](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ExternalAppManager.ts#L159)
+Defined in: [src/Main/Manager/ExternalAppManager.ts:159](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ExternalAppManager.ts#L159)
 
 Calls an adapter-owned function after registration and its required grant checks.
 

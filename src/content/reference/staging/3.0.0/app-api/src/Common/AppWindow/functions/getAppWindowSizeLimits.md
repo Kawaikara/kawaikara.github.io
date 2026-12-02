@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Computes input limits from the OS work area in logical pixels."
 displayPath: "Common/AppWindow"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/AppWindow/functions/getAppWindowSizeLimits.md"
 symbolKind: "Function"
 ---
 > **getAppWindowSizeLimits**(`display`): `object`
 
-Defined in: [src/Common/AppWindow.ts:252](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/AppWindow.ts#L252)
+Defined in: [src/Common/AppWindow.ts:252](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L252)
 
 Computes input limits from the OS work area in logical pixels.
 

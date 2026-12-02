@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Bundle/ModuleCache module."
 displayPath: "Main/Functional/Bundle/ModuleCache"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/ModuleCache/README.md"
 symbolKind: "Module"
 ---

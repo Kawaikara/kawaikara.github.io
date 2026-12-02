@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Connects Provider declarations to browser clients without wrapping Electron in Platform."
 displayPath: "Main/Manager/WebExtensionManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/WebExtensionManager/classes/WebExtensionManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/WebExtensionManager.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L21)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L21)
 
 Connects Provider declarations to browser clients without wrapping Electron in Platform.
 
@@ -21,7 +21,7 @@ Connects Provider declarations to browser clients without wrapping Electron in P
 
 > **new WebExtensionManager**(`statePath`, `sites`, `viewerRuntime`, `getLocale?`): `WebExtensionManager`
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L38)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L38)
 
 Constructs the adapter without starting a listener.
 
@@ -55,7 +55,7 @@ Constructs the adapter without starting a listener.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/classes/WebExtensionBridge/"><code>WebExtensionBridge</code></a></span>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L23)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L23)
 
 Transport with current catalog and desktop-owned permission decisions.
 
@@ -65,7 +65,7 @@ Transport with current catalog and desktop-owned permission decisions.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L25)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L25)
 
 The pending value.
 
@@ -119,7 +119,7 @@ The timer value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L36)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L36)
 
 Releases catalog observation at shutdown.
 
@@ -133,7 +133,7 @@ Releases catalog observation at shutdown.
 
 > **browsers**(): `Promise`\<[`SupportedBrowser`](/api/staging/3.0.0/app/Main/Platform/Browsers/interfaces/SupportedBrowser/)[]\>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:145](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L145)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:145](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L145)
 
 Lists browsers available for an additional independent connection.
 
@@ -147,7 +147,7 @@ Lists browsers available for an additional independent connection.
 
 > **chooseBrowser**(`development?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:149](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L149)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:149](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L149)
 
 Lets the user choose a portable or third-party browser without exposing its path to Renderer.
 
@@ -167,7 +167,7 @@ Lets the user choose a portable or third-party browser without exposing its path
 
 > **copyConnectionCode**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:191](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L191)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:191](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L191)
 
 Transfers a short-lived pairing secret only after a settings action.
 
@@ -181,7 +181,7 @@ Transfers a short-lived pairing secret only after a settings action.
 
 > **decide**(`id`, `approved`): `void`
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:172](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L172)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:172](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L172)
 
 Only trusted settings IPC can answer the current request.
 
@@ -205,7 +205,7 @@ Only trusted settings IPC can answer the current request.
 
 > **dispose**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:200](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L200)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:200](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L200)
 
 Releases the listener during application shutdown.
 
@@ -219,7 +219,7 @@ Releases the listener during application shutdown.
 
 > `private` **finishApproval**(`approved`): `void`
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:178](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L178)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:178](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L178)
 
 Performs the finish approval operation.
 
@@ -239,7 +239,7 @@ Performs the finish approval operation.
 
 > **revoke**(`id?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:195](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L195)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:195](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L195)
 
 Removes the browser's authority immediately.
 
@@ -259,7 +259,7 @@ Removes the browser's authority immediately.
 
 > **setDevelopment**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:187](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L187)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:187](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L187)
 
 Selects the extension channel for app-initiated pairing.
 
@@ -279,7 +279,7 @@ Selects the extension channel for app-initiated pairing.
 
 > **start**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:135](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L135)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:135](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L135)
 
 Starts the authenticated local adapter.
 
@@ -293,7 +293,7 @@ Starts the authenticated local adapter.
 
 > **status**(): `object`
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:160](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L160)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:160](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L160)
 
 Reads safe paired-client metadata.
 
@@ -401,7 +401,7 @@ The version value.
 
 > **useExtension**(`browser?`, `development?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/WebExtensionManager.ts:139](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WebExtensionManager.ts#L139)
+Defined in: [src/Main/Manager/WebExtensionManager.ts:139](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WebExtensionManager.ts#L139)
 
 Starts pairing in the default browser without exposing a code in the renderer.
 

@@ -7,11 +7,11 @@ category: "Site API · Provider"
 description: "Defines the provider setting descriptor type."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/interfaces/ProviderSelectSettingDescriptor.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Provider.ts:148](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L148)
+Defined in: [packages/site-api/src/Provider.ts:148](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L148)
 
 Defines the provider setting descriptor type.
 
@@ -27,7 +27,7 @@ Defines the provider setting descriptor type.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:153](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L153)
+Defined in: [packages/site-api/src/Provider.ts:153](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L153)
 
 Value used when persisted data is absent or invalid.
 
@@ -37,7 +37,7 @@ Value used when persisted data is absent or invalid.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderLocalizedText/"><code>ProviderLocalizedText</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:124](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L124)
+Defined in: [packages/site-api/src/Provider.ts:124](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L124)
 
 The description value.
 
@@ -53,7 +53,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:120](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L120)
+Defined in: [packages/site-api/src/Provider.ts:120](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L120)
 
 The key value.
 
@@ -69,7 +69,7 @@ The key value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>readonly object[]</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:155](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L155)
+Defined in: [packages/site-api/src/Provider.ts:155](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L155)
 
 Stable values and Bundle-localized display names.
 
@@ -81,7 +81,7 @@ Stable values and Bundle-localized display names.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:162](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L162)
+Defined in: [packages/site-api/src/Provider.ts:162](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L162)
 
 Optional compatibility behavior for document patches.
 
@@ -93,7 +93,7 @@ Optional compatibility behavior for document patches.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderLocalizedText/"><code>ProviderLocalizedText</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:122](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L122)
+Defined in: [packages/site-api/src/Provider.ts:122](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L122)
 
 The title value.
 
@@ -109,6 +109,6 @@ The title value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;select&quot;</code></span>
 
-Defined in: [packages/site-api/src/Provider.ts:151](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L151)
+Defined in: [packages/site-api/src/Provider.ts:151](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L151)
 
 Single-choice control rendered by the App.

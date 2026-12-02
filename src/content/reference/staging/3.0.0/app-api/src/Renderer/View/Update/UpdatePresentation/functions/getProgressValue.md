@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Returns the progress value."
 displayPath: "Renderer/View/Update/UpdatePresentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Update/UpdatePresentation/functions/getProgressValue.md"
 symbolKind: "Function"
 ---
 > **getProgressValue**(`state`): `number` \| `null`
 
-Defined in: [src/Renderer/View/Update/UpdatePresentation.ts:5](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Update/UpdatePresentation.ts#L5)
+Defined in: [src/Renderer/View/Update/UpdatePresentation.ts:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/UpdatePresentation.ts#L5)
 
 Returns the progress value.
 

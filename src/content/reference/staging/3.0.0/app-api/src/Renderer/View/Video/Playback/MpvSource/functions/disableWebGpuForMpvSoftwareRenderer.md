@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Prevents the package from probing the frozen shared-texture path on retry."
 displayPath: "Renderer/View/Video/Playback/MpvSource"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Playback/MpvSource/functions/disableWebGpuForMpvSoftwareRenderer.md"
 symbolKind: "Function"
 ---
 > **disableWebGpuForMpvSoftwareRenderer**(): `void`
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSource.ts:110](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/MpvSource.ts#L110)
+Defined in: [src/Renderer/View/Video/Playback/MpvSource.ts:110](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/MpvSource.ts#L110)
 
 Prevents the package from probing the frozen shared-texture path on retry.
 

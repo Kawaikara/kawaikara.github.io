@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Linux/Graphics module."
 displayPath: "Main/Platform/Linux/Graphics"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Linux/Graphics/README.md"
 symbolKind: "Module"
 ---

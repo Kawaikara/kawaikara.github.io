@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/TextValidation module."
 displayPath: "Common/TextValidation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/TextValidation/README.md"
 symbolKind: "Module"
 ---

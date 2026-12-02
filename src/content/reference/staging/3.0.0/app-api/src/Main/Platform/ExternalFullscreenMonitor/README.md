@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Re-exports ExternalFullscreenChanged"
 displayPath: "Main/Platform/ExternalFullscreenMonitor"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/ExternalFullscreenMonitor/README.md"
 symbolKind: "Module"
 ---

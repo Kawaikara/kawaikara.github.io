@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/UnifiedPictureInPictureManager module."
 displayPath: "Main/Manager/UnifiedPictureInPictureManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/UnifiedPictureInPictureManager/README.md"
 symbolKind: "Module"
 ---

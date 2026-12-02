@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Defines the shared PiP return button bounds constant."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureConstants"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_RETURN_BUTTON_BOUNDS.md"
 symbolKind: "Variable"
 ---
 > `const` **PIP\_RETURN\_BUTTON\_BOUNDS**: `object`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts#L8)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts#L8)
 
 Defines the shared PiP return button bounds constant.
 

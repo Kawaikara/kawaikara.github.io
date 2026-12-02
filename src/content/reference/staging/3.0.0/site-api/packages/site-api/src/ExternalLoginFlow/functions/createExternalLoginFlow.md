@@ -7,13 +7,13 @@ category: "Site API · ExternalLoginFlow"
 description: "Registers a standard login-button bridge and owns pending-state, external browser cleanup, reinjection, and diagnostics for its lifetime."
 displayPath: "ExternalLoginFlow"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/ExternalLoginFlow/functions/createExternalLoginFlow.md"
 symbolKind: "Function"
 ---
 > **createExternalLoginFlow**(`context`, `options`): [`SiteExternalLoginFlow`](/api/staging/3.0.0/site-api/ExternalLoginFlow/interfaces/SiteExternalLoginFlow/)
 
-Defined in: [packages/site-api/src/ExternalLoginFlow.ts:40](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/ExternalLoginFlow.ts#L40)
+Defined in: [packages/site-api/src/ExternalLoginFlow.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalLoginFlow.ts#L40)
 
 Registers a standard login-button bridge and owns pending-state, external
 browser cleanup, reinjection, and diagnostics for its lifetime.

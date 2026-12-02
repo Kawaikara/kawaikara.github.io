@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/PrimeVideo/Provider module."
 displayPath: "Providers/PrimeVideo/Provider"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/PrimeVideo/Provider/README.md"
 symbolKind: "Module"
 ---

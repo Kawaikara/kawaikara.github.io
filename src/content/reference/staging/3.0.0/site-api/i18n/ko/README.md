@@ -7,7 +7,7 @@ category: "Site API"
 description: "Reference for the Site API contracts used to implement Providers and Plugins."
 displayPath: ""
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "README.md"
 symbolKind: "Overview"
 ---

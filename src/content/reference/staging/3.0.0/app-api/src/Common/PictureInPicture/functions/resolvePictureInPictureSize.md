@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Resolves the picture in picture size."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/PictureInPicture/functions/resolvePictureInPictureSize.md"
 symbolKind: "Function"
 ---
 > **resolvePictureInPictureSize**(`preference`, `videoAspectRatio?`, `orientation?`): `object`
 
-Defined in: [src/Common/PictureInPicture.ts:176](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L176)
+Defined in: [src/Common/PictureInPicture.ts:176](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L176)
 
 Resolves the picture in picture size.
 

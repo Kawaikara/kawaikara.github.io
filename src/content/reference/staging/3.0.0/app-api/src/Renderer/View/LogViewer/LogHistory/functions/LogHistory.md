@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the LogHistory section of this View."
 displayPath: "Renderer/View/LogViewer/LogHistory"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/LogViewer/LogHistory/functions/LogHistory.md"
 symbolKind: "Function"
 ---
 > **LogHistory**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/LogViewer/LogHistory.tsx:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/LogViewer/LogHistory.tsx#L44)
+Defined in: [src/Renderer/View/LogViewer/LogHistory.tsx:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/LogHistory.tsx#L44)
 
 Renders the LogHistory section of this View.
 

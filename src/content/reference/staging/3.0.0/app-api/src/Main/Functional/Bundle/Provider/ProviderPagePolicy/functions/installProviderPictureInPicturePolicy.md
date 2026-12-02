@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Registers the application-owned page PiP policy for a Provider activation."
 displayPath: "Main/Functional/Bundle/Provider/ProviderPagePolicy"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderPagePolicy/functions/installProviderPictureInPicturePolicy.md"
 symbolKind: "Function"
 ---
 > **installProviderPictureInPicturePolicy**(`context`, `metadata`): [`ProviderPagePolicy`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderPagePolicy/interfaces/ProviderPagePolicy/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts#L54)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderPagePolicy.ts#L54)
 
 Registers the application-owned page PiP policy for a Provider activation.
 

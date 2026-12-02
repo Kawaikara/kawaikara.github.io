@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Owns native window geometry and presentation independently of application composition."
 displayPath: "Main/Manager/WindowManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/WindowManager/classes/WindowManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/WindowManager.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L24)
+Defined in: [src/Main/Manager/WindowManager.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L24)
 
 Owns native window geometry and presentation independently of application composition.
 
@@ -21,7 +21,7 @@ Owns native window geometry and presentation independently of application compos
 
 > **new WindowManager**(`logging`): `WindowManager`
 
-Defined in: [src/Main/Manager/WindowManager.ts:28](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L28)
+Defined in: [src/Main/Manager/WindowManager.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L28)
 
 Connects only the capabilities used by this owner.
 
@@ -45,7 +45,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L38)
+Defined in: [src/Main/Manager/WindowManager.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L38)
 
 The app always on top value.
 
@@ -55,7 +55,7 @@ The app always on top value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowLastPosition/"><code>AppWindowLastPosition</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L62)
+Defined in: [src/Main/Manager/WindowManager.ts:62](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L62)
 
 Last normal position loaded from preferences.
 
@@ -67,7 +67,7 @@ Last normal position loaded from preferences.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>(position) =&gt; Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:65](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L65)
+Defined in: [src/Main/Manager/WindowManager.ts:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L65)
 
 Persists the normal app position before native teardown.
 
@@ -89,7 +89,7 @@ Persists the normal app position before native teardown.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowPreference/"><code>AppWindowPreference</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:59](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L59)
+Defined in: [src/Main/Manager/WindowManager.ts:59](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L59)
 
 Startup policy is configured before the native window is created.
 
@@ -101,7 +101,7 @@ Startup policy is configured before the native window is created.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L44)
+Defined in: [src/Main/Manager/WindowManager.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L44)
 
 Whether external fullscreen currently blocks the requested AOT state.
 
@@ -113,7 +113,7 @@ Whether external fullscreen currently blocks the requested AOT state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Platform/FullscreenMonitor/interfaces/ExternalFullscreenMonitor/"><code>ExternalFullscreenMonitor</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:41](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L41)
+Defined in: [src/Main/Manager/WindowManager.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L41)
 
 The platform implementation of external fullscreen monitoring.
 
@@ -125,7 +125,7 @@ The platform implementation of external fullscreen monitoring.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:47](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L47)
+Defined in: [src/Main/Manager/WindowManager.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L47)
 
 Whether the external fullscreen monitor is running.
 
@@ -137,7 +137,7 @@ Whether the external fullscreen monitor is running.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Timeout</code></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:53](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L53)
+Defined in: [src/Main/Manager/WindowManager.ts:53](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L53)
 
 The pending event-driven external fullscreen refresh.
 
@@ -149,7 +149,7 @@ The pending event-driven external fullscreen refresh.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Timeout</code></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L56)
+Defined in: [src/Main/Manager/WindowManager.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L56)
 
 One bounded follow-up for fullscreen geometry that settles after activation.
 
@@ -161,7 +161,7 @@ One bounded follow-up for fullscreen geometry that settles after activation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L26)
+Defined in: [src/Main/Manager/WindowManager.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L26)
 
 Feature logger.
 
@@ -173,7 +173,7 @@ Feature logger.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L29)
+Defined in: [src/Main/Manager/WindowManager.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L29)
 
 Renderer logging service.
 
@@ -185,7 +185,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:454](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L454)
+Defined in: [src/Main/Manager/WindowManager.ts:454](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L454)
 
 Whether an application presentation temporarily suppresses native topmost.
 
@@ -197,7 +197,7 @@ Whether an application presentation temporarily suppresses native topmost.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L50)
+Defined in: [src/Main/Manager/WindowManager.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L50)
 
 Releases global display listeners when fullscreen monitoring stops.
 
@@ -213,7 +213,7 @@ Releases global display listeners when fullscreen monitoring stops.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>BrowserWindow</code></span>
 
-Defined in: [src/Main/Manager/WindowManager.ts:35](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L35)
+Defined in: [src/Main/Manager/WindowManager.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L35)
 
 The viewer window value.
 
@@ -223,7 +223,7 @@ The viewer window value.
 
 > **applyAlwaysOnTop**(`viewer`, `enabled`, `reassertPresentation?`): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:205](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L205)
+Defined in: [src/Main/Manager/WindowManager.ts:205](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L205)
 
 Applies the always on top.
 
@@ -251,7 +251,7 @@ Applies the always on top.
 
 > **applyAppWindowPreference**(`preference`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/WindowManager.ts:117](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L117)
+Defined in: [src/Main/Manager/WindowManager.ts:117](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L117)
 
 Applies explicit size/monitor changes immediately; memory-only changes keep the live size.
 
@@ -271,7 +271,7 @@ Applies explicit size/monitor changes immediately; memory-only changes keep the 
 
 > **appWindowPlacementForSave**(`preference`): [`AppWindowLastPosition`](/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowLastPosition/) \| `undefined`
 
-Defined in: [src/Main/Manager/WindowManager.ts:81](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L81)
+Defined in: [src/Main/Manager/WindowManager.ts:81](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L81)
 
 Uses saved placement for a new monitor policy and live placement for size-only edits.
 
@@ -291,7 +291,7 @@ Uses saved placement for a new monitor policy and live placement for size-only e
 
 > **configureStartupWindow**(`preference`, `lastPosition`, `recorder`): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:70](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L70)
+Defined in: [src/Main/Manager/WindowManager.ts:70](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L70)
 
 Configures next-start placement without changing the live app window.
 
@@ -319,7 +319,7 @@ Configures next-start placement without changing the live app window.
 
 > **createNativeWindow**(`title`, `backgroundColor`): `BrowserWindow`
 
-Defined in: [src/Main/Manager/WindowManager.ts:417](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L417)
+Defined in: [src/Main/Manager/WindowManager.ts:417](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L417)
 
 Creates the native application host without deciding its content.
 
@@ -343,7 +343,7 @@ Creates the native application host without deciding its content.
 
 > **exitAppFullScreen**(): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:403](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L403)
+Defined in: [src/Main/Manager/WindowManager.ts:403](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L403)
 
 Performs the exit app full screen operation.
 
@@ -357,7 +357,7 @@ Performs the exit app full screen operation.
 
 > **getEffectiveAppAlwaysOnTop**(): `boolean`
 
-Defined in: [src/Main/Manager/WindowManager.ts:392](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L392)
+Defined in: [src/Main/Manager/WindowManager.ts:392](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L392)
 
 Returns the effective application always on top state.
 
@@ -371,7 +371,7 @@ Returns the effective application always on top state.
 
 > `readonly` **handleDisplayConfigurationChanged**(): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:382](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L382)
+Defined in: [src/Main/Manager/WindowManager.ts:382](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L382)
 
 Handles display topology changes that can change the relevant monitor.
 
@@ -385,7 +385,7 @@ Handles display topology changes that can change the relevant monitor.
 
 > **handleExternalFullscreenChanged**(`fullscreen`, `reassertPresentation?`): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:342](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L342)
+Defined in: [src/Main/Manager/WindowManager.ts:342](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L342)
 
 Handles a platform external fullscreen state change.
 
@@ -409,7 +409,7 @@ Handles a platform external fullscreen state change.
 
 > **normalizeAppWindowPreference**(`preference`): [`AppWindowPreference`](/api/staging/3.0.0/app/Common/AppWindow/interfaces/AppWindowPreference/)
 
-Defined in: [src/Main/Manager/WindowManager.ts:103](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L103)
+Defined in: [src/Main/Manager/WindowManager.ts:103](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L103)
 
 Validates preferences against the current OS monitor work area at save time.
 
@@ -429,7 +429,7 @@ Validates preferences against the current OS monitor work area at save time.
 
 > **recordAppWindowPosition**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/WindowManager.ts:148](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L148)
+Defined in: [src/Main/Manager/WindowManager.ts:148](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L148)
 
 Records normal bounds even when the viewer is maximized or fullscreen.
 
@@ -443,7 +443,7 @@ Records normal bounds even when the viewer is maximized or fullscreen.
 
 > **refreshExternalFullscreenState**(`reassertPresentation?`, `deferRestoration?`): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:326](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L326)
+Defined in: [src/Main/Manager/WindowManager.ts:326](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L326)
 
 Refreshes the platform fullscreen state after an application-side change.
 
@@ -467,7 +467,7 @@ Refreshes the platform fullscreen state after an application-side change.
 
 > **releaseNativeWindow**(): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:449](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L449)
+Defined in: [src/Main/Manager/WindowManager.ts:449](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L449)
 
 Forgets the native host after its closed event.
 
@@ -481,7 +481,7 @@ Forgets the native host after its closed event.
 
 > **requireViewerWindow**(): `BrowserWindow`
 
-Defined in: [src/Main/Manager/WindowManager.ts:409](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L409)
+Defined in: [src/Main/Manager/WindowManager.ts:409](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L409)
 
 Performs the require viewer window operation.
 
@@ -495,7 +495,7 @@ Performs the require viewer window operation.
 
 > **safelyRefreshExternalFullscreenState**(`deferRestoration?`): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:314](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L314)
+Defined in: [src/Main/Manager/WindowManager.ts:314](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L314)
 
 Contains asynchronous platform/window failures without stopping later signals.
 
@@ -515,7 +515,7 @@ Contains asynchronous platform/window failures without stopping later signals.
 
 > **scheduleExternalFullscreenRefresh**(): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:291](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L291)
+Defined in: [src/Main/Manager/WindowManager.ts:291](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L291)
 
 Coalesces native signals without waiting for an event burst to finish.
 
@@ -529,7 +529,7 @@ Coalesces native signals without waiting for an event burst to finish.
 
 > **setAlwaysOnTop**(`enabled`): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:179](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L179)
+Defined in: [src/Main/Manager/WindowManager.ts:179](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L179)
 
 Sets the always on top.
 
@@ -549,7 +549,7 @@ Sets the always on top.
 
 > **setManagedWindowOpacity**(`window`, `opacity`): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:387](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L387)
+Defined in: [src/Main/Manager/WindowManager.ts:387](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L387)
 
 Sets managed window opacity.
 
@@ -573,7 +573,7 @@ Sets managed window opacity.
 
 > **setPresentationSuppressed**(`value`): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:457](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L457)
+Defined in: [src/Main/Manager/WindowManager.ts:457](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L457)
 
 Applies a presentation constraint without interpreting the requesting feature.
 
@@ -593,7 +593,7 @@ Applies a presentation constraint without interpreting the requesting feature.
 
 > **startExternalFullscreenMonitoring**(): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:252](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L252)
+Defined in: [src/Main/Manager/WindowManager.ts:252](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L252)
 
 Starts platform fullscreen monitoring while AOT is requested.
 
@@ -607,7 +607,7 @@ Starts platform fullscreen monitoring while AOT is requested.
 
 > **stopExternalFullscreenMonitoring**(): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:272](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L272)
+Defined in: [src/Main/Manager/WindowManager.ts:272](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L272)
 
 Stops platform fullscreen monitoring when AOT is no longer requested.
 
@@ -621,7 +621,7 @@ Stops platform fullscreen monitoring when AOT is no longer requested.
 
 > **toggleAppFullScreen**(): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:397](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L397)
+Defined in: [src/Main/Manager/WindowManager.ts:397](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L397)
 
 Toggles the app full screen.
 
@@ -635,7 +635,7 @@ Toggles the app full screen.
 
 > **yieldToExternalFullscreen**(`viewer`): `void`
 
-Defined in: [src/Main/Manager/WindowManager.ts:226](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/WindowManager.ts#L226)
+Defined in: [src/Main/Manager/WindowManager.ts:226](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/WindowManager.ts#L226)
 
 Restacks behind this display's fullscreen owner, respecting a retained explicit viewer activation.
 

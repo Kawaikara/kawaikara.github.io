@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Connects social requests and events to their application services."
 displayPath: "Main/Functional/IPC/SocialIpc"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/IPC/SocialIpc/functions/connectSocialIpc.md"
 symbolKind: "Function"
 ---
 > **connectSocialIpc**(`__namedParameters`): [`DisposeIpc`](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/type-aliases/DisposeIpc/)
 
-Defined in: [src/Main/Functional/IPC/SocialIpc.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/IPC/SocialIpc.ts#L13)
+Defined in: [src/Main/Functional/IPC/SocialIpc.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/SocialIpc.ts#L13)
 
 Connects social requests and events to their application services.
 

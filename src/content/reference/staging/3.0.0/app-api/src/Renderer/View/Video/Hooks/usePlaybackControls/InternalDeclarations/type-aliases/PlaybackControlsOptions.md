@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Inputs used by usePlaybackControls."
 displayPath: "Renderer/View/Video/Hooks/usePlaybackControls/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Hooks/usePlaybackControls/InternalDeclarations/type-aliases/PlaybackControlsOptions.md"
 symbolKind: "Type Alias"
 ---
 > **PlaybackControlsOptions** = `Pick`\<`ReturnType`\<*typeof* [`useVideoState`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState/)\>, `"mpvSeekQueueRef"` \| `"viewVisibleRef"` \| `"labelsRef"` \| `"playerRef"` \| `"setError"` \| `"playerStateRef"` \| `"sourceRef"` \| `"sourceOpeningRef"` \| `"backendRef"` \| `"fallbackVideoRef"` \| `"replayInFlightRef"` \| `"setLoading"` \| `"hlsRef"` \| `"setFollowingLive"` \| `"setSourceRevision"`\> & `Pick`\<`ReturnType`\<*typeof* [`usePlaybackState`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackState/functions/usePlaybackState/)\>, `"updatePlaybackStatus"` \| `"updatePlayerState"`\> & `Pick`\<`ReturnType`\<*typeof* [`useVideoChrome`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoChrome/functions/useVideoChrome/)\>, `"revealControls"`\> & `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/usePlaybackControls.ts:14](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Hooks/usePlaybackControls.ts#L14)
+Defined in: [src/Renderer/View/Video/Hooks/usePlaybackControls.ts:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/usePlaybackControls.ts#L14)
 
 Inputs used by usePlaybackControls.
 

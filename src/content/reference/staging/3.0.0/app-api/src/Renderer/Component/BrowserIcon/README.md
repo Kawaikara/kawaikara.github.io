@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/Component/BrowserIcon module."
 displayPath: "Renderer/Component/BrowserIcon"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/Component/BrowserIcon/README.md"
 symbolKind: "Module"
 ---

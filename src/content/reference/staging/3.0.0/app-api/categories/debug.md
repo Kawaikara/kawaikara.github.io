@@ -7,7 +7,7 @@ category: "Source API · categories"
 description: "Modules and symbols in the Debug area of Source API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/debug"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/debug.md"
 symbolKind: "Reference"
 ---

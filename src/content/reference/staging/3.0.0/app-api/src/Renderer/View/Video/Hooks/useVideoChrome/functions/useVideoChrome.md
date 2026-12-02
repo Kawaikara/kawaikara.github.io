@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates video chrome behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/useVideoChrome"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoChrome/functions/useVideoChrome.md"
 symbolKind: "Function"
 ---
 > **useVideoChrome**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/useVideoChrome.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Hooks/useVideoChrome.ts#L23)
+Defined in: [src/Renderer/View/Video/Hooks/useVideoChrome.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/useVideoChrome.ts#L23)
 
 Coordinates video chrome behavior for this View.
 

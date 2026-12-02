@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Paths belonging to a single explicit installation test, separate from grants and rendezvous records."
 displayPath: "Main/Functional/ExternalApps/Distribution/InstallTesting"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/InstallTesting/functions/installationTestPaths.md"
 symbolKind: "Function"
 ---
 > **installationTestPaths**(`appId`): \{ `cache`: `string`; `downloads`: `string`; `installed`: `string`; \} \| `undefined`
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/InstallTesting.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/Distribution/InstallTesting.ts#L18)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/InstallTesting.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/InstallTesting.ts#L18)
 
 Paths belonging to a single explicit installation test, separate from grants and rendezvous records.
 

@@ -7,12 +7,12 @@ category: "Site API · Provider"
 description: "Defines the provider localized text type."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/type-aliases/ProviderLocalizedText.md"
 symbolKind: "Type Alias"
 ---
 > **ProviderLocalizedText** = `string` \| `Readonly`\<`Record`\<`string`, `string`\>\>
 
-Defined in: [packages/site-api/src/Provider.ts:103](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L103)
+Defined in: [packages/site-api/src/Provider.ts:103](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L103)
 
 Defines the provider localized text type.

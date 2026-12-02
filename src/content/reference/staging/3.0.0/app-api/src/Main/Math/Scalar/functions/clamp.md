@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Bounds a numeric value to an inclusive interval without rounding it."
 displayPath: "Main/Math/Scalar"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Math/Scalar/functions/clamp.md"
 symbolKind: "Function"
 ---
 > **clamp**(`value`, `minimum`, `maximum`): `number`
 
-Defined in: [src/Main/Math/Scalar.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Math/Scalar.ts#L11)
+Defined in: [src/Main/Math/Scalar.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Math/Scalar.ts#L11)
 
 Bounds a numeric value to an inclusive interval without rounding it.
 

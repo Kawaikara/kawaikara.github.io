@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the shared MPV initialization timeout ms constant."
 displayPath: "Renderer/View/Video/Playback/PlayerDefaults"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Playback/PlayerDefaults/variables/MPV_INITIALIZATION_TIMEOUT_MS.md"
 symbolKind: "Variable"
 ---
 > `const` **MPV\_INITIALIZATION\_TIMEOUT\_MS**: `8000` = `8_000`
 
-Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L22)
+Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L22)
 
 Defines the shared MPV initialization timeout ms constant.

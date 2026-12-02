@@ -4,20 +4,20 @@ channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
 category: "Site API · Plugin"
-description: "Shallow discriminator for programmatic Bundle definitions. Checks kind, a nonempty providers array and a plugins array only. It does not validate nested manifests, permissions, versions or executable entries; never use it as an installation security check."
+description: "Shallow discriminator for programmatic Bundle definitions. Checks kind and providers/plugins arrays with at least one entry between them. Does not validate nested manifests, permissions, versions or executable entries; never use it as an installation security check."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Plugin/functions/isBundleDefinition.md"
 symbolKind: "Function"
 ---
 > **isBundleDefinition**(`value`): `value is BundleDefinition`
 
-Defined in: [packages/site-api/src/Plugin.ts:447](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L447)
+Defined in: [packages/site-api/src/Plugin.ts:450](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L450)
 
-Shallow discriminator for programmatic Bundle definitions. Checks kind, a
-nonempty providers array and a plugins array only. It does not validate nested
-manifests, permissions, versions or executable entries; never use it as an
+Shallow discriminator for programmatic Bundle definitions. Checks kind and
+providers/plugins arrays with at least one entry between them. Does not validate
+nested manifests, permissions, versions or executable entries; never use it as an
 installation security check.
 
 ## Parameters

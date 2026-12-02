@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Configure the native window level and fullscreen workspace membership."
 displayPath: "Main/Platform/Presentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Presentation/variables/configurePictureInPictureWindow.md"
 symbolKind: "Variable"
 ---
 > `const` **configurePictureInPictureWindow**: (`window`, `auxiliary`) => `void` = `implementation.configurePictureInPictureWindow`
 
-Defined in: [src/Main/Platform/Presentation.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Presentation.ts#L36)
+Defined in: [src/Main/Platform/Presentation.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Presentation.ts#L36)
 
 Configure the native window level and fullscreen workspace membership.
 

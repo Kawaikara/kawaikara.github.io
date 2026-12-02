@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the inspect bundle operation."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/inspectBundle.md"
 symbolKind: "Function"
 ---
 > **inspectBundle**(`rootPath`, `manifest`): `Promise`\<[`InspectedBundle`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedBundle/)\>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:201](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L201)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:201](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L201)
 
 Performs the inspect bundle operation.
 

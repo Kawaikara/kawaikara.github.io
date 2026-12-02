@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Determines whether the editable keyboard target condition applies."
 displayPath: "Renderer/View/Menu/Logic/MenuInput"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Menu/Logic/MenuInput/functions/isEditableKeyboardTarget.md"
 symbolKind: "Function"
 ---
 > **isEditableKeyboardTarget**(`target`): `boolean`
 
-Defined in: [src/Renderer/View/Menu/Logic/MenuInput.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Menu/Logic/MenuInput.ts#L29)
+Defined in: [src/Renderer/View/Menu/Logic/MenuInput.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/Logic/MenuInput.ts#L29)
 
 Determines whether the editable keyboard target condition applies.
 

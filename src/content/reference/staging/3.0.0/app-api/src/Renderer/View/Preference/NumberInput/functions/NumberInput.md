@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Preference compatibility entry for the KawaiUI NumberInput introduced after 0.1.1."
 displayPath: "Renderer/View/Preference/NumberInput"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/NumberInput/functions/NumberInput.md"
 symbolKind: "Function"
 ---
 > **NumberInput**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/NumberInput.tsx:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/NumberInput.tsx#L49)
+Defined in: [src/Renderer/View/Preference/NumberInput.tsx:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/NumberInput.tsx#L49)
 
 Preference compatibility entry for the KawaiUI NumberInput introduced after 0.1.1.
 

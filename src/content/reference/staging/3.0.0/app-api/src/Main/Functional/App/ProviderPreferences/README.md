@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/App/ProviderPreferences module."
 displayPath: "Main/Functional/App/ProviderPreferences"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/App/ProviderPreferences/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the blur video control operation."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/blurVideoControl.md"
 symbolKind: "Function"
 ---
 > **blurVideoControl**(`event`): `void`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Presentation.ts#L16)
+Defined in: [src/Renderer/View/Video/Presentation.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Presentation.ts#L16)
 
 Performs the blur video control operation.
 

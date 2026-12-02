@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Owns native playback attachment and renderer recovery, not window presentation."
 displayPath: "Main/Functional/Video/VideoPlaybackRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Video/VideoPlaybackRuntime/classes/VideoPlaybackRuntime.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:24](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L24)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L24)
 
 Owns native playback attachment and renderer recovery, not window presentation.
 
@@ -21,7 +21,7 @@ Owns native playback attachment and renderer recovery, not window presentation.
 
 > **new VideoPlaybackRuntime**(`host`, `logger`): `VideoPlaybackRuntime`
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L49)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L49)
 
 Connects playback to the host's current view and replacement operation.
 
@@ -51,7 +51,7 @@ Reports native initialization and recovery failures.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L38)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L38)
 
 Suppresses late renderer load callbacks after application shutdown.
 
@@ -61,7 +61,7 @@ Suppresses late renderer load callbacks after application shutdown.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Video/VideoPlaybackRuntime/interfaces/VideoPlaybackHost/"><code>VideoPlaybackHost</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:51](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L51)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:51](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L51)
 
 Host state is read at the time of each operation.
 
@@ -73,7 +73,7 @@ Host state is read at the time of each operation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLogger/"><code>Pick&lt;SiteLogger, &quot;warn&quot; | &quot;error&quot;&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:53](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L53)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:53](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L53)
 
 Reports native initialization and recovery failures.
 
@@ -85,7 +85,7 @@ Reports native initialization and recovery failures.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>MpvMain</code></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:26](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L26)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L26)
 
 Native service is scoped to the application window lifecycle.
 
@@ -97,7 +97,7 @@ Native service is scoped to the application window lifecycle.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap"><code>WeakMap&lt;WebContentsView, BrowserWindow&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L31)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L31)
 
 Native service adapters keyed by retained Video surfaces.
 
@@ -109,7 +109,7 @@ Native service adapters keyed by retained Video surfaces.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:46](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L46)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:46](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L46)
 
 Identifies the renderer which completed initialization.
 
@@ -121,7 +121,7 @@ Identifies the renderer which completed initialization.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Timeout</code></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:42](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L42)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L42)
 
 Initialization watchdog for the current surface.
 
@@ -133,7 +133,7 @@ Initialization watchdog for the current surface.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L44)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L44)
 
 Identifies the renderer protected by the watchdog.
 
@@ -145,7 +145,7 @@ Identifies the renderer protected by the watchdog.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;boolean&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:40](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L40)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L40)
 
 Coalesces simultaneous timeout and renderer recovery requests.
 
@@ -157,7 +157,7 @@ Coalesces simultaneous timeout and renderer recovery requests.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L36)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L36)
 
 Sticky fallback after the shared-texture renderer fails.
 
@@ -169,7 +169,7 @@ Sticky fallback after the shared-texture renderer fails.
 
 > **get** **rendererPreferences**(): `object`
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:57](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L57)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:57](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L57)
 
 Chromium preferences required by the selected playback renderer.
 
@@ -187,7 +187,7 @@ WebGPU is disabled only after native renderer initialization fails.
 
 > **attach**(`video`): `void`
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:143](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L143)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:143](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L143)
 
 Connects the Video view to the unmodified libmpv service.
 
@@ -207,7 +207,7 @@ Connects the Video view to the unmodified libmpv service.
 
 > **clearWatchdog**(`webContentsId?`): `void`
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:197](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L197)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:197](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L197)
 
 Clears the Main-process Video renderer initialization watchdog.
 
@@ -227,7 +227,7 @@ Clears the Main-process Video renderer initialization watchdog.
 
 > **detach**(`video`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:151](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L151)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:151](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L151)
 
 Releases a Video renderer from the libmpv service.
 
@@ -247,7 +247,7 @@ Releases a Video renderer from the libmpv service.
 
 > **dispose**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:77](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L77)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:77](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L77)
 
 Clears asynchronous initialization work before releasing the native service.
 
@@ -261,7 +261,7 @@ Clears asynchronous initialization work before releasing the native service.
 
 > **forget**(`webContentsId`): `void`
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:70](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L70)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:70](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L70)
 
 Forgets only the destroyed renderer, leaving a replacement's watchdog intact.
 
@@ -281,7 +281,7 @@ Forgets only the destroyed renderer, leaving a replacement's watchdog intact.
 
 > **getCapabilities**(): [`VideoPlaybackCapabilities`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoPlaybackCapabilities/)
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:84](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L84)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:84](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L84)
 
 Returns the video playback capabilities.
 
@@ -295,7 +295,7 @@ Returns the video playback capabilities.
 
 > **markReady**(`webContentsId`): `void`
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:129](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L129)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:129](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L129)
 
 Records that a Video playback renderer completed initialization.
 
@@ -315,7 +315,7 @@ Records that a Video playback renderer completed initialization.
 
 > **recover**(`webContentsId`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:100](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L100)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:100](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L100)
 
 Performs the recover video playback renderer operation.
 
@@ -335,7 +335,7 @@ Performs the recover video playback renderer operation.
 
 > **watch**(`video`): `void`
 
-Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:162](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L162)
+Defined in: [src/Main/Functional/Video/VideoPlaybackRuntime.ts:162](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoPlaybackRuntime.ts#L162)
 
 Starts a Main-process watchdog for a potentially frozen WebGPU renderer.
 

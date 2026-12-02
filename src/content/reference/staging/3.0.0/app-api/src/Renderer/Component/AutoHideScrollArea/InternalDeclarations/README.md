@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/Component/AutoHideScrollArea/InternalDeclarations module."
 displayPath: "Renderer/Component/AutoHideScrollArea/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/Component/AutoHideScrollArea/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

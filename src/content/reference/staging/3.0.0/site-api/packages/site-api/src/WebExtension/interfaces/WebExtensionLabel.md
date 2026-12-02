@@ -7,11 +7,11 @@ category: "Site API · WebExtension"
 description: "Plain-text browser label; manifest titles may reference %locale.message.key%."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/WebExtension/interfaces/WebExtensionLabel.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/WebExtension.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L17)
+Defined in: [packages/site-api/src/WebExtension.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L17)
 
 Plain-text browser label; manifest titles may reference %locale.message.key%.
 
@@ -29,7 +29,7 @@ Plain-text browser label; manifest titles may reference %locale.message.key%.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L19)
+Defined in: [packages/site-api/src/WebExtension.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L19)
 
 Fallback text, or a locale reference resolved by Kawaikara before publication.
 
@@ -39,6 +39,6 @@ Fallback text, or a locale reference resolved by Kawaikara before publication.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L21)
+Defined in: [packages/site-api/src/WebExtension.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L21)
 
 Optional inline translations; built-in Providers keep these in locale.json.

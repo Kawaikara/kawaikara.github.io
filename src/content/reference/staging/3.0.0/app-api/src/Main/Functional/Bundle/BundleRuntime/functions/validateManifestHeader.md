@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates the manifest header."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/validateManifestHeader.md"
 symbolKind: "Function"
 ---
 > **validateManifestHeader**(`candidate`, `kind`): `void`
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:621](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L621)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:619](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L619)
 
 Validates the manifest header.
 

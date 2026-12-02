@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the video thumbnail operation."
 displayPath: "Renderer/Component/VideoThumbnail"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/Component/VideoThumbnail/functions/VideoThumbnail.md"
 symbolKind: "Function"
 ---
 > **VideoThumbnail**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/Component/VideoThumbnail.tsx:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/Component/VideoThumbnail.tsx#L16)
+Defined in: [src/Renderer/Component/VideoThumbnail.tsx:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Component/VideoThumbnail.tsx#L16)
 
 Performs the video thumbnail operation.
 

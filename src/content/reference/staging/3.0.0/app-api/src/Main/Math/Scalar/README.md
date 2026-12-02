@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Math/Scalar module."
 displayPath: "Main/Math/Scalar"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Math/Scalar/README.md"
 symbolKind: "Module"
 ---

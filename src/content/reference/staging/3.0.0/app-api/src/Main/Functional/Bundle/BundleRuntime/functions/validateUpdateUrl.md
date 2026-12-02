@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates the update URL."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/validateUpdateUrl.md"
 symbolKind: "Function"
 ---
 > **validateUpdateUrl**(`value`, `field?`): `string` \| `undefined`
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:666](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/BundleRuntime.ts#L666)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:664](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L664)
 
 Validates the update URL.
 

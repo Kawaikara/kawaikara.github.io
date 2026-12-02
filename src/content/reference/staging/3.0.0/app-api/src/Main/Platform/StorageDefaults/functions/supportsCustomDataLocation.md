@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Whether this platform supports choosing a persistent app data root."
 displayPath: "Main/Platform/StorageDefaults"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/StorageDefaults/functions/supportsCustomDataLocation.md"
 symbolKind: "Function"
 ---
 > **supportsCustomDataLocation**(): `boolean`
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/StorageDefaults.ts#L34)
+Defined in: [src/Main/Platform/StorageDefaults.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L34)
 
 Whether this platform supports choosing a persistent app data root.
 

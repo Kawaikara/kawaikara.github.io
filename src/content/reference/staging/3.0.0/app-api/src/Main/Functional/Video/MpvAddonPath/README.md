@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Video/MpvAddonPath module."
 displayPath: "Main/Functional/Video/MpvAddonPath"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Video/MpvAddonPath/README.md"
 symbolKind: "Module"
 ---

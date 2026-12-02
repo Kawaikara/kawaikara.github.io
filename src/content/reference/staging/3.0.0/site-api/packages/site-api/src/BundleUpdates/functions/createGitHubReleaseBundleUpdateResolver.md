@@ -7,13 +7,13 @@ category: "Site API · BundleUpdates"
 description: "Create a credential-free GitHub Releases Bundle update resolver."
 displayPath: "BundleUpdates"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/BundleUpdates/functions/createGitHubReleaseBundleUpdateResolver.md"
 symbolKind: "Function"
 ---
 > **createGitHubReleaseBundleUpdateResolver**(`options`): [`BundleUpdateResolver`](/api/staging/3.0.0/site-api/Plugin/type-aliases/BundleUpdateResolver/)
 
-Defined in: [packages/site-api/src/BundleUpdates.ts:30](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/BundleUpdates.ts#L30)
+Defined in: [packages/site-api/src/BundleUpdates.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/BundleUpdates.ts#L30)
 
 Create a credential-free GitHub Releases Bundle update resolver.
 

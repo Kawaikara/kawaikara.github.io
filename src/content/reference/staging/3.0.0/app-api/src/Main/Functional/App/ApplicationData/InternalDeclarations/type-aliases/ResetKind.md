@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the reset kind type."
 displayPath: "Main/Functional/App/ApplicationData/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/App/ApplicationData/InternalDeclarations/type-aliases/ResetKind.md"
 symbolKind: "Type Alias"
 ---
 > **ResetKind** = `"cache"` \| `"application"`
 
-Defined in: [src/Main/Functional/App/ApplicationData.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/App/ApplicationData.ts#L11)
+Defined in: [src/Main/Functional/App/ApplicationData.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/ApplicationData.ts#L11)
 
 Defines the reset kind type.

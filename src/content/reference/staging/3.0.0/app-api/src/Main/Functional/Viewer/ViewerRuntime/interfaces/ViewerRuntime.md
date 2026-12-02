@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Explicit feature owners, assembled once at application startup."
 displayPath: "Main/Functional/Viewer/ViewerRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Viewer/ViewerRuntime/interfaces/ViewerRuntime.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerRuntime.ts#L13)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L13)
 
 Explicit feature owners, assembled once at application startup.
 
@@ -23,7 +23,7 @@ Explicit feature owners, assembled once at application startup.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerDiagnostics/classes/ViewerDiagnostics/"><code>ViewerDiagnostics</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerRuntime.ts#L25)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L25)
 
 ViewerDiagnostics owner.
 
@@ -33,7 +33,7 @@ ViewerDiagnostics owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerInput/classes/ViewerInput/"><code>ViewerInput</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:23](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerRuntime.ts#L23)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L23)
 
 ViewerInput owner.
 
@@ -45,7 +45,7 @@ ViewerInput owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerLifecycle/classes/ViewerLifecycle/"><code>ViewerLifecycle</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:27](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerRuntime.ts#L27)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L27)
 
 ViewerLifecycle owner.
 
@@ -57,7 +57,7 @@ ViewerLifecycle owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerPictureInPicture/classes/ViewerPictureInPicture/"><code>ViewerPictureInPicture</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerRuntime.ts#L21)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L21)
 
 ViewerPictureInPicture owner.
 
@@ -69,7 +69,7 @@ ViewerPictureInPicture owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSiteHost/classes/ProviderSiteHost/"><code>ProviderSiteHost</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerRuntime.ts#L17)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L17)
 
 ProviderSiteHost owner.
 
@@ -81,7 +81,7 @@ ProviderSiteHost owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Video/VideoController/classes/VideoController/"><code>VideoController</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerRuntime.ts#L19)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L19)
 
 VideoController owner.
 
@@ -93,7 +93,7 @@ VideoController owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerController/classes/ViewerController/"><code>ViewerController</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerRuntime.ts#L29)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L29)
 
 ViewerController owner.
 
@@ -105,6 +105,6 @@ ViewerController owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/WindowManager/classes/WindowManager/"><code>WindowManager</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerRuntime.ts#L15)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L15)
 
 WindowManager owner.

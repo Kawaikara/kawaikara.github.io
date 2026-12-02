@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reads one validated log without scanning application siblings; caches only unchanged file identities."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/readLogDocument.md"
 symbolKind: "Function"
 ---
 > **readLogDocument**(`state`, `repository`, `fileName`, `groupId?`): `Promise`\<[`ApplicationLogDocument`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogDocument/)\>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:159](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogRepository.ts#L159)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:159](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L159)
 
 Reads one validated log without scanning application siblings; caches only unchanged file identities.
 

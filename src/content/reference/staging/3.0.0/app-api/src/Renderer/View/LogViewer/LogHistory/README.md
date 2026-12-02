@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/LogViewer/LogHistory module."
 displayPath: "Renderer/View/LogViewer/LogHistory"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/LogViewer/LogHistory/README.md"
 symbolKind: "Module"
 ---

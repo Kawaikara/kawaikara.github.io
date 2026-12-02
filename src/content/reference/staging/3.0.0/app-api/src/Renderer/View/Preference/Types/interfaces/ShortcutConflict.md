@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the shortcut conflict contract."
 displayPath: "Renderer/View/Preference/Types"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Types/interfaces/ShortcutConflict.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Preference/Types.ts:44](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L44)
+Defined in: [src/Renderer/View/Preference/Types.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L44)
 
 Describes the shortcut conflict contract.
 
@@ -23,7 +23,7 @@ Describes the shortcut conflict contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:48](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L48)
+Defined in: [src/Renderer/View/Preference/Types.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L48)
 
 The conflicting IDs value.
 
@@ -33,7 +33,7 @@ The conflicting IDs value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L50)
+Defined in: [src/Renderer/View/Preference/Types.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L50)
 
 The previous shortcuts value.
 
@@ -45,6 +45,6 @@ The previous shortcuts value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:46](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Types.ts#L46)
+Defined in: [src/Renderer/View/Preference/Types.ts:46](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L46)
 
 The target ID value.

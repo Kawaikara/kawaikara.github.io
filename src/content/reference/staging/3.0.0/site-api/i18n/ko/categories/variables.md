@@ -7,7 +7,7 @@ category: "Site API · categories"
 description: "Modules and symbols in the Variables area of Site API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/variables"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/variables.md"
 symbolKind: "Reference"
 ---

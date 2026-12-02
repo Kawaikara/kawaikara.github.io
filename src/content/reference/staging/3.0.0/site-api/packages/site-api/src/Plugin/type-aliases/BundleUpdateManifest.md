@@ -7,13 +7,13 @@ category: "Site API · Plugin"
 description: "Update metadata stored in the top-level Bundle manifest."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Plugin/type-aliases/BundleUpdateManifest.md"
 symbolKind: "Type Alias"
 ---
 > **BundleUpdateManifest** = \{ `type`: `"archive"`; `url`: `string`; \} \| \{ `main`: `string`; `type`: `"resolver"`; \}
 
-Defined in: [packages/site-api/src/Plugin.ts:69](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L69)
+Defined in: [packages/site-api/src/Plugin.ts:69](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L69)
 
 Update metadata stored in the top-level Bundle manifest.
 

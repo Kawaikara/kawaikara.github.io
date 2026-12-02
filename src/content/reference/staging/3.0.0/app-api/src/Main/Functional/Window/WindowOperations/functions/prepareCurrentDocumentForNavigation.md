@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Prepares the current document for navigation."
 displayPath: "Main/Functional/Window/WindowOperations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/WindowOperations/functions/prepareCurrentDocumentForNavigation.md"
 symbolKind: "Function"
 ---
 > **prepareCurrentDocumentForNavigation**(`webContents`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Window/WindowOperations.ts:71](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/WindowOperations.ts#L71)
+Defined in: [src/Main/Functional/Window/WindowOperations.ts:71](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowOperations.ts#L71)
 
 Prepares the current document for navigation.
 

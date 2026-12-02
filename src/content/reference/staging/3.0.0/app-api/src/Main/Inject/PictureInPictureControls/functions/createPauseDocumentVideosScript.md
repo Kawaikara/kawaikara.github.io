@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the pause document videos script."
 displayPath: "Main/Inject/PictureInPictureControls"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Inject/PictureInPictureControls/functions/createPauseDocumentVideosScript.md"
 symbolKind: "Function"
 ---
 > **createPauseDocumentVideosScript**(): `string`
 
-Defined in: [src/Main/Inject/PictureInPictureControls.ts:219](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Inject/PictureInPictureControls.ts#L219)
+Defined in: [src/Main/Inject/PictureInPictureControls.ts:219](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Inject/PictureInPictureControls.ts#L219)
 
 Creates the pause document videos script.
 

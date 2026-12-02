@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Capabilities used by ViewerPictureInPicture; values are resolved from their owner at dispatch time."
 displayPath: "Main/Functional/Viewer/ViewerPictureInPicture"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Viewer/ViewerPictureInPicture/interfaces/ViewerPictureInPictureHost.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:48](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L48)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L48)
 
 Capabilities used by ViewerPictureInPicture; values are resolved from their owner at dispatch time.
 
@@ -23,7 +23,7 @@ Capabilities used by ViewerPictureInPicture; values are resolved from their owne
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/"><code>AppLocale</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:64](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L64)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L64)
 
 Reads appLocale from its owner.
 
@@ -33,7 +33,7 @@ Reads appLocale from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:68](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L68)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:68](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L68)
 
 Requests assertViewerRequestsAccepted from its owner.
 
@@ -49,7 +49,7 @@ Requests assertViewerRequestsAccepted from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:58](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L58)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L58)
 
 Reads disposing from its owner.
 
@@ -61,7 +61,7 @@ Reads disposing from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:60](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L60)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:60](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L60)
 
 Requests focusViewer from its owner.
 
@@ -77,7 +77,7 @@ Requests focusViewer from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/VideoPresentationState/"><code>VideoPresentationState</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:76](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L76)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:76](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L76)
 
 Reads internalVideoPresentation from its owner.
 
@@ -89,7 +89,7 @@ Reads internalVideoPresentation from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:70](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L70)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:70](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L70)
 
 Reads internalVideoVisible from its owner.
 
@@ -101,7 +101,7 @@ Reads internalVideoVisible from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebContentsView | undefined</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L54)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L54)
 
 Reads overlaySurface from its owner.
 
@@ -113,7 +113,7 @@ Reads overlaySurface from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:74](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L74)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:74](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L74)
 
 Requests prepareOverlayForPictureInPicture from its owner.
 
@@ -129,7 +129,7 @@ Requests prepareOverlayForPictureInPicture from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; WebContentsView</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:52](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L52)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L52)
 
 Requests requireSiteView from its owner.
 
@@ -145,7 +145,7 @@ Requests requireSiteView from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; WebContents</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:72](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L72)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:72](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L72)
 
 Requests requireSiteWebContents from its owner.
 
@@ -161,7 +161,7 @@ Requests requireSiteWebContents from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; WebContentsView</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:78](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L78)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:78](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L78)
 
 Requests requireVideoView from its owner.
 
@@ -177,7 +177,7 @@ Requests requireVideoView from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; BrowserWindow</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L50)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L50)
 
 Requests requireViewerWindow from its owner.
 
@@ -193,7 +193,7 @@ Requests requireViewerWindow from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:62](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L62)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:62](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L62)
 
 Requests restoreOverlayAfterPictureInPicture from its owner.
 
@@ -209,7 +209,7 @@ Requests restoreOverlayAfterPictureInPicture from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(value) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:66](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L66)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:66](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L66)
 
 Requests setPresentationSuppressed from its owner.
 
@@ -231,7 +231,7 @@ Requests setPresentationSuppressed from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:86](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L86)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:86](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L86)
 
 Requests syncOverlayBounds from its owner.
 
@@ -247,7 +247,7 @@ Requests syncOverlayBounds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:82](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L82)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:82](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L82)
 
 Requests syncVideoViewBounds from its owner.
 
@@ -263,7 +263,7 @@ Requests syncVideoViewBounds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:80](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L80)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:80](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L80)
 
 Reads systemLocale from its owner.
 
@@ -275,7 +275,7 @@ Reads systemLocale from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebContentsView | undefined</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:84](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L84)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:84](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L84)
 
 Reads videoView from its owner.
 
@@ -287,6 +287,6 @@ Reads videoView from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>BrowserWindow | undefined</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:56](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L56)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L56)
 
 Reads viewerWindow from its owner.

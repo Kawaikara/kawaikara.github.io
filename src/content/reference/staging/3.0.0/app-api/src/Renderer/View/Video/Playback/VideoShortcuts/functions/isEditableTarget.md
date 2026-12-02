@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Determines whether the editable target condition applies."
 displayPath: "Renderer/View/Video/Playback/VideoShortcuts"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Playback/VideoShortcuts/functions/isEditableTarget.md"
 symbolKind: "Function"
 ---
 > **isEditableTarget**(`target`): `boolean`
 
-Defined in: [src/Renderer/View/Video/Playback/VideoShortcuts.ts:161](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Playback/VideoShortcuts.ts#L161)
+Defined in: [src/Renderer/View/Video/Playback/VideoShortcuts.ts:161](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/VideoShortcuts.ts#L161)
 
 Determines whether the editable target condition applies.
 

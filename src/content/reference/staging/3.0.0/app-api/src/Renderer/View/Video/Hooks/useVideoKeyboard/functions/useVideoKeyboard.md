@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates video keyboard behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/useVideoKeyboard"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoKeyboard/functions/useVideoKeyboard.md"
 symbolKind: "Function"
 ---
 > **useVideoKeyboard**(`__namedParameters`): `void`
 
-Defined in: [src/Renderer/View/Video/Hooks/useVideoKeyboard.ts:47](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Hooks/useVideoKeyboard.ts#L47)
+Defined in: [src/Renderer/View/Video/Hooks/useVideoKeyboard.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/useVideoKeyboard.ts#L47)
 
 Coordinates video keyboard behavior for this View.
 

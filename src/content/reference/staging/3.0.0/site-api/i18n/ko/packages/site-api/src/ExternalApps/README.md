@@ -7,7 +7,7 @@ category: "Site API · ExternalApps"
 description: "Declarations and symbol index for the ExternalApps module."
 displayPath: "ExternalApps"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/ExternalApps/README.md"
 symbolKind: "Module"
 ---

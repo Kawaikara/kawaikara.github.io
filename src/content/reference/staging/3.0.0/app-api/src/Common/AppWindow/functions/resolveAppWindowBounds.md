@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Restores a visible startup window, falling back to the primary monitor."
 displayPath: "Common/AppWindow"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/AppWindow/functions/resolveAppWindowBounds.md"
 symbolKind: "Function"
 ---
 > **resolveAppWindowBounds**(`preference`, `lastPosition`, `displays`, `primary`): `object`
 
-Defined in: [src/Common/AppWindow.ts:169](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/AppWindow.ts#L169)
+Defined in: [src/Common/AppWindow.ts:169](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L169)
 
 Restores a visible startup window, falling back to the primary monitor.
 

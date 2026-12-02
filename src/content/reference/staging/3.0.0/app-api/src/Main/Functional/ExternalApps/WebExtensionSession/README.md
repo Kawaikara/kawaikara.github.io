@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/ExternalApps/WebExtensionSession module."
 displayPath: "Main/Functional/ExternalApps/WebExtensionSession"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/WebExtensionSession/README.md"
 symbolKind: "Module"
 ---

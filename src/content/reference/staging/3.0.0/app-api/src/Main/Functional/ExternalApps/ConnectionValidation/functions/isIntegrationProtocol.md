@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Recognizes the restricted external integration protocol name syntax."
 displayPath: "Main/Functional/ExternalApps/ConnectionValidation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/ConnectionValidation/functions/isIntegrationProtocol.md"
 symbolKind: "Function"
 ---
 > **isIntegrationProtocol**(`value`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ConnectionValidation.ts#L21)
+Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ConnectionValidation.ts#L21)
 
 Recognizes the restricted external integration protocol name syntax.
 

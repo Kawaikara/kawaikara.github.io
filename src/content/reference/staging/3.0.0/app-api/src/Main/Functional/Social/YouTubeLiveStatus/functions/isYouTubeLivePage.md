@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Determines whether the you tube live page condition applies."
 displayPath: "Main/Functional/Social/YouTubeLiveStatus"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Social/YouTubeLiveStatus/functions/isYouTubeLivePage.md"
 symbolKind: "Function"
 ---
 > **isYouTubeLivePage**(`html`): `boolean`
 
-Defined in: [src/Main/Functional/Social/YouTubeLiveStatus.ts:8](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Social/YouTubeLiveStatus.ts#L8)
+Defined in: [src/Main/Functional/Social/YouTubeLiveStatus.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Social/YouTubeLiveStatus.ts#L8)
 
 Determines whether the you tube live page condition applies.
 

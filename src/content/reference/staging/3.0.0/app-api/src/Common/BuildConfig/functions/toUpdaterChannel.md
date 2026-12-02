@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Performs the to updater channel operation."
 displayPath: "Common/BuildConfig"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/BuildConfig/functions/toUpdaterChannel.md"
 symbolKind: "Function"
 ---
 > **toUpdaterChannel**(`channel`): `string`
 
-Defined in: [src/Common/BuildConfig.ts:36](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/BuildConfig.ts#L36)
+Defined in: [src/Common/BuildConfig.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/BuildConfig.ts#L36)
 
 Performs the to updater channel operation.
 

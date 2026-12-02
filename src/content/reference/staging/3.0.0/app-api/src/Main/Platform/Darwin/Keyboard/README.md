@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Darwin/Keyboard module."
 displayPath: "Main/Platform/Darwin/Keyboard"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/Keyboard/README.md"
 symbolKind: "Module"
 ---

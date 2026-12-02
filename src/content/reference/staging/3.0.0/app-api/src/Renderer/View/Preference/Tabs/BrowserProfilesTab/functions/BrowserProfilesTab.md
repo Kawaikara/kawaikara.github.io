@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the browser profiles tab operation."
 displayPath: "Renderer/View/Preference/Tabs/BrowserProfilesTab"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Tabs/BrowserProfilesTab/functions/BrowserProfilesTab.md"
 symbolKind: "Function"
 ---
 > **BrowserProfilesTab**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx#L20)
+Defined in: [src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx#L20)
 
 Performs the browser profiles tab operation.
 

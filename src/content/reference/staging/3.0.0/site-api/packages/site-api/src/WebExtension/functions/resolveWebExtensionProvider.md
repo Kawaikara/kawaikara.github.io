@@ -7,13 +7,13 @@ category: "Site API · WebExtension"
 description: "Matches the most specific declared domain; ties use stable Provider identity."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/WebExtension/functions/resolveWebExtensionProvider.md"
 symbolKind: "Function"
 ---
 > **resolveWebExtensionProvider**(`providers`, `value`): [`WebExtensionProvider`](/api/staging/3.0.0/site-api/WebExtension/interfaces/WebExtensionProvider/) \| `undefined`
 
-Defined in: [packages/site-api/src/WebExtension.ts:475](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L475)
+Defined in: [packages/site-api/src/WebExtension.ts:475](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L475)
 
 Matches the most specific declared domain; ties use stable Provider identity.
 

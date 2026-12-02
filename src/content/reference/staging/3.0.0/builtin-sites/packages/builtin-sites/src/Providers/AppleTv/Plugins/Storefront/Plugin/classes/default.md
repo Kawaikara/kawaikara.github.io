@@ -7,11 +7,11 @@ category: "Built-in Sites · Providers"
 description: "Optional page enhancement, independently managed by App."
 displayPath: "Providers/AppleTv/Plugins/Storefront/Plugin"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin/classes/default.md"
 symbolKind: "Class"
 ---
-Defined in: [packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts:8](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts#L8)
+Defined in: [packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts#L8)
 
 Optional page enhancement, independently managed by App.
 
@@ -25,7 +25,7 @@ Optional page enhancement, independently managed by App.
 
 > **new default**(`context`): `StorefrontPlugin`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:117](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L117)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:119](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L119)
 
 Creates an instance of AbstractPlugin.
 
@@ -53,7 +53,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PluginContext/"><code>PluginContext</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:113](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L113)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:115](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L115)
 
 The context value.
 
@@ -67,7 +67,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/"><code>DisposableStore</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:115](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L115)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:117](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L117)
 
 The subscriptions value.
 
@@ -81,7 +81,7 @@ The subscriptions value.
 
 > **activate**(): `void`
 
-Defined in: [packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts#L10)
+Defined in: [packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/AppleTv/Plugins/Storefront/Plugin.ts#L10)
 
 Host disposal fences later reinjection.
 
@@ -99,7 +99,7 @@ Host disposal fences later reinjection.
 
 > **deactivate**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:135](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L135)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:137](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L137)
 
 Dispose registrations stored in subscriptions. Kawaikara has already revoked
 Plugin authority when cleanup begins, so do not initiate new privileged work
@@ -120,7 +120,7 @@ resources.
 
 > `protected` **requirePage**(): [`PluginPageAPI`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/PluginPageAPI/)
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L128)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:130](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L130)
 
 Fail clearly when a Plugin requires a capability its Provider did not request.
 

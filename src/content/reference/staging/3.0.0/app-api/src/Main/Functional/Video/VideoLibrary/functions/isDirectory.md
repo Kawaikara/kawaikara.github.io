@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Determines whether the directory condition applies."
 displayPath: "Main/Functional/Video/VideoLibrary"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Video/VideoLibrary/functions/isDirectory.md"
 symbolKind: "Function"
 ---
 > **isDirectory**(`value`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:221](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Video/VideoLibrary.ts#L221)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:221](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoLibrary.ts#L221)
 
 Determines whether the directory condition applies.
 

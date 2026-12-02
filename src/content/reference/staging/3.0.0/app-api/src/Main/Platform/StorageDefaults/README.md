@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/StorageDefaults module."
 displayPath: "Main/Platform/StorageDefaults"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/StorageDefaults/README.md"
 symbolKind: "Module"
 ---

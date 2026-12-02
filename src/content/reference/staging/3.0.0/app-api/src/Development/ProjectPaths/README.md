@@ -7,7 +7,7 @@ category: "Source API · Development"
 description: "Declarations and symbol index for the Development/ProjectPaths module."
 displayPath: "Development/ProjectPaths"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Development/ProjectPaths/README.md"
 symbolKind: "Module"
 ---

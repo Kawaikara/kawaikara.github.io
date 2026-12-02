@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves the picture in picture overlay selectors."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureOverlays"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays/functions/resolvePictureInPictureOverlaySelectors.md"
 symbolKind: "Function"
 ---
 > **resolvePictureInPictureOverlaySelectors**(`providerSelectors?`): readonly `string`[]
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays.ts:49](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays.ts#L49)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureOverlays.ts#L49)
 
 Resolves the picture in picture overlay selectors.
 

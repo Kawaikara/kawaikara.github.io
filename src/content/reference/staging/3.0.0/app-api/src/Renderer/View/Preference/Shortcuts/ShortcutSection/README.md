@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Preference/Shortcuts/ShortcutSection module."
 displayPath: "Renderer/View/Preference/Shortcuts/ShortcutSection"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Shortcuts/ShortcutSection/README.md"
 symbolKind: "Module"
 ---

@@ -7,14 +7,14 @@ category: "Site API · categories"
 description: "Modules and symbols in the Interfaces area of Site API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/interfaces"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/interfaces.md"
 symbolKind: "Reference"
 ---
 ## Interfaces
 
 - [BundleBrowserProfileDescriptor](/api/staging/3.0.0/site-api/i18n/ko/Plugin/interfaces/BundleBrowserProfileDescriptor/) — 하나의 Bundle이 선언하는 지속형 브라우저 프로필입니다.
-- [BundleDefinition](/api/staging/3.0.0/site-api/i18n/ko/Plugin/interfaces/BundleDefinition/) — 설치 가능한 확장의 단위입니다. Bundle에는 Provider가 하나 이상 있어야 합니다. 루트 Plugin은 모든 Provider 또는 providerIds로 지정한 Provider에 적용합니다.
+- [BundleDefinition](/api/staging/3.0.0/site-api/i18n/ko/Plugin/interfaces/BundleDefinition/) — 설치 가능한 확장의 단위입니다. Provider, 루트 Plugin 또는 둘 다 포함할 수 있으며 하나 이상은 필요합니다. 루트 Plugin은 providerIds로 다른 Bundle의 Provider를 지정하거나 대상 목록을 생략해 모든 Provider에 적용합니다.
 - [BundleLocaleDescriptor](/api/staging/3.0.0/site-api/i18n/ko/Plugin/interfaces/BundleLocaleDescriptor/) — Bundle에서 지원하는 언어와 기본 언어를 선언합니다.
 - [BundleManifest](/api/staging/3.0.0/site-api/i18n/ko/Plugin/interfaces/BundleManifest/) — 설치 가능한 Bundle 루트의 manifest 정보입니다.
 - [BundleUpdateContext](/api/staging/3.0.0/site-api/i18n/ko/Plugin/interfaces/BundleUpdateContext/) — 사용자가 업데이트를 누를 때 신뢰된 Bundle resolver에 전달하는 실행 환경입니다.

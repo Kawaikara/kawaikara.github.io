@@ -7,7 +7,7 @@ category: "Source API · categories"
 description: "Modules and symbols in the Main area of Source API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/main"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/main.md"
 symbolKind: "Reference"
 ---
@@ -79,7 +79,7 @@ symbolKind: "Reference"
 - [BrowserClient](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/BrowserClient/) — Independent authorization for one browser installation/profile.
 - [BrowserDataTarget](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/BrowserDataTarget/) — Describes the browser data target contract.
 - [BundleBrowserProfileDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleBrowserProfileDescriptor/) — A persistent browser profile declared by one Bundle.
-- [BundleDefinition](/api/staging/3.0.0/app/Main/Manager/ProviderManager/InternalDeclarations/interfaces/BundleDefinition/) — The only installable extension unit. A Bundle must contain one or more Providers. Bundle-level Plugins may be global or filtered with providerIds.
+- [BundleDefinition](/api/staging/3.0.0/app/Main/Manager/ProviderManager/InternalDeclarations/interfaces/BundleDefinition/) — The installable extension unit. Contains Providers, root Plugins, or both; at least one is required. Root Plugins can extend Providers from other Bundles through providerIds, or apply to all Providers when no targets are declared.
 - [BundleLocaleDescriptor](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleLocaleDescriptor/) — Describes the bundle locale descriptor contract.
 - [BundleManifest](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleManifest/) — Filesystem metadata stored at the root of an installable Bundle.
 - [BundlesIpcDependencies](/api/staging/3.0.0/app/Main/Functional/IPC/BundlesIpc/InternalDeclarations/interfaces/BundlesIpcDependencies/) — Dependencies used by bundles IPC only.

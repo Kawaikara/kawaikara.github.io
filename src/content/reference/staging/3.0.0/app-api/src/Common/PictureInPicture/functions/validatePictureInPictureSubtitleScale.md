@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Reject invalid persisted values and clamp finite values to the supported range."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/PictureInPicture/functions/validatePictureInPictureSubtitleScale.md"
 symbolKind: "Function"
 ---
 > **validatePictureInPictureSubtitleScale**(`value`): `number`
 
-Defined in: [src/Common/PictureInPicture.ts:17](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/PictureInPicture.ts#L17)
+Defined in: [src/Common/PictureInPicture.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L17)
 
 Reject invalid persisted values and clamp finite values to the supported range.
 

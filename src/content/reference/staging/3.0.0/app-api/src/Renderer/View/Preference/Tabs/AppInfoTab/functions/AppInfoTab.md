@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the app info tab operation."
 displayPath: "Renderer/View/Preference/Tabs/AppInfoTab"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Tabs/AppInfoTab/functions/AppInfoTab.md"
 symbolKind: "Function"
 ---
 > **AppInfoTab**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/AppInfoTab.tsx#L19)
+Defined in: [src/Renderer/View/Preference/Tabs/AppInfoTab.tsx:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/AppInfoTab.tsx#L19)
 
 Performs the app info tab operation.
 

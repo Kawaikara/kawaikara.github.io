@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Normalizes the cookie domain."
 displayPath: "Main/Functional/External/ExternalBrowser"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/External/ExternalBrowser/functions/normalizeCookieDomain.md"
 symbolKind: "Function"
 ---
 > **normalizeCookieDomain**(`value`): `string`
 
-Defined in: [src/Main/Functional/External/ExternalBrowser.ts:121](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/External/ExternalBrowser.ts#L121)
+Defined in: [src/Main/Functional/External/ExternalBrowser.ts:121](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/External/ExternalBrowser.ts#L121)
 
 Normalizes the cookie domain.
 

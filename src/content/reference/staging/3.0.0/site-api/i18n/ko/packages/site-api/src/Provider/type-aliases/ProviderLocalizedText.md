@@ -7,12 +7,12 @@ category: "Site API · Provider"
 description: "단일 표시 문자열 또는 locale별 문자열 사전입니다."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Provider/type-aliases/ProviderLocalizedText.md"
 symbolKind: "Type Alias"
 ---
 > **ProviderLocalizedText** = `string` \| `Readonly`\<`Record`\<`string`, `string`\>\>
 
-정의 위치: [packages/site-api/src/Provider.ts:103](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Provider.ts#L103)
+정의 위치: [packages/site-api/src/Provider.ts:103](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L103)
 
 단일 표시 문자열 또는 locale별 문자열 사전입니다.

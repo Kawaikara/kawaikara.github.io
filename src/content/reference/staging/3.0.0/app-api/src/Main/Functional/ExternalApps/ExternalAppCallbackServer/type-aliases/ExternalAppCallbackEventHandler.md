@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Adapter-owned event processing; true retires the request after duplicate-delivery grace. The payload is decoded but untrusted. Implementations must validate their own event schema and match the host-issued request ID; throwing rejects the callback."
 displayPath: "Main/Functional/ExternalApps/ExternalAppCallbackServer"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppCallbackServer/type-aliases/ExternalAppCallbackEventHandler.md"
 symbolKind: "Type Alias"
 ---
 > **ExternalAppCallbackEventHandler** = (`value`, `requestId`) => `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L54)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L54)
 
 Adapter-owned event processing; true retires the request after duplicate-delivery grace.
 The payload is decoded but untrusted. Implementations must validate their own

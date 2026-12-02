@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/ExternalApps/ExternalAppSetupPanel module."
 displayPath: "Renderer/View/ExternalApps/ExternalAppSetupPanel"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/ExternalApps/ExternalAppSetupPanel/README.md"
 symbolKind: "Module"
 ---

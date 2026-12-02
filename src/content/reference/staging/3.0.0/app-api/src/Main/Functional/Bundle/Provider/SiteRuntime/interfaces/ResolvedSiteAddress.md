@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Describes the resolved site address contract."
 displayPath: "Main/Functional/Bundle/Provider/SiteRuntime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/ResolvedSiteAddress.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:78](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L78)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:81](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L81)
 
 Describes the resolved site address contract.
 
@@ -23,7 +23,7 @@ Describes the resolved site address contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:80](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L80)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:83](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L83)
 
 The site ID value.
 
@@ -33,6 +33,6 @@ The site ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:82](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L82)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:85](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L85)
 
 The URL value.

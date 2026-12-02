@@ -7,13 +7,13 @@ category: "Built-in Sites · Providers"
 description: "Creates the CHZZK clips command script."
 displayPath: "Providers/Chzzk/Inject/Clips"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Inject/Clips/functions/createChzzkClipsCommandScript.md"
 symbolKind: "Function"
 ---
 > **createChzzkClipsCommandScript**(`command`): `string`
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:800](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts#L800)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts:800](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Inject/Clips.ts#L800)
 
 Creates the CHZZK clips command script.
 

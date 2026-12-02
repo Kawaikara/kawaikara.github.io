@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Monitors platform fullscreen state without exposing platform details to callers."
 displayPath: "Main/Platform/FullscreenMonitor"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/FullscreenMonitor/interfaces/ExternalFullscreenMonitor.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:7](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L7)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/FullscreenMonitor.ts#L7)
 
 Monitors platform fullscreen state without exposing platform details to callers.
 
@@ -23,7 +23,7 @@ Monitors platform fullscreen state without exposing platform details to callers.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:9](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L9)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/FullscreenMonitor.ts#L9)
 
 Whether this platform requires explicit external fullscreen monitoring.
 
@@ -33,7 +33,7 @@ Whether this platform requires explicit external fullscreen monitoring.
 
 > **getYieldTarget**(`applicationWindow`): `string` \| `undefined`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:20](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L20)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/FullscreenMonitor.ts#L20)
 
 Returns a yield anchor unless a retained explicit viewer activation still takes precedence.
 
@@ -51,7 +51,7 @@ Returns a yield anchor unless a retained explicit viewer activation still takes 
 
 > **isAlwaysOnTopApplied**(`applicationWindow`): `boolean` \| `undefined`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:18](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L18)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/FullscreenMonitor.ts#L18)
 
 Returns the platform-observed topmost state when it is available.
 
@@ -71,7 +71,7 @@ Returns the platform-observed topmost state when it is available.
 
 > **refresh**(`applicationWindow`): `boolean`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:16](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L16)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/FullscreenMonitor.ts#L16)
 
 Re-evaluates and returns the current state.
 
@@ -91,7 +91,7 @@ Re-evaluates and returns the current state.
 
 > **start**(`applicationWindow`, `onChanged`): `boolean`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L11)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/FullscreenMonitor.ts#L11)
 
 Starts monitoring and returns the current state.
 
@@ -115,7 +115,7 @@ Starts monitoring and returns the current state.
 
 > **stop**(): `void`
 
-Defined in: [src/Main/Platform/FullscreenMonitor.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/FullscreenMonitor.ts#L22)
+Defined in: [src/Main/Platform/FullscreenMonitor.ts:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/FullscreenMonitor.ts#L22)
 
 Stops monitoring and releases native resources.
 

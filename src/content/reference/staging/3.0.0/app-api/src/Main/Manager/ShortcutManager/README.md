@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/ShortcutManager module."
 displayPath: "Main/Manager/ShortcutManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/ShortcutManager/README.md"
 symbolKind: "Module"
 ---

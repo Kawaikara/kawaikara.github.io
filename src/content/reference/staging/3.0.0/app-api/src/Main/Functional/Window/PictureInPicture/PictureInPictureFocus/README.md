@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Window/PictureInPicture/PictureInPictureFocus module."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureFocus"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureFocus/README.md"
 symbolKind: "Module"
 ---

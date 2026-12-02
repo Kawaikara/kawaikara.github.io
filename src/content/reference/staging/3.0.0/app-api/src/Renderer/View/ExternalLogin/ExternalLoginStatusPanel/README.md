@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/ExternalLogin/ExternalLoginStatusPanel module."
 displayPath: "Renderer/View/ExternalLogin/ExternalLoginStatusPanel"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel/README.md"
 symbolKind: "Module"
 ---

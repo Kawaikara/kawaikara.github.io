@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Matches and dispatches feature-supplied shortcuts without interpreting their actions."
 displayPath: "Main/Manager/ShortcutManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/ShortcutManager/classes/ShortcutManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/ShortcutManager.ts:9](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L9)
+Defined in: [src/Main/Manager/ShortcutManager.ts:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L9)
 
 Matches and dispatches feature-supplied shortcuts without interpreting their actions.
 
@@ -21,7 +21,7 @@ Matches and dispatches feature-supplied shortcuts without interpreting their act
 
 > **new ShortcutManager**(`source`): `ShortcutManager`
 
-Defined in: [src/Main/Manager/ShortcutManager.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L21)
+Defined in: [src/Main/Manager/ShortcutManager.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L21)
 
 Creates a dispatcher without registering OS shortcuts yet.
 
@@ -50,7 +50,7 @@ belong to the supplied handlers, not this manager.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code>Map&lt;string, string&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/ShortcutManager.ts:11](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L11)
+Defined in: [src/Main/Manager/ShortcutManager.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L11)
 
 Global registrations owned by this manager, keyed by stable binding ID.
 
@@ -60,7 +60,7 @@ Global registrations owned by this manager, keyed by stable binding ID.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Shortcut/ShortcutBinding/interfaces/ShortcutSource/"><code>ShortcutSource</code></a></span>
 
-Defined in: [src/Main/Manager/ShortcutManager.ts:21](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L21)
+Defined in: [src/Main/Manager/ShortcutManager.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L21)
 
 Live binding, override and routing callbacks owned by application composition.
 
@@ -72,7 +72,7 @@ Live binding, override and routing callbacks owned by application composition.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/ShortcutManager.ts:13](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L13)
+Defined in: [src/Main/Manager/ShortcutManager.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L13)
 
 Disposal suspends dispatch until an explicit refresh, such as failed-update recovery.
 
@@ -82,7 +82,7 @@ Disposal suspends dispatch until an explicit refresh, such as failed-update reco
 
 > `private` **accelerator**(`binding`, `overrides`): `string`
 
-Defined in: [src/Main/Manager/ShortcutManager.ts:124](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L124)
+Defined in: [src/Main/Manager/ShortcutManager.ts:124](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L124)
 
 Resolves explicit overrides, including disabled empty strings.
 
@@ -106,7 +106,7 @@ Resolves explicit overrides, including disabled empty strings.
 
 > `private` **dispatch**(`binding`): `void`
 
-Defined in: [src/Main/Manager/ShortcutManager.ts:132](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L132)
+Defined in: [src/Main/Manager/ShortcutManager.ts:132](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L132)
 
 Contains handler failures from both synchronous callbacks and returned promises.
 
@@ -126,7 +126,7 @@ Contains handler failures from both synchronous callbacks and returned promises.
 
 > **dispose**(): `void`
 
-Defined in: [src/Main/Manager/ShortcutManager.ts:114](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L114)
+Defined in: [src/Main/Manager/ShortcutManager.ts:114](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L114)
 
 Releases owned global shortcuts and suspends dispatch; safe to call repeatedly.
 
@@ -140,7 +140,7 @@ Releases owned global shortcuts and suspends dispatch; safe to call repeatedly.
 
 > **handleInput**(`input`, `editing?`): `boolean`
 
-Defined in: [src/Main/Manager/ShortcutManager.ts:31](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L31)
+Defined in: [src/Main/Manager/ShortcutManager.ts:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L31)
 
 Matches local input and invokes the first eligible handler.
 
@@ -175,7 +175,7 @@ reserve an event or delegate it to the renderer before matching begins.
 
 > **refreshGlobalShortcut**(): `void`
 
-Defined in: [src/Main/Manager/ShortcutManager.ts:54](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Manager/ShortcutManager.ts#L54)
+Defined in: [src/Main/Manager/ShortcutManager.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/ShortcutManager.ts#L54)
 
 Reconciles OS-global registrations against current definitions and overrides.
 

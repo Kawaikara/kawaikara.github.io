@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Connects feature-owned actions to a generic shortcut dispatcher."
 displayPath: "Main/Functional/Shortcut/ApplicationShortcuts"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Shortcut/ApplicationShortcuts/functions/createApplicationShortcuts.md"
 symbolKind: "Function"
 ---
 > **createApplicationShortcuts**(`sites`, `viewerRuntime`, `preferences`): [`ShortcutManager`](/api/staging/3.0.0/app/Main/Manager/ShortcutManager/classes/ShortcutManager/)
 
-Defined in: [src/Main/Functional/Shortcut/ApplicationShortcuts.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Shortcut/ApplicationShortcuts.ts#L19)
+Defined in: [src/Main/Functional/Shortcut/ApplicationShortcuts.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Shortcut/ApplicationShortcuts.ts#L19)
 
 Connects feature-owned actions to a generic shortcut dispatcher.
 

@@ -7,7 +7,7 @@ category: "Site API · ExternalLoginFlow"
 description: "Declarations and symbol index for the ExternalLoginFlow module."
 displayPath: "ExternalLoginFlow"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/ExternalLoginFlow/README.md"
 symbolKind: "Module"
 ---

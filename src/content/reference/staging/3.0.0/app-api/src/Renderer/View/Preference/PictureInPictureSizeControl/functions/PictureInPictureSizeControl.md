@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the picture in picture size control operation."
 displayPath: "Renderer/View/Preference/PictureInPictureSizeControl"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/PictureInPictureSizeControl/functions/PictureInPictureSizeControl.md"
 symbolKind: "Function"
 ---
 > **PictureInPictureSizeControl**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:69](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L69)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:69](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L69)
 
 Performs the picture in picture size control operation.
 

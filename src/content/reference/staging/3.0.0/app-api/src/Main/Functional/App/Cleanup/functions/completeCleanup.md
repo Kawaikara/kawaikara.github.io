@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Attempts every cleanup step in order and reports failures after all steps finish."
 displayPath: "Main/Functional/App/Cleanup"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/App/Cleanup/functions/completeCleanup.md"
 symbolKind: "Function"
 ---
 > **completeCleanup**(`steps`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/App/Cleanup.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/App/Cleanup.ts#L12)
+Defined in: [src/Main/Functional/App/Cleanup.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/Cleanup.ts#L12)
 
 Attempts every cleanup step in order and reports failures after all steps finish.
 

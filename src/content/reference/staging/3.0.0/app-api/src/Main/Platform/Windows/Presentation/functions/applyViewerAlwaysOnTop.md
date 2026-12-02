@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Apply always-on-top and repair a platform-level loss without stealing keyboard focus."
 displayPath: "Main/Platform/Windows/Presentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Windows/Presentation/functions/applyViewerAlwaysOnTop.md"
 symbolKind: "Function"
 ---
 > **applyViewerAlwaysOnTop**(`window`, `enabled`, `platformReported`, `reassert?`): `boolean`
 
-Defined in: [src/Main/Platform/Windows/Presentation.ts:50](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Windows/Presentation.ts#L50)
+Defined in: [src/Main/Platform/Windows/Presentation.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/Presentation.ts#L50)
 
 Apply always-on-top and repair a platform-level loss without stealing keyboard focus.
 

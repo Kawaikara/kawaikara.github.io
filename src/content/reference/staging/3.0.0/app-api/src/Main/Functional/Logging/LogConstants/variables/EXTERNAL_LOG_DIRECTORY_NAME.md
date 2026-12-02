@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the external log repository directory name."
 displayPath: "Main/Functional/Logging/LogConstants"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Logging/LogConstants/variables/EXTERNAL_LOG_DIRECTORY_NAME.md"
 symbolKind: "Variable"
 ---
 > `const` **EXTERNAL\_LOG\_DIRECTORY\_NAME**: `"external"` = `'external'`
 
-Defined in: [src/Main/Functional/Logging/LogConstants.ts:29](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Logging/LogConstants.ts#L29)
+Defined in: [src/Main/Functional/Logging/LogConstants.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogConstants.ts#L29)
 
 Defines the external log repository directory name.

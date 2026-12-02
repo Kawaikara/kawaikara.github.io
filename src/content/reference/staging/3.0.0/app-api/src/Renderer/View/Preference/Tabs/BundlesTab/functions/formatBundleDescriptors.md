@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Formats the bundle descriptors."
 displayPath: "Renderer/View/Preference/Tabs/BundlesTab"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Tabs/BundlesTab/functions/formatBundleDescriptors.md"
 symbolKind: "Function"
 ---
 > **formatBundleDescriptors**(`messages`, `bundle`): `string`
 
-Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:314](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L314)
+Defined in: [src/Renderer/View/Preference/Tabs/BundlesTab.tsx:314](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/BundlesTab.tsx#L314)
 
 Formats the bundle descriptors.
 

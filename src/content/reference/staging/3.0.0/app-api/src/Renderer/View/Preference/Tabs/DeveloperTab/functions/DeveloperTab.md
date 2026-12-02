@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the developer tab operation."
 displayPath: "Renderer/View/Preference/Tabs/DeveloperTab"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Tabs/DeveloperTab/functions/DeveloperTab.md"
 symbolKind: "Function"
 ---
 > **DeveloperTab**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/DeveloperTab.tsx:15](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Tabs/DeveloperTab.tsx#L15)
+Defined in: [src/Renderer/View/Preference/Tabs/DeveloperTab.tsx:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/DeveloperTab.tsx#L15)
 
 Performs the developer tab operation.
 

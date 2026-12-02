@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/BundleManager module."
 displayPath: "Main/Manager/BundleManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/BundleManager/README.md"
 symbolKind: "Module"
 ---

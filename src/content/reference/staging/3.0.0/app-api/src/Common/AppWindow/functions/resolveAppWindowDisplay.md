@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Resolves the same target monitor in the renderer, save handler and startup."
 displayPath: "Common/AppWindow"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/AppWindow/functions/resolveAppWindowDisplay.md"
 symbolKind: "Function"
 ---
 > **resolveAppWindowDisplay**\<`T`\>(`preference`, `lastPosition`, `displays`, `primary`): `T`
 
-Defined in: [src/Common/AppWindow.ts:230](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/AppWindow.ts#L230)
+Defined in: [src/Common/AppWindow.ts:230](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L230)
 
 Resolves the same target monitor in the renderer, save handler and startup.
 

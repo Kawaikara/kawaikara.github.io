@@ -7,11 +7,11 @@ category: "Built-in Sites · Providers"
 description: "Optional clip navigation and auto-advance."
 displayPath: "Providers/Chzzk/Plugins/Clips/Plugin"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin/classes/default.md"
 symbolKind: "Class"
 ---
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:38](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L38)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L38)
 
 Optional clip navigation and auto-advance.
 
@@ -25,7 +25,7 @@ Optional clip navigation and auto-advance.
 
 > **new default**(`context`): `ChzzkClipsPlugin`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:117](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L117)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:119](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L119)
 
 Creates an instance of AbstractPlugin.
 
@@ -53,7 +53,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:40](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L40)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L40)
 
 Effective playback preference.
 
@@ -63,7 +63,7 @@ Effective playback preference.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/interfaces/PluginContext/"><code>PluginContext</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:113](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L113)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:115](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L115)
 
 The context value.
 
@@ -79,7 +79,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/"><code>DisposableStore</code></a></span>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:115](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L115)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:117](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L117)
 
 The subscriptions value.
 
@@ -93,7 +93,7 @@ The subscriptions value.
 
 > **activate**(): `void`
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:42](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L42)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L42)
 
 Read settings before registering page injections.
 
@@ -111,7 +111,7 @@ Read settings before registering page injections.
 
 > `private` **clipsOptions**(`announce`): [`ChzzkClipsInjectionOptions`](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Inject/Clips/interfaces/ChzzkClipsInjectionOptions/)
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:87](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L87)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:87](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L87)
 
 Performs the clips options operation.
 
@@ -131,7 +131,7 @@ Performs the clips options operation.
 
 > **deactivate**(): `Promise`\<`void`\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:135](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L135)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:137](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L137)
 
 Dispose registrations stored in subscriptions. Kawaikara has already revoked
 Plugin authority when cleanup begins, so do not initiate new privileged work
@@ -152,7 +152,7 @@ resources.
 
 > `protected` **requirePage**(): [`PluginPageAPI`](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/type-aliases/PluginPageAPI/)
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:128](https://github.com/fabyday/kawaikara/blob/5170c4d/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L128)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:130](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts#L130)
 
 Fail clearly when a Plugin requires a capability its Provider did not request.
 
@@ -170,7 +170,7 @@ Fail clearly when a Plugin requires a capability its Provider did not request.
 
 > `private` **runClipsCommand**(`command`): `Promise`\<`void`\>
 
-Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:66](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L66)
+Defined in: [packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts:66](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/Chzzk/Plugins/Clips/Plugin.ts#L66)
 
 Runs the clips command.
 

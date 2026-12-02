@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Preference/DescriptiveSelect module."
 displayPath: "Renderer/View/Preference/DescriptiveSelect"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/DescriptiveSelect/README.md"
 symbolKind: "Module"
 ---

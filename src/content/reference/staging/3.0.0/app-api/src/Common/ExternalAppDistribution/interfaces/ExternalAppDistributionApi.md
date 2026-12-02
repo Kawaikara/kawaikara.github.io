@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Trusted application UI bridge; all action URLs are resolved by Main."
 displayPath: "Common/ExternalAppDistribution"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Common/ExternalAppDistribution/interfaces/ExternalAppDistributionApi.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/ExternalAppDistribution.ts:93](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalAppDistribution.ts#L93)
+Defined in: [src/Common/ExternalAppDistribution.ts:93](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalAppDistribution.ts#L93)
 
 Trusted application UI bridge; all action URLs are resolved by Main.
 
@@ -21,7 +21,7 @@ Trusted application UI bridge; all action URLs are resolved by Main.
 
 > **act**(`token`, `action`): `Promise`\<[`DistributionActionResult`](/api/staging/3.0.0/app/Common/ExternalAppDistribution/type-aliases/DistributionActionResult/)\>
 
-Defined in: [src/Common/ExternalAppDistribution.ts:97](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalAppDistribution.ts#L97)
+Defined in: [src/Common/ExternalAppDistribution.ts:97](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalAppDistribution.ts#L97)
 
 Executes an explicit user action for an immutable Main-owned preview.
 
@@ -43,7 +43,7 @@ Executes an explicit user action for an immutable Main-owned preview.
 
 > **preview**(`url`, `expectedId?`): `Promise`\<[`DistributionPreview`](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionPreview/)\>
 
-Defined in: [src/Common/ExternalAppDistribution.ts:95](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Common/ExternalAppDistribution.ts#L95)
+Defined in: [src/Common/ExternalAppDistribution.ts:95](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalAppDistribution.ts#L95)
 
 Reads a public manifest and previews its matching target. Does not install or register.
 

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Inputs used by useVideoKeyboard."
 displayPath: "Renderer/View/Video/Hooks/useVideoKeyboard/InternalDeclarations"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoKeyboard/InternalDeclarations/type-aliases/VideoKeyboardOptions.md"
 symbolKind: "Type Alias"
 ---
 > **VideoKeyboardOptions** = `Pick`\<`ReturnType`\<*typeof* [`useVideoState`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState/)\>, `"pictureInPicture"` \| `"hlsPanelOpen"` \| `"sourcePanelOpen"` \| `"source"` \| `"setSourcePanelOpen"` \| `"lastBrowseDirectory"` \| `"setRequestedDirectory"` \| `"volumeRef"` \| `"preferences"` \| `"playerRef"` \| `"fallbackVideoRef"` \| `"backendRef"` \| `"playerStateRef"` \| `"setError"`\> & `Pick`\<`ReturnType`\<*typeof* [`useVideoChrome`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoChrome/functions/useVideoChrome/)\>, `"closeHlsPanel"` \| `"revealControls"`\> & `Pick`\<`ReturnType`\<*typeof* [`usePlaybackControls`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackControls/functions/usePlaybackControls/)\>, `"togglePlayback"` \| `"seekTo"`\> & `Pick`\<`ReturnType`\<*typeof* [`useVideoVolume`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVolume/functions/useVideoVolume/)\>, `"updateVolume"`\> & `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/useVideoKeyboard.ts:19](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Video/Hooks/useVideoKeyboard.ts#L19)
+Defined in: [src/Renderer/View/Video/Hooks/useVideoKeyboard.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/useVideoKeyboard.ts#L19)
 
 Inputs used by useVideoKeyboard.
 

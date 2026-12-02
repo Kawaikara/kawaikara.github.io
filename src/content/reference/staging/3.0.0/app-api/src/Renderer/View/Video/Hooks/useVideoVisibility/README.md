@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Video/Hooks/useVideoVisibility module."
 displayPath: "Renderer/View/Video/Hooks/useVideoVisibility"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoVisibility/README.md"
 symbolKind: "Module"
 ---

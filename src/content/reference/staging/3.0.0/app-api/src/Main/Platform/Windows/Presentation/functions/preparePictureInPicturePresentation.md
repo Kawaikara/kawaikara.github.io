@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Prepare the application to display PiP above native fullscreen Spaces."
 displayPath: "Main/Platform/Windows/Presentation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Windows/Presentation/functions/preparePictureInPicturePresentation.md"
 symbolKind: "Function"
 ---
 > **preparePictureInPicturePresentation**(): `void`
 
-Defined in: [src/Main/Platform/Windows/Presentation.ts:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Windows/Presentation.ts#L10)
+Defined in: [src/Main/Platform/Windows/Presentation.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/Presentation.ts#L10)
 
 Prepare the application to display PiP above native fullscreen Spaces.
 

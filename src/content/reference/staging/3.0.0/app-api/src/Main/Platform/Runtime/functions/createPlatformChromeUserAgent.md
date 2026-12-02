@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates a reduced Chrome user agent for the platform Electron actually runs on."
 displayPath: "Main/Platform/Runtime"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Runtime/functions/createPlatformChromeUserAgent.md"
 symbolKind: "Function"
 ---
 > **createPlatformChromeUserAgent**(`chromeVersion`, `platform`): `string`
 
-Defined in: [src/Main/Platform/Runtime.ts:34](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Runtime.ts#L34)
+Defined in: [src/Main/Platform/Runtime.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Runtime.ts#L34)
 
 Creates a reduced Chrome user agent for the platform Electron actually runs on.
 

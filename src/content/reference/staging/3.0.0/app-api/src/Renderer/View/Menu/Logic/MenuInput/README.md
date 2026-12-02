@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Menu/Logic/MenuInput module."
 displayPath: "Renderer/View/Menu/Logic/MenuInput"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Menu/Logic/MenuInput/README.md"
 symbolKind: "Module"
 ---

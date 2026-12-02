@@ -7,7 +7,7 @@ category: "Built-in Sites · Functional"
 description: "Declarations and symbol index for the Functional/YouTubeDownloader module."
 displayPath: "Functional/YouTubeDownloader"
 section: "builtin-sites"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/builtin-sites/src/Functional/YouTubeDownloader/README.md"
 symbolKind: "Module"
 ---

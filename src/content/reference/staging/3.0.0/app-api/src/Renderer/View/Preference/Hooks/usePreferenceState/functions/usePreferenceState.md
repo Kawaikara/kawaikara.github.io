@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates preference state behavior for this View."
 displayPath: "Renderer/View/Preference/Hooks/usePreferenceState"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/Preference/Hooks/usePreferenceState/functions/usePreferenceState.md"
 symbolKind: "Function"
 ---
 > **usePreferenceState**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Preference/Hooks/usePreferenceState.ts:22](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/Preference/Hooks/usePreferenceState.ts#L22)
+Defined in: [src/Renderer/View/Preference/Hooks/usePreferenceState.ts:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Hooks/usePreferenceState.ts#L22)
 
 Coordinates preference state behavior for this View.
 

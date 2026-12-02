@@ -7,13 +7,13 @@ category: "Site API · Plugin"
 description: "설치·탐색 단계에서 읽는 Provider의 정적 descriptor 묶음입니다."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/Plugin/type-aliases/ProviderManifestDescriptors.md"
 symbolKind: "Type Alias"
 ---
 > **ProviderManifestDescriptors** = `Partial`\<`Omit`\<[`ProviderMetadata`](/api/staging/3.0.0/site-api/i18n/ko/Provider/interfaces/ProviderMetadata/), `"id"` \| `"title"` \| `"description"` \| `"permissions"` \| `"menu"` \| `"shortcut"` \| `"pictureInPicture"` \| `"settings"`\>\> & `object`
 
-정의 위치: [packages/site-api/src/Plugin.ts:245](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/Plugin.ts#L245)
+정의 위치: [packages/site-api/src/Plugin.ts:247](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L247)
 
 설치·탐색 단계에서 읽는 Provider의 정적 descriptor 묶음입니다.
 

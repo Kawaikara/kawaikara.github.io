@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Atomically replaces only the bootstrap locator; never copies or removes profile contents."
 displayPath: "Main/Platform/Windows/DataLocation"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Windows/DataLocation/functions/writeWindowsDataRoot.md"
 symbolKind: "Function"
 ---
 > **writeWindowsDataRoot**(`appData`, `appId`, `selected`, `activeRoot`, `executablePath`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Windows/DataLocation.ts:120](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Windows/DataLocation.ts#L120)
+Defined in: [src/Main/Platform/Windows/DataLocation.ts:120](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/DataLocation.ts#L120)
 
 Atomically replaces only the bootstrap locator; never copies or removes profile contents.
 

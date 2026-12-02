@@ -7,12 +7,12 @@ category: "Site API · WebExtension"
 description: "Provider-local action identity; executable handlers remain in Kawaikara."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/WebExtension/type-aliases/WebExtensionAction.md"
 symbolKind: "Type Alias"
 ---
 > **WebExtensionAction** = `string`
 
-Defined in: [packages/site-api/src/WebExtension.ts:14](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/WebExtension.ts#L14)
+Defined in: [packages/site-api/src/WebExtension.ts:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L14)
 
 Provider-local action identity; executable handlers remain in Kawaikara.

@@ -3,11 +3,11 @@ title: "Site API for Bundle Authors"
 channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
-category: "APP Design · BundleAuthoring"
+category: "Bundle Development"
 description: "Build an installable .kawai Bundle using the public @kawaikara/site-api contract. You do not need to modify Kawaikara's application code."
 displayPath: "BundleAuthoring"
 section: "app-design"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "BundleAuthoring/README.md"
 symbolKind: "Guide"
 ---
@@ -15,13 +15,30 @@ symbolKind: "Guide"
 
 [한국어](/docs/staging/3.0.0/app/i18n/ko/BundleAuthoring/)
 
+## Choose your starting point
+
+```mermaid
+flowchart TB
+    A["What are you building?"] --> B["New site / menu destination"]
+    A --> C["Optional feature for an existing site"]
+    B --> D["Bundle with a Provider"]
+    C --> E["Plugin-only Bundle"]
+    D --> F["Integrate through the public Site API"]
+    E --> F
+```
+
+| Goal                                           | Follow this example                         |
+| ---------------------------------------------- | ------------------------------------------- |
+| Open a new site                                | [Your first Bundle](/docs/staging/3.0.0/app/BundleAuthoring/FirstBundle/)       |
+| Extend another Bundle's Provider               | [Plugin-only Bundle](/docs/staging/3.0.0/app/BundleAuthoring/PluginOnlyBundle/) |
+| Understand registration, execution and cleanup | [Lifecycle diagrams](/docs/staging/3.0.0/app/BundleAuthoring/Lifecycle/)        |
+
 ## Learning path
 
 1. [Your first Bundle](/docs/staging/3.0.0/app/BundleAuthoring/FirstBundle/): template, matching API package, manifests, build and local activation.
 2. [Page scripts and settings](/docs/staging/3.0.0/app/BundleAuthoring/PageAndSettings/): execution boundaries, injection, settings and cleanup.
 3. [Plugins and playback](/docs/staging/3.0.0/app/BundleAuthoring/PluginsAndPlayback/): optional features, actions, TAB, Space and PiP.
 4. [Testing and release](/docs/staging/3.0.0/app/BundleAuthoring/TestingAndRelease/): debugging, validation, distribution and documentation publishing.
-
 5. [Provider and page lifecycle](/docs/staging/3.0.0/app/BundleAuthoring/Lifecycle/): call order, repeated hooks, failures and retirement.
 
 ## Choose the right extension unit
@@ -32,7 +49,7 @@ symbolKind: "Guide"
 | Provider | A site's entry URL, page behavior and playback policy           | Viewer, settings UI, profiles, menu and PiP window |
 | Plugin   | An optional feature attached to a Provider                      | Activation, scoped settings, actions and disposal  |
 
-A Bundle needs at least one Provider. A Plugin can live under its Provider or at the Bundle root; a root Plugin can target Provider IDs. These are not arbitrary Electron extensions. Use the public API, not application internals, private IPC channels or direct Electron window manipulation.
+A Bundle needs at least one Provider or root Plugin. A Plugin-only Bundle can extend Providers installed by other Bundles. A Plugin can live under its Provider or at the Bundle root; a root Plugin can target Provider IDs. These are not arbitrary Electron extensions. Use the public API, not application internals, private IPC channels or direct Electron window manipulation.
 
 ## Find an API by task
 

@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the minimum relative aspect-ratio change worth resizing for."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureConstants"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_ASPECT_RATIO_CHANGE_THRESHOLD.md"
 symbolKind: "Variable"
 ---
 > `const` **PIP\_ASPECT\_RATIO\_CHANGE\_THRESHOLD**: `0.015` = `0.015`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:25](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts#L25)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts#L25)
 
 Defines the minimum relative aspect-ratio change worth resizing for.

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Locates the signed application bundle, including nonstandard Spotlight locations."
 displayPath: "Main/Platform/Darwin/Browsers"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Platform/Darwin/Browsers/functions/findBrowser.md"
 symbolKind: "Function"
 ---
 > **findBrowser**(`id`): `Promise`\<`string` \| `undefined`\>
 
-Defined in: [src/Main/Platform/Darwin/Browsers.ts:9](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Main/Platform/Darwin/Browsers.ts#L9)
+Defined in: [src/Main/Platform/Darwin/Browsers.ts:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/Browsers.ts#L9)
 
 Locates the signed application bundle, including nonstandard Spotlight locations.
 

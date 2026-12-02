@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Inject/RemoteTheme module."
 displayPath: "Main/Inject/RemoteTheme"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Inject/RemoteTheme/README.md"
 symbolKind: "Module"
 ---

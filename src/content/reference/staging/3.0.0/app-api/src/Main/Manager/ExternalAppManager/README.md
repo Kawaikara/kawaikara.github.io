@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/ExternalAppManager module."
 displayPath: "Main/Manager/ExternalAppManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/ExternalAppManager/README.md"
 symbolKind: "Module"
 ---

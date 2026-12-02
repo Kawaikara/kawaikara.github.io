@@ -7,7 +7,7 @@ category: "Site API · categories"
 description: "Modules and symbols in the Functions area of Site API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/functions"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "categories/functions.md"
 symbolKind: "Reference"
 ---
@@ -18,7 +18,7 @@ symbolKind: "Reference"
 - [createExternalLoginFlow()](/api/staging/3.0.0/site-api/ExternalLoginFlow/functions/createExternalLoginFlow/) — Registers a standard login-button bridge and owns pending-state, external browser cleanup, reinjection, and diagnostics for its lifetime.
 - [createGitHubReleaseBundleUpdateResolver()](/api/staging/3.0.0/site-api/BundleUpdates/functions/createGitHubReleaseBundleUpdateResolver/) — Create a credential-free GitHub Releases Bundle update resolver.
 - [createLoginControlInjection()](/api/staging/3.0.0/site-api/SiteUtilities/functions/createLoginControlInjection/) — Builds the standard external-login control bridge used by remote pages. createExternalLoginFlow() in site-api/ExternalLoginFlow.ts is the only runtime caller: it registers the result with the active Provider's SitePagePipeline. Built-in Netflix and CoupangPlay Providers construct that flow, but do not execute installLoginControl() directly.
-- [defineBundle()](/api/staging/3.0.0/site-api/Plugin/functions/defineBundle/) — Create the programmatic Bundle definition with kind set to bundle and omitted Plugins defaulted to an empty array. Rejects an empty Provider list. Copies and freezes owned collections; archive installation still performs full manifest and permission validation.
+- [defineBundle()](/api/staging/3.0.0/site-api/Plugin/functions/defineBundle/) — Create the programmatic Bundle definition with kind set to bundle and omitted Plugins defaulted to an empty array. Rejects a Bundle with neither Providers nor Plugins. Copies and freezes owned collections; archive installation still performs full manifest and permission validation.
 - [defineCapability()](/api/staging/3.0.0/site-api/PluginAPI/functions/defineCapability/) — Define a method-only service contract without registering an implementation.
 - [definePlugin()](/api/staging/3.0.0/site-api/Plugin/functions/definePlugin/) — Create a frozen Plugin definition for programmatic Bundle composition. Copies the manifest and providerIds array; does not construct or activate the Plugin or perform full manifest validation.
 - [defineProvider()](/api/staging/3.0.0/site-api/Plugin/functions/defineProvider/) — Compose a Provider constructor, manifest, locale resources and child Plugins into a frozen definition. Copies owned arrays and locale dictionaries; does not open the viewer or validate an installable archive.
@@ -32,7 +32,7 @@ symbolKind: "Reference"
 - [isBrowserLocaleKey()](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserLocaleKey/) — Recognizes browser label locale keys; this is the adapter format, not full BCP 47 validation.
 - [isBrowserProviderHost()](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserProviderHost/) — Recognizes lowercase multi-label hosts accepted by browser catalogs.
 - [isBrowserProviderId()](/api/staging/3.0.0/site-api/TextValidation/functions/isBrowserProviderId/) — Recognizes bounded Provider identities in browser catalogs.
-- [isBundleDefinition()](/api/staging/3.0.0/site-api/Plugin/functions/isBundleDefinition/) — Shallow discriminator for programmatic Bundle definitions. Checks kind, a nonempty providers array and a plugins array only. It does not validate nested manifests, permissions, versions or executable entries; never use it as an installation security check.
+- [isBundleDefinition()](/api/staging/3.0.0/site-api/Plugin/functions/isBundleDefinition/) — Shallow discriminator for programmatic Bundle definitions. Checks kind and providers/plugins arrays with at least one entry between them. Does not validate nested manifests, permissions, versions or executable entries; never use it as an installation security check.
 - [isGitHubRepositoryPath()](/api/staging/3.0.0/site-api/TextValidation/functions/isGitHubRepositoryPath/) — Recognizes an owner/repository path without additional URL segments.
 - [isProviderIcon()](/api/staging/3.0.0/site-api/TextValidation/functions/isProviderIcon/) — Accepts bounded Provider icon text with a supported source prefix; image decoding remains external.
 - [isSiteLoginNavigation()](/api/staging/3.0.0/site-api/SiteUtilities/functions/isSiteLoginNavigation/) — Recognize login navigation by HTTP(S) host and pathname. Hosts include subdomains and ignore a leading www.; each path matches exactly or followed by a slash. Invalid URLs and non-web schemes return false; query strings do not affect matching.

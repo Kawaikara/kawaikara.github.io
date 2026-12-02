@@ -138,3 +138,9 @@ Site API 사용법의 원본은 앱 저장소 `docs/Developer/BundleAuthoring/`�
 Provider·Plugin·페이지 pipeline의 상세 문서에서는 해당 앱 버전의 생명주기
 가이드로 이동할 수 있습니다. 원문 설명 수정 시 번역 key와 내용을 함께 갱신하세요.
 `pnpm test`는 번역 누락·태그 손실 감지와 예제·심볼 참조 보존을 검증합니다.
+
+번들 개발 문서는 `BundleAuthoring`(시작 가이드)과 `Plugins`(상세 계약)를
+별도의 **Bundle 개발** 목차로 표시합니다. APP 목차에는 앱 설계 문서가 남습니다.
+Plugin 전용 Bundle 예제와 생명주기 그림도 앱 저장소에서 가져옵니다.
+Mermaid는 한 번의 `run` 호출로 페이지의 그림을 렌더링하고, 좁은 화면에서는
+글자 크기를 유지하는 가로 스크롤을 제공합니다.

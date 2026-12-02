@@ -7,13 +7,13 @@ category: "Site API · TextValidation"
 description: "Detects an HTTP or HTTPS prefix without applying destination policy."
 displayPath: "TextValidation"
 section: "site-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "packages/site-api/src/TextValidation/functions/hasHttpScheme.md"
 symbolKind: "Function"
 ---
 > **hasHttpScheme**(`value`): `boolean`
 
-Defined in: [packages/site-api/src/TextValidation.ts:12](https://github.com/fabyday/kawaikara/blob/5170c4d/packages/site-api/src/TextValidation.ts#L12)
+Defined in: [packages/site-api/src/TextValidation.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/TextValidation.ts#L12)
 
 Detects an HTTP or HTTPS prefix without applying destination policy.
 

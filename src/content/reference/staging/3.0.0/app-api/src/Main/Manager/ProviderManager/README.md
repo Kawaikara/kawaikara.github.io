@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/ProviderManager module."
 displayPath: "Main/Manager/ProviderManager"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Main/Manager/ProviderManager/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Preload"
 description: "Declarations and symbol index for the Preload/ViewerPreload module."
 displayPath: "Preload/ViewerPreload"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Preload/ViewerPreload/README.md"
 symbolKind: "Module"
 ---

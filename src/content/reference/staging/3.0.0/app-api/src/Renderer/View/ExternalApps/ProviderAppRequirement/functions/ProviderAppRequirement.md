@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Presents a Provider-declared third-party dependency without inventing an adapter or installation status."
 displayPath: "Renderer/View/ExternalApps/ProviderAppRequirement"
 section: "app-api"
-sourceRef: "5170c4d"
+sourceRef: "e8b28d4"
 sourcePath: "src/Renderer/View/ExternalApps/ProviderAppRequirement/functions/ProviderAppRequirement.md"
 symbolKind: "Function"
 ---
 > **ProviderAppRequirement**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/ExternalApps/ProviderAppRequirement.tsx:10](https://github.com/fabyday/kawaikara/blob/5170c4d/src/Renderer/View/ExternalApps/ProviderAppRequirement.tsx#L10)
+Defined in: [src/Renderer/View/ExternalApps/ProviderAppRequirement.tsx:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/ExternalApps/ProviderAppRequirement.tsx#L10)
 
 Presents a Provider-declared third-party dependency without inventing an adapter or installation status.
 
