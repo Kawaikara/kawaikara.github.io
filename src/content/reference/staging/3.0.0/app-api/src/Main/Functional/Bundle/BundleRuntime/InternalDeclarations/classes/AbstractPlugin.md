@@ -1,5 +1,5 @@
 ---
-title: "Abstract Class: AbstractPlugin"
+title: "AbstractPlugin"
 channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
@@ -9,7 +9,7 @@ displayPath: "Main/Functional/Bundle/BundleRuntime/InternalDeclarations"
 section: "app-api"
 sourceRef: "8d72d56"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractPlugin.md"
-symbolKind: "Reference"
+symbolKind: "Class"
 ---
 Represents the abstract plugin.
 

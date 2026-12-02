@@ -13,6 +13,7 @@ symbolKind: "Reference"
 ---
 ## Classes
 
+- [AbstractUrlProvider](/api/staging/3.0.0/builtin-sites/Providers/YouTubeMusic/Provider/InternalDeclarations/classes/AbstractUrlProvider/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:350
 - [AppleMusicProvider](/api/staging/3.0.0/builtin-sites/Providers/AppleMusic/Provider/classes/AppleMusicProvider/) — Defined in: packages/builtin-sites/src/Providers/AppleMusic/Provider.ts:10
 - [AppleTvProvider](/api/staging/3.0.0/builtin-sites/Providers/AppleTv/Provider/classes/AppleTvProvider/) — Defined in: packages/builtin-sites/src/Providers/AppleTv/Provider.ts:12
 - [ChzzkProvider](/api/staging/3.0.0/builtin-sites/Providers/Chzzk/Provider/classes/ChzzkProvider/) — Defined in: packages/builtin-sites/src/Providers/Chzzk/Provider.ts:23
@@ -81,7 +82,3 @@ symbolKind: "Reference"
 - [Provider · Providers / YouTubeMusic](/api/staging/3.0.0/builtin-sites/Providers/YouTubeMusic/Provider/)
 - [Providers entry point](/api/staging/3.0.0/builtin-sites/Providers/Index/) — Re-exports AppleMusicProvider
 - [SessionRepair](/api/staging/3.0.0/builtin-sites/Providers/Google/SessionRepair/)
-
-## References
-
-- [Abstract Class: AbstractUrlProvider](/api/staging/3.0.0/builtin-sites/Providers/YouTubeMusic/Provider/InternalDeclarations/classes/AbstractUrlProvider/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:350

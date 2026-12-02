@@ -1,5 +1,5 @@
 ---
-title: "Abstract Class: AbstractPlugin"
+title: "AbstractPlugin"
 channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
@@ -9,7 +9,7 @@ displayPath: "Index/InternalDeclarations"
 section: "builtin-sites"
 sourceRef: "8d72d56"
 sourcePath: "packages/builtin-sites/src/Index/InternalDeclarations/classes/AbstractPlugin.md"
-symbolKind: "Reference"
+symbolKind: "Class"
 ---
 Represents the abstract plugin.
 

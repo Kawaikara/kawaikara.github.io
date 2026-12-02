@@ -1,5 +1,5 @@
 ---
-title: "Abstract Class: AbstractUrlProvider"
+title: "AbstractUrlProvider"
 channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
@@ -9,7 +9,7 @@ displayPath: "Provider"
 section: "site-api"
 sourceRef: "8d72d56"
 sourcePath: "packages/site-api/src/Provider/classes/AbstractUrlProvider.md"
-symbolKind: "Reference"
+symbolKind: "Class"
 ---
 Standard URL-backed Provider lifecycle with application-owned page hooks.
 

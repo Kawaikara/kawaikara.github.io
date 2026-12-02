@@ -121,3 +121,7 @@ Site API 사용법의 원본은 앱 저장소 `docs/Developer/BundleAuthoring/`�
 `/docs/staging/3.0.0/app/i18n/ko/BundleAuthoring/`입니다. 앱 버전·언어 선택과
 검색은 기존 문서 경로를 사용합니다. 가이드가 없는 이전 스냅샷에는 새 경로를
 억지로 만들지 않습니다. 배포 전 `pnpm check`, `pnpm build`를 실행하세요.
+
+`pnpm build && pnpm docs:links`는 생성된 HTML의 Site API 링크가 실제 상세
+페이지를 가리키는지 검사합니다. 가이드의 루트 링크뿐 아니라 카테고리·타입 간
+참조도 확인하므로, importer와 Astro의 경로 정규화가 어긋나면 실패합니다.

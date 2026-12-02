@@ -1,5 +1,5 @@
 ---
-title: "Abstract Class: AbstractProvider"
+title: "AbstractProvider"
 channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
@@ -9,7 +9,7 @@ displayPath: "Index/InternalDeclarations"
 section: "builtin-sites"
 sourceRef: "8d72d56"
 sourcePath: "packages/builtin-sites/src/Index/InternalDeclarations/classes/AbstractProvider.md"
-symbolKind: "Reference"
+symbolKind: "Class"
 ---
 Implements the abstract site provider.
 

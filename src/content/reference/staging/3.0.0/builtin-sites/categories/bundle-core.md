@@ -13,6 +13,8 @@ symbolKind: "Reference"
 ---
 ## Classes
 
+- [AbstractPlugin](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:107
+- [AbstractProvider](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractProvider/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:292
 - [DisposableStore](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/DisposableStore/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Disposable.d.ts:7
 
 ## Interfaces
@@ -146,8 +148,3 @@ symbolKind: "Reference"
 - [PluginMetadata](/api/staging/3.0.0/builtin-sites/Functional/PluginMetadata/)
 - [Update](/api/staging/3.0.0/builtin-sites/Update/) — Renames and re-exports resolveBundleUpdate
 - [YouTubeDownloader](/api/staging/3.0.0/builtin-sites/Functional/YouTubeDownloader/)
-
-## References
-
-- [Abstract Class: AbstractPlugin](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractPlugin/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:107
-- [Abstract Class: AbstractProvider](/api/staging/3.0.0/builtin-sites/Index/InternalDeclarations/classes/AbstractProvider/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:292

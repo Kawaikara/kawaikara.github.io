@@ -35,6 +35,11 @@ export async function getStaticPaths() {
       pathParts.splice(0, 3);
     }
 
+    if (documentationSection === 'site-api'
+      && pathParts.slice(0, 3).join('/') === 'packages/site-api/src') {
+      pathParts.splice(0, 3);
+    }
+
     return [{
       params: {
         channel,

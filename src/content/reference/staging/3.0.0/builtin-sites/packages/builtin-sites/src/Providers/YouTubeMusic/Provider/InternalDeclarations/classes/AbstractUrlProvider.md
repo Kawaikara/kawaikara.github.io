@@ -1,5 +1,5 @@
 ---
-title: "Abstract Class: AbstractUrlProvider"
+title: "AbstractUrlProvider"
 channel: "staging"
 appVersion: "3.0.0"
 siteApiVersion: "1.0.0"
@@ -9,7 +9,7 @@ displayPath: "Providers/YouTubeMusic/Provider/InternalDeclarations"
 section: "builtin-sites"
 sourceRef: "8d72d56"
 sourcePath: "packages/builtin-sites/src/Providers/YouTubeMusic/Provider/InternalDeclarations/classes/AbstractUrlProvider.md"
-symbolKind: "Reference"
+symbolKind: "Class"
 ---
 Standard URL-backed Provider lifecycle with application-owned page hooks.
 

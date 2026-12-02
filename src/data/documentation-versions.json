@@ -383,10 +383,6 @@
               {
                 "href": "/api/staging/3.0.0/site-api/categories/modules/",
                 "title": "Modules"
-              },
-              {
-                "href": "/api/staging/3.0.0/site-api/categories/references/",
-                "title": "References"
               }
             ]
           }
@@ -396,7 +392,7 @@
         "app-api": 1961,
         "app-design": 46,
         "builtin-sites": 213,
-        "site-api": 198
+        "site-api": 197
       },
       "bundles": [
         {

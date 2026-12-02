@@ -211,7 +211,7 @@ function extractDescription(markdown) {
 }
 
 function parseTypeDocHeading(heading, relative) {
-  const kindMatch = heading.match(/^(Class|Interface|Function|Variable|Type Alias|Enumeration|Namespace):\s+(.+)$/i);
+  const kindMatch = heading.match(/^(?:Abstract )?(Class|Interface|Function|Variable|Type Alias|Enumeration|Namespace):\s+(.+)$/i);
   if (kindMatch) return { kind: kindMatch[1], title: stripMarkdown(kindMatch[2]) };
   if (relative === 'README.md') return { kind: 'Overview', title: stripMarkdown(heading) };
   return {
@@ -720,7 +720,7 @@ async function createApiCatalog({ appVersion, channel, section, sectionRoot }) {
       .join(' · ');
     overviewLines.push(
       `<a class="api-category-card" href="${href}">`,
-      `  <strong>${group}</strong>`,
+      `  <strong data-doc-i18n>${group}</strong>`,
       `  <span data-doc-i18n>${groupDescription(section, group)}</span>`,
       `  <small data-api-counts>${countSummary}</small>`,
       '</a>',

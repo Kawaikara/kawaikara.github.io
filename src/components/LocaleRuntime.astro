@@ -133,15 +133,17 @@ const {
       const key = element.dataset.i18nPlaceholder;
       if (key) element.placeholder = translate(locale, key);
     });
-    document.querySelectorAll<HTMLElement>('[data-doc-i18n]').forEach((element) => {
-      element.textContent = translateDocumentationText(locale, element.textContent ?? '');
+    document.querySelectorAll<HTMLElement>('[data-doc-i18n], .api-category-card strong').forEach((element) => {
+      element.dataset.localeSource ??= element.textContent ?? '';
+      element.textContent = translateDocumentationText(locale, element.dataset.localeSource);
     });
     document.querySelectorAll<HTMLElement>('[data-api-counts]').forEach((element) => {
       element.textContent = translateApiCountSummary(locale, element.textContent ?? '');
     });
     document.querySelectorAll<HTMLElement>('.kc-prose p, .api-category-card span').forEach((element) => {
       if (element.childElementCount === 0) {
-        element.textContent = translateDocumentationText(locale, element.textContent ?? '');
+        element.dataset.localeSource ??= element.textContent ?? '';
+      element.textContent = translateDocumentationText(locale, element.dataset.localeSource);
       }
     });
     document
@@ -161,9 +163,14 @@ const {
         && requestedDocumentationLocale !== 'en'
         && !documentationLocale
         && !documentationLocalePaths[requestedDocumentationLocale];
-      translationFallback.hidden = !isMissingDesignTranslation;
-      if (isMissingDesignTranslation) {
-        translationFallback.textContent = translate(locale, 'docs.locale.fallback');
+      const isApiReference = ['site-api', 'app-api', 'builtin-sites']
+        .includes(config.dataset.documentationSection ?? '');
+      const hasPartialTranslation = isApiReference && locale !== 'en';
+      translationFallback.hidden = !isMissingDesignTranslation && !hasPartialTranslation;
+      if (!translationFallback.hidden) {
+        translationFallback.textContent = translate(locale, hasPartialTranslation
+          ? 'docs.locale.apiFallback'
+          : 'docs.locale.fallback');
       }
     }
 

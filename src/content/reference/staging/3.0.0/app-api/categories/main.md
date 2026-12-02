@@ -13,6 +13,8 @@ symbolKind: "Reference"
 ---
 ## Classes
 
+- [AbstractPlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractPlugin/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:107
+- [AbstractProvider](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractProvider/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:292
 - [ApplicationDataManager](/api/staging/3.0.0/app/Main/Manager/ApplicationDataManager/classes/ApplicationDataManager/) — Defined in: src/Main/Manager/ApplicationDataManager.ts:20
 - [ApplicationLifecycleManager](/api/staging/3.0.0/app/Main/Manager/ApplicationLifecycleManager/classes/ApplicationLifecycleManager/) — Defined in: src/Main/Manager/ApplicationLifecycleManager.ts:11
 - [BundleDevelopmentManager](/api/staging/3.0.0/app/Main/Manager/BundleDevelopmentManager/classes/BundleDevelopmentManager/) — Defined in: src/Main/Manager/BundleDevelopmentManager.ts:40
@@ -1120,8 +1122,3 @@ symbolKind: "Reference"
 - [WindowSpaces](/api/staging/3.0.0/app/Main/Platform/Darwin/WindowSpaces/)
 - [WindowSurfaceHost](/api/staging/3.0.0/app/Main/Functional/Window/WindowSurfaceHost/)
 - [YouTubeLiveStatus](/api/staging/3.0.0/app/Main/Functional/Social/YouTubeLiveStatus/)
-
-## References
-
-- [Abstract Class: AbstractPlugin](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractPlugin/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Plugin.d.ts:107
-- [Abstract Class: AbstractProvider](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/classes/AbstractProvider/) — Defined in: ../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:292
