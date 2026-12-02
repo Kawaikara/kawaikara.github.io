@@ -1,0 +1,137 @@
+<script>
+  import { normalizeLocale, translate } from '../i18n/messages';
+  type DocsRuntimeWindow = Window & {
+    __kawaikaraMermaidRuntime?: boolean;
+    __kawaikaraMermaidPromise?: Promise<typeof import('mermaid')['default']>;
+  };
+
+  const docsWindow = window as DocsRuntimeWindow;
+
+  function createDiagram(code: HTMLElement): HTMLDivElement {
+    const highlightedLines = [...code.querySelectorAll<HTMLElement>('.line')];
+    const source = highlightedLines.length > 0
+      ? highlightedLines.map((line) => line.textContent ?? '').join('\n')
+      : code.textContent ?? '';
+    const diagram = document.createElement('div');
+    diagram.className = 'mermaid kc-mermaid';
+    diagram.setAttribute('role', 'img');
+    const locale = normalizeLocale(document.documentElement.lang) ?? 'en';
+    diagram.setAttribute('aria-label', translate(locale, 'docs.diagram.label'));
+    diagram.tabIndex = 0;
+    diagram.textContent = source;
+    code.parentElement?.replaceWith(diagram);
+    return diagram;
+  }
+
+  function enableDiagramSizing(diagram: HTMLElement): void {
+    const frame = document.createElement('div');
+    frame.className = 'kc-diagram';
+    const toolbar = document.createElement('div');
+    toolbar.className = 'kc-diagram-toolbar';
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    const locale = normalizeLocale(document.documentElement.lang) ?? 'en';
+    toggle.textContent = translate(locale, 'docs.diagram.originalSize');
+    toggle.addEventListener('click', () => {
+      const originalSize = diagram.toggleAttribute('data-original-size');
+      toggle.textContent = translate(locale, originalSize
+        ? 'docs.diagram.fitWidth'
+        : 'docs.diagram.originalSize');
+      diagram.scrollLeft = 0;
+    });
+    toolbar.append(toggle);
+    diagram.replaceWith(frame);
+    frame.append(toolbar, diagram);
+  }
+
+  async function renderMermaidDiagrams(): Promise<void> {
+    const diagramBlocks = [...document.querySelectorAll<HTMLElement>(
+      'pre[data-language="mermaid"] > code, pre > code.language-mermaid',
+    )];
+    if (diagramBlocks.length === 0) return;
+
+    docsWindow.__kawaikaraMermaidPromise ??= import('mermaid').then(({ default: mermaid }) => {
+      mermaid.initialize({
+        startOnLoad: false,
+        securityLevel: 'strict',
+        theme: 'dark',
+        flowchart: { htmlLabels: true, curve: 'basis', useMaxWidth: false },
+        sequence: { useMaxWidth: false },
+        themeVariables: {
+          background: '#0a090f',
+          primaryColor: '#211d2d',
+          primaryBorderColor: '#ad92ff',
+          primaryTextColor: '#fbf9ff',
+          lineColor: '#aaa4b8',
+          secondaryColor: '#2e1b1c',
+          tertiaryColor: '#15131d',
+        },
+      });
+      return mermaid;
+    });
+    const mermaid = await docsWindow.__kawaikaraMermaidPromise;
+    // Another page-load callback may have consumed these blocks during import.
+    const diagrams = diagramBlocks
+      .filter((code) => code.isConnected && !code.closest('[hidden]'))
+      .map(createDiagram);
+    if (diagrams.length === 0) return;
+
+    try {
+      await mermaid.run({ nodes: diagrams });
+    } catch (error) {
+      console.error('Mermaid diagram rendering failed.', error);
+      const message = error instanceof Error ? `${error.name}: ${error.message}` : String(error);
+      for (const diagram of diagrams) {
+        if (diagram.querySelector('svg[viewBox]')) continue;
+        diagram.classList.add('kc-mermaid--error');
+        diagram.dataset.mermaidError = message;
+      }
+    }
+    for (const diagram of diagrams) {
+      if (diagram.querySelector('svg[viewBox]')) enableDiagramSizing(diagram);
+    }
+  }
+
+  if (!docsWindow.__kawaikaraMermaidRuntime) {
+    docsWindow.__kawaikaraMermaidRuntime = true;
+    document.addEventListener('astro:page-load', () => void renderMermaidDiagrams());
+  }
+
+  void renderMermaidDiagrams();
+</script>
+
+<style is:global>
+  .kc-prose .kc-diagram { margin: 1.5rem 0 2.25rem; max-width: 100%; min-width: 0; }
+  .kc-diagram-toolbar { display: flex; justify-content: flex-end; margin-bottom: 0.5rem; }
+  .kc-diagram-toolbar button {
+    background: var(--kc-surface-raised);
+    border: 1px solid var(--kc-border);
+    border-radius: 0.5rem;
+    color: var(--kc-text);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.8rem;
+    min-height: 44px;
+    padding: 0.5rem 0.85rem;
+  }
+  .kc-prose .kc-mermaid {
+    background: rgb(21 19 29 / 82%);
+    border: 1px solid var(--kc-border);
+    border-radius: 1rem;
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
+    overflow-x: auto;
+    padding: clamp(1rem, 3vw, 2rem);
+  }
+  .kc-prose .kc-mermaid > svg { display: block; height: auto; margin-inline: auto; max-width: 100%; }
+  .kc-prose .kc-mermaid[data-original-size] > svg { max-width: none; }
+  .kc-prose .kc-mermaid:focus-visible,
+  .kc-diagram-toolbar button:focus-visible { outline: 2px solid var(--kc-violet); outline-offset: 3px; }
+  .kc-prose .kc-mermaid--error {
+    color: #ff9a77;
+    display: block;
+    font-family: var(--kc-font-mono);
+    white-space: pre-wrap;
+  }
+</style>
