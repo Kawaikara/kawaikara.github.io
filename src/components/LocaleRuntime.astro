@@ -1,6 +1,7 @@
 ---
 interface Props {
   titleKey?: string;
+  title?: string;
   descriptionKey?: string;
   documentationLocale?: 'ko' | 'ja';
   documentationLocalePaths?: Partial<Record<'ko' | 'en' | 'ja', string>>;
@@ -9,6 +10,7 @@ interface Props {
 
 const {
   titleKey,
+  title,
   descriptionKey,
   documentationLocale,
   documentationLocalePaths = {},
@@ -20,6 +22,7 @@ const {
   hidden
   data-locale-runtime
   data-title-key={titleKey}
+  data-page-title={title}
   data-description-key={descriptionKey}
   data-documentation-locale={documentationLocale}
   data-documentation-locale-paths={JSON.stringify(documentationLocalePaths)}
@@ -27,6 +30,7 @@ const {
 ></div>
 
 <script>
+  import { selectContentLocale } from '../data/api-notes';
   import { normalizeLocale, translate, type Locale } from '../i18n/messages';
   import { translateApiCountSummary, translateDocumentationText } from '../i18n/documentation';
 
@@ -146,7 +150,8 @@ const {
       const key = element.dataset.i18nPlaceholder;
       if (key) element.placeholder = translate(locale, key);
     });
-    document.querySelectorAll<HTMLElement>('[data-doc-i18n], .api-category-card strong').forEach((element) => {
+    document.querySelectorAll<HTMLElement>('[data-doc-i18n], .api-category-card strong, .kc-prose a').forEach((element) => {
+      if (element.childElementCount > 0) return;
       element.dataset.localeSource ??= element.textContent ?? '';
       element.textContent = translateDocumentationText(locale, element.dataset.localeSource);
     });
@@ -162,20 +167,35 @@ const {
     document
       .querySelectorAll<HTMLElement>('.kc-prose h2, .kc-prose h3, .kc-prose h4, .kc-toc a')
       .forEach((element) => {
-        const key = generatedHeadingKeys.get(element.textContent?.trim() ?? '');
-        if (key) element.textContent = translate(locale, key);
+        if (element.childElementCount > 0) return;
+        element.dataset.localeSource ??= element.textContent ?? '';
+        const key = generatedHeadingKeys.get(element.dataset.localeSource.trim());
+        element.textContent = key
+          ? translate(locale, key)
+          : translateDocumentationText(locale, element.dataset.localeSource);
       });
     document.querySelectorAll<HTMLElement>('.type-reference-label').forEach((label) => {
       const [, source] = (label.textContent ?? '').split(' · ', 2);
       label.textContent = `${translate(locale, 'docs.api.type')}${source ? ` · ${source}` : ''}`;
     });
 
+    document.querySelectorAll<HTMLElement>('[data-localized-content]').forEach((group) => {
+      const variants = [...group.querySelectorAll<HTMLElement>('[data-content-locale]')];
+      const selected = selectContentLocale(variants.map((entry) => entry.dataset.contentLocale ?? ''), locale);
+      group.hidden = !selected;
+      for (const variant of variants) variant.hidden = variant.dataset.contentLocale !== selected;
+      const fallback = group.querySelector<HTMLElement>('[data-content-fallback]');
+      if (fallback) fallback.hidden = !selected || selected === locale;
+    });
+
     const translationFallback = document.querySelector<HTMLElement>('[data-translation-fallback]');
     if (translationFallback) {
+      const hasDesignTranslation = Boolean(documentationLocale
+        || documentationLocalePaths[requestedDocumentationLocale]
+        || document.querySelector(`[data-content-locale="${locale}"]`));
       const isMissingDesignTranslation = config.dataset.documentationSection === 'app-design'
         && requestedDocumentationLocale !== 'en'
-        && !documentationLocale
-        && !documentationLocalePaths[requestedDocumentationLocale];
+        && !hasDesignTranslation;
       const isApiReference = ['site-api', 'app-api', 'builtin-sites']
         .includes(config.dataset.documentationSection ?? '');
       const hasPartialTranslation = isApiReference && locale !== 'en' && !documentationLocale;
@@ -189,14 +209,15 @@ const {
 
     const titleKey = config.dataset.titleKey;
     const descriptionKey = config.dataset.descriptionKey;
-    if (titleKey) document.title = translate(locale, titleKey);
+    document.title = titleKey
+      ? translate(locale, titleKey)
+      : translateDocumentationText(locale, config.dataset.pageTitle ?? document.title);
     if (descriptionKey) {
       document.querySelector<HTMLMetaElement>('meta[name="description"]')?.setAttribute('content', translate(locale, descriptionKey));
       document.querySelector<HTMLMetaElement>('meta[property="og:description"]')?.setAttribute('content', translate(locale, descriptionKey));
     }
-    if (titleKey) {
-      document.querySelector<HTMLMetaElement>('meta[property="og:title"]')?.setAttribute('content', translate(locale, titleKey));
-    }
+    document.querySelector<HTMLMetaElement>('meta[property="og:title"]')
+      ?.setAttribute('content', document.title);
 
     document.querySelectorAll<HTMLElement>('[data-themed-select][data-select-name="locale"]').forEach((select) => {
       select.dispatchEvent(new CustomEvent('themed-select:set', {

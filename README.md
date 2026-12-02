@@ -144,3 +144,21 @@ Provider·Plugin·페이지 pipeline의 상세 문서에서는 해당 앱 버전
 Plugin 전용 Bundle 예제와 생명주기 그림도 앱 저장소에서 가져옵니다.
 Mermaid는 한 번의 `run` 호출로 페이지의 그림을 렌더링하고, 좁은 화면에서는
 글자 크기를 유지하는 가로 스크롤을 제공합니다.
+
+### 자동 생성 문서에 보충 설명 추가하기
+
+`src/content/reference/`는 importer가 교체하는 생성 결과입니다. 직접 작성한
+설명·예제·Mermaid 그림은 **`src/content/api-notes/`**에 보관하세요.
+`target`에 채널·앱 버전을 포함한 영어 API 공개 경로, `locale`에 `ko`/`en`/`ja`,
+`title`에 번역된 설명 제목을 지정합니다. 빌드할 때 해당 API 페이지에 합쳐지며
+재가져오기에도 파일이 유지됩니다. 잘못된 대상과 같은 언어의 중복 등록은 빌드 오류입니다.
+새 앱 버전에는 검토 후 파일을 복사하고 target을 명시적으로 바꿉니다.
+
+[작성 가이드 원본](src/pages/docs/contributing.mdx)은 사이트 `/docs/contributing/`에서
+세 언어로 볼 수 있습니다. 실제 예시는
+[src/content/api-notes/staging-3.0.0/abstract-url-provider.ko.md](src/content/api-notes/staging-3.0.0/abstract-url-provider.ko.md)입니다.
+
+목차와 문서 홈은 APP → Bundle 순서입니다. 문서명과 탐색 항목 번역은
+`src/i18n/documentation.ts`에서 관리합니다. 코드 식별자는 유지하고, 본문 번역이
+없는 문서는 원문 안내를 표시합니다. 일본어 보충 문서가 있다고 해서 API 본문
+전체가 일본어로 번역된 것으로 표시하지 않습니다.

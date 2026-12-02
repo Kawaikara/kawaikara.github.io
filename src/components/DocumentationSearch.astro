@@ -101,9 +101,10 @@ const { versionId } = Astro.props;
 
       const matches = records
         .map((record) => {
-          const title = normalize(record.title);
+          const title = normalize(translateDocumentationText(locale(), record.title));
           const searchable = normalize([
             record.title,
+            translateDocumentationText(locale(), record.title),
             record.description,
             record.path,
             record.category,
@@ -143,7 +144,7 @@ const { versionId } = Astro.props;
         link.className = 'search-result-link';
         if (record.versionId === 'docs') link.dataset.astroReload = '';
         heading.className = 'search-result-heading';
-        title.textContent = record.title;
+        title.textContent = translateDocumentationText(locale(), record.title);
         kind.className = `search-result-kind search-result-kind--${kindSlug}`;
         kind.textContent = translateDocumentationKind(locale(), record.kind);
         description.className = 'search-result-description';

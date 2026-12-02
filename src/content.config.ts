@@ -24,4 +24,13 @@ const reference = defineCollection({
   }),
 });
 
-export const collections = { reference };
+const apiNotes = defineCollection({
+  loader: glob({ base: './src/content/api-notes', pattern: '**/*.md' }),
+  schema: z.object({
+    target: z.string().startsWith('/api/').endsWith('/'),
+    locale: z.enum(['ko', 'en', 'ja']),
+    title: z.string().min(1),
+  }),
+});
+
+export const collections = { reference, apiNotes };

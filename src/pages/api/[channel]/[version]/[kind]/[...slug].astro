@@ -1,5 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
+import ApiNotes from '../../../../../components/ApiNotes.astro';
+import { indexApiNotes } from '../../../../../data/api-notes';
 import DocsPageLayout from '../../../../../layouts/DocsPageLayout.astro';
 import {
   getDocumentationVersion,
@@ -9,6 +11,7 @@ import {
 
 interface Props {
   entry: CollectionEntry<'reference'>;
+  notes: CollectionEntry<'apiNotes'>[];
   documentationLocale?: 'ko' | 'ja';
   documentationLocalePaths: Partial<Record<'ko' | 'en' | 'ja', string>>;
   documentationSection: DocumentationSection;
@@ -67,13 +70,32 @@ export async function getStaticPaths() {
     translations[route.props.documentationLocale ?? 'en'] = `/api/${channel}/${version}/${kind}/${slug ? `${slug}/` : ''}`;
     paths.set(route.translationKey, translations);
   }
+  const notes = indexApiNotes(
+    await getCollection('apiNotes'),
+    new Set([...paths.values()].flatMap((translations) => translations.en ? [translations.en] : [])),
+  );
   return routes.map(({ translationKey, ...route }) => ({
-    ...route, props: { ...route.props, documentationLocalePaths: paths.get(translationKey) ?? {} },
+    ...route,
+    props: {
+      ...route.props,
+      notes: notes.get(paths.get(translationKey)?.en ?? '') ?? [],
+      documentationLocalePaths: paths.get(translationKey) ?? {},
+    },
   }));
 }
 
-const { entry, documentationSection, documentationVersion, documentationLocale, documentationLocalePaths } = Astro.props as Props;
+const {
+  entry,
+  notes,
+  documentationSection,
+  documentationVersion,
+  documentationLocale,
+  documentationLocalePaths,
+} = Astro.props as Props;
 const { Content, headings } = await render(entry);
+if (notes.length > 0) {
+  headings.push({ depth: 2, slug: 'api-notes', text: 'Additional guides' });
+}
 const apiName = documentationSection === 'site-api'
   ? 'Site API'
   : documentationSection === 'builtin-sites'
@@ -98,5 +120,7 @@ const pageTitle = entry.data.title === apiName
   referencePath={entry.data.displayPath}
   referenceTitle={entry.data.title}
 >
+  {notes.length > 0 && <p><a href="#api-notes" data-doc-i18n>Additional guides</a></p>}
   <Content />
+  <ApiNotes {notes} />
 </DocsPageLayout>

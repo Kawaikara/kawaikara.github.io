@@ -38,6 +38,64 @@ const pluralKindLabels: Record<Locale, Record<string, string>> = {
 
 const exactTranslations: Record<Exclude<Locale, 'en'>, Record<string, string>> = {
   ko: {
+    "Kawaikara Developer Documentation": "Kawaikara 개발자 문서",
+    "Kawaikara 설계 문서": "Kawaikara 설계 문서",
+    "Documentation Languages": "문서 지원 언어",
+    "Bundle author guide": "번들 개발자 가이드",
+    "Plugin development": "Plugin 개발",
+    "External app development": "외부 앱 개발",
+    "Implemented features": "구현된 기능",
+    "Build and UI development": "빌드와 UI 개발",
+    "Source reference": "소스 레퍼런스",
+    "Source map": "소스 구성",
+    "Status vocabulary": "구현 상태 용어",
+    "Source-reference validation": "소스 레퍼런스 검증",
+    "Provider-owned WebExtension features": "Provider가 제공하는 WebExtension 기능",
+    "Plugin system overview": "Plugin 시스템 개요",
+    "Local update testing": "로컬 업데이트 테스트",
+    "Contributing": "기여 가이드",
+    "Architecture": "아키텍처",
+    "Documentation": "문서화",
+    "General": "일반",
+    "Features": "기능",
+    "Plugins": "Plugin",
+    "ExternalApps": "외부 앱",
+    "build": "빌드",
+    "APP Design": "APP 설계",
+    "Source API": "앱 소스 API",
+    "Built-in Sites": "내장 사이트",
+    "API Reference": "API 레퍼런스",
+    "Bundle Core": "Bundle 핵심 구성",
+    "Providers": "Provider",
+    "Injection": "페이지 주입",
+    "Main": "메인 프로세스",
+    "Common": "공통 모듈",
+    "Renderer": "렌더러",
+    "Preload": "사전 로드",
+    "Development": "개발 도구",
+    "Debug": "디버깅",
+    "Provider-registered drag and drop": "Provider가 등록하는 드래그 앤 드롭",
+    "Platform and Native Integration": "플랫폼과 네이티브 연동",
+    "External Apps: Discovery and Communication": "외부 앱: 검색과 통신",
+    "Provider WebExtension adapter contract": "Provider의 WebExtension 어댑터 계약",
+    "Window Ownership and Application Coordination": "창 소유권과 앱 간 조정",
+    "Documentation Snapshot and Localization": "문서 스냅샷과 번역",
+    "Source Comment Contracts": "소스 주석 작성 규약",
+    "macOS Picture in Picture presentation": "macOS의 화면 속 화면 표시",
+    "Local Nightly update testing": "로컬 Nightly 업데이트 테스트",
+    "External app developer guide": "외부 앱 개발자 가이드",
+    "ActionChainMap Rules": "ActionChainMap 규칙",
+    "Custom Calls": "사용자 정의 호출",
+    "FAQ(よくある質問)": "자주 묻는 질문",
+    "자주 묻는 질문": "자주 묻는 질문",
+    "FAQ (Frequently Asked Questions)": "자주 묻는 질문",
+    "Known Issue: Google V8 JavaScript Engine on macOS 15 Sequoia": "알려진 문제: macOS 15 Sequoia의 Google V8 JavaScript 엔진",
+    "Kawai Protocol": "Kawai 프로토콜",
+    "newbuild": "새 빌드 구성",
+    "Versioning": "버전 관리",
+    "View mode": "보기 모드",
+    "Writing API guides": "API 보충 문서 작성",
+    "Additional guides": "보충 설명과 예제",
     BundleAuthoring: '번들 개발',
     'Bundle Development': 'Bundle 개발',
     'Site API for Bundle Authors': '번들 개발자를 위한 Site API',
@@ -83,6 +141,65 @@ const exactTranslations: Record<Exclude<Locale, 'en'>, Record<string, string>> =
     'Internal declarations': '내부 선언',
   },
   ja: {
+    "Kawaikara Developer Documentation": "Kawaikara 開発者ドキュメント",
+    "Kawaikara 설계 문서": "Kawaikara 設計ドキュメント",
+    "Documentation Languages": "ドキュメントの対応言語",
+    "Bundle author guide": "Bundle 開発者ガイド",
+    "Plugin development": "Plugin 開発",
+    "External app development": "外部アプリ開発",
+    "Implemented features": "実装済みの機能",
+    "Build and UI development": "ビルドと UI 開発",
+    "Source reference": "ソースリファレンス",
+    "Source map": "ソース構成",
+    "Status vocabulary": "実装状況を表す用語",
+    "Source-reference validation": "ソースリファレンスの検証",
+    "Provider-owned WebExtension features": "Provider が提供する WebExtension 機能",
+    "Plugin system overview": "Plugin システム概要",
+    "Local update testing": "ローカル更新テスト",
+    "Contributing": "貢献ガイド",
+    "Architecture": "アーキテクチャ",
+    "Documentation": "ドキュメント",
+    "General": "一般",
+    "Features": "機能",
+    "Plugins": "Plugin",
+    "ExternalApps": "外部アプリ",
+    "build": "ビルド",
+    "APP Design": "APP 設計",
+    "Source API": "アプリソース API",
+    "Built-in Sites": "組み込みサイト",
+    "API Reference": "API リファレンス",
+    "Bundle Core": "Bundle の基本構成",
+    "Providers": "Provider",
+    "Injection": "ページへの注入",
+    "Main": "メインプロセス",
+    "Common": "共通モジュール",
+    "Renderer": "レンダラー",
+    "Preload": "プリロード",
+    "Development": "開発ツール",
+    "Debug": "デバッグ",
+    "Provider-registered drag and drop": "Provider によるドラッグ＆ドロップの登録",
+    "Platform and Native Integration": "プラットフォームとネイティブ連携",
+    "External Apps: Discovery and Communication": "外部アプリの検出と通信",
+    "Provider WebExtension adapter contract": "Provider の WebExtension アダプター契約",
+    "Window Ownership and Application Coordination": "ウィンドウの所有権とアプリの連携",
+    "Documentation Snapshot and Localization": "ドキュメントのスナップショットと翻訳",
+    "Source Comment Contracts": "ソースコメントの記述規約",
+    "macOS Picture in Picture presentation": "macOS のピクチャーインピクチャー表示",
+    "Local Nightly update testing": "ローカルでの Nightly 更新テスト",
+    "External app developer guide": "外部アプリ開発者ガイド",
+    "ActionChainMap Rules": "ActionChainMap の規則",
+    "Custom Calls": "カスタム呼び出し",
+    "FAQ(よくある質問)": "よくある質問",
+    "자주 묻는 질문": "よくある質問",
+    "FAQ (Frequently Asked Questions)": "よくある質問",
+    "Known Issue: Google V8 JavaScript Engine on macOS 15 Sequoia": "既知の問題: macOS 15 Sequoia の Google V8 JavaScript エンジン",
+    "Kawai Protocol": "Kawai プロトコル",
+    "newbuild": "新しいビルド構成",
+    "Versioning": "バージョン管理",
+    "View mode": "表示モード",
+    "Writing API guides": "API 補足ドキュメントの執筆",
+    "Additional guides": "補足説明と使用例",
+    'Provider and Page Lifecycle': 'Provider とページのライフサイクル',
     BundleAuthoring: 'Bundle 開発',
     'Bundle Development': 'Bundle 開発',
     'Site API for Bundle Authors': 'Bundle 開発者向け Site API',
@@ -95,7 +212,7 @@ const exactTranslations: Record<Exclude<Locale, 'en'>, Record<string, string>> =
     'Logging and Diagnostics': 'ログと診断',
     'Runtime and Lifecycle': 'ランタイムとライフサイクル',
     'Security Boundaries': 'セキュリティ境界',
-    'Bundle, Provider, and Plugin': 'Bundle、Provider、Plugin',
+    'Bundle, Provider, and Plugin': 'Bundle・Provider・Plugin の構成',
     'Branches and Release Channels': 'ブランチとリリースチャンネル',
     'Built-in Integrations': '組み込み連携',
     'Overlay and Preferences': 'オーバーレイと環境設定',
@@ -126,6 +243,15 @@ const exactTranslations: Record<Exclude<Locale, 'en'>, Record<string, string>> =
     'Defines the shared pause document media script constant.': 'ドキュメント内のメディアを一時停止する共有スクリプト定数を定義します。',
     'Internal declarations': '内部宣言',
   },
+};
+
+const titlePhrases = {
+  ko: new Map(Object.entries(exactTranslations.ko)
+    .filter(([key]) => key.includes(' '))
+    .map(([key, value]) => [key.toLowerCase(), value])),
+  ja: new Map(Object.entries(exactTranslations.ja)
+    .filter(([key]) => key.includes(' '))
+    .map(([key, value]) => [key.toLowerCase(), value])),
 };
 
 const technicalPhraseTranslations: Record<Exclude<Locale, 'en'>, Array<[string, string]>> = {
@@ -252,12 +378,18 @@ export function translateDocumentationKind(locale: Locale, kind: string): string
 export function translateDocumentationText(locale: Locale, value: string): string {
   const text = value.trim();
   if (!text || locale === 'en') return text;
-  const exact = exactTranslations[locale][text];
+  const exact = exactTranslations[locale][text] ?? titlePhrases[locale].get(text.toLowerCase());
   if (exact) return exact;
+  if (text.includes(' · ')) {
+    return text.split(' · ').map((part) => translateDocumentationText(locale, part)).join(' · ');
+  }
   if (kindLabels.en[text]) return translateDocumentationKind(locale, text);
   if (pluralKindLabels.en[text]) return pluralKindLabels[locale][text];
 
-  let match = text.match(/^Declarations and symbol index for the (.+) module\.$/);
+  let match = text.match(/^(Source API|Built-in Sites)( \d[\w.-]*)$/);
+  if (match) return `${translateDocumentationText(locale, match[1])}${match[2]}`;
+
+  match = text.match(/^Declarations and symbol index for the (.+) module\.$/);
   if (match) {
     return locale === 'ko'
       ? `${match[1]} 모듈의 선언과 심볼 인덱스입니다.`

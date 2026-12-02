@@ -1,0 +1,25 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+
+interface Props {
+  notes: CollectionEntry<'apiNotes'>[];
+}
+
+const { notes } = Astro.props;
+const translations = await Promise.all(notes.map(async (entry) => ({
+  entry,
+  ...await render(entry),
+})));
+---
+
+{translations.length > 0 && <section id="api-notes" data-localized-content>
+  <h2 data-doc-i18n>Additional guides</h2>
+  <p data-content-fallback hidden data-i18n="docs.notes.fallback"></p>
+  {translations.map(({ entry, Content }) => (
+    <article data-content-locale={entry.data.locale} lang={entry.data.locale} hidden={entry.data.locale !== 'en'}>
+      <h3>{entry.data.title}</h3>
+      <Content />
+    </article>
+  ))}
+  <p><a href="/docs/contributing/" data-doc-i18n>Writing API guides</a></p>
+</section>}

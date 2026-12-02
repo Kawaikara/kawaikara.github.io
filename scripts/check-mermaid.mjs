@@ -13,6 +13,7 @@ async function collect(directory) {
 }
 
 await collect(root);
+await collect(path.resolve('src/content/api-notes'));
 let diagramCount = 0;
 
 for (const file of markdownFiles) {

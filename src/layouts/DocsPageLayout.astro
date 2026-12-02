@@ -138,25 +138,10 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
             <li><a href="/docs/" aria-current={isActive('/docs/') ? 'page' : undefined} data-i18n="docs.layout.home" data-astro-reload>문서 홈</a></li>
             <li><a href="/docs/install/" aria-current={isActive('/docs/install/') ? 'page' : undefined} data-i18n="docs.layout.install" data-astro-reload>설치</a></li>
             <li><a href="/docs/yt-downloader/" aria-current={isActive('/docs/yt-downloader/') ? 'page' : undefined} data-i18n="docs.layout.download" data-astro-reload>다운로드</a></li>
+            <li><a href="/docs/contributing/" data-doc-i18n>Writing API guides</a></li>
             <li><a href="/docs/extension/" aria-current={isActive('/docs/extension/') ? 'page' : undefined} data-i18n="docs.layout.extensions" data-astro-reload>유용한 확장</a></li>
           </ul>
         </section>
-
-        {bundleNavigation.length > 0 && <section data-bundle-navigation>
-          <h2 data-i18n="docs.layout.bundle">Bundle 개발</h2>
-          {bundleNavigation.map((group) => (
-            <div class="navigation-group">
-              <p data-i18n={group.title === 'BundleAuthoring' ? 'docs.layout.bundleGuide' : 'docs.layout.bundleReference'}>
-                {group.title === 'BundleAuthoring' ? '시작 가이드' : '상세 계약'}
-              </p>
-              <ul>
-                {group.items.map((item) => (
-                  <li><a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined} data-doc-i18n>{item.title}</a></li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </section>}
 
         <section data-app-navigation>
           <h2>APP</h2>
@@ -175,8 +160,24 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
           )}
         </section>
 
+        {bundleNavigation.length > 0 && <section data-bundle-navigation>
+          <h2 data-i18n="docs.layout.bundle">Bundle 개발</h2>
+          {bundleNavigation.map((group) => (
+            <div class="navigation-group">
+              <p data-i18n={group.title === 'BundleAuthoring' ? 'docs.layout.bundleGuide' : 'docs.layout.bundleReference'}>
+                {group.title === 'BundleAuthoring' ? '시작 가이드' : '상세 계약'}
+              </p>
+              <ul>
+                {group.items.map((item) => (
+                  <li><a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined} data-doc-i18n>{item.title}</a></li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </section>}
+
         <section>
-          <h2>Source API</h2>
+          <h2 data-doc-i18n>Source API</h2>
           {groupsFor('app-api').length > 0 ? groupsFor('app-api').map((group) => (
             <div class="navigation-group">
               {group.title !== 'Source API' && <p data-doc-i18n>{group.title}</p>}
@@ -196,7 +197,7 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
         </section>
 
         <section>
-          <h2>Built-in Sites</h2>
+          <h2 data-doc-i18n>Built-in Sites</h2>
           {builtinBundle && <p class="section-version" title={builtinBundle.id}>v{builtinBundle.version}</p>}
           {groupsFor('builtin-sites').length > 0 ? groupsFor('builtin-sites').map((group) => (
             <div class="navigation-group">
@@ -231,7 +232,7 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
           )) : (
             <ul>
               <li>{sectionRoots.siteApi
-                ? <a href={sectionRoots.siteApi} aria-current={sectionIsActive(sectionRoots.siteApi) ? 'page' : undefined}>API Reference</a>
+                ? <a href={sectionRoots.siteApi} aria-current={sectionIsActive(sectionRoots.siteApi) ? 'page' : undefined} data-doc-i18n>API Reference</a>
                 : <span data-i18n="docs.layout.unavailable">이 버전에는 없음</span>}</li>
             </ul>
           )}
@@ -253,7 +254,7 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
             </div>
             <h1 data-doc-i18n>{referenceTitle}</h1>
             {referenceDescription && <p data-i18n={referenceDescriptionKey} data-doc-i18n>{referenceDescription}</p>}
-            {referencePath && <div class="reference-path" aria-label="소스 경로">{referencePath}</div>}
+            {referencePath && <div class="reference-path" aria-label="소스 경로" data-i18n-aria="docs.api.sourcePath">{referencePath}</div>}
           </header>
         )}
         <slot />
@@ -273,6 +274,7 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
   </PersistentDocsShell>
 
   <LocaleRuntime
+    {title}
     {titleKey}
     {descriptionKey}
     {documentationLocale}
@@ -280,6 +282,7 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
     {documentationSection}
   />
   <script>
+    import { normalizeLocale, translate } from '../i18n/messages';
     type DocsRuntimeWindow = Window & {
       __kawaikaraMermaidRuntime?: boolean;
       __kawaikaraMermaidPromise?: Promise<typeof import('mermaid')['default']>;
@@ -313,7 +316,7 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
         return mermaid;
       });
       const mermaid = await docsWindow.__kawaikaraMermaidPromise;
-      const diagrams = diagramBlocks.map((code) => {
+      const diagrams = diagramBlocks.filter((code) => !code.closest('[hidden]')).map((code) => {
         const highlightedLines = [...code.querySelectorAll<HTMLElement>('.line')];
         const source = highlightedLines.length > 0
           ? highlightedLines.map((line) => line.textContent ?? '').join('\n')
@@ -321,7 +324,8 @@ function groupsFor(section: DocumentationSection): DocumentationNavigationGroup[
         const diagram = document.createElement('div');
         diagram.className = 'mermaid kc-mermaid';
         diagram.setAttribute('role', 'img');
-        diagram.setAttribute('aria-label', '문서 흐름도');
+        const locale = normalizeLocale(document.documentElement.lang) ?? 'en';
+        diagram.setAttribute('aria-label', translate(locale, 'docs.diagram.label'));
         diagram.tabIndex = 0;
         diagram.textContent = source;
         code.parentElement?.replaceWith(diagram);
