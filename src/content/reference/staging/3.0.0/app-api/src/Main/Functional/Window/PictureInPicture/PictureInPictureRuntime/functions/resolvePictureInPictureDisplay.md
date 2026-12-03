@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves the picture in picture display."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/resolvePictureInPictureDisplay.md"
 symbolKind: "Function"
 ---
 > **resolvePictureInPictureDisplay**(`viewerBounds`, `preference`): `Display`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:120](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L120)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:120](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L120)
 
 Resolves the picture in picture display.
 

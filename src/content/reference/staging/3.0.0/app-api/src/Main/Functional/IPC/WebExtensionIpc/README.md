@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/IPC/WebExtensionIpc module."
 displayPath: "Main/Functional/IPC/WebExtensionIpc"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/WebExtensionIpc/README.md"
 symbolKind: "Module"
 ---

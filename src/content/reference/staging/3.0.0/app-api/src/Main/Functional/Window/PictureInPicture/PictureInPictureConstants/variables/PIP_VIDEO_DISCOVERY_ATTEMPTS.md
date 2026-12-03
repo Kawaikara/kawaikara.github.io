@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the shared PiP video discovery attempts constant."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureConstants"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_VIDEO_DISCOVERY_ATTEMPTS.md"
 symbolKind: "Variable"
 ---
 > `const` **PIP\_VIDEO\_DISCOVERY\_ATTEMPTS**: `2` = `2`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts#L6)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:6](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts#L6)
 
 Defines the shared PiP video discovery attempts constant.

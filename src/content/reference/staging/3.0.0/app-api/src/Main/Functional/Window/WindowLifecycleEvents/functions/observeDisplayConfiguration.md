@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Observes display topology only while the owning window policy is active."
 displayPath: "Main/Functional/Window/WindowLifecycleEvents"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/WindowLifecycleEvents/functions/observeDisplayConfiguration.md"
 symbolKind: "Function"
 ---
 > **observeDisplayConfiguration**(`changed`): () => `void`
 
-Defined in: [src/Main/Functional/Window/WindowLifecycleEvents.ts:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowLifecycleEvents.ts#L5)
+Defined in: [src/Main/Functional/Window/WindowLifecycleEvents.ts:5](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowLifecycleEvents.ts#L5)
 
 Observes display topology only while the owning window policy is active.
 

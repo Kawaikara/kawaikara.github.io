@@ -7,13 +7,13 @@ category: "Built-in Sites · Functional"
 description: "Defines the plugin view panel content type."
 displayPath: "Functional/PluginMetadata/InternalDeclarations"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Functional/PluginMetadata/InternalDeclarations/type-aliases/PluginViewPanelContent.md"
 symbolKind: "Type Alias"
 ---
 > **PluginViewPanelContent** = \{ `kind`: `"internal"`; `viewId`: `string`; \} \| \{ `html`: `string`; `kind`: `"html"`; \}
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L24)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:24](https://github.com/fabyday/kawaikara/blob/549a353/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L24)
 
 Defines the plugin view panel content type.
 

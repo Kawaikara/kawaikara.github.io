@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Whether this platform supports choosing a persistent app data root."
 displayPath: "Main/Platform/Windows/Storage"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Windows/Storage/functions/supportsCustomDataLocation.md"
 symbolKind: "Function"
 ---
 > **supportsCustomDataLocation**(): `boolean`
 
-Defined in: [src/Main/Platform/Windows/Storage.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/Storage.ts#L10)
+Defined in: [src/Main/Platform/Windows/Storage.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Windows/Storage.ts#L10)
 
 Whether this platform supports choosing a persistent app data root.
 

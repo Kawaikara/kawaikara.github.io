@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Lists only current manifest-declared app consumers, without activating Providers."
 displayPath: "Main/Functional/Bundle/Provider/ProviderCatalog"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listProviderExternalApps.md"
 symbolKind: "Function"
 ---
 > **listProviderExternalApps**(`providers`): `object`[]
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:341](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L341)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:341](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L341)
 
 Lists only current manifest-declared app consumers, without activating Providers.
 

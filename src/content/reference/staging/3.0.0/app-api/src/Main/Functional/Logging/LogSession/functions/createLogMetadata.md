@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the trusted metadata written before the first log entry."
 displayPath: "Main/Functional/Logging/LogSession"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogSession/functions/createLogMetadata.md"
 symbolKind: "Function"
 ---
 > **createLogMetadata**(`sessionId`, `deviceId`): [`ApplicationLogMetadata`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogMetadata/)
 
-Defined in: [src/Main/Functional/Logging/LogSession.ts:70](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogSession.ts#L70)
+Defined in: [src/Main/Functional/Logging/LogSession.ts:70](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogSession.ts#L70)
 
 Creates the trusted metadata written before the first log entry.
 

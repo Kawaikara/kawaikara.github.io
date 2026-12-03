@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the compare video directory entries operation."
 displayPath: "Main/Functional/Video/VideoLibrary"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Video/VideoLibrary/functions/compareVideoDirectoryEntries.md"
 symbolKind: "Function"
 ---
 > **compareVideoDirectoryEntries**(`left`, `right`): `number`
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:145](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoLibrary.ts#L145)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:145](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoLibrary.ts#L145)
 
 Performs the compare video directory entries operation.
 

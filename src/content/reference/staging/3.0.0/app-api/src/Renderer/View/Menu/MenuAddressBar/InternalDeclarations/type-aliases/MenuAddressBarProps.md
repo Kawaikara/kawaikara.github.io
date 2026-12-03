@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Inputs for the MenuAddressBar section."
 displayPath: "Renderer/View/Menu/MenuAddressBar/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/MenuAddressBar/InternalDeclarations/type-aliases/MenuAddressBarProps.md"
 symbolKind: "Type Alias"
 ---
 > **MenuAddressBarProps** = `Pick`\<`ReturnType`\<*typeof* [`useMenuState`](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useMenuState/functions/useMenuState/)\>, `"addressError"` \| `"addressFailureKey"` \| `"navigationLoading"` \| `"navigationState"` \| `"activeAddressSuggestion"` \| `"addressLoading"` \| `"addressInputRef"` \| `"addressFocused"` \| `"address"` \| `"setAddress"` \| `"setAddressError"` \| `"setAddressCopied"` \| `"setAddressSuggestionsDismissed"` \| `"setActiveAddressSuggestion"` \| `"setAddressFocused"` \| `"addressCopied"`\> & `Pick`\<`ReturnType`\<*typeof* [`useAddressNavigation`](/api/staging/3.0.0/app/Renderer/View/Menu/Hooks/useAddressNavigation/functions/useAddressNavigation/)\>, `"openAddress"` \| `"navigateAddressHistory"` \| `"openAddressValue"` \| `"copyAddress"` \| `"chooseAddressSuggestion"`\> & `object`
 
-Defined in: [src/Renderer/View/Menu/MenuAddressBar.tsx:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/MenuAddressBar.tsx#L13)
+Defined in: [src/Renderer/View/Menu/MenuAddressBar.tsx:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/MenuAddressBar.tsx#L13)
 
 Inputs for the MenuAddressBar section.
 

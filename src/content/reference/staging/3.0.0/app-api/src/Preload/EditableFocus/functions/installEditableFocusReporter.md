@@ -7,13 +7,13 @@ category: "Source API · Preload"
 description: "Reports editing independently from optional remote-page Tab ownership."
 displayPath: "Preload/EditableFocus"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Preload/EditableFocus/functions/installEditableFocusReporter.md"
 symbolKind: "Function"
 ---
 > **installEditableFocusReporter**(`preservePageTabNavigation?`): `void`
 
-Defined in: [src/Preload/EditableFocus.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Preload/EditableFocus.ts#L10)
+Defined in: [src/Preload/EditableFocus.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Preload/EditableFocus.ts#L10)
 
 Reports editing independently from optional remote-page Tab ownership.
 

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/DistributionInstaller module."
 displayPath: "Main/Platform/DistributionInstaller"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/DistributionInstaller/README.md"
 symbolKind: "Module"
 ---

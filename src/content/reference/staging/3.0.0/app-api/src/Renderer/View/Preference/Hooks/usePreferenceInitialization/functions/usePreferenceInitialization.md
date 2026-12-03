@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates preference initialization behavior for this View."
 displayPath: "Renderer/View/Preference/Hooks/usePreferenceInitialization"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Hooks/usePreferenceInitialization/functions/usePreferenceInitialization.md"
 symbolKind: "Function"
 ---
 > **usePreferenceInitialization**(`__namedParameters`): `void`
 
-Defined in: [src/Renderer/View/Preference/Hooks/usePreferenceInitialization.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Hooks/usePreferenceInitialization.ts#L25)
+Defined in: [src/Renderer/View/Preference/Hooks/usePreferenceInitialization.ts:25](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Hooks/usePreferenceInitialization.ts#L25)
 
 Coordinates preference initialization behavior for this View.
 

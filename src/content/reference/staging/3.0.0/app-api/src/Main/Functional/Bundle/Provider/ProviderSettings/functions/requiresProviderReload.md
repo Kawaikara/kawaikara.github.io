@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Compare effective values so writing an unchanged default never reloads a page."
 displayPath: "Main/Functional/Bundle/Provider/ProviderSettings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderSettings/functions/requiresProviderReload.md"
 symbolKind: "Function"
 ---
 > **requiresProviderReload**(`metadata`, `previous`, `next`): `boolean`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSettings.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSettings.ts#L4)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSettings.ts:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSettings.ts#L4)
 
 Compare effective values so writing an unchanged default never reloads a page.
 

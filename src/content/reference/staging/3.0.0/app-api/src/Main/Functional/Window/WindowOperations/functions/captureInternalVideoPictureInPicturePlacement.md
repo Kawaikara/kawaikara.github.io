@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the capture internal video picture in picture placement operation."
 displayPath: "Main/Functional/Window/WindowOperations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/WindowOperations/functions/captureInternalVideoPictureInPicturePlacement.md"
 symbolKind: "Function"
 ---
 > **captureInternalVideoPictureInPicturePlacement**(`viewer`): [`PictureInPictureLastPlacement`](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureLastPlacement/) \| `undefined`
 
-Defined in: [src/Main/Functional/Window/WindowOperations.ts:384](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowOperations.ts#L384)
+Defined in: [src/Main/Functional/Window/WindowOperations.ts:384](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowOperations.ts#L384)
 
 Performs the capture internal video picture in picture placement operation.
 

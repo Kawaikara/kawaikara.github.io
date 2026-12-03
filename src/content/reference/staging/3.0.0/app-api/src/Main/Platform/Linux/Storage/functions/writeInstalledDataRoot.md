@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reject persistence without creating or moving profile data."
 displayPath: "Main/Platform/Linux/Storage"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Storage/functions/writeInstalledDataRoot.md"
 symbolKind: "Function"
 ---
 > **writeInstalledDataRoot**(`appData`, `appId`, `selected`, `activeRoot`, `executablePath`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L23)
+Defined in: [src/Main/Platform/StorageDefaults.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/StorageDefaults.ts#L23)
 
 Reject persistence without creating or moving profile data.
 

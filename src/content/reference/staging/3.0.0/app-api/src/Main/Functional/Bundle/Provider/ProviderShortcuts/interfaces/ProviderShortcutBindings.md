@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Bindings grouped so composition can preserve action precedence over Provider selection."
 displayPath: "Main/Functional/Bundle/Provider/ProviderShortcuts"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderShortcuts/interfaces/ProviderShortcutBindings.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts#L5)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:5](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts#L5)
 
 Bindings grouped so composition can preserve action precedence over Provider selection.
 
@@ -23,7 +23,7 @@ Bindings grouped so composition can preserve action precedence over Provider sel
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Shortcut/ShortcutBinding/interfaces/ShortcutBinding/"><code>readonly ShortcutBinding[]</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts#L7)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts#L7)
 
 Actions declared by the active Provider.
 
@@ -33,6 +33,6 @@ Actions declared by the active Provider.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Shortcut/ShortcutBinding/interfaces/ShortcutBinding/"><code>readonly ShortcutBinding[]</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts#L9)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts:9](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderShortcuts.ts#L9)
 
 Selection shortcuts for all registered Providers.

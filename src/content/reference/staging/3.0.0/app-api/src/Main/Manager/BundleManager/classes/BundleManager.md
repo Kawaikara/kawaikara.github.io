@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Coordinates bundle behavior."
 displayPath: "Main/Manager/BundleManager"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/BundleManager/classes/BundleManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/BundleManager.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L48)
+Defined in: [src/Main/Manager/BundleManager.ts:48](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L48)
 
 Coordinates bundle behavior.
 
@@ -21,7 +21,7 @@ Coordinates bundle behavior.
 
 > **new BundleManager**(`providerManager`, `bundleDirectoryPath`): `BundleManager`
 
-Defined in: [src/Main/Manager/BundleManager.ts:70](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L70)
+Defined in: [src/Main/Manager/BundleManager.ts:70](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L70)
 
 Creates an instance of BundleManager.
 
@@ -51,7 +51,7 @@ The bundle directory path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;string&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L56)
+Defined in: [src/Main/Manager/BundleManager.ts:56](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L56)
 
 The activated bundle IDs value.
 
@@ -61,7 +61,7 @@ The activated bundle IDs value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/ProviderManager/InternalDeclarations/interfaces/BundleDefinition/"><code>Map&lt;string, BundleDefinition&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L54)
+Defined in: [src/Main/Manager/BundleManager.ts:54](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L54)
 
 The bundled definitions value.
 
@@ -73,7 +73,7 @@ The bundled definitions value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:74](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L74)
+Defined in: [src/Main/Manager/BundleManager.ts:74](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L74)
 
 The bundle directory path value.
 
@@ -85,7 +85,7 @@ The bundle directory path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:67](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L67)
+Defined in: [src/Main/Manager/BundleManager.ts:67](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L67)
 
 The development operation chain value.
 
@@ -97,7 +97,7 @@ The development operation chain value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code>Map&lt;string, string&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L65)
+Defined in: [src/Main/Manager/BundleManager.ts:65](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L65)
 
 The development owners value.
 
@@ -109,7 +109,7 @@ The development owners value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code>Map&lt;string, string&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:63](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L63)
+Defined in: [src/Main/Manager/BundleManager.ts:63](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L63)
 
 The development roots value.
 
@@ -121,7 +121,7 @@ The development roots value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/API/BundleHost/classes/BundleHost/"><code>BundleHost</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L50)
+Defined in: [src/Main/Manager/BundleManager.ts:50](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L50)
 
 The host value.
 
@@ -133,7 +133,7 @@ The host value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/ProviderManager/classes/ProviderManager/"><code>ProviderManager</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:72](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L72)
+Defined in: [src/Main/Manager/BundleManager.ts:72](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L72)
 
 Coordinates registered Providers and their Bundle ownership.
 
@@ -145,7 +145,7 @@ Coordinates registered Providers and their Bundle ownership.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/"><code>Map&lt;string, BundleInfo&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L52)
+Defined in: [src/Main/Manager/BundleManager.ts:52](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L52)
 
 The records value.
 
@@ -157,7 +157,7 @@ The records value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/BundleManager/InternalDeclarations/type-aliases/BundleUpdateDefinition/"><code>Map&lt;string, BundleUpdateDefinition&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/BundleManager.ts:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L58)
+Defined in: [src/Main/Manager/BundleManager.ts:58](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L58)
 
 The update definitions value.
 
@@ -167,7 +167,7 @@ The update definitions value.
 
 > **activateDevelopmentBundle**(`rootPath`, `ownerId`, `expectedBundleId?`): `Promise`\<[`BundleInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/)\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:137](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L137)
+Defined in: [src/Main/Manager/BundleManager.ts:137](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L137)
 
 Validates and activates one immutable local development revision.
 
@@ -195,7 +195,7 @@ Validates and activates one immutable local development revision.
 
 > `private` **activateDevelopmentBundleRevision**(`rootPath`, `ownerId`, `expectedBundleId?`): `Promise`\<[`BundleInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/)\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:152](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L152)
+Defined in: [src/Main/Manager/BundleManager.ts:152](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L152)
 
 Performs the activate development bundle revision operation.
 
@@ -223,7 +223,7 @@ Performs the activate development bundle revision operation.
 
 > **detachDevelopmentBundle**(`id`, `restoreFallback?`, `ownerId?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:208](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L208)
+Defined in: [src/Main/Manager/BundleManager.ts:208](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L208)
 
 Detaches the development bundle.
 
@@ -251,7 +251,7 @@ Detaches the development bundle.
 
 > `private` **detachDevelopmentBundleRevision**(`id`, `restoreFallback`, `ownerId?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:219](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L219)
+Defined in: [src/Main/Manager/BundleManager.ts:219](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L219)
 
 Detaches the development bundle revision.
 
@@ -279,7 +279,7 @@ Detaches the development bundle revision.
 
 > `private` **enqueueDevelopmentOperation**\<`T`\>(`operation`): `Promise`\<`T`\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:245](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L245)
+Defined in: [src/Main/Manager/BundleManager.ts:245](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L245)
 
 Performs the enqueue development operation operation.
 
@@ -305,7 +305,7 @@ Performs the enqueue development operation operation.
 
 > **installBundled**(`bundle`): `void`
 
-Defined in: [src/Main/Manager/BundleManager.ts:80](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L80)
+Defined in: [src/Main/Manager/BundleManager.ts:80](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L80)
 
 Installs the bundled.
 
@@ -325,7 +325,7 @@ Installs the bundled.
 
 > **installFromDialog**(`locale`): `Promise`\<[`BundleInstallResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleInstallResult/)\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:260](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L260)
+Defined in: [src/Main/Manager/BundleManager.ts:260](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L260)
 
 Installs the from dialog.
 
@@ -345,7 +345,7 @@ Installs the from dialog.
 
 > **list**(): [`BundleInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/)[]
 
-Defined in: [src/Main/Manager/BundleManager.ts:123](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L123)
+Defined in: [src/Main/Manager/BundleManager.ts:123](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L123)
 
 Lists the operation.
 
@@ -359,7 +359,7 @@ Lists the operation.
 
 > **loadInstalled**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:95](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L95)
+Defined in: [src/Main/Manager/BundleManager.ts:95](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L95)
 
 Loads the installed.
 
@@ -373,7 +373,7 @@ Loads the installed.
 
 > `private` **loadInstalledDirectory**(`rootPath`, `directoryName`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:528](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L528)
+Defined in: [src/Main/Manager/BundleManager.ts:528](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L528)
 
 Loads the installed directory.
 
@@ -397,7 +397,7 @@ Loads the installed directory.
 
 > **remove**(`id`, `locale`): `Promise`\<[`BundleRemoveResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleRemoveResult/)\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:473](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L473)
+Defined in: [src/Main/Manager/BundleManager.ts:473](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L473)
 
 Removes the operation.
 
@@ -421,7 +421,7 @@ Removes the operation.
 
 > `private` **requireBundle**(`id`): [`BundleInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/)
 
-Defined in: [src/Main/Manager/BundleManager.ts:512](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L512)
+Defined in: [src/Main/Manager/BundleManager.ts:512](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L512)
 
 Performs the require bundle operation.
 
@@ -441,7 +441,7 @@ Performs the require bundle operation.
 
 > `private` **requireUserBundle**(`id`): [`BundleInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/)
 
-Defined in: [src/Main/Manager/BundleManager.ts:503](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L503)
+Defined in: [src/Main/Manager/BundleManager.ts:503](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L503)
 
 Performs the require user bundle operation.
 
@@ -461,7 +461,7 @@ Performs the require user bundle operation.
 
 > `private` **setUpdateDefinition**(`id`, `definition`): `void`
 
-Defined in: [src/Main/Manager/BundleManager.ts:519](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L519)
+Defined in: [src/Main/Manager/BundleManager.ts:519](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L519)
 
 Sets the update definition.
 
@@ -485,7 +485,7 @@ Sets the update definition.
 
 > **update**(`id`, `locale`): `Promise`\<[`BundleUpdateResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/BundleUpdateResult/)\>
 
-Defined in: [src/Main/Manager/BundleManager.ts:370](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleManager.ts#L370)
+Defined in: [src/Main/Manager/BundleManager.ts:370](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleManager.ts#L370)
 
 Updates the operation.
 

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates log viewer keyboard behavior for this View."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogViewerKeyboard"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard/functions/useLogViewerKeyboard.md"
 symbolKind: "Function"
 ---
 > **useLogViewerKeyboard**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard.ts#L29)
+Defined in: [src/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard.ts:29](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/Hooks/useLogViewerKeyboard.ts#L29)
 
 Coordinates log viewer keyboard behavior for this View.
 

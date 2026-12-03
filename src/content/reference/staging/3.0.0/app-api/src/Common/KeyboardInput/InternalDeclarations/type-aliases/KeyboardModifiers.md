@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Modifier flags shared by DOM and React keyboard events."
 displayPath: "Common/KeyboardInput/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/KeyboardInput/InternalDeclarations/type-aliases/KeyboardModifiers.md"
 symbolKind: "Type Alias"
 ---
 > **KeyboardModifiers** = `Pick`\<`KeyboardEvent`, `"ctrlKey"` \| `"metaKey"` \| `"altKey"` \| `"shiftKey"`\>
 
-Defined in: [src/Common/KeyboardInput.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/KeyboardInput.ts#L2)
+Defined in: [src/Common/KeyboardInput.ts:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/KeyboardInput.ts#L2)
 
 Modifier flags shared by DOM and React keyboard events.

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Owns a loopback-only, authenticated transport without interpreting app actions."
 displayPath: "Main/Functional/ExternalApps/ExternalAppCallbackServer"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppCallbackServer/classes/ExternalAppCallbackServer.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:68](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L68)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:68](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L68)
 
 Owns a loopback-only, authenticated transport without interpreting app actions.
 
@@ -21,7 +21,7 @@ Owns a loopback-only, authenticated transport without interpreting app actions.
 
 > **new ExternalAppCallbackServer**(`logger`): `ExternalAppCallbackServer`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:75](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L75)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:75](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L75)
 
 Creates a callback server bound to one scoped application logger.
 
@@ -45,7 +45,7 @@ Scoped logger receiving callback lifecycle entries.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/interfaces/ExternalAppCallbackLogger/"><code>ExternalAppCallbackLogger</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:77](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L77)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:77](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L77)
 
 Scoped logger receiving callback lifecycle entries.
 
@@ -55,7 +55,7 @@ Scoped logger receiving callback lifecycle entries.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppCallbackServer/InternalDeclarations/interfaces/PendingCallbackRequest/"><code>Map&lt;string, PendingCallbackRequest&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:70](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L70)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:70](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L70)
 
 Pending requests keyed by their opaque identities.
 
@@ -67,7 +67,7 @@ Pending requests keyed by their opaque identities.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;number&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:72](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L72)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:72](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L72)
 
 Shared lazy-start operation and resolved listening port.
 
@@ -77,7 +77,7 @@ Shared lazy-start operation and resolved listening port.
 
 > **cancel**(`requestId`): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:123](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L123)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:123](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L123)
 
 Stops tracking one pending request.
 
@@ -97,7 +97,7 @@ Stops tracking one pending request.
 
 > **createRequest**(`options?`): `Promise`\<[`ExternalAppCallback`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ExternalAppCallback/)\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:85](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L85)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:85](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L85)
 
 Creates an authenticated request descriptor after the server is listening.
 
@@ -125,7 +125,7 @@ Listener startup errors; no request is retained until startup succeeds.
 
 > `private` **ensureStarted**(): `Promise`\<`number`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:132](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L132)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:132](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L132)
 
 Lazily starts the callback listener and returns its ephemeral port.
 
@@ -139,7 +139,7 @@ Lazily starts the callback listener and returns its ephemeral port.
 
 > `private` **handleRequest**(`request`, `response`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:167](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L167)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts:167](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppCallbackServer.ts#L167)
 
 Validates and records one callback request without exposing app state.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Lists one log repository or external group with the active session first."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/listLogFiles.md"
 symbolKind: "Function"
 ---
 > **listLogFiles**(`state`, `repository`, `groupId?`): `Promise`\<[`ApplicationLogFileSummary`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileSummary/)[]\>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:124](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L124)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:124](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogRepository.ts#L124)
 
 Lists one log repository or external group with the active session first.
 

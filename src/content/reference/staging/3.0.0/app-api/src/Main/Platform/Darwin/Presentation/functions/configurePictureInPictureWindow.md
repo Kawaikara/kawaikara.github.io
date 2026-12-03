@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Configure the native window level and fullscreen workspace membership."
 displayPath: "Main/Platform/Darwin/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/Presentation/functions/configurePictureInPictureWindow.md"
 symbolKind: "Function"
 ---
 > **configurePictureInPictureWindow**(`window`, `auxiliary?`): `void`
 
-Defined in: [src/Main/Platform/Darwin/Presentation.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/Presentation.ts#L41)
+Defined in: [src/Main/Platform/Darwin/Presentation.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/Presentation.ts#L41)
 
 Configure the native window level and fullscreen workspace membership.
 

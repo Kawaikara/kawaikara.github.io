@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the menu order editor operation."
 displayPath: "Renderer/View/Preference/MenuOrder/MenuOrderEditor"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/MenuOrder/MenuOrderEditor/functions/MenuOrderEditor.md"
 symbolKind: "Function"
 ---
 > **MenuOrderEditor**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/MenuOrder/MenuOrderEditor.tsx:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/MenuOrder/MenuOrderEditor.tsx#L33)
+Defined in: [src/Renderer/View/Preference/MenuOrder/MenuOrderEditor.tsx:33](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/MenuOrder/MenuOrderEditor.tsx#L33)
 
 Performs the menu order editor operation.
 

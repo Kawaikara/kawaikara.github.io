@@ -7,11 +7,11 @@ category: "Site API · WebExtension"
 description: "Provider가 소유하는 메뉴 항목의 표시·실행 정보입니다."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/WebExtension/interfaces/WebExtensionItem.md"
 symbolKind: "Interface"
 ---
-정의 위치: [packages/site-api/src/WebExtension.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L41)
+정의 위치: [packages/site-api/src/WebExtension.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L41)
 
 Provider가 소유하는 메뉴 항목의 표시·실행 정보입니다.
 
@@ -31,7 +31,7 @@ Provider가 소유하는 메뉴 항목의 표시·실행 정보입니다.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-정의 위치: [packages/site-api/src/WebExtension.ts:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L45)
+정의 위치: [packages/site-api/src/WebExtension.ts:45](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L45)
 
 선택 시 Kawaikara로 돌려보낼 Provider 내부 action 식별자입니다.
 
@@ -41,7 +41,7 @@ Provider가 소유하는 메뉴 항목의 표시·실행 정보입니다.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-정의 위치: [packages/site-api/src/WebExtension.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L43)
+정의 위치: [packages/site-api/src/WebExtension.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L43)
 
 한 메뉴 안에서 항목을 구분하는 안정적인 식별자입니다.
 
@@ -53,7 +53,7 @@ Provider가 소유하는 메뉴 항목의 표시·실행 정보입니다.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-정의 위치: [packages/site-api/src/WebExtension.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L19)
+정의 위치: [packages/site-api/src/WebExtension.ts:19](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L19)
 
 대체 표시 문구 또는 앱이 카탈로그를 공개하기 전에 해석하는 locale 참조입니다.
 
@@ -69,7 +69,7 @@ Provider가 소유하는 메뉴 항목의 표시·실행 정보입니다.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-정의 위치: [packages/site-api/src/WebExtension.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L21)
+정의 위치: [packages/site-api/src/WebExtension.ts:21](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L21)
 
 선택적인 언어별 문구입니다. 내장 Provider는 locale.json에 보관합니다.
 
@@ -85,6 +85,6 @@ Provider가 소유하는 메뉴 항목의 표시·실행 정보입니다.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-정의 위치: [packages/site-api/src/WebExtension.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L47)
+정의 위치: [packages/site-api/src/WebExtension.ts:47](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L47)
 
 이 항목의 표시 여부를 결정하는 선택적 boolean 설정 key입니다.

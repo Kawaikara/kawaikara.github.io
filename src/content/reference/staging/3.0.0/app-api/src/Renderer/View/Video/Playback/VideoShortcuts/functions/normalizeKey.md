@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Normalizes the key."
 displayPath: "Renderer/View/Video/Playback/VideoShortcuts"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/VideoShortcuts/functions/normalizeKey.md"
 symbolKind: "Function"
 ---
 > **normalizeKey**(`key`): `string`
 
-Defined in: [src/Renderer/View/Video/Playback/VideoShortcuts.ts:143](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/VideoShortcuts.ts#L143)
+Defined in: [src/Renderer/View/Video/Playback/VideoShortcuts.ts:143](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/VideoShortcuts.ts#L143)
 
 Normalizes the key.
 

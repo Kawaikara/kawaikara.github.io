@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Defers deletion until the next process starts, before Chromium, logging, or PreferenceManager opens files beneath the data roots."
 displayPath: "Main/Functional/App/UserDataPaths"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/App/UserDataPaths/functions/requestUserDataReset.md"
 symbolKind: "Function"
 ---
 > **requestUserDataReset**(`mode`): `void`
 
-Defined in: [src/Main/Functional/App/UserDataPaths.ts:173](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/UserDataPaths.ts#L173)
+Defined in: [src/Main/Functional/App/UserDataPaths.ts:173](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/App/UserDataPaths.ts#L173)
 
 Defers deletion until the next process starts, before Chromium, logging, or
 PreferenceManager opens files beneath the data roots.

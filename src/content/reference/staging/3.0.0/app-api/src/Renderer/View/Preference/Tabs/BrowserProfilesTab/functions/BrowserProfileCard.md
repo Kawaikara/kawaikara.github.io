@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the browser profile card operation."
 displayPath: "Renderer/View/Preference/Tabs/BrowserProfilesTab"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Tabs/BrowserProfilesTab/functions/BrowserProfileCard.md"
 symbolKind: "Function"
 ---
 > **BrowserProfileCard**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx:369](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx#L369)
+Defined in: [src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx:369](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/BrowserProfilesTab.tsx#L369)
 
 Performs the browser profile card operation.
 

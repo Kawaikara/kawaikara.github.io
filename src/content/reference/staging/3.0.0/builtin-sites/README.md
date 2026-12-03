@@ -7,7 +7,7 @@ category: "Built-in Sites"
 description: "Reference for bundled Site Providers, page injections, and bundle entry points shipped with Kawaikara."
 displayPath: ""
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "README.md"
 symbolKind: "Overview"
 ---

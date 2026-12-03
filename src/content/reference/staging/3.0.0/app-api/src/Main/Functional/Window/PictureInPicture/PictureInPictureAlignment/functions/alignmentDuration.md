@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Long trips settle sooner; nearby corrections settle more gently."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureAlignment"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment/functions/alignmentDuration.md"
 symbolKind: "Function"
 ---
 > **alignmentDuration**(`distance`, `workArea`): `number`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts#L39)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts:39](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureAlignment.ts#L39)
 
 Long trips settle sooner; nearby corrections settle more gently.
 

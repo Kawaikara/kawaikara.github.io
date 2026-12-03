@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Supplies native transport to a Bundle-owned protocol adapter."
 displayPath: "Main/Functional/ExternalApps/ProviderAppAdapter"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ProviderAppAdapter/functions/createProviderAppAdapter.md"
 symbolKind: "Function"
 ---
 > **createProviderAppAdapter**(`integration`, `callbacks`, `development?`): [`ExternalAppAdapter`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppAdapter/)
 
-Defined in: [src/Main/Functional/ExternalApps/ProviderAppAdapter.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ProviderAppAdapter.ts#L54)
+Defined in: [src/Main/Functional/ExternalApps/ProviderAppAdapter.ts:54](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ProviderAppAdapter.ts#L54)
 
 Supplies native transport to a Bundle-owned protocol adapter.
 

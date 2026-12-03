@@ -7,7 +7,7 @@ category: "Source API · categories"
 description: "Modules and symbols in the Main area of Source API. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/main"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "categories/main.md"
 symbolKind: "Reference"
 ---

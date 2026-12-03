@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the video tab operation."
 displayPath: "Renderer/View/Preference/Tabs/VideoTab"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Tabs/VideoTab/functions/VideoTab.md"
 symbolKind: "Function"
 ---
 > **VideoTab**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/VideoTab.tsx:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/VideoTab.tsx#L15)
+Defined in: [src/Renderer/View/Preference/Tabs/VideoTab.tsx:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/VideoTab.tsx#L15)
 
 Performs the video tab operation.
 

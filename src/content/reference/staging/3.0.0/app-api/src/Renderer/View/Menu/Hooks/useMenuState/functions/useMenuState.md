@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates menu state behavior for this View."
 displayPath: "Renderer/View/Menu/Hooks/useMenuState"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/Hooks/useMenuState/functions/useMenuState.md"
 symbolKind: "Function"
 ---
 > **useMenuState**(): `object`
 
-Defined in: [src/Renderer/View/Menu/Hooks/useMenuState.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/Hooks/useMenuState.ts#L16)
+Defined in: [src/Renderer/View/Menu/Hooks/useMenuState.ts:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/Hooks/useMenuState.ts#L16)
 
 Coordinates menu state behavior for this View.
 

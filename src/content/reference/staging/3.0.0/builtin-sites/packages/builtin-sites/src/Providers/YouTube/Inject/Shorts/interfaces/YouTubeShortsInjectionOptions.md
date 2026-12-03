@@ -7,11 +7,11 @@ category: "Built-in Sites · Providers"
 description: "YouTube Shorts page-world implementation used only by YouTubeProvider in Providers/YouTube/Provider.ts. beforeLoad() registers installation, runShortsCommand() executes navigation/status commands, and getShortFormVideoPublisher() executes the publisher reader. The three exported factories below are the only serialization boundary."
 displayPath: "Providers/YouTube/Inject/Shorts"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/YouTube/Inject/Shorts/interfaces/YouTubeShortsInjectionOptions.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L11)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:11](https://github.com/fabyday/kawaikara/blob/549a353/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L11)
 
 YouTube Shorts page-world implementation used only by YouTubeProvider in
 Providers/YouTube/Provider.ts. beforeLoad() registers installation,
@@ -27,7 +27,7 @@ exported factories below are the only serialization boundary.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L22)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:22](https://github.com/fabyday/kawaikara/blob/549a353/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L22)
 
 Whether the announce option is enabled.
 
@@ -37,7 +37,7 @@ Whether the announce option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L13)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:13](https://github.com/fabyday/kawaikara/blob/549a353/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L13)
 
 Whether the auto advance option is enabled.
 
@@ -49,7 +49,7 @@ Whether the auto advance option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>readonly object[]</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L15)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L15)
 
 The banned publishers value.
 
@@ -61,7 +61,7 @@ The banned publishers value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L24)
+Defined in: [packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts:24](https://github.com/fabyday/kawaikara/blob/549a353/packages/builtin-sites/src/Providers/YouTube/Inject/Shorts.ts#L24)
 
 The labels value.
 

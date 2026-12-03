@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Owns diagnostics state and lifecycle independently of application composition."
 displayPath: "Main/Functional/Viewer/ViewerDiagnostics"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Viewer/ViewerDiagnostics/classes/ViewerDiagnostics.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L41)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L41)
 
 Owns diagnostics state and lifecycle independently of application composition.
 
@@ -21,7 +21,7 @@ Owns diagnostics state and lifecycle independently of application composition.
 
 > **new ViewerDiagnostics**(`host`, `logging`): `ViewerDiagnostics`
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L45)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:45](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L45)
 
 Connects only the capabilities used by this owner.
 
@@ -51,7 +51,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakSet"><code>WeakSet&lt;WebContents&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:118](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L118)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:118](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L118)
 
 The configured dev tools contents value.
 
@@ -61,7 +61,7 @@ The configured dev tools contents value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakSet"><code>WeakSet&lt;BrowserWindow&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:121](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L121)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:121](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L121)
 
 The configured dev tools Windows value.
 
@@ -73,7 +73,7 @@ The configured dev tools Windows value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Rectangle</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:115](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L115)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:115](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L115)
 
 The detached dev tools bounds value.
 
@@ -85,7 +85,7 @@ The detached dev tools bounds value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/DevToolsMode/"><code>DevToolsMode</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:106](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L106)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:106](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L106)
 
 The dev tools mode value.
 
@@ -97,7 +97,7 @@ The dev tools mode value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerDiagnostics/interfaces/ViewerDiagnosticsHost/"><code>ViewerDiagnosticsHost</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:46](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L46)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:46](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L46)
 
 Cross-feature capabilities.
 
@@ -109,7 +109,7 @@ Cross-feature capabilities.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:112](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L112)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:112](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L112)
 
 The keep site dev tools open value.
 
@@ -121,7 +121,7 @@ The keep site dev tools open value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L43)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L43)
 
 Feature logger.
 
@@ -133,7 +133,7 @@ Feature logger.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L47)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:47](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L47)
 
 Renderer logging service.
 
@@ -145,7 +145,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/DetachableWindowSurface/classes/DetachableWindowSurface/"><code>DetachableWindowSurface</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:53](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L53)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:53](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L53)
 
 Dedicated host lifecycle, independent of Provider and overlay renderers.
 
@@ -157,7 +157,7 @@ Dedicated host lifecycle, independent of Provider and overlay renderers.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:109](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L109)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:109](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L109)
 
 The open dev tools on initial site value.
 
@@ -167,7 +167,7 @@ The open dev tools on initial site value.
 
 > **commandLogViewer**(`senderId`, `command`): `Promise`\<[`LogViewerHostState`](/api/staging/3.0.0/app/Common/LogViewer/interfaces/LogViewerHostState/)\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:88](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L88)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:88](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L88)
 
 Only the app overlay may open a viewer; only that viewer may move or close itself.
 
@@ -191,7 +191,7 @@ Only the app overlay may open a viewer; only that viewer may move or close itsel
 
 > **configureDevToolsWebContents**(`inspectedContents`, `windowLookupAttempt?`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:159](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L159)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:159](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L159)
 
 Performs the configure dev tools web contents operation.
 
@@ -215,7 +215,7 @@ Performs the configure dev tools web contents operation.
 
 > **configureStartupDevTools**(`openOnStartup`, `mode`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:135](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L135)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:135](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L135)
 
 Performs the configure startup dev tools operation.
 
@@ -239,7 +239,7 @@ Performs the configure startup dev tools operation.
 
 > **getLogViewerState**(`detached?`): [`LogViewerHostState`](/api/staging/3.0.0/app/Common/LogViewer/interfaces/LogViewerHostState/)
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:72](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L72)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:72](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L72)
 
 Combines native placement with the current app appearance for the log renderer.
 
@@ -259,7 +259,7 @@ Combines native placement with the current app appearance for the log renderer.
 
 > **openActiveSiteDevTools**(`activate`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:146](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L146)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:146](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L146)
 
 Opens the active site dev tools.
 
@@ -279,7 +279,7 @@ Opens the active site dev tools.
 
 > **openDevTools**(`mode`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:124](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L124)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:124](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L124)
 
 Opens the dev tools.
 
@@ -299,7 +299,7 @@ Opens the dev tools.
 
 > **setDevToolsMode**(`mode`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:141](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L141)
+Defined in: [src/Main/Functional/Viewer/ViewerDiagnostics.ts:141](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerDiagnostics.ts#L141)
 
 Sets the dev tools mode.
 

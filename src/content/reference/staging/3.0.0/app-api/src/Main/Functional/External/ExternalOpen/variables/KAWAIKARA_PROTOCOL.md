@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the shared Kawaikara protocol constant."
 displayPath: "Main/Functional/External/ExternalOpen"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/External/ExternalOpen/variables/KAWAIKARA_PROTOCOL.md"
 symbolKind: "Variable"
 ---
 > `const` **KAWAIKARA\_PROTOCOL**: `"kawaikara"` = `'kawaikara'`
 
-Defined in: [src/Main/Functional/External/ExternalOpen.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/External/ExternalOpen.ts#L11)
+Defined in: [src/Main/Functional/External/ExternalOpen.ts:11](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/External/ExternalOpen.ts#L11)
 
 Defines the shared Kawaikara protocol constant.

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Persistent presentation cache. Icon hashes are independent from permission fingerprints: replacing an icon never grants or resets permissions. Only authenticated peers may update it."
 displayPath: "Main/Functional/ExternalApps/ExternalAppIconCache"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppIconCache/classes/ExternalAppIconCache.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:46](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L46)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:46](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L46)
 
 Persistent presentation cache. Icon hashes are independent from permission fingerprints:
 replacing an icon never grants or resets permissions. Only authenticated peers may update it.
@@ -22,7 +22,7 @@ replacing an icon never grants or resets permissions. Only authenticated peers m
 
 > **new ExternalAppIconCache**(`file`, `normalize`): `ExternalAppIconCache`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:57](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L57)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:57](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L57)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Decode pixels and return a metadata-free PNG (native image decoder in production
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L58)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:58](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L58)
 
 Private cache JSON path scoped to this host and connection mode.
 
@@ -60,7 +60,7 @@ Private cache JSON path scoped to this host and connection mode.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>(bytes) =&gt; Buffer</code></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:59](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L59)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:59](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L59)
 
 Decode pixels and return a metadata-free PNG (native image decoder in production).
 
@@ -82,7 +82,7 @@ Decode pixels and return a metadata-free PNG (native image decoder in production
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L52)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:52](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L52)
 
 Whether the ready option is enabled.
 
@@ -94,7 +94,7 @@ Whether the ready option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppIconCache/interfaces/ExternalAppIcon/"><code>Record&lt;string, ExternalAppIcon&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L48)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:48](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L48)
 
 The records value.
 
@@ -106,7 +106,7 @@ The records value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L50)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:50](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L50)
 
 The writes value.
 
@@ -116,7 +116,7 @@ The writes value.
 
 > **load**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:63](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L63)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:63](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L63)
 
 Loads bounded, validated cached images; damaged cache entries are requested again.
 
@@ -130,7 +130,7 @@ Loads bounded, validated cached images; damaged cache entries are requested agai
 
 > **needs**(`appId`, `hash`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:104](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L104)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:104](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L104)
 
 Compares a startup announcement. Null explicitly removes an icon; omission keeps legacy clients compatible.
 
@@ -154,7 +154,7 @@ Compares a startup announcement. Null explicitly removes an icon; omission keeps
 
 > `private` **persist**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:138](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L138)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:138](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L138)
 
 Serializes atomic cache writes; no resource data or credentials are included.
 
@@ -168,7 +168,7 @@ Serializes atomic cache writes; no resource data or credentials are included.
 
 > **remove**(`appId`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:130](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L130)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:130](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L130)
 
 Drops cached presentation on unregister or explicit icon removal.
 
@@ -188,7 +188,7 @@ Drops cached presentation on unregister or explicit icon removal.
 
 > **snapshot**(): `Readonly`\<`Record`\<`string`, `string`\>\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:94](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L94)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:94](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L94)
 
 Returns safe local data URLs for Renderer, without native paths or network requests.
 
@@ -202,7 +202,7 @@ Returns safe local data URLs for Renderer, without native paths or network reque
 
 > **update**(`appId`, `icon`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:118](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L118)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppIconCache.ts:118](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppIconCache.ts#L118)
 
 Verifies the announced digest and raster bytes before replacing the durable cache.
 

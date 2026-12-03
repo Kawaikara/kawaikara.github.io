@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Taskbar suppression is separate from macOS's process-wide Dock policy."
 displayPath: "Main/Platform/Linux/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Presentation/functions/shouldHidePictureInPictureFromTaskbar.md"
 symbolKind: "Function"
 ---
 > **shouldHidePictureInPictureFromTaskbar**(): `boolean`
 
-Defined in: [src/Main/Platform/Linux/Presentation.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Presentation.ts#L13)
+Defined in: [src/Main/Platform/Linux/Presentation.ts:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/Presentation.ts#L13)
 
 Taskbar suppression is separate from macOS's process-wide Dock policy.
 

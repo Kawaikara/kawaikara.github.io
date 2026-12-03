@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Chzzk/Inject/Clips module."
 displayPath: "Providers/Chzzk/Inject/Clips"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Inject/Clips/README.md"
 symbolKind: "Module"
 ---

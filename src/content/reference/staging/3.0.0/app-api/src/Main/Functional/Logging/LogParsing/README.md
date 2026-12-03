@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Re-exports isRecord"
 displayPath: "Main/Functional/Logging/LogParsing"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogParsing/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Checks finite, strictly positive measurements without accepting numeric strings."
 displayPath: "Common/Validation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/Validation/functions/isPositiveFiniteNumber.md"
 symbolKind: "Function"
 ---
 > **isPositiveFiniteNumber**(`value`): `value is number`
 
-Defined in: [src/Common/Validation.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/Validation.ts#L33)
+Defined in: [src/Common/Validation.ts:33](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/Validation.ts#L33)
 
 Checks finite, strictly positive measurements without accepting numeric strings.
 

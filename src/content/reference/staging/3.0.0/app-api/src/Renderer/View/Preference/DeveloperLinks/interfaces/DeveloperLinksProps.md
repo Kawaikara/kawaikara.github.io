@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the developer links props contract."
 displayPath: "Renderer/View/Preference/DeveloperLinks"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/DeveloperLinks/interfaces/DeveloperLinksProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L32)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:32](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L32)
 
 Describes the developer links props contract.
 
@@ -23,7 +23,7 @@ Describes the developer links props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Renderer/View/Preference/DeveloperLinks/interfaces/DeveloperLinkMessages/"><code>DeveloperLinkMessages</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L34)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:34](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L34)
 
 The messages value.
 
@@ -33,7 +33,7 @@ The messages value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(id) =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L38)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:38](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L38)
 
 Callback used to handle on open.
 
@@ -55,6 +55,6 @@ Callback used to handle on open.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/DeveloperYouTubeStatus/"><code>DeveloperYouTubeStatus</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L36)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:36](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L36)
 
 The YouTube status value.

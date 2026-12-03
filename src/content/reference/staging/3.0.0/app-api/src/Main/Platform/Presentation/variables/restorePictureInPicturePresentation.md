@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Undo PiP's native workspace membership before returning to the viewer."
 displayPath: "Main/Platform/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Presentation/variables/restorePictureInPicturePresentation.md"
 symbolKind: "Variable"
 ---
 > `const` **restorePictureInPicturePresentation**: (`window?`, `resetWorkspaces`) => `Promise`\<`void`\> = `implementation.restorePictureInPicturePresentation`
 
-Defined in: [src/Main/Platform/Presentation.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Presentation.ts#L43)
+Defined in: [src/Main/Platform/Presentation.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Presentation.ts#L43)
 
 Undo PiP's native workspace membership before returning to the viewer.
 

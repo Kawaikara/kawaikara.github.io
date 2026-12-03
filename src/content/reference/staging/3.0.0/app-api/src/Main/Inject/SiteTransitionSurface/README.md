@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Inject/SiteTransitionSurface module."
 displayPath: "Main/Inject/SiteTransitionSurface"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Inject/SiteTransitionSurface/README.md"
 symbolKind: "Module"
 ---

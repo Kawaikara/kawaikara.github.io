@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Binds native editing, built-in actions, and configurable shortcuts in priority order."
 displayPath: "Main/Functional/Window/WindowInput"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/WindowInput/functions/bindWindowInput.md"
 symbolKind: "Function"
 ---
 > **bindWindowInput**(`contents`, `bindings`): () => `void`
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:148](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L148)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:148](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L148)
 
 Binds native editing, built-in actions, and configurable shortcuts in priority order.
 

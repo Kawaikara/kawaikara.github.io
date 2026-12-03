@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Linux/DefaultBrowser module."
 displayPath: "Main/Platform/Linux/DefaultBrowser"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/DefaultBrowser/README.md"
 symbolKind: "Module"
 ---

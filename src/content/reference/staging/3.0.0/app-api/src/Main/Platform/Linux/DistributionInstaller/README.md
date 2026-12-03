@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Linux/DistributionInstaller module."
 displayPath: "Main/Platform/Linux/DistributionInstaller"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/DistributionInstaller/README.md"
 symbolKind: "Module"
 ---

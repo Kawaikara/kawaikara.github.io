@@ -7,12 +7,12 @@ category: "Built-in Sites · Index"
 description: "Defines the site permission type."
 displayPath: "Index/InternalDeclarations"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Index/InternalDeclarations/type-aliases/SitePermission.md"
 symbolKind: "Type Alias"
 ---
 > **SitePermission** = `"navigation"` \| `"internal-view"` \| `"plugin-view"` \| `"script-injection"` \| `"cookies"` \| `"network-interception"` \| `"external-browser"` \| `"web-extension"`
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L9)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:9](https://github.com/fabyday/kawaikara/blob/549a353/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L9)
 
 Defines the site permission type.

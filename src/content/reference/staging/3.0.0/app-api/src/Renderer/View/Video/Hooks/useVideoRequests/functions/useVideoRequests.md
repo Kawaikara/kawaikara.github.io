@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates video requests behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/useVideoRequests"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoRequests/functions/useVideoRequests.md"
 symbolKind: "Function"
 ---
 > **useVideoRequests**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/useVideoRequests.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/useVideoRequests.ts#L36)
+Defined in: [src/Renderer/View/Video/Hooks/useVideoRequests.ts:36](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Hooks/useVideoRequests.ts#L36)
 
 Coordinates video requests behavior for this View.
 

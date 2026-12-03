@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the provider settings type."
 displayPath: "Main/Functional/Bundle/BundleRuntime/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ProviderSettings.md"
 symbolKind: "Type Alias"
 ---
 > **ProviderSettings** = `Readonly`\<`Record`\<`string`, [`ProviderSettingValue`](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/InternalDeclarations/type-aliases/ProviderSettingValue/)\>\>
 
-Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:293](https://github.com/fabyday/kawaikara/blob/e8b28d4/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L293)
+Defined in: [../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts:293](https://github.com/fabyday/kawaikara/blob/549a353/../../../../../../../../Users/yabai/myproject/2024/KawaikaraProject/kawaikara/dev3/packages/site-api/dist/Provider.d.ts#L293)
 
 Defines the provider settings type.

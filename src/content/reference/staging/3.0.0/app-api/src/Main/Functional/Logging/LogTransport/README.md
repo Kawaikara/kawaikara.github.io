@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Logging/LogTransport module."
 displayPath: "Main/Functional/Logging/LogTransport"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogTransport/README.md"
 symbolKind: "Module"
 ---

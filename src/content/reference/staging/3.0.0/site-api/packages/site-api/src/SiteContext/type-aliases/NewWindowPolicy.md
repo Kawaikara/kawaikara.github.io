@@ -7,12 +7,12 @@ category: "Site API · SiteContext"
 description: "Defines the new window policy type."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/SiteContext/type-aliases/NewWindowPolicy.md"
 symbolKind: "Type Alias"
 ---
 > **NewWindowPolicy** = `"external"` \| `"viewer"` \| `"popup"` \| `"deny"` \| `"default"`
 
-Defined in: [packages/site-api/src/SiteContext.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L6)
+Defined in: [packages/site-api/src/SiteContext.ts:6](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteContext.ts#L6)
 
 Defines the new window policy type.

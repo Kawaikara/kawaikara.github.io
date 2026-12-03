@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Optional Provider factory; undefined retains the legacy default adapter."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/type-aliases/PictureInPictureSubtitleFactory.md"
 symbolKind: "Type Alias"
 ---
 > **PictureInPictureSubtitleFactory** = (`session`) => [`PictureInPictureSubtitleController`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureSubtitleController/) \| `undefined` \| `Promise`\<[`PictureInPictureSubtitleController`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PictureInPictureSubtitleController/) \| `undefined`\>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L25)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:25](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L25)
 
 Optional Provider factory; undefined retains the legacy default adapter.
 

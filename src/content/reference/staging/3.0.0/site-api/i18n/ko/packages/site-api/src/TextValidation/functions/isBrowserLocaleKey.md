@@ -7,13 +7,13 @@ category: "Site API · TextValidation"
 description: "브라우저 라벨의 locale key 형식을 검사합니다. adapter가 허용하는 형식 검사이며 BCP 47 전체 유효성 검사가 아닙니다."
 displayPath: "TextValidation"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/TextValidation/functions/isBrowserLocaleKey.md"
 symbolKind: "Function"
 ---
 > **isBrowserLocaleKey**(`value`): `boolean`
 
-정의 위치: [packages/site-api/src/TextValidation.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/TextValidation.ts#L17)
+정의 위치: [packages/site-api/src/TextValidation.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/TextValidation.ts#L17)
 
 브라우저 라벨의 locale key 형식을 검사합니다. adapter가 허용하는 형식 검사이며 BCP 47 전체 유효성 검사가 아닙니다.
 

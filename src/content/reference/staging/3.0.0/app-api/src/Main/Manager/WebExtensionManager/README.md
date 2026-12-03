@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/WebExtensionManager module."
 displayPath: "Main/Manager/WebExtensionManager"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/WebExtensionManager/README.md"
 symbolKind: "Module"
 ---

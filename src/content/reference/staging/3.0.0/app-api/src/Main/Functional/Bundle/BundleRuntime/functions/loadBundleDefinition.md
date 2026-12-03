@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Loads the bundle definition."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/loadBundleDefinition.md"
 symbolKind: "Function"
 ---
 > **loadBundleDefinition**(`inspected`): [`BundleDefinition`](/api/staging/3.0.0/app/Main/Manager/ProviderManager/InternalDeclarations/interfaces/BundleDefinition/)
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:322](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L322)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:322](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L322)
 
 Loads the bundle definition.
 

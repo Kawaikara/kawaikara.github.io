@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates timeline scrubbing behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/useTimelineScrubbing"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Hooks/useTimelineScrubbing/functions/useTimelineScrubbing.md"
 symbolKind: "Function"
 ---
 > **useTimelineScrubbing**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/useTimelineScrubbing.ts:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/useTimelineScrubbing.ts#L22)
+Defined in: [src/Renderer/View/Video/Hooks/useTimelineScrubbing.ts:22](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Hooks/useTimelineScrubbing.ts#L22)
 
 Coordinates timeline scrubbing behavior for this View.
 

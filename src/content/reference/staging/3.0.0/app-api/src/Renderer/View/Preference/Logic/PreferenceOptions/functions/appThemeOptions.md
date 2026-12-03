@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the app theme options operation."
 displayPath: "Renderer/View/Preference/Logic/PreferenceOptions"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Logic/PreferenceOptions/functions/appThemeOptions.md"
 symbolKind: "Function"
 ---
 > **appThemeOptions**(`messages`): `object`[]
 
-Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/PreferenceOptions.ts#L26)
+Defined in: [src/Renderer/View/Preference/Logic/PreferenceOptions.ts:26](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Logic/PreferenceOptions.ts#L26)
 
 Performs the app theme options operation.
 

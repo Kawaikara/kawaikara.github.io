@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders advanced application behavior preferences."
 displayPath: "Renderer/View/Preference/Tabs/AdvancedTab"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Tabs/AdvancedTab/functions/AdvancedTab.md"
 symbolKind: "Function"
 ---
 > **AdvancedTab**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/AdvancedTab.tsx:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/AdvancedTab.tsx#L18)
+Defined in: [src/Renderer/View/Preference/Tabs/AdvancedTab.tsx:18](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/AdvancedTab.tsx#L18)
 
 Renders advanced application behavior preferences.
 

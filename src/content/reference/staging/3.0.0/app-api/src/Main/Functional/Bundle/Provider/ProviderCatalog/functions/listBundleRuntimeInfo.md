@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Builds the application-facing Bundle settings catalog from committed registrations."
 displayPath: "Main/Functional/Bundle/Provider/ProviderCatalog"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listBundleRuntimeInfo.md"
 symbolKind: "Function"
 ---
 > **listBundleRuntimeInfo**(`bundles`, `context`): [`BundleRuntimeInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleRuntimeInfo/)[]
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:158](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L158)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:158](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L158)
 
 Builds the application-facing Bundle settings catalog from committed registrations.
 

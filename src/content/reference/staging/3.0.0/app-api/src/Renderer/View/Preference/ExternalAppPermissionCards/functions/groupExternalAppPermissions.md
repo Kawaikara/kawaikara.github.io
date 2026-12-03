@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Groups equivalent capabilities for display while preserving every declared permission ID and origin."
 displayPath: "Renderer/View/Preference/ExternalAppPermissionCards"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/ExternalAppPermissionCards/functions/groupExternalAppPermissions.md"
 symbolKind: "Function"
 ---
 > **groupExternalAppPermissions**(`permissions`): [`PermissionGroup`](/api/staging/3.0.0/app/Renderer/View/Preference/ExternalAppPermissionCards/interfaces/PermissionGroup/)[]
 
-Defined in: [src/Renderer/View/Preference/ExternalAppPermissionCards.tsx:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/ExternalAppPermissionCards.tsx#L21)
+Defined in: [src/Renderer/View/Preference/ExternalAppPermissionCards.tsx:21](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/ExternalAppPermissionCards.tsx#L21)
 
 Groups equivalent capabilities for display while preserving every declared permission ID and origin.
 

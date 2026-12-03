@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Minimal frame contract, also usable by lifecycle tests without Electron."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime/interfaces/PictureInPictureSubtitleFrame.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L15)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L15)
 
 Minimal frame contract, also usable by lifecycle tests without Electron.
 
@@ -23,7 +23,7 @@ Minimal frame contract, also usable by lifecycle tests without Electron.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L17)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L17)
 
 Current frame URL.
 
@@ -33,7 +33,7 @@ Current frame URL.
 
 > **executeJavaScript**(`source`, `userGesture?`): `Promise`\<`unknown`\>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L21)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:21](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L21)
 
 Frame-local execution, never global privileged IPC.
 
@@ -55,7 +55,7 @@ Frame-local execution, never global privileged IPC.
 
 > **isDestroyed**(): `boolean`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L19)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts:19](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureSubtitleRuntime.ts#L19)
 
 Whether navigation has destroyed this frame.
 

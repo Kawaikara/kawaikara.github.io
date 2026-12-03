@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the configure graphics operation."
 displayPath: "Main/Functional/App/ApplicationPreInitialization"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/App/ApplicationPreInitialization/functions/configureGraphics.md"
 symbolKind: "Function"
 ---
 > **configureGraphics**(`preferenceFilePath`, `applicationLog`): `void`
 
-Defined in: [src/Main/Functional/App/ApplicationPreInitialization.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/ApplicationPreInitialization.ts#L44)
+Defined in: [src/Main/Functional/App/ApplicationPreInitialization.ts:44](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/App/ApplicationPreInitialization.ts#L44)
 
 Performs the configure graphics operation.
 

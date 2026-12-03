@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Determines whether the HTTP URL condition applies."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/isHttpUrl.md"
 symbolKind: "Function"
 ---
 > **isHttpUrl**(`value`): `boolean`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Presentation.ts#L52)
+Defined in: [src/Renderer/View/Video/Presentation.ts:52](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Presentation.ts#L52)
 
 Determines whether the HTTP URL condition applies.
 

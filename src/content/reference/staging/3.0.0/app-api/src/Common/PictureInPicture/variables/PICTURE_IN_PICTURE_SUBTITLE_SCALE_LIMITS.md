@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Common subtitle size preference bounds."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_SUBTITLE_SCALE_LIMITS.md"
 symbolKind: "Variable"
 ---
 > `const` **PICTURE\_IN\_PICTURE\_SUBTITLE\_SCALE\_LIMITS**: `object`
 
-Defined in: [src/Common/PictureInPicture.ts:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L7)
+Defined in: [src/Common/PictureInPicture.ts:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/PictureInPicture.ts#L7)
 
 Common subtitle size preference bounds.
 

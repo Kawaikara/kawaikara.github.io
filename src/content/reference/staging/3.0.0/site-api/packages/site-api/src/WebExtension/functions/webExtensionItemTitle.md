@@ -7,13 +7,13 @@ category: "Site API · WebExtension"
 description: "Resolves labels through exact locale, base language, then fallback text."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/WebExtension/functions/webExtensionItemTitle.md"
 symbolKind: "Function"
 ---
 > **webExtensionItemTitle**(`item`, `locale`): `string`
 
-Defined in: [packages/site-api/src/WebExtension.ts:146](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L146)
+Defined in: [packages/site-api/src/WebExtension.ts:146](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L146)
 
 Resolves labels through exact locale, base language, then fallback text.
 

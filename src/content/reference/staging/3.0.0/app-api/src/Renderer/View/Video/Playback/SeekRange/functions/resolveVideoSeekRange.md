@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Resolves the video seek range."
 displayPath: "Renderer/View/Video/Playback/SeekRange"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/SeekRange/functions/resolveVideoSeekRange.md"
 symbolKind: "Function"
 ---
 > **resolveVideoSeekRange**(`duration`, `source`, `backend`, `video`, `hls`): [`VideoSeekRange`](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/VideoSeekRange/) \| `undefined`
 
-Defined in: [src/Renderer/View/Video/Playback/SeekRange.ts:59](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/SeekRange.ts#L59)
+Defined in: [src/Renderer/View/Video/Playback/SeekRange.ts:59](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/SeekRange.ts#L59)
 
 Resolves the video seek range.
 

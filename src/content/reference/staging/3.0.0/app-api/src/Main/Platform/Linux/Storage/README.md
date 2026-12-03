@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Linux/Storage module."
 displayPath: "Main/Platform/Linux/Storage"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Storage/README.md"
 symbolKind: "Module"
 ---

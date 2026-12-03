@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates the provider manifest."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/validateProviderManifest.md"
 symbolKind: "Function"
 ---
 > **validateProviderManifest**(`value`): [`ProviderManifest`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/ProviderManifest/)
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:522](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L522)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:522](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L522)
 
 Validates the provider manifest.
 

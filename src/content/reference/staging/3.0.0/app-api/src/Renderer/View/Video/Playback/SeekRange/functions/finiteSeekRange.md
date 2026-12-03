@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the finite seek range operation."
 displayPath: "Renderer/View/Video/Playback/SeekRange"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/SeekRange/functions/finiteSeekRange.md"
 symbolKind: "Function"
 ---
 > **finiteSeekRange**(`duration`): [`VideoSeekRange`](/api/staging/3.0.0/app/Renderer/View/Video/Types/interfaces/VideoSeekRange/) \| `undefined`
 
-Defined in: [src/Renderer/View/Video/Playback/SeekRange.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/SeekRange.ts#L28)
+Defined in: [src/Renderer/View/Video/Playback/SeekRange.ts:28](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/SeekRange.ts#L28)
 
 Performs the finite seek range operation.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the shared runtime."
 displayPath: "Main/Functional/Bundle/Provider/SiteRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/SiteRuntime/functions/createSharedRuntime.md"
 symbolKind: "Function"
 ---
 > **createSharedRuntime**(`siteId`, `profile`): [`SiteRuntimeProfile`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/SiteRuntimeProfile/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:158](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L158)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:158](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L158)
 
 Creates the shared runtime.
 

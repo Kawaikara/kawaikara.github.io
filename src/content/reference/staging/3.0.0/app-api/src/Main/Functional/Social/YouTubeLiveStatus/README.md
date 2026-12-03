@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Social/YouTubeLiveStatus module."
 displayPath: "Main/Functional/Social/YouTubeLiveStatus"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Social/YouTubeLiveStatus/README.md"
 symbolKind: "Module"
 ---

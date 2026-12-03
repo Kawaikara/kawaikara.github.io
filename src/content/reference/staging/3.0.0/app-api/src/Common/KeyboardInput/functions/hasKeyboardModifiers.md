@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "True when a DOM/React shortcut is modified; does not inspect key, repeat or composition."
 displayPath: "Common/KeyboardInput"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/KeyboardInput/functions/hasKeyboardModifiers.md"
 symbolKind: "Function"
 ---
 > **hasKeyboardModifiers**(`event`): `boolean`
 
-Defined in: [src/Common/KeyboardInput.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/KeyboardInput.ts#L8)
+Defined in: [src/Common/KeyboardInput.ts:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/KeyboardInput.ts#L8)
 
 True when a DOM/React shortcut is modified; does not inspect key, repeat or composition.
 

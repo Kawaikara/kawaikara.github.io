@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Recognizes a 64-character lowercase hex token or SHA-256 digest without coercion policies."
 displayPath: "Common/TextValidation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/TextValidation/functions/isLowercaseHex256.md"
 symbolKind: "Function"
 ---
 > **isLowercaseHex256**(`value`): `boolean`
 
-Defined in: [src/Common/TextValidation.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/TextValidation.ts#L64)
+Defined in: [src/Common/TextValidation.ts:64](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/TextValidation.ts#L64)
 
 Recognizes a 64-character lowercase hex token or SHA-256 digest without coercion policies.
 

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Formats the channel."
 displayPath: "Renderer/View/Update/UpdatePresentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Update/UpdatePresentation/functions/formatChannel.md"
 symbolKind: "Function"
 ---
 > **formatChannel**(`channel`, `labels`): `string`
 
-Defined in: [src/Renderer/View/Update/UpdatePresentation.ts:105](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/UpdatePresentation.ts#L105)
+Defined in: [src/Renderer/View/Update/UpdatePresentation.ts:105](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Update/UpdatePresentation.ts#L105)
 
 Formats the channel.
 

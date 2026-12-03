@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Startup-only app window controls above the independent PiP settings."
 displayPath: "Renderer/View/Preference/AppWindowSettings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/AppWindowSettings/functions/AppWindowSettings.md"
 symbolKind: "Function"
 ---
 > **AppWindowSettings**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/AppWindowSettings.tsx:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/AppWindowSettings.tsx#L19)
+Defined in: [src/Renderer/View/Preference/AppWindowSettings.tsx:19](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/AppWindowSettings.tsx#L19)
 
 Startup-only app window controls above the independent PiP settings.
 

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Windows/Updates module."
 displayPath: "Main/Platform/Windows/Updates"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Windows/Updates/README.md"
 symbolKind: "Module"
 ---

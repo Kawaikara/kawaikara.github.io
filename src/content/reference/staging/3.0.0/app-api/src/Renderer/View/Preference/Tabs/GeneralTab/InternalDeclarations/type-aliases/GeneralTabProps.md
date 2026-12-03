@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Inputs shared by the GeneralTab composition and its local sections."
 displayPath: "Renderer/View/Preference/Tabs/GeneralTab/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Tabs/GeneralTab/InternalDeclarations/type-aliases/GeneralTabProps.md"
 symbolKind: "Type Alias"
 ---
 > **GeneralTabProps** = `object`
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L27)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:27](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L27)
 
 Inputs shared by the GeneralTab composition and its local sections.
 
@@ -25,7 +25,7 @@ Inputs shared by the GeneralTab composition and its local sections.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L29)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:29](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L29)
 
 The data action ID value.
 
@@ -35,7 +35,7 @@ The data action ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L31)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:31](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L31)
 
 Whether the data actions disabled option is enabled.
 
@@ -47,7 +47,7 @@ Whether the data actions disabled option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/DisplayInfo/"><code>readonly DisplayInfo[]</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L33)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:33](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L33)
 
 The displays value.
 
@@ -59,7 +59,7 @@ The displays value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/GraphicsMode/"><code>GraphicsMode</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L35)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:35](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L35)
 
 The graphics mode value.
 
@@ -71,7 +71,7 @@ The graphics mode value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Localization/RendererMessages/interfaces/AppMessages/"><code>AppMessages</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L37)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:37](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L37)
 
 The messages value.
 
@@ -83,7 +83,7 @@ The messages value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L54)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:54](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L54)
 
 Callback used to handle on clear application cache.
 
@@ -99,7 +99,7 @@ Callback used to handle on clear application cache.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L52)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:52](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L52)
 
 Callback used to handle on edit menu order.
 
@@ -115,7 +115,7 @@ Callback used to handle on edit menu order.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(graphicsMode) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L56)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:56](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L56)
 
 Callback used to handle on graphics mode change.
 
@@ -137,7 +137,7 @@ Callback used to handle on graphics mode change.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L58)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:58](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L58)
 
 Callback used to handle on reset application.
 
@@ -153,7 +153,7 @@ Callback used to handle on reset application.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(patch) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:60](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L60)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:60](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L60)
 
 Callback used to handle on update.
 
@@ -175,7 +175,7 @@ Callback used to handle on update.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceState/"><code>PreferenceState</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L39)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:39](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L39)
 
 The preferences value.
 
@@ -187,7 +187,7 @@ The preferences value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L41)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:41](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L41)
 
 Whether the saving option is enabled.
 
@@ -199,7 +199,7 @@ Whether the saving option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>readonly object[]</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L43)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:43](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L43)
 
 The site options value.
 
@@ -211,6 +211,6 @@ The site options value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/"><code>readonly SiteMenuItem[]</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L50)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:50](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L50)
 
 The sites value.

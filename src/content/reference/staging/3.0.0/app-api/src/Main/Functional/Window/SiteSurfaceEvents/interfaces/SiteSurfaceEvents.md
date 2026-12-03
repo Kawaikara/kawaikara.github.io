@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Provider policies and state transitions needed by site event adapters."
 displayPath: "Main/Functional/Window/SiteSurfaceEvents"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/SiteSurfaceEvents/interfaces/SiteSurfaceEvents.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L7)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L7)
 
 Provider policies and state transitions needed by site event adapters.
 
@@ -23,7 +23,7 @@ Provider policies and state transitions needed by site event adapters.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteLogger/"><code>Pick&lt;SiteLogger, &quot;debug&quot; | &quot;warn&quot; | &quot;error&quot;&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L39)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:39](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L39)
 
 Reports load failures and policy decisions.
 
@@ -33,7 +33,7 @@ Reports load failures and policy decisions.
 
 > **allowNavigation**(`url`): `boolean`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L23)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L23)
 
 Evaluates the currently configured Provider navigation policy.
 
@@ -51,7 +51,7 @@ Evaluates the currently configured Provider navigation policy.
 
 > **applyTheme**(`contents`): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L15)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L15)
 
 Applies the current application theme to site and popup documents.
 
@@ -71,7 +71,7 @@ Applies the current application theme to site and popup documents.
 
 > **clearEditing**(): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L29)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:29](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L29)
 
 Clears transient editor focus state.
 
@@ -85,7 +85,7 @@ Clears transient editor focus state.
 
 > **devToolsChanged**(`open`): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L33)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:33](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L33)
 
 Tracks and configures developer tools.
 
@@ -105,7 +105,7 @@ Tracks and configures developer tools.
 
 > **dispatchAction**(`action`): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L21)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:21](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L21)
 
 Dispatches a Provider action to the configured handler.
 
@@ -125,7 +125,7 @@ Dispatches a Provider action to the configured handler.
 
 > **getViewer**(): `BrowserWindow` \| `undefined`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L11)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:11](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L11)
 
 Resolves the native parent for a permitted popup.
 
@@ -139,7 +139,7 @@ Resolves the native parent for a permitted popup.
 
 > **isCurrent**(): `boolean`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L9)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:9](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L9)
 
 Prevents inactive retained sites from issuing application actions.
 
@@ -153,7 +153,7 @@ Prevents inactive retained sites from issuing application actions.
 
 > **navigated**(`url`): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L27)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:27](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L27)
 
 Applies PiP policy to committed main-frame navigation.
 
@@ -173,7 +173,7 @@ Applies PiP policy to committed main-frame navigation.
 
 > **parseAction**(`url`): `string` \| `undefined`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L19)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:19](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L19)
 
 Parses only the application-owned Provider action scheme.
 
@@ -193,7 +193,7 @@ Parses only the application-owned Provider action scheme.
 
 > **popupClosed**(`popup`): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L37)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:37](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L37)
 
 Removes a closed popup from application state.
 
@@ -213,7 +213,7 @@ Removes a closed popup from application state.
 
 > **popupOpened**(`popup`): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L35)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:35](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L35)
 
 Tracks native popups for application shutdown.
 
@@ -233,7 +233,7 @@ Tracks native popups for application shutdown.
 
 > **ready**(): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L13)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L13)
 
 Reveals the active site once its document is ready.
 
@@ -247,7 +247,7 @@ Reveals the active site once its document is ready.
 
 > **refreshSurface**(`reason`): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L17)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L17)
 
 Refreshes retained compositor geometry without reloading media.
 
@@ -267,7 +267,7 @@ Refreshes retained compositor geometry without reloading media.
 
 > **resolveWindowPolicy**(`url`): [`NewWindowPolicy`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/NewWindowPolicy/)
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L25)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:25](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L25)
 
 Evaluates the currently configured popup policy.
 
@@ -287,7 +287,7 @@ Evaluates the currently configured popup policy.
 
 > **titleChanged**(): `void`
 
-Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/SiteSurfaceEvents.ts#L31)
+Defined in: [src/Main/Functional/Window/SiteSurfaceEvents.ts:31](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/SiteSurfaceEvents.ts#L31)
 
 Restores the application title instead of a remote document title.
 

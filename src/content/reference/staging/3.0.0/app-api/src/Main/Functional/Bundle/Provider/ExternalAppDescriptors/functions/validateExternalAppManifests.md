@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates static distribution sources without fetching them or granting app permissions."
 displayPath: "Main/Functional/Bundle/Provider/ExternalAppDescriptors"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ExternalAppDescriptors/functions/validateExternalAppManifests.md"
 symbolKind: "Function"
 ---
 > **validateExternalAppManifests**(`metadata`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ExternalAppDescriptors.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ExternalAppDescriptors.ts#L10)
+Defined in: [src/Main/Functional/Bundle/Provider/ExternalAppDescriptors.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ExternalAppDescriptors.ts#L10)
 
 Validates static distribution sources without fetching them or granting app permissions.
 

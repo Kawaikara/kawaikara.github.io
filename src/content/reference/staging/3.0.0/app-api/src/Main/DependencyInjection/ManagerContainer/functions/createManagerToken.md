@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the manager token."
 displayPath: "Main/DependencyInjection/ManagerContainer"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/DependencyInjection/ManagerContainer/functions/createManagerToken.md"
 symbolKind: "Function"
 ---
 > **createManagerToken**\<`T`\>(`name`): [`ManagerToken`](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/interfaces/ManagerToken/)\<`T`\>
 
-Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ManagerContainer.ts#L33)
+Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:33](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ManagerContainer.ts#L33)
 
 Creates the manager token.
 

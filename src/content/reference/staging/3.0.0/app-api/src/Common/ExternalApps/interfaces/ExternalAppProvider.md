@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Main-owned Provider identity, never supplied by the external application."
 displayPath: "Common/ExternalApps"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/ExternalApps/interfaces/ExternalAppProvider.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/ExternalApps.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L12)
+Defined in: [src/Common/ExternalApps.ts:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/ExternalApps.ts#L12)
 
 Main-owned Provider identity, never supplied by the external application.
 
@@ -23,7 +23,7 @@ Main-owned Provider identity, never supplied by the external application.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L14)
+Defined in: [src/Common/ExternalApps.ts:14](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/ExternalApps.ts#L14)
 
 Stable registered Provider identity.
 
@@ -33,6 +33,6 @@ Stable registered Provider identity.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/ExternalApps.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/ExternalApps.ts#L16)
+Defined in: [src/Common/ExternalApps.ts:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/ExternalApps.ts#L16)
 
 Localized Provider display name.

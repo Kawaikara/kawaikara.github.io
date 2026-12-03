@@ -7,7 +7,7 @@ category: "Site API · Index"
 description: "Re-exports AbstractPlugin"
 displayPath: "Index"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Index/README.md"
 symbolKind: "Module"
 ---

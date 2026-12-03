@@ -7,13 +7,13 @@ category: "Site API · Plugin"
 description: "검증을 마친 뒤 런타임에서 사용하는 Bundle 업데이트 정의입니다."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/type-aliases/BundleUpdateDefinition.md"
 symbolKind: "Type Alias"
 ---
 > **BundleUpdateDefinition** = \{ `type`: `"archive"`; `url`: `string`; \} \| \{ `resolve`: [`BundleUpdateResolver`](/api/staging/3.0.0/site-api/i18n/ko/Plugin/type-aliases/BundleUpdateResolver/); `type`: `"resolver"`; \}
 
-정의 위치: [packages/site-api/src/Plugin.ts:84](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L84)
+정의 위치: [packages/site-api/src/Plugin.ts:84](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L84)
 
 검증을 마친 뒤 런타임에서 사용하는 Bundle 업데이트 정의입니다.
 

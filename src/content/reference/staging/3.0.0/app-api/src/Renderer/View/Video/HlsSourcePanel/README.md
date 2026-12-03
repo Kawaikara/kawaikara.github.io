@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Video/HlsSourcePanel module."
 displayPath: "Renderer/View/Video/HlsSourcePanel"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/HlsSourcePanel/README.md"
 symbolKind: "Module"
 ---

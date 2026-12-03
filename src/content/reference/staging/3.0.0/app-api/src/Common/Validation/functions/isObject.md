@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Narrows non-null objects without rejecting arrays or requiring a plain prototype."
 displayPath: "Common/Validation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/Validation/functions/isObject.md"
 symbolKind: "Function"
 ---
 > **isObject**(`value`): `value is Record<string, unknown>`
 
-Defined in: [src/Common/Validation.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/Validation.ts#L28)
+Defined in: [src/Common/Validation.ts:28](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/Validation.ts#L28)
 
 Narrows non-null objects without rejecting arrays or requiring a plain prototype.
 

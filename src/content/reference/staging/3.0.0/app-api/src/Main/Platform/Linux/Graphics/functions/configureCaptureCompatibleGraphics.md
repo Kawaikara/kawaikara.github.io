@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Apply capture-compatible native video overlay settings."
 displayPath: "Main/Platform/Linux/Graphics"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Graphics/functions/configureCaptureCompatibleGraphics.md"
 symbolKind: "Function"
 ---
 > **configureCaptureCompatibleGraphics**(): `void`
 
-Defined in: [src/Main/Platform/Linux/Graphics.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Graphics.ts#L2)
+Defined in: [src/Main/Platform/Linux/Graphics.ts:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/Graphics.ts#L2)
 
 Apply capture-compatible native video overlay settings.
 

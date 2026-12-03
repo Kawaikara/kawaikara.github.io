@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "A compact image-first panel matching the desktop updater."
 displayPath: "Main/Functional/ExternalApps/ConnectionPage"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ConnectionPage/functions/connectionPage.md"
 symbolKind: "Function"
 ---
 > **connectionPage**(`labels?`): `string`
 
-Defined in: [src/Main/Functional/ExternalApps/ConnectionPage.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ConnectionPage.ts#L49)
+Defined in: [src/Main/Functional/ExternalApps/ConnectionPage.ts:49](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ConnectionPage.ts#L49)
 
 A compact image-first panel matching the desktop updater.
 

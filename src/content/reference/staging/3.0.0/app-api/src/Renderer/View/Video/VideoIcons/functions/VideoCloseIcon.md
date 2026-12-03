@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the close icon used by a video overlay."
 displayPath: "Renderer/View/Video/VideoIcons"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/VideoIcons/functions/VideoCloseIcon.md"
 symbolKind: "Function"
 ---
 > **VideoCloseIcon**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Video/VideoIcons.tsx:111](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/VideoIcons.tsx#L111)
+Defined in: [src/Renderer/View/Video/VideoIcons.tsx:111](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/VideoIcons.tsx#L111)
 
 Renders the close icon used by a video overlay.
 

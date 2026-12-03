@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Edits a next-launch path only; Main owns validation, folder selection and confirmation."
 displayPath: "Renderer/View/Preference/Tabs/AppDataLocationControl"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Tabs/AppDataLocationControl/functions/AppDataLocationControl.md"
 symbolKind: "Function"
 ---
 > **AppDataLocationControl**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/AppDataLocationControl.tsx:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/AppDataLocationControl.tsx#L11)
+Defined in: [src/Renderer/View/Preference/Tabs/AppDataLocationControl.tsx:11](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/AppDataLocationControl.tsx#L11)
 
 Edits a next-launch path only; Main owns validation, folder selection and confirmation.
 

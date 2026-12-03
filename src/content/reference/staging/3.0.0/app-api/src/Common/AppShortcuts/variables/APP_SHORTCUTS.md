@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "App-owned shortcuts live in src; site-owned defaults live in @site metadata."
 displayPath: "Common/AppShortcuts"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/AppShortcuts/variables/APP_SHORTCUTS.md"
 symbolKind: "Variable"
 ---
 > `const` **APP\_SHORTCUTS**: readonly \[\{ `defaultKey`: `"Tab"`; `id`: `"app.toggle-menu"`; \}, \{ `defaultKey`: `"Alt+Enter"`; `id`: `"app.toggle-fullscreen"`; \}, \{ `defaultKey`: `"CommandOrControl+,"`; `id`: `"app.open-preferences"`; \}, \{ `defaultKey`: `"CommandOrControl+Shift+L"`; `id`: `"app.toggle-always-on-top"`; \}, \{ `defaultKey`: `"CommandOrControl+Shift+P"`; `id`: `"app.toggle-picture-in-picture"`; \}, \{ `defaultKey`: `"CommandOrControl+R"`; `id`: `"app.reload-site"`; \}, \{ `defaultKey`: `"Alt+Left"`; `id`: `"app.go-back"`; \}, \{ `defaultKey`: `"Alt+Right"`; `id`: `"app.go-forward"`; \}\]
 
-Defined in: [src/Common/AppShortcuts.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppShortcuts.ts#L10)
+Defined in: [src/Common/AppShortcuts.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/AppShortcuts.ts#L10)
 
 App-owned shortcuts live in src; site-owned defaults live in `@site` metadata.

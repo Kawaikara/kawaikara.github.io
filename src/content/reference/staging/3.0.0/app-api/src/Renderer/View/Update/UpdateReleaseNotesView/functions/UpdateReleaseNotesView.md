@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Updates the release notes view."
 displayPath: "Renderer/View/Update/UpdateReleaseNotesView"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Update/UpdateReleaseNotesView/functions/UpdateReleaseNotesView.md"
 symbolKind: "Function"
 ---
 > **UpdateReleaseNotesView**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Update/UpdateReleaseNotesView.tsx:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/UpdateReleaseNotesView.tsx#L8)
+Defined in: [src/Renderer/View/Update/UpdateReleaseNotesView.tsx:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Update/UpdateReleaseNotesView.tsx#L8)
 
 Updates the release notes view.
 

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Capabilities used by VideoController; values are resolved from their owner at dispatch time."
 displayPath: "Main/Functional/Video/VideoController"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Video/VideoController/interfaces/VideoControllerHost.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Video/VideoController.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L34)
+Defined in: [src/Main/Functional/Video/VideoController.ts:34](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L34)
 
 Capabilities used by VideoController; values are resolved from their owner at dispatch time.
 
@@ -23,7 +23,7 @@ Capabilities used by VideoController; values are resolved from their owner at di
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/"><code>AppLocale</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L42)
+Defined in: [src/Main/Functional/Video/VideoController.ts:42](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L42)
 
 Reads appLocale from its owner.
 
@@ -33,7 +33,7 @@ Reads appLocale from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L48)
+Defined in: [src/Main/Functional/Video/VideoController.ts:48](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L48)
 
 Requests assertViewerRequestsAccepted from its owner.
 
@@ -49,7 +49,7 @@ Requests assertViewerRequestsAccepted from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(contents, surface) =&gt; () =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L58)
+Defined in: [src/Main/Functional/Video/VideoController.ts:58](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L58)
 
 Requests connectWindowInput from its owner.
 
@@ -75,7 +75,7 @@ Requests connectWindowInput from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L52)
+Defined in: [src/Main/Functional/Video/VideoController.ts:52](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L52)
 
 Reads disposing from its owner.
 
@@ -87,7 +87,7 @@ Reads disposing from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;number&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:63](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L63)
+Defined in: [src/Main/Functional/Video/VideoController.ts:63](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L63)
 
 Reads editingWebContentsIds from its owner.
 
@@ -99,7 +99,7 @@ Reads editingWebContentsIds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:73](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L73)
+Defined in: [src/Main/Functional/Video/VideoController.ts:73](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L73)
 
 Requests focusUnderlyingLogViewer from its owner.
 
@@ -115,7 +115,7 @@ Requests focusUnderlyingLogViewer from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/WindowRuntime/interfaces/InternalVideoPictureInPictureState/"><code>InternalVideoPictureInPictureState | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L36)
+Defined in: [src/Main/Functional/Video/VideoController.ts:36](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L36)
 
 Reads internalVideoPictureInPicture from its owner.
 
@@ -127,7 +127,7 @@ Reads internalVideoPictureInPicture from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L50)
+Defined in: [src/Main/Functional/Video/VideoController.ts:50](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L50)
 
 Reads internalVideoVisible from its owner.
 
@@ -139,7 +139,7 @@ Reads internalVideoVisible from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L40)
+Defined in: [src/Main/Functional/Video/VideoController.ts:40](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L40)
 
 Reads isPictureInPictureTransitionPending from its owner.
 
@@ -151,7 +151,7 @@ Reads isPictureInPictureTransitionPending from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/DetachableWindowSurface/classes/DetachableWindowSurface/"><code>DetachableWindowSurface</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L65)
+Defined in: [src/Main/Functional/Video/VideoController.ts:65](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L65)
 
 Reads logViewer from its owner.
 
@@ -163,7 +163,7 @@ Reads logViewer from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L56)
+Defined in: [src/Main/Functional/Video/VideoController.ts:56](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L56)
 
 Reads overlayVisible from its owner.
 
@@ -175,7 +175,7 @@ Reads overlayVisible from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; WebContentsView</code></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:69](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L69)
+Defined in: [src/Main/Functional/Video/VideoController.ts:69](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L69)
 
 Requests requireSiteView from its owner.
 
@@ -191,7 +191,7 @@ Requests requireSiteView from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; BrowserWindow</code></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:46](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L46)
+Defined in: [src/Main/Functional/Video/VideoController.ts:46](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L46)
 
 Requests requireViewerWindow from its owner.
 
@@ -207,7 +207,7 @@ Requests requireViewerWindow from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:71](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L71)
+Defined in: [src/Main/Functional/Video/VideoController.ts:71](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L71)
 
 Reads siteViewAttached from its owner.
 
@@ -219,7 +219,7 @@ Reads siteViewAttached from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:67](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L67)
+Defined in: [src/Main/Functional/Video/VideoController.ts:67](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L67)
 
 Requests syncOverlayBounds from its owner.
 
@@ -235,7 +235,7 @@ Requests syncOverlayBounds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L44)
+Defined in: [src/Main/Functional/Video/VideoController.ts:44](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L44)
 
 Reads systemLocale from its owner.
 
@@ -247,6 +247,6 @@ Reads systemLocale from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>BrowserWindow | undefined</code></span>
 
-Defined in: [src/Main/Functional/Video/VideoController.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoController.ts#L54)
+Defined in: [src/Main/Functional/Video/VideoController.ts:54](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoController.ts#L54)
 
 Reads viewerWindow from its owner.

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Attaches or raises a caller-owned surface without loading or recreating its renderer."
 displayPath: "Main/Functional/Window/WindowSurfaceHost"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/WindowSurfaceHost/functions/attachWindowSurface.md"
 symbolKind: "Function"
 ---
 > **attachWindowSurface**(`window`, `surface`): `void`
 
-Defined in: [src/Main/Functional/Window/WindowSurfaceHost.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowSurfaceHost.ts#L4)
+Defined in: [src/Main/Functional/Window/WindowSurfaceHost.ts:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowSurfaceHost.ts#L4)
 
 Attaches or raises a caller-owned surface without loading or recreating its renderer.
 

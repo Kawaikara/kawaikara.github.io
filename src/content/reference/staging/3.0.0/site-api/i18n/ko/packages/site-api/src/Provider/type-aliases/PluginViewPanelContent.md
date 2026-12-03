@@ -7,13 +7,13 @@ category: "Site API · Provider"
 description: "PluginView에 표시할 내부 view 또는 sandbox HTML 문서의 구분 가능한 합집합입니다."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Provider/type-aliases/PluginViewPanelContent.md"
 symbolKind: "Type Alias"
 ---
 > **PluginViewPanelContent** = \{ `kind`: `"internal"`; `viewId`: `string`; \} \| \{ `html`: `string`; `kind`: `"html"`; \}
 
-정의 위치: [packages/site-api/src/Provider.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L54)
+정의 위치: [packages/site-api/src/Provider.ts:54](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L54)
 
 PluginView에 표시할 내부 view 또는 sandbox HTML 문서의 구분 가능한 합집합입니다.
 

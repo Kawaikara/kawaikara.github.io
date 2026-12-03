@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Live window state used to interpret a key without retaining stale UI state."
 displayPath: "Main/Functional/Window/WindowInput"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/WindowInput/interfaces/WindowInputState.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Window/WindowInput.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L25)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:25](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L25)
 
 Live window state used to interpret a key without retaining stale UI state.
 
@@ -23,7 +23,7 @@ Live window state used to interpret a key without retaining stale UI state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L29)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:29](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L29)
 
 Whether this surface currently accepts application input.
 
@@ -33,7 +33,7 @@ Whether this surface currently accepts application input.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L39)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:39](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L39)
 
 Whether Escape may dismiss the menu.
 
@@ -45,7 +45,7 @@ Whether Escape may dismiss the menu.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L31)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:31](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L31)
 
 Whether focus is inside an editor.
 
@@ -57,7 +57,7 @@ Whether focus is inside an editor.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/OverlayView/"><code>OverlayView</code></a></span>
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L37)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:37](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L37)
 
 Visible application overlay, if any.
 
@@ -69,7 +69,7 @@ Visible application overlay, if any.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L33)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:33](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L33)
 
 Whether a remote page control owns Tab traversal; absent on app-owned surfaces.
 
@@ -81,7 +81,7 @@ Whether a remote page control owns Tab traversal; absent on app-owned surfaces.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L35)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:35](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L35)
 
 Whether the active Provider claims Space for playback on the current URL.
 
@@ -93,7 +93,7 @@ Whether the active Provider claims Space for playback on the current URL.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/WindowInput/type-aliases/WindowInputSurface/"><code>WindowInputSurface</code></a></span>
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L27)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:27](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L27)
 
 Surface receiving this input.
 
@@ -105,7 +105,7 @@ Surface receiving this input.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L43)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L43)
 
 Whether Video is in a host without a menu.
 
@@ -117,6 +117,6 @@ Whether Video is in a host without a menu.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Window/WindowInput.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowInput.ts#L41)
+Defined in: [src/Main/Functional/Window/WindowInput.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowInput.ts#L41)
 
 Whether the internal Video provider is active.

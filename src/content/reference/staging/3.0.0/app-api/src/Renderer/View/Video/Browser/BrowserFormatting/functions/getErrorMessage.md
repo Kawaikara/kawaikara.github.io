@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Returns the error message."
 displayPath: "Renderer/View/Video/Browser/BrowserFormatting"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Browser/BrowserFormatting/functions/getErrorMessage.md"
 symbolKind: "Function"
 ---
 > **getErrorMessage**(`reason`, `fallback`): `string`
 
-Defined in: [src/Renderer/View/Video/Browser/BrowserFormatting.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Browser/BrowserFormatting.ts#L15)
+Defined in: [src/Renderer/View/Video/Browser/BrowserFormatting.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Browser/BrowserFormatting.ts#L15)
 
 Returns the error message.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Opens the OS-owned consent UI for this channel, not whichever channel owns the URL protocol."
 displayPath: "Main/Platform/Windows/DefaultVideoApp"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Windows/DefaultVideoApp/functions/openDefaultVideoAppSettings.md"
 symbolKind: "Function"
 ---
 > **openDefaultVideoAppSettings**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Windows/DefaultVideoApp.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/DefaultVideoApp.ts#L15)
+Defined in: [src/Main/Platform/Windows/DefaultVideoApp.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Windows/DefaultVideoApp.ts#L15)
 
 Opens the OS-owned consent UI for this channel, not whichever channel owns the URL protocol.
 

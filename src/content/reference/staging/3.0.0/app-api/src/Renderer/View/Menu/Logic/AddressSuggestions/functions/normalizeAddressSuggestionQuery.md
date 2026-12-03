@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Normalizes the address suggestion query."
 displayPath: "Renderer/View/Menu/Logic/AddressSuggestions"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/Logic/AddressSuggestions/functions/normalizeAddressSuggestionQuery.md"
 symbolKind: "Function"
 ---
 > **normalizeAddressSuggestionQuery**(`value`): `string`
 
-Defined in: [src/Renderer/View/Menu/Logic/AddressSuggestions.ts:62](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/Logic/AddressSuggestions.ts#L62)
+Defined in: [src/Renderer/View/Menu/Logic/AddressSuggestions.ts:62](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/Logic/AddressSuggestions.ts#L62)
 
 Normalizes the address suggestion query.
 

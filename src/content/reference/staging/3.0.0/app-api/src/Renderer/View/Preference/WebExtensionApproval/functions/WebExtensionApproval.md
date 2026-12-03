@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Trusted application popup; closing or timing out never grants a request."
 displayPath: "Renderer/View/Preference/WebExtensionApproval"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/WebExtensionApproval/functions/WebExtensionApproval.md"
 symbolKind: "Function"
 ---
 > **WebExtensionApproval**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/WebExtensionApproval.tsx:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/WebExtensionApproval.tsx#L7)
+Defined in: [src/Renderer/View/Preference/WebExtensionApproval.tsx:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/WebExtensionApproval.tsx#L7)
 
 Trusted application popup; closing or timing out never grants a request.
 

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Formats an Electron accelerator as platform-native keycap labels."
 displayPath: "Renderer/Domain/ShortcutAccelerator"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Domain/ShortcutAccelerator/functions/formatAccelerator.md"
 symbolKind: "Function"
 ---
 > **formatAccelerator**(`accelerator`): `string`[]
 
-Defined in: [src/Renderer/Domain/ShortcutAccelerator.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Domain/ShortcutAccelerator.ts#L4)
+Defined in: [src/Renderer/Domain/ShortcutAccelerator.ts:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/Domain/ShortcutAccelerator.ts#L4)
 
 Formats an Electron accelerator as platform-native keycap labels.
 

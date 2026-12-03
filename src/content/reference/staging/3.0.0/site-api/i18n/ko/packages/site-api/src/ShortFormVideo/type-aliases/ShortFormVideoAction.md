@@ -7,12 +7,12 @@ category: "Site API · ShortFormVideo"
 description: "표준 숏폼 action 상수에서 추론한 식별자 합집합입니다."
 displayPath: "ShortFormVideo"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/ShortFormVideo/type-aliases/ShortFormVideoAction.md"
 symbolKind: "Type Alias"
 ---
 > **ShortFormVideoAction** = *typeof* [`SHORT_FORM_VIDEO_ACTIONS`](/api/staging/3.0.0/site-api/i18n/ko/ShortFormVideo/variables/SHORT_FORM_VIDEO_ACTIONS/)\[keyof *typeof* [`SHORT_FORM_VIDEO_ACTIONS`](/api/staging/3.0.0/site-api/i18n/ko/ShortFormVideo/variables/SHORT_FORM_VIDEO_ACTIONS/)\]
 
-정의 위치: [packages/site-api/src/ShortFormVideo.ts:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ShortFormVideo.ts#L65)
+정의 위치: [packages/site-api/src/ShortFormVideo.ts:65](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/ShortFormVideo.ts#L65)
 
 표준 숏폼 action 상수에서 추론한 식별자 합집합입니다.

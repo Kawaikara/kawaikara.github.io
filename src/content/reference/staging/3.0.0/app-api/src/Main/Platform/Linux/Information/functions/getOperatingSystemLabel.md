@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Return the operating system's user-facing release label."
 displayPath: "Main/Platform/Linux/Information"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Information/functions/getOperatingSystemLabel.md"
 symbolKind: "Function"
 ---
 > **getOperatingSystemLabel**(): `string`
 
-Defined in: [src/Main/Platform/Linux/Information.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Information.ts#L2)
+Defined in: [src/Main/Platform/Linux/Information.ts:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/Information.ts#L2)
 
 Return the operating system's user-facing release label.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Restore the application to normal task switching and Dock presentation."
 displayPath: "Main/Platform/Linux/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Presentation/functions/restoreApplicationPresentation.md"
 symbolKind: "Function"
 ---
 > **restoreApplicationPresentation**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Linux/Presentation.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Presentation.ts#L4)
+Defined in: [src/Main/Platform/Linux/Presentation.ts:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/Presentation.ts#L4)
 
 Restore the application to normal task switching and Dock presentation.
 

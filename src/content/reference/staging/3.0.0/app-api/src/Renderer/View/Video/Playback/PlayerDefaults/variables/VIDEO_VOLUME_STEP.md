@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the shared video volume step constant."
 displayPath: "Renderer/View/Video/Playback/PlayerDefaults"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_VOLUME_STEP.md"
 symbolKind: "Variable"
 ---
 > `const` **VIDEO\_VOLUME\_STEP**: `5` = `5`
 
-Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L7)
+Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L7)
 
 Defines the shared video volume step constant.

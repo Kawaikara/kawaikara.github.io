@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Inputs used by usePlaybackSource."
 displayPath: "Renderer/View/Video/Hooks/usePlaybackSource/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Hooks/usePlaybackSource/InternalDeclarations/type-aliases/PlaybackSourceOptions.md"
 symbolKind: "Type Alias"
 ---
 > **PlaybackSourceOptions** = `Pick`\<`ReturnType`\<*typeof* [`useVideoState`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState/)\>, `"backend"` \| `"source"` \| `"openGenerationRef"` \| `"sourceOpeningRef"` \| `"mpvSeekQueueRef"` \| `"scrubbingRef"` \| `"scrubPointerIdRef"` \| `"setScrubTime"` \| `"setHlsSeekRange"` \| `"setFollowingLive"` \| `"setError"` \| `"setLoading"` \| `"playerRef"` \| `"viewVisibleRef"` \| `"fallbackVideoRef"` \| `"hlsRef"` \| `"volume"` \| `"sourceRef"` \| `"labelsRef"` \| `"setSourcePanelOpen"` \| `"revealControlsRef"` \| `"setFallbackReason"` \| `"setBackend"` \| `"sourceRevision"`\> & `Pick`\<`ReturnType`\<*typeof* [`usePlaybackState`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackState/functions/usePlaybackState/)\>, `"clearMpvStateUiTimer"` \| `"updatePlayerState"` \| `"updatePlaybackStatus"` \| `"clearFailedSource"`\> & `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/usePlaybackSource.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/usePlaybackSource.ts#L17)
+Defined in: [src/Renderer/View/Video/Hooks/usePlaybackSource.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Hooks/usePlaybackSource.ts#L17)
 
 Inputs used by usePlaybackSource.
 

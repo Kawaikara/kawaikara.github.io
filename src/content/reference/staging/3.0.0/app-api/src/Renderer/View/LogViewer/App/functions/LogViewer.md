@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the layered application log viewer."
 displayPath: "Renderer/View/LogViewer/App"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/App/functions/LogViewer.md"
 symbolKind: "Function"
 ---
 > **LogViewer**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/LogViewer/App.tsx:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/App.tsx#L33)
+Defined in: [src/Renderer/View/LogViewer/App.tsx:33](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/App.tsx#L33)
 
 Renders the layered application log viewer.
 

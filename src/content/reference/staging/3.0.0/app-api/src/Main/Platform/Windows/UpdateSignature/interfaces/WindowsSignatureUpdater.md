@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Describes the Windows updater surface that exposes signature verification."
 displayPath: "Main/Platform/Windows/UpdateSignature"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Windows/UpdateSignature/interfaces/WindowsSignatureUpdater.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Platform/Windows/UpdateSignature.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/UpdateSignature.ts#L8)
+Defined in: [src/Main/Platform/Windows/UpdateSignature.ts:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Windows/UpdateSignature.ts#L8)
 
 Describes the Windows updater surface that exposes signature verification.
 
@@ -23,6 +23,6 @@ Describes the Windows updater surface that exposes signature verification.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>VerifyUpdateCodeSignature</code></span>
 
-Defined in: [src/Main/Platform/Windows/UpdateSignature.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/UpdateSignature.ts#L10)
+Defined in: [src/Main/Platform/Windows/UpdateSignature.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Windows/UpdateSignature.ts#L10)
 
 Verifies a downloaded NSIS installer before it can be executed.

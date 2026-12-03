@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Connects Provider-owned download selection to the existing companion setup view."
 displayPath: "Main/Functional/ExternalApps/ProviderDownloads"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ProviderDownloads/functions/openProviderDownload.md"
 symbolKind: "Function"
 ---
 > **openProviderDownload**(`sites`, `viewer`, `providerId`, `url`, `focusSetup?`): `Promise`\<[`ExternalAppResult`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalAppResult/)\>
 
-Defined in: [src/Main/Functional/ExternalApps/ProviderDownloads.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ProviderDownloads.ts#L15)
+Defined in: [src/Main/Functional/ExternalApps/ProviderDownloads.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ProviderDownloads.ts#L15)
 
 Connects Provider-owned download selection to the existing companion setup view.
 

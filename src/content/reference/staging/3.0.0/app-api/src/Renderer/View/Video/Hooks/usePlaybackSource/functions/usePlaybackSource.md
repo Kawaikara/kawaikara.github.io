@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates playback source behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/usePlaybackSource"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Hooks/usePlaybackSource/functions/usePlaybackSource.md"
 symbolKind: "Function"
 ---
 > **usePlaybackSource**(`__namedParameters`): `void`
 
-Defined in: [src/Renderer/View/Video/Hooks/usePlaybackSource.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/usePlaybackSource.ts#L56)
+Defined in: [src/Renderer/View/Video/Hooks/usePlaybackSource.ts:56](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Hooks/usePlaybackSource.ts#L56)
 
 Coordinates playback source behavior for this View.
 

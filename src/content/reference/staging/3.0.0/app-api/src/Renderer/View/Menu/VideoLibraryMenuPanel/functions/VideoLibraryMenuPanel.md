@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the video library menu panel operation."
 displayPath: "Renderer/View/Menu/VideoLibraryMenuPanel"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/VideoLibraryMenuPanel/functions/VideoLibraryMenuPanel.md"
 symbolKind: "Function"
 ---
 > **VideoLibraryMenuPanel**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx#L32)
+Defined in: [src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx:32](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/VideoLibraryMenuPanel.tsx#L32)
 
 Performs the video library menu panel operation.
 

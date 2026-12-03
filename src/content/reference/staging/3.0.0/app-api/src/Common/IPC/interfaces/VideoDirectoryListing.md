@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the video directory listing contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/interfaces/VideoDirectoryListing.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:927](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L927)
+Defined in: [src/Common/IPC.ts:927](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L927)
 
 Describes the video directory listing contract.
 
@@ -23,7 +23,7 @@ Describes the video directory listing contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:929](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L929)
+Defined in: [src/Common/IPC.ts:929](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L929)
 
 The directory value.
 
@@ -33,7 +33,7 @@ The directory value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:931](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L931)
+Defined in: [src/Common/IPC.ts:931](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L931)
 
 The display name value.
 
@@ -45,7 +45,7 @@ The display name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryEntry/"><code>readonly VideoDirectoryEntry[]</code></a></span>
 
-Defined in: [src/Common/IPC.ts:935](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L935)
+Defined in: [src/Common/IPC.ts:935](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L935)
 
 The entries value.
 
@@ -57,6 +57,6 @@ The entries value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:933](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L933)
+Defined in: [src/Common/IPC.ts:933](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L933)
 
 The parent value.

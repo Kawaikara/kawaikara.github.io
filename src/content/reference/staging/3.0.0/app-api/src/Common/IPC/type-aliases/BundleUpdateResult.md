@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Defines the bundle update result type."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/type-aliases/BundleUpdateResult.md"
 symbolKind: "Type Alias"
 ---
 > **BundleUpdateResult** = \{ `status`: `"cancelled"`; \} \| \{ `bundle`: [`BundleInfo`](/api/staging/3.0.0/app/Common/IPC/interfaces/BundleInfo/); `status`: `"updated"`; \}
 
-Defined in: [src/Common/IPC.ts:441](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L441)
+Defined in: [src/Common/IPC.ts:441](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L441)
 
 Defines the bundle update result type.
 

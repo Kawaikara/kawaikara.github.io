@@ -7,11 +7,11 @@ category: "Site API · Plugin"
 description: "Describes the plugin definition contract."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/interfaces/PluginDefinition.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Plugin.ts:209](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L209)
+Defined in: [packages/site-api/src/Plugin.ts:209](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L209)
 
 Describes the plugin definition contract.
 
@@ -23,7 +23,7 @@ Describes the plugin definition contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Plugin/interfaces/PluginManifest/"><code>PluginManifest</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:211](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L211)
+Defined in: [packages/site-api/src/Plugin.ts:211](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L211)
 
 The manifest value.
 
@@ -33,6 +33,6 @@ The manifest value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Plugin/type-aliases/PluginConstructor/"><code>PluginConstructor</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:213](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L213)
+Defined in: [packages/site-api/src/Plugin.ts:213](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L213)
 
 The plugin value.

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Modifier used for standard native application shortcuts."
 displayPath: "Main/Platform/Linux/Keyboard"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Keyboard/functions/getPrimaryShortcutModifier.md"
 symbolKind: "Function"
 ---
 > **getPrimaryShortcutModifier**(): `"meta"` \| `"control"`
 
-Defined in: [src/Main/Platform/Linux/Keyboard.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Keyboard.ts#L2)
+Defined in: [src/Main/Platform/Linux/Keyboard.ts:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/Keyboard.ts#L2)
 
 Modifier used for standard native application shortcuts.
 

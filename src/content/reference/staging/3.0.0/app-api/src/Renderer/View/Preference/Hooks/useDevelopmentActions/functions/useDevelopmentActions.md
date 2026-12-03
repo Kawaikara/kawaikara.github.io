@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates development actions behavior for this View."
 displayPath: "Renderer/View/Preference/Hooks/useDevelopmentActions"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Hooks/useDevelopmentActions/functions/useDevelopmentActions.md"
 symbolKind: "Function"
 ---
 > **useDevelopmentActions**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Preference/Hooks/useDevelopmentActions.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Hooks/useDevelopmentActions.ts#L21)
+Defined in: [src/Renderer/View/Preference/Hooks/useDevelopmentActions.ts:21](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Hooks/useDevelopmentActions.ts#L21)
 
 Coordinates development actions behavior for this View.
 

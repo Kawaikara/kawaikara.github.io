@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Sets the header."
 displayPath: "Main/Functional/Bundle/Provider/SiteRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/SiteRuntime/functions/setHeader.md"
 symbolKind: "Function"
 ---
 > **setHeader**(`headers`, `name`, `value`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:110](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L110)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:110](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L110)
 
 Sets the header.
 

@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/Domain/MenuOrder module."
 displayPath: "Renderer/Domain/MenuOrder"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Domain/MenuOrder/README.md"
 symbolKind: "Module"
 ---

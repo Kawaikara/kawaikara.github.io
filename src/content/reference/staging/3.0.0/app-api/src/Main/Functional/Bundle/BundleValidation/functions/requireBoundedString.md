@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the require bounded string operation."
 displayPath: "Main/Functional/Bundle/BundleValidation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleValidation/functions/requireBoundedString.md"
 symbolKind: "Function"
 ---
 > **requireBoundedString**(`value`, `field`, `maxLength`): `string`
 
-Defined in: [src/Main/Functional/Bundle/BundleValidation.ts:142](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleValidation.ts#L142)
+Defined in: [src/Main/Functional/Bundle/BundleValidation.ts:142](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleValidation.ts#L142)
 
 Performs the require bounded string operation.
 

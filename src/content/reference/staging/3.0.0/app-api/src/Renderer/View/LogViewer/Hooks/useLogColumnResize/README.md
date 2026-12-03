@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/LogViewer/Hooks/useLogColumnResize module."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogColumnResize"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogColumnResize/README.md"
 symbolKind: "Module"
 ---

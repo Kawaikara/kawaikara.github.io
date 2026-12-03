@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Registers renderer console and responsiveness diagnostics without retaining a manager."
 displayPath: "Main/Functional/Logging/RendererLoggingEvents"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/RendererLoggingEvents/functions/connectRendererLogging.md"
 symbolKind: "Function"
 ---
 > **connectRendererLogging**(`getLogger`, `webContents`, `source`, `includeMessage?`, `location?`): () => `void`
 
-Defined in: [src/Main/Functional/Logging/RendererLoggingEvents.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/RendererLoggingEvents.ts#L16)
+Defined in: [src/Main/Functional/Logging/RendererLoggingEvents.ts:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/RendererLoggingEvents.ts#L16)
 
 Registers renderer console and responsiveness diagnostics without retaining a manager.
 

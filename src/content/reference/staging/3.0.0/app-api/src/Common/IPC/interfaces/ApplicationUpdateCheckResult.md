@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the application update check result contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/interfaces/ApplicationUpdateCheckResult.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:636](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L636)
+Defined in: [src/Common/IPC.ts:636](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L636)
 
 Describes the application update check result contract.
 
@@ -23,7 +23,7 @@ Describes the application update check result contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/BuildConfig/type-aliases/ReleaseChannel/"><code>ReleaseChannel</code></a></span>
 
-Defined in: [src/Common/IPC.ts:640](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L640)
+Defined in: [src/Common/IPC.ts:640](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L640)
 
 The channel value.
 
@@ -33,7 +33,7 @@ The channel value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:642](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L642)
+Defined in: [src/Common/IPC.ts:642](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L642)
 
 The current version value.
 
@@ -45,7 +45,7 @@ The current version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:646](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L646)
+Defined in: [src/Common/IPC.ts:646](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L646)
 
 The error value.
 
@@ -57,7 +57,7 @@ The error value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:644](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L644)
+Defined in: [src/Common/IPC.ts:644](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L644)
 
 The latest version value.
 
@@ -69,6 +69,6 @@ The latest version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/UpdateCheckStatus/"><code>UpdateCheckStatus</code></a></span>
 
-Defined in: [src/Common/IPC.ts:638](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L638)
+Defined in: [src/Common/IPC.ts:638](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L638)
 
 The status value.

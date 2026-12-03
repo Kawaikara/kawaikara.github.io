@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the video library folder contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/interfaces/VideoLibraryFolder.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:875](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L875)
+Defined in: [src/Common/IPC.ts:875](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L875)
 
 Describes the video library folder contract.
 
@@ -23,7 +23,7 @@ Describes the video library folder contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:883](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L883)
+Defined in: [src/Common/IPC.ts:883](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L883)
 
 The last opened at value.
 
@@ -33,7 +33,7 @@ The last opened at value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:877](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L877)
+Defined in: [src/Common/IPC.ts:877](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L877)
 
 The name value.
 
@@ -45,7 +45,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:879](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L879)
+Defined in: [src/Common/IPC.ts:879](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L879)
 
 The path value.
 
@@ -57,6 +57,6 @@ The path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:881](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L881)
+Defined in: [src/Common/IPC.ts:881](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L881)
 
 Whether the pinned option is enabled.

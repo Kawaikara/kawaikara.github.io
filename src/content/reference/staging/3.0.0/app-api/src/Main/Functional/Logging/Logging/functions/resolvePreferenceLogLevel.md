@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Maps the hierarchical preference onto electron-log's transport threshold."
 displayPath: "Main/Functional/Logging/Logging"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/Logging/functions/resolvePreferenceLogLevel.md"
 symbolKind: "Function"
 ---
 > **resolvePreferenceLogLevel**(`value`): `false` \| `"info"` \| `"error"` \| `"warn"` \| `"verbose"` \| `"debug"` \| `"silly"`
 
-Defined in: [src/Main/Functional/Logging/Logging.ts:109](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/Logging.ts#L109)
+Defined in: [src/Main/Functional/Logging/Logging.ts:109](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/Logging.ts#L109)
 
 Maps the hierarchical preference onto electron-log's transport threshold.
 

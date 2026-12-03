@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Darwin/ExternalFullscreenMonitor module."
 displayPath: "Main/Platform/Darwin/ExternalFullscreenMonitor"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/ExternalFullscreenMonitor/README.md"
 symbolKind: "Module"
 ---

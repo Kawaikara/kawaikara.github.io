@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Describes a pending external log file selection."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/type-aliases/ApplicationLogImportSelection.md"
 symbolKind: "Type Alias"
 ---
 > **ApplicationLogImportSelection** = \{ `status`: `"cancelled"`; \} \| \{ `inputCount`: `number`; `status`: `"ready"`; `suggestedAlias?`: `string`; `token`: `string`; \}
 
-Defined in: [src/Common/IPC.ts:1172](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L1172)
+Defined in: [src/Common/IPC.ts:1172](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L1172)
 
 Describes a pending external log file selection.
 

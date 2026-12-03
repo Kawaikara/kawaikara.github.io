@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Loads the URL with navigation recovery."
 displayPath: "Main/Functional/Window/WindowOperations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/WindowOperations/functions/loadURLWithNavigationRecovery.md"
 symbolKind: "Function"
 ---
 > **loadURLWithNavigationRecovery**(`webContents`, `requestedUrl`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Window/WindowOperations.ts:115](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowOperations.ts#L115)
+Defined in: [src/Main/Functional/Window/WindowOperations.ts:115](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowOperations.ts#L115)
 
 Loads the URL with navigation recovery.
 

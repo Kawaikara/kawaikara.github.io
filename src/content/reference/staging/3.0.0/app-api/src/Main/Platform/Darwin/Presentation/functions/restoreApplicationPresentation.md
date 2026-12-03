@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Restore the application to normal task switching and Dock presentation."
 displayPath: "Main/Platform/Darwin/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/Presentation/functions/restoreApplicationPresentation.md"
 symbolKind: "Function"
 ---
 > **restoreApplicationPresentation**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Darwin/Presentation.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/Presentation.ts#L11)
+Defined in: [src/Main/Platform/Darwin/Presentation.ts:11](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/Presentation.ts#L11)
 
 Restore the application to normal task switching and Dock presentation.
 

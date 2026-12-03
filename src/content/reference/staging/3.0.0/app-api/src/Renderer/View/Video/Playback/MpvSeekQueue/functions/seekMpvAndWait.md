@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Waits for the native seek/restart pair, not merely the IPC acknowledgement."
 displayPath: "Renderer/View/Video/Playback/MpvSeekQueue"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/MpvSeekQueue/functions/seekMpvAndWait.md"
 symbolKind: "Function"
 ---
 > **seekMpvAndWait**(`player`, `seconds`, `signal`, `timeoutMs?`): `Promise`\<`void`\>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L12)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L12)
 
 Waits for the native seek/restart pair, not merely the IPC acknowledgement.
 

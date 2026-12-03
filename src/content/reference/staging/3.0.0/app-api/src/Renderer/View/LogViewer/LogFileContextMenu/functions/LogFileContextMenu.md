@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders a dismissible context menu for selected history items."
 displayPath: "Renderer/View/LogViewer/LogFileContextMenu"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/LogFileContextMenu/functions/LogFileContextMenu.md"
 symbolKind: "Function"
 ---
 > **LogFileContextMenu**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L28)
+Defined in: [src/Renderer/View/LogViewer/LogFileContextMenu.tsx:28](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/LogFileContextMenu.tsx#L28)
 
 Renders a dismissible context menu for selected history items.
 

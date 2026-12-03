@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Stable, synchronous request policy descriptor."
 displayPath: "Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/PluginRequestRegistration.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L36)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:36](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L36)
 
 Stable, synchronous request policy descriptor.
 
@@ -23,7 +23,7 @@ Stable, synchronous request policy descriptor.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteRequestRedirect/"><code>(request) =&gt; SiteRequestRedirect | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L42)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:42](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L42)
 
 Receives the original request, not another hook's redirect.
 
@@ -43,7 +43,7 @@ Receives the original request, not another hook's redirect.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L38)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:38](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L38)
 
 Owner used for failure isolation.
 
@@ -55,6 +55,6 @@ Owner used for failure isolation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L40)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:40](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L40)
 
 Higher priority is consulted first.

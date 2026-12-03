@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Clears the session caches."
 displayPath: "Main/Functional/App/ApplicationData"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/App/ApplicationData/functions/clearSessionCaches.md"
 symbolKind: "Function"
 ---
 > **clearSessionCaches**(`target`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/App/ApplicationData.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/ApplicationData.ts#L38)
+Defined in: [src/Main/Functional/App/ApplicationData.ts:38](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/App/ApplicationData.ts#L38)
 
 Clears the session caches.
 

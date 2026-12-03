@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the shortcut item contract."
 displayPath: "Renderer/View/Preference/Types"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Types/interfaces/ShortcutItem.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Preference/Types.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L32)
+Defined in: [src/Renderer/View/Preference/Types.ts:32](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Types.ts#L32)
 
 Describes the shortcut item contract.
 
@@ -23,7 +23,7 @@ Describes the shortcut item contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L40)
+Defined in: [src/Renderer/View/Preference/Types.ts:40](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Types.ts#L40)
 
 The default key value.
 
@@ -33,7 +33,7 @@ The default key value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L38)
+Defined in: [src/Renderer/View/Preference/Types.ts:38](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Types.ts#L38)
 
 The description value.
 
@@ -45,7 +45,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L34)
+Defined in: [src/Renderer/View/Preference/Types.ts:34](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Types.ts#L34)
 
 The ID value.
 
@@ -57,6 +57,6 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/Types.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L36)
+Defined in: [src/Renderer/View/Preference/Types.ts:36](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Types.ts#L36)
 
 The title value.

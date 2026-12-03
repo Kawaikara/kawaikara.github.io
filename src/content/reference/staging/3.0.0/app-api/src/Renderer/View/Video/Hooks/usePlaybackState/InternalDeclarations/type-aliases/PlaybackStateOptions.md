@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Inputs used by usePlaybackState."
 displayPath: "Renderer/View/Video/Hooks/usePlaybackState/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Hooks/usePlaybackState/InternalDeclarations/type-aliases/PlaybackStateOptions.md"
 symbolKind: "Type Alias"
 ---
 > **PlaybackStateOptions** = `Pick`\<`ReturnType`\<*typeof* [`useVideoState`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState/)\>, `"setPlayerState"` \| `"playerStateRef"` \| `"mpvStateUiTimerRef"` \| `"pendingMpvStateRef"` \| `"sourceRef"` \| `"sourceOpeningRef"` \| `"setSource"` \| `"setHlsSeekRange"` \| `"setFollowingLive"` \| `"backendRef"` \| `"hlsRef"` \| `"fallbackVideoRef"` \| `"playerRef"`\>
 
-Defined in: [src/Renderer/View/Video/Hooks/usePlaybackState.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/usePlaybackState.ts#L8)
+Defined in: [src/Renderer/View/Video/Hooks/usePlaybackState.ts:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Hooks/usePlaybackState.ts#L8)
 
 Inputs used by usePlaybackState.

@@ -7,13 +7,13 @@ category: "Source API · Preload"
 description: "Captures OS file drops; Provider selection and execution belong to Main."
 displayPath: "Preload/DragDrop"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Preload/DragDrop/functions/installDragDropTarget.md"
 symbolKind: "Function"
 ---
 > **installDragDropTarget**(): `void`
 
-Defined in: [src/Preload/DragDrop.ts:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Preload/DragDrop.ts#L7)
+Defined in: [src/Preload/DragDrop.ts:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Preload/DragDrop.ts#L7)
 
 Captures OS file drops; Provider selection and execution belong to Main.
 

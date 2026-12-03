@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the sortable site row operation."
 displayPath: "Renderer/View/Preference/MenuOrder/SortableRows"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/MenuOrder/SortableRows/functions/SortableSiteRow.md"
 symbolKind: "Function"
 ---
 > **SortableSiteRow**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/MenuOrder/SortableRows.tsx#L65)
+Defined in: [src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:65](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/MenuOrder/SortableRows.tsx#L65)
 
 Performs the sortable site row operation.
 

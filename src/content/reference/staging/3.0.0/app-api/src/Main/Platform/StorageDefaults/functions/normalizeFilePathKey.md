@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Compare file paths using the platform's existing path-key policy."
 displayPath: "Main/Platform/StorageDefaults"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/StorageDefaults/functions/normalizeFilePathKey.md"
 symbolKind: "Function"
 ---
 > **normalizeFilePathKey**(`value`): `string`
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L39)
+Defined in: [src/Main/Platform/StorageDefaults.ts:39](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/StorageDefaults.ts#L39)
 
 Compare file paths using the platform's existing path-key policy.
 

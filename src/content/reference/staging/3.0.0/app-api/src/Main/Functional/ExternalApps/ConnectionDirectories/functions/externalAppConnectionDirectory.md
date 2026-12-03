@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves separate per-user rendezvous namespaces without creating directories."
 displayPath: "Main/Functional/ExternalApps/ConnectionDirectories"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ConnectionDirectories/functions/externalAppConnectionDirectory.md"
 symbolKind: "Function"
 ---
 > **externalAppConnectionDirectory**(`testing?`): `string`
 
-Defined in: [src/Main/Functional/ExternalApps/ConnectionDirectories.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ConnectionDirectories.ts#L12)
+Defined in: [src/Main/Functional/ExternalApps/ConnectionDirectories.ts:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ConnectionDirectories.ts#L12)
 
 Resolves separate per-user rendezvous namespaces without creating directories.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Connects video requests and events to their application services."
 displayPath: "Main/Functional/IPC/VideoIpc"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/VideoIpc/functions/connectVideoIpc.md"
 symbolKind: "Function"
 ---
 > **connectVideoIpc**(`__namedParameters`): [`DisposeIpc`](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/type-aliases/DisposeIpc/)
 
-Defined in: [src/Main/Functional/IPC/VideoIpc.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/VideoIpc.ts#L23)
+Defined in: [src/Main/Functional/IPC/VideoIpc.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/VideoIpc.ts#L23)
 
 Connects video requests and events to their application services.
 

@@ -7,11 +7,11 @@ category: "Site API · Provider"
 description: "Describes the provider setting category descriptor contract."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Provider/interfaces/ProviderSettingCategoryDescriptor.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Provider.ts:172](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L172)
+Defined in: [packages/site-api/src/Provider.ts:172](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L172)
 
 Describes the provider setting category descriptor contract.
 
@@ -23,7 +23,7 @@ Describes the provider setting category descriptor contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderLocalizedText/"><code>ProviderLocalizedText</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:178](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L178)
+Defined in: [packages/site-api/src/Provider.ts:178](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L178)
 
 The description value.
 
@@ -33,7 +33,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:174](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L174)
+Defined in: [packages/site-api/src/Provider.ts:174](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L174)
 
 The ID value.
 
@@ -45,7 +45,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderSettingDescriptor/"><code>readonly ProviderSettingDescriptor[]</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:180](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L180)
+Defined in: [packages/site-api/src/Provider.ts:180](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L180)
 
 The settings value.
 
@@ -57,6 +57,6 @@ The settings value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/ProviderLocalizedText/"><code>ProviderLocalizedText</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:176](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L176)
+Defined in: [packages/site-api/src/Provider.ts:176](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L176)
 
 The title value.

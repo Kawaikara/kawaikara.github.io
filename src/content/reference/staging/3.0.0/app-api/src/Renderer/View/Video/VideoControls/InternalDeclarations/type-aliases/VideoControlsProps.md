@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Inputs for the VideoControls section."
 displayPath: "Renderer/View/Video/VideoControls/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/VideoControls/InternalDeclarations/type-aliases/VideoControlsProps.md"
 symbolKind: "Type Alias"
 ---
 > **VideoControlsProps** = `Pick`\<`ReturnType`\<*typeof* [`useVideoChrome`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoChrome/functions/useVideoChrome/)\>, `"hideTitle"` \| `"revealControls"`\> & `Pick`\<`ReturnType`\<*typeof* [`usePlaybackControls`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/usePlaybackControls/functions/usePlaybackControls/)\>, `"togglePlayback"` \| `"goToLiveEdge"`\> & `Pick`\<`ReturnType`\<*typeof* [`useVideoState`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState/)\>, `"timelineRef"` \| `"followingLive"` \| `"setFollowingLive"` \| `"scrubbingRef"` \| `"scrubPointerIdRef"` \| `"scrubTargetRef"` \| `"lastScrubPreviewAtRef"` \| `"setScrubTime"` \| `"playerState"` \| `"volume"`\> & `Pick`\<`ReturnType`\<*typeof* [`useTimelineScrubbing`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useTimelineScrubbing/functions/useTimelineScrubbing/)\>, `"finishTimelineScrub"` \| `"cancelTimelineScrub"`\> & `Pick`\<`ReturnType`\<*typeof* [`useVideoVolume`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoVolume/functions/useVideoVolume/)\>, `"flushVolumePersistence"` \| `"updateVolume"`\> & `object`
 
-Defined in: [src/Renderer/View/Video/VideoControls.tsx:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/VideoControls.tsx#L17)
+Defined in: [src/Renderer/View/Video/VideoControls.tsx:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/VideoControls.tsx#L17)
 
 Inputs for the VideoControls section.
 

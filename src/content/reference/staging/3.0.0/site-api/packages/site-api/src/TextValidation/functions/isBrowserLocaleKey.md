@@ -7,13 +7,13 @@ category: "Site API · TextValidation"
 description: "Recognizes browser label locale keys; this is the adapter format, not full BCP 47 validation."
 displayPath: "TextValidation"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/TextValidation/functions/isBrowserLocaleKey.md"
 symbolKind: "Function"
 ---
 > **isBrowserLocaleKey**(`value`): `boolean`
 
-Defined in: [packages/site-api/src/TextValidation.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/TextValidation.ts#L17)
+Defined in: [packages/site-api/src/TextValidation.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/TextValidation.ts#L17)
 
 Recognizes browser label locale keys; this is the adapter format, not full BCP 47 validation.
 

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Darwin/Browsers module."
 displayPath: "Main/Platform/Darwin/Browsers"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/Browsers/README.md"
 symbolKind: "Module"
 ---

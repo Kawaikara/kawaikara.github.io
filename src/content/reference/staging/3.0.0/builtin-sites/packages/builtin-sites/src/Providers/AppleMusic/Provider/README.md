@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/AppleMusic/Provider module."
 displayPath: "Providers/AppleMusic/Provider"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/AppleMusic/Provider/README.md"
 symbolKind: "Module"
 ---

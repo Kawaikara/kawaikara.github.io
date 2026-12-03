@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Determines whether the apple platform condition applies."
 displayPath: "Renderer/Domain/MenuOrder"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Domain/MenuOrder/functions/isApplePlatform.md"
 symbolKind: "Function"
 ---
 > **isApplePlatform**(): `boolean`
 
-Defined in: [src/Renderer/Domain/MenuOrder.ts:91](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Domain/MenuOrder.ts#L91)
+Defined in: [src/Renderer/Domain/MenuOrder.ts:91](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/Domain/MenuOrder.ts#L91)
 
 Determines whether the apple platform condition applies.
 

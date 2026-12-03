@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/Component/CopyIconButton module."
 displayPath: "Renderer/Component/CopyIconButton"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Component/CopyIconButton/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates log viewer state behavior for this View."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogViewerState"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogViewerState/functions/useLogViewerState.md"
 symbolKind: "Function"
 ---
 > **useLogViewerState**(): `object`
 
-Defined in: [src/Renderer/View/LogViewer/Hooks/useLogViewerState.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/Hooks/useLogViewerState.ts#L17)
+Defined in: [src/Renderer/View/LogViewer/Hooks/useLogViewerState.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/Hooks/useLogViewerState.ts#L17)
 
 Coordinates log viewer state behavior for this View.
 

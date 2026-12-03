@@ -7,7 +7,7 @@ category: "Bundle Development"
 description: "Build an installable .kawai Bundle using the public @kawaikara/site-api contract. You do not need to modify Kawaikara's application code."
 displayPath: "BundleAuthoring"
 section: "app-design"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "BundleAuthoring/README.md"
 symbolKind: "Guide"
 ---

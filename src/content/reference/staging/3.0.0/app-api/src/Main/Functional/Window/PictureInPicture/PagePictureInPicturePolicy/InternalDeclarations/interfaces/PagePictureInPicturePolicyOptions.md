@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Describes the page picture in picture policy options contract."
 displayPath: "Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy/InternalDeclarations/interfaces/PagePictureInPicturePolicyOptions.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L34)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:34](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L34)
 
 Describes the page picture in picture policy options contract.
 
@@ -23,7 +23,7 @@ Describes the page picture in picture policy options contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;allow&quot; | &quot;block&quot; | &quot;transient&quot;</code></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L36)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:36](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L36)
 
 The page request policy value.
 
@@ -33,6 +33,6 @@ The page request policy value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L38)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts:38](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PagePictureInPicturePolicy.ts#L38)
 
 The provider selectors value.

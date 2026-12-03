@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Video/Provider module."
 displayPath: "Providers/Video/Provider"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/Video/Provider/README.md"
 symbolKind: "Module"
 ---

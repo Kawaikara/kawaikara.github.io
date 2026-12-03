@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Returns the provider boolean setting."
 displayPath: "Renderer/View/Preference/Logic/ProviderSettings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Logic/ProviderSettings/functions/getProviderBooleanSetting.md"
 symbolKind: "Function"
 ---
 > **getProviderBooleanSetting**(`preferences`, `providerId`, `key`, `fallback`): `boolean`
 
-Defined in: [src/Renderer/View/Preference/Logic/ProviderSettings.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/ProviderSettings.ts#L12)
+Defined in: [src/Renderer/View/Preference/Logic/ProviderSettings.ts:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Logic/ProviderSettings.ts#L12)
 
 Returns the provider boolean setting.
 

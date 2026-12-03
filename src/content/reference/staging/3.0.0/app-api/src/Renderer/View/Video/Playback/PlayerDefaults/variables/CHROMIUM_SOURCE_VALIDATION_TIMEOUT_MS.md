@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the Chromium source validation timeout ms constant."
 displayPath: "Renderer/View/Video/Playback/PlayerDefaults"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/PlayerDefaults/variables/CHROMIUM_SOURCE_VALIDATION_TIMEOUT_MS.md"
 symbolKind: "Variable"
 ---
 > `const` **CHROMIUM\_SOURCE\_VALIDATION\_TIMEOUT\_MS**: `20000` = `20_000`
 
-Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L28)
+Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:28](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L28)
 
 Defines the Chromium source validation timeout ms constant.

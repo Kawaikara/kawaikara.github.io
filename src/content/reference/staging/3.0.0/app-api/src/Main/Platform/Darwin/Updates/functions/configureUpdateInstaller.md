@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Configure the platform's installer and downloaded-code verification requirements."
 displayPath: "Main/Platform/Darwin/Updates"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/Updates/functions/configureUpdateInstaller.md"
 symbolKind: "Function"
 ---
 > **configureUpdateInstaller**(`updater`, `executable`, `logger`): `void`
 
-Defined in: [src/Main/Platform/Darwin/Updates.ts:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/Updates.ts#L7)
+Defined in: [src/Main/Platform/Darwin/Updates.ts:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/Updates.ts#L7)
 
 Configure the platform's installer and downloaded-code verification requirements.
 

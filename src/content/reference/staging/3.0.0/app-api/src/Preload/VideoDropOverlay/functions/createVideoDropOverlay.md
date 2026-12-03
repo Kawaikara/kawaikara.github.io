@@ -7,13 +7,13 @@ category: "Source API · Preload"
 description: "App-owned drop feedback, isolated from each Provider's page styles."
 displayPath: "Preload/VideoDropOverlay"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Preload/VideoDropOverlay/functions/createVideoDropOverlay.md"
 symbolKind: "Function"
 ---
 > **createVideoDropOverlay**(): `object`
 
-Defined in: [src/Preload/VideoDropOverlay.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Preload/VideoDropOverlay.ts#L12)
+Defined in: [src/Preload/VideoDropOverlay.ts:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Preload/VideoDropOverlay.ts#L12)
 
 App-owned drop feedback, isolated from each Provider's page styles.
 

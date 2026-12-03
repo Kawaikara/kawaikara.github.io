@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the backing-page update command with a small locale-backed payload."
 displayPath: "Main/Inject/SiteTransitionSurface"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Inject/SiteTransitionSurface/functions/createUpdateSiteTransitionSurfaceScript.md"
 symbolKind: "Function"
 ---
 > **createUpdateSiteTransitionSurfaceScript**(`state`, `messages`, `locale`, `theme`): `string`
 
-Defined in: [src/Main/Inject/SiteTransitionSurface.ts:74](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Inject/SiteTransitionSurface.ts#L74)
+Defined in: [src/Main/Inject/SiteTransitionSurface.ts:74](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Inject/SiteTransitionSurface.ts#L74)
 
 Creates the backing-page update command with a small locale-backed payload.
 

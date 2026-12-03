@@ -7,11 +7,11 @@ category: "Site API · Disposable"
 description: "A resource registration whose dispose() releases owned listeners, timers or other handles. Implementations should tolerate repeated disposal."
 displayPath: "Disposable"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Disposable/interfaces/Disposable.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Disposable.ts:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Disposable.ts#L5)
+Defined in: [packages/site-api/src/Disposable.ts:5](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Disposable.ts#L5)
 
 A resource registration whose dispose() releases owned listeners, timers or
 other handles. Implementations should tolerate repeated disposal.
@@ -26,7 +26,7 @@ other handles. Implementations should tolerate repeated disposal.
 
 > **dispose**(): `void`
 
-Defined in: [packages/site-api/src/Disposable.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Disposable.ts#L10)
+Defined in: [packages/site-api/src/Disposable.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Disposable.ts#L10)
 
 Release resources owned by this registration. The concrete registration defines
 whether release is synchronous and whether errors propagate.

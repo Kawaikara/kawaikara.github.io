@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Bundle/Provider/ProviderPagePolicy module."
 displayPath: "Main/Functional/Bundle/Provider/ProviderPagePolicy"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderPagePolicy/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/External/ExternalOpen module."
 displayPath: "Main/Functional/External/ExternalOpen"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/External/ExternalOpen/README.md"
 symbolKind: "Module"
 ---

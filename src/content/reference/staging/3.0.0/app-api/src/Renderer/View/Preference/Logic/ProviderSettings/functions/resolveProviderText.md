@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Resolves the provider text."
 displayPath: "Renderer/View/Preference/Logic/ProviderSettings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Logic/ProviderSettings/functions/resolveProviderText.md"
 symbolKind: "Function"
 ---
 > **resolveProviderText**(`value`, `locale`): `string`
 
-Defined in: [src/Renderer/View/Preference/Logic/ProviderSettings.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/ProviderSettings.ts#L42)
+Defined in: [src/Renderer/View/Preference/Logic/ProviderSettings.ts:42](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Logic/ProviderSettings.ts#L42)
 
 Resolves the provider text.
 

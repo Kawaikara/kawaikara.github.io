@@ -7,13 +7,13 @@ category: "Site API · ExternalApps"
 description: "Acceptance means handed off to the application, not completion of its background job."
 displayPath: "ExternalApps"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/ExternalApps/type-aliases/ExternalAppResult.md"
 symbolKind: "Type Alias"
 ---
 > **ExternalAppResult** = \{ `accepted`: `true`; `requestId?`: `string`; `value?`: `unknown`; \} \| \{ `accepted`: `false`; `code`: `string`; `recoverable`: `boolean`; \}
 
-Defined in: [packages/site-api/src/ExternalApps.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ExternalApps.ts#L64)
+Defined in: [packages/site-api/src/ExternalApps.ts:64](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/ExternalApps.ts#L64)
 
 Acceptance means handed off to the application, not completion of its background job.
 

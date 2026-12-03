@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Updates the panel."
 displayPath: "Renderer/View/Update/UpdatePanel"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Update/UpdatePanel/functions/UpdatePanel.md"
 symbolKind: "Function"
 ---
 > **UpdatePanel**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Update/UpdatePanel.tsx:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/UpdatePanel.tsx#L14)
+Defined in: [src/Renderer/View/Update/UpdatePanel.tsx:14](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Update/UpdatePanel.tsx#L14)
 
 Updates the panel.
 

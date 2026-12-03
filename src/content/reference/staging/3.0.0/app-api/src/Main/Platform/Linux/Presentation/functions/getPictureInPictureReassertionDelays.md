@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Delayed reassertions needed while native fullscreen Spaces settle."
 displayPath: "Main/Platform/Linux/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Presentation/functions/getPictureInPictureReassertionDelays.md"
 symbolKind: "Function"
 ---
 > **getPictureInPictureReassertionDelays**(): readonly `number`[]
 
-Defined in: [src/Main/Platform/Linux/Presentation.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Presentation.ts#L18)
+Defined in: [src/Main/Platform/Linux/Presentation.ts:18](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/Presentation.ts#L18)
 
 Delayed reassertions needed while native fullscreen Spaces settle.
 

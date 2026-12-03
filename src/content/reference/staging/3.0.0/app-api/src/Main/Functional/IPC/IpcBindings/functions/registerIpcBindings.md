@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Registers one feature atomically and returns an idempotent cleanup function."
 displayPath: "Main/Functional/IPC/IpcBindings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/IpcBindings/functions/registerIpcBindings.md"
 symbolKind: "Function"
 ---
 > **registerIpcBindings**(`register`): [`DisposeIpc`](/api/staging/3.0.0/app/Main/Functional/IPC/IpcBindings/type-aliases/DisposeIpc/)
 
-Defined in: [src/Main/Functional/IPC/IpcBindings.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/IpcBindings.ts#L35)
+Defined in: [src/Main/Functional/IPC/IpcBindings.ts:35](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/IpcBindings.ts#L35)
 
 Registers one feature atomically and returns an idempotent cleanup function.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Modifier used for standard application shortcuts."
 displayPath: "Main/Platform/Keyboard"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Keyboard/variables/getPrimaryShortcutModifier.md"
 symbolKind: "Variable"
 ---
 > `const` **getPrimaryShortcutModifier**: () => `"meta"` \| `"control"` = `implementation.getPrimaryShortcutModifier`
 
-Defined in: [src/Main/Platform/Keyboard.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Keyboard.ts#L17)
+Defined in: [src/Main/Platform/Keyboard.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Keyboard.ts#L17)
 
 Modifier used for standard application shortcuts.
 

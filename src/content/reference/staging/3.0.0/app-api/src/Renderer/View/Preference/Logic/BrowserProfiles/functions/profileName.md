@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the profile name operation."
 displayPath: "Renderer/View/Preference/Logic/BrowserProfiles"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Logic/BrowserProfiles/functions/profileName.md"
 symbolKind: "Function"
 ---
 > **profileName**(`profileId`, `profiles`): `string`
 
-Defined in: [src/Renderer/View/Preference/Logic/BrowserProfiles.ts:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/BrowserProfiles.ts#L38)
+Defined in: [src/Renderer/View/Preference/Logic/BrowserProfiles.ts:38](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Logic/BrowserProfiles.ts#L38)
 
 Performs the profile name operation.
 

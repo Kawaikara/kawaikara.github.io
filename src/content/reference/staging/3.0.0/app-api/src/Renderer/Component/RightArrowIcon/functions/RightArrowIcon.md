@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders a rounded, forward-facing action arrow."
 displayPath: "Renderer/Component/RightArrowIcon"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Component/RightArrowIcon/functions/RightArrowIcon.md"
 symbolKind: "Function"
 ---
 > **RightArrowIcon**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/Component/RightArrowIcon.tsx:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Component/RightArrowIcon.tsx#L8)
+Defined in: [src/Renderer/Component/RightArrowIcon.tsx:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/Component/RightArrowIcon.tsx#L8)
 
 Renders a rounded, forward-facing action arrow.
 

@@ -7,7 +7,7 @@ category: "Built-in Sites · categories"
 description: "Modules and symbols in the Bundle Core area of Built-in Sites. Open an item to inspect its declaration path, contract, properties, and signatures."
 displayPath: "categories/bundle-core"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "categories/bundle-core.md"
 symbolKind: "Reference"
 ---

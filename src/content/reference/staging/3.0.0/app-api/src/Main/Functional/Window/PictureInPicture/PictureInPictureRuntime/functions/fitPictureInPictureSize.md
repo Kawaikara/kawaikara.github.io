@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the fit picture in picture size operation."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/fitPictureInPictureSize.md"
 symbolKind: "Function"
 ---
 > **fitPictureInPictureSize**(`size`, `workArea`): `object`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:224](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L224)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:224](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L224)
 
 Performs the fit picture in picture size operation.
 

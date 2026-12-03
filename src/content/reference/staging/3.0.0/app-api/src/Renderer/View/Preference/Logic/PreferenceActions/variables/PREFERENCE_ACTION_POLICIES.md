@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Defines the shared preference action policies constant."
 displayPath: "Renderer/View/Preference/Logic/PreferenceActions"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Logic/PreferenceActions/variables/PREFERENCE_ACTION_POLICIES.md"
 symbolKind: "Variable"
 ---
 > `const` **PREFERENCE\_ACTION\_POLICIES**: `object`
 
-Defined in: [src/Renderer/View/Preference/Logic/PreferenceActions.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/PreferenceActions.ts#L4)
+Defined in: [src/Renderer/View/Preference/Logic/PreferenceActions.ts:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Logic/PreferenceActions.ts#L4)
 
 Defines the shared preference action policies constant.
 

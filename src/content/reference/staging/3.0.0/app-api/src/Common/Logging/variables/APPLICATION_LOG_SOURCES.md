@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Every application-owned source that can be selected in logging preferences."
 displayPath: "Common/Logging"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/Logging/variables/APPLICATION_LOG_SOURCES.md"
 symbolKind: "Variable"
 ---
 > `const` **APPLICATION\_LOG\_SOURCES**: `object`
 
-Defined in: [src/Common/Logging.ts:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/Logging.ts#L14)
+Defined in: [src/Common/Logging.ts:14](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/Logging.ts#L14)
 
 Every application-owned source that can be selected in logging preferences.
 

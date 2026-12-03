@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Shortcut/ApplicationShortcuts module."
 displayPath: "Main/Functional/Shortcut/ApplicationShortcuts"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Shortcut/ApplicationShortcuts/README.md"
 symbolKind: "Module"
 ---

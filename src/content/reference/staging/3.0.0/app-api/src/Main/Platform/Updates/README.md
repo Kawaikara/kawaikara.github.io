@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Re-exports UpdateLogger"
 displayPath: "Main/Platform/Updates"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Updates/README.md"
 symbolKind: "Module"
 ---

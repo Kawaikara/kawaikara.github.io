@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Video/Playback/ChromiumSource module."
 displayPath: "Renderer/View/Video/Playback/ChromiumSource"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/ChromiumSource/README.md"
 symbolKind: "Module"
 ---

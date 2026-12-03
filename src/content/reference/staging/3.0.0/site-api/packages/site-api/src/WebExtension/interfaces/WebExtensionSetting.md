@@ -7,11 +7,11 @@ category: "Site API · WebExtension"
 description: "Provider-declared boolean setting rendered by the adapter."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/WebExtension/interfaces/WebExtensionSetting.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/WebExtension.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L33)
+Defined in: [packages/site-api/src/WebExtension.ts:33](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L33)
 
 Provider-declared boolean setting rendered by the adapter.
 
@@ -27,7 +27,7 @@ Provider-declared boolean setting rendered by the adapter.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L37)
+Defined in: [packages/site-api/src/WebExtension.ts:37](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L37)
 
 Initial value when the Provider is enabled.
 
@@ -37,7 +37,7 @@ Initial value when the Provider is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L35)
+Defined in: [packages/site-api/src/WebExtension.ts:35](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L35)
 
 Provider-local stable key.
 
@@ -49,7 +49,7 @@ Provider-local stable key.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L19)
+Defined in: [packages/site-api/src/WebExtension.ts:19](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L19)
 
 Fallback text, or a locale reference resolved by Kawaikara before publication.
 
@@ -65,7 +65,7 @@ Fallback text, or a locale reference resolved by Kawaikara before publication.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;string, string&gt;&gt;</code></a></span>
 
-Defined in: [packages/site-api/src/WebExtension.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L21)
+Defined in: [packages/site-api/src/WebExtension.ts:21](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L21)
 
 Optional inline translations; built-in Providers keep these in locale.json.
 

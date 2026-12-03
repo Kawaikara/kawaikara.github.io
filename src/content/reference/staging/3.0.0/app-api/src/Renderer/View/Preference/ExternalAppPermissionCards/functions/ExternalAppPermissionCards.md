@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Grouped permission cards; changing presentation never adds undeclared grants."
 displayPath: "Renderer/View/Preference/ExternalAppPermissionCards"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/ExternalAppPermissionCards/functions/ExternalAppPermissionCards.md"
 symbolKind: "Function"
 ---
 > **ExternalAppPermissionCards**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/ExternalAppPermissionCards.tsx:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/ExternalAppPermissionCards.tsx#L39)
+Defined in: [src/Renderer/View/Preference/ExternalAppPermissionCards.tsx:39](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/ExternalAppPermissionCards.tsx#L39)
 
 Grouped permission cards; changing presentation never adds undeclared grants.
 

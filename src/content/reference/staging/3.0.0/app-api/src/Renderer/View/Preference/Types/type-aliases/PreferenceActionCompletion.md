@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the preference action completion type."
 displayPath: "Renderer/View/Preference/Types"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Types/type-aliases/PreferenceActionCompletion.md"
 symbolKind: "Type Alias"
 ---
 > **PreferenceActionCompletion** = `"keep-open"` \| `"close-preferences"`
 
-Defined in: [src/Renderer/View/Preference/Types.ts:57](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Types.ts#L57)
+Defined in: [src/Renderer/View/Preference/Types.ts:57](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Types.ts#L57)
 
 Defines the preference action completion type.

@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the preference update options contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/interfaces/PreferenceUpdateOptions.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:813](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L813)
+Defined in: [src/Common/IPC.ts:813](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L813)
 
 Describes the preference update options contract.
 
@@ -23,6 +23,6 @@ Describes the preference update options contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:815](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L815)
+Defined in: [src/Common/IPC.ts:815](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L815)
 
 Required when the patch changes the startup-only Electron graphics mode.

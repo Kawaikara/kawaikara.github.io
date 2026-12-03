@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Owns pip state and lifecycle independently of application composition."
 displayPath: "Main/Functional/Viewer/ViewerPictureInPicture"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Viewer/ViewerPictureInPicture/classes/ViewerPictureInPicture.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:90](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L90)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:90](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L90)
 
 Owns pip state and lifecycle independently of application composition.
 
@@ -21,7 +21,7 @@ Owns pip state and lifecycle independently of application composition.
 
 > **new ViewerPictureInPicture**(`host`, `logging`, `createPictureInPicture`): `ViewerPictureInPicture`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:94](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L94)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:94](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L94)
 
 Connects only the capabilities used by this owner.
 
@@ -55,7 +55,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerPictureInPicture/interfaces/ViewerPictureInPictureHost/"><code>ViewerPictureInPictureHost</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:95](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L95)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:95](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L95)
 
 Cross-feature capabilities.
 
@@ -65,7 +65,7 @@ Cross-feature capabilities.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/WindowRuntime/interfaces/InternalVideoPictureInPictureState/"><code>InternalVideoPictureInPictureState</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:143](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L143)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:143](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L143)
 
 The internal video picture in picture value.
 
@@ -77,7 +77,7 @@ The internal video picture in picture value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;Timeout&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:172](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L172)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:172](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L172)
 
 The internal video picture in picture reassert timers value.
 
@@ -89,7 +89,7 @@ The internal video picture in picture reassert timers value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/PictureInPicture/PictureInPictureVisibility/interfaces/PictureInPictureVisibilityTracker/"><code>PictureInPictureVisibilityTracker</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:177](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L177)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:177](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L177)
 
 Shared app-level native visibility policy for the internal Video PiP.
 
@@ -101,7 +101,7 @@ Shared app-level native visibility policy for the internal Video PiP.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:92](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L92)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:92](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L92)
 
 Feature logger.
 
@@ -113,7 +113,7 @@ Feature logger.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:96](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L96)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:96](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L96)
 
 Renderer logging service.
 
@@ -125,7 +125,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:597](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L597)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:597](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L597)
 
 Number of queued/in-flight transfers which prohibit decoder replacement.
 
@@ -137,7 +137,7 @@ Number of queued/in-flight transfers which prohibit decoder replacement.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/UnifiedPictureInPictureManager/classes/UnifiedPictureInPictureManager/"><code>UnifiedPictureInPictureManager</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:140](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L140)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:140](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L140)
 
 The picture in picture value.
 
@@ -149,7 +149,7 @@ The picture in picture value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>() =&gt; readonly string[]</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:158](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L158)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:158](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L158)
 
 Callback used to handle picture in picture content overlay selectors.
 
@@ -165,7 +165,7 @@ readonly `string`[]
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>(url) =&gt; boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:155](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L155)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:155](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L155)
 
 Callback used to handle picture in picture guard.
 
@@ -187,7 +187,7 @@ Callback used to handle picture in picture guard.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPicturePlacementPreference/"><code>PictureInPicturePlacementPreference</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:146](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L146)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:146](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L146)
 
 The picture in picture placement value.
 
@@ -199,7 +199,7 @@ The picture in picture placement value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(placement) =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:164](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L164)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:164](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L164)
 
 Callback used to handle picture in picture placement recorder.
 
@@ -221,7 +221,7 @@ Callback used to handle picture in picture placement recorder.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureSizePreference/"><code>PictureInPictureSizePreference</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:149](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L149)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:149](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L149)
 
 The picture in picture portrait size value.
 
@@ -233,7 +233,7 @@ The picture in picture portrait size value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureSizePreference/"><code>PictureInPictureSizePreference</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:152](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L152)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:152](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L152)
 
 The picture in picture size value.
 
@@ -245,7 +245,7 @@ The picture in picture size value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(active) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:161](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L161)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:161](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L161)
 
 Callback used to handle picture in picture state handler.
 
@@ -267,7 +267,7 @@ Callback used to handle picture in picture state handler.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:595](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L595)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:595](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L595)
 
 Last native presentation transition; failures do not poison later requests.
 
@@ -279,7 +279,7 @@ Last native presentation transition; failures do not poison later requests.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:169](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L169)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:169](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L169)
 
 The restoring picture in picture value.
 
@@ -291,7 +291,7 @@ The restoring picture in picture value.
 
 > **get** **isPictureInPictureTransitionPending**(): `boolean`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:599](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L599)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:599](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L599)
 
 Whether a native transfer is queued or in progress.
 
@@ -305,7 +305,7 @@ Whether a native transfer is queued or in progress.
 
 > **canEnterPictureInPicture**(): `boolean`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:287](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L287)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:287](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L287)
 
 Determines whether the enter picture in picture condition applies.
 
@@ -319,7 +319,7 @@ Determines whether the enter picture in picture condition applies.
 
 > **clearInternalVideoPictureInPicturePointerMonitor**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:573](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L573)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:573](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L573)
 
 Stops native PiP cursor polling and clears the renderer hover state.
 
@@ -333,7 +333,7 @@ Stops native PiP cursor polling and clears the renderer hover state.
 
 > **clearInternalVideoPictureInPictureReassertions**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:540](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L540)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:540](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L540)
 
 Clears the internal video picture in picture reassertions.
 
@@ -347,7 +347,7 @@ Clears the internal video picture in picture reassertions.
 
 > **exitInternalVideoPictureInPicture**(`notify?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:473](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L473)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:473](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L473)
 
 Performs the exit internal video picture in picture operation.
 
@@ -367,7 +367,7 @@ Performs the exit internal video picture in picture operation.
 
 > **exitPictureInPictureForTransition**(`notify?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:617](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L617)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:617](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L617)
 
 Returns both content kinds to their original host before navigation or teardown.
 
@@ -387,7 +387,7 @@ Returns both content kinds to their original host before navigation or teardown.
 
 > **isAnyPictureInPictureActive**(): `boolean`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:194](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L194)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:194](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L194)
 
 Determines whether the any picture in picture active condition applies.
 
@@ -401,7 +401,7 @@ Determines whether the any picture in picture active condition applies.
 
 > **isPictureInPictureActive**(): `boolean`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:189](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L189)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:189](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L189)
 
 Determines whether the picture in picture active condition applies.
 
@@ -415,7 +415,7 @@ Determines whether the picture in picture active condition applies.
 
 > **notifyPictureInPictureChanged**(`result`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:579](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L579)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:579](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L579)
 
 Notifies the picture in picture changed.
 
@@ -445,7 +445,7 @@ The status value.
 
 > **restorePictureInPicture**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:328](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L328)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:328](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L328)
 
 Restores the picture in picture.
 
@@ -459,7 +459,7 @@ Restores the picture in picture.
 
 > **restoreViewerAlwaysOnTopAfterPictureInPicture**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:207](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L207)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:207](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L207)
 
 Restores the viewer always on top after picture in picture.
 
@@ -473,7 +473,7 @@ Restores the viewer always on top after picture in picture.
 
 > `private` **runPictureInPictureTransition**\<`T`\>(`operation`): `Promise`\<`T`\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:603](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L603)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:603](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L603)
 
 Runs one presentation operation after the previous transfer has settled.
 
@@ -499,7 +499,7 @@ Runs one presentation operation after the previous transfer has settled.
 
 > **scheduleInternalVideoPictureInPictureReassertion**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:523](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L523)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:523](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L523)
 
 Schedules the internal video picture in picture reassertion.
 
@@ -513,7 +513,7 @@ Schedules the internal video picture in picture reassertion.
 
 > **setPictureInPicturePlacement**(`preference`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:232](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L232)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:232](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L232)
 
 Sets the picture in picture placement.
 
@@ -533,7 +533,7 @@ Sets the picture in picture placement.
 
 > **setPictureInPicturePlacementRecorder**(`recorder`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:240](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L240)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:240](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L240)
 
 Sets the picture in picture placement recorder.
 
@@ -553,7 +553,7 @@ Sets the picture in picture placement recorder.
 
 > **setPictureInPicturePortraitSize**(`preference`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:219](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L219)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:219](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L219)
 
 Sets the picture in picture portrait size.
 
@@ -573,7 +573,7 @@ Sets the picture in picture portrait size.
 
 > **setPictureInPictureSize**(`preference`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:213](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L213)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:213](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L213)
 
 Sets the picture in picture size.
 
@@ -593,7 +593,7 @@ Sets the picture in picture size.
 
 > **setPictureInPictureStateHandler**(`handler`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:180](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L180)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:180](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L180)
 
 Sets the picture in picture state handler.
 
@@ -613,7 +613,7 @@ Sets the picture in picture state handler.
 
 > **setPictureInPictureSubtitleScale**(`scale`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:227](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L227)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:227](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L227)
 
 Apply the common subtitle multiplier to Provider-managed PiP.
 
@@ -633,7 +633,7 @@ Apply the common subtitle multiplier to Provider-managed PiP.
 
 > **startInternalVideoPictureInPicturePointerMonitor**(`video`): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:552](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L552)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:552](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L552)
 
 Tracks entry into the native PiP window. The full PiP surface is an
 app-region drag target, so Chromium does not reliably emit DOM pointer
@@ -655,7 +655,7 @@ events outside the explicit no-drag controls on Windows.
 
 > **suspendViewerAlwaysOnTopForPictureInPicture**(): `void`
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:202](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L202)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:202](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L202)
 
 Performs the suspend viewer always on top for picture in picture operation.
 
@@ -669,7 +669,7 @@ Performs the suspend viewer always on top for picture in picture operation.
 
 > **toggleGamePictureInPicture**(): `Promise`\<[`PictureInPictureResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/)\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:268](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L268)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:268](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L268)
 
 Toggles the game picture in picture.
 
@@ -683,7 +683,7 @@ Toggles the game picture in picture.
 
 > **toggleInternalVideoPictureInPicture**(): `Promise`\<\{ `mode`: `"window"`; `status`: `"exited"`; \} \| \{ `mode`: `"window"`; `status`: `"no-video"`; \} \| \{ `mode`: `"window"`; `status`: `"disabled"`; \} \| \{ `mode`: `"window"`; `status`: `"entered"`; \}\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:354](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L354)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:354](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L354)
 
 Toggles the internal video picture in picture.
 
@@ -697,7 +697,7 @@ Toggles the internal video picture in picture.
 
 > **togglePictureInPicture**(): `Promise`\<[`PictureInPictureResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/)\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:249](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L249)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:249](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L249)
 
 Toggles the picture in picture.
 
@@ -711,7 +711,7 @@ Toggles the picture in picture.
 
 > **togglePictureInPictureWithOverlay**(`toggle`): `Promise`\<[`PictureInPictureResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/PictureInPictureResult/)\>
 
-Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:295](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L295)
+Defined in: [src/Main/Functional/Viewer/ViewerPictureInPicture.ts:295](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerPictureInPicture.ts#L295)
 
 Toggles the picture in picture with overlay.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Formats the console source."
 displayPath: "Main/Functional/Logging/Logging"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/Logging/functions/formatConsoleSource.md"
 symbolKind: "Function"
 ---
 > **formatConsoleSource**(`sourceId`, `lineNumber`): `string`
 
-Defined in: [src/Main/Functional/Logging/Logging.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/Logging.ts#L27)
+Defined in: [src/Main/Functional/Logging/Logging.ts:27](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/Logging.ts#L27)
 
 Formats the console source.
 

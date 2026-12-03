@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Return a user-facing operating system name and release."
 displayPath: "Main/Platform/Information"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Information/variables/getOperatingSystemLabel.md"
 symbolKind: "Variable"
 ---
 > `const` **getOperatingSystemLabel**: () => `string` = `implementation.getOperatingSystemLabel`
 
-Defined in: [src/Main/Platform/Information.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Information.ts#L17)
+Defined in: [src/Main/Platform/Information.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Information.ts#L17)
 
 Return a user-facing operating system name and release.
 

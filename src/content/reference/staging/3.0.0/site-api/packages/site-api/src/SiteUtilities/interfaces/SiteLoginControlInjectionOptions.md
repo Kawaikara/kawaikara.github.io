@@ -7,11 +7,11 @@ category: "Site API · SiteUtilities"
 description: "Describes the site login control injection options contract."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/SiteUtilities/interfaces/SiteLoginControlInjectionOptions.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/SiteUtilities.ts:177](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteUtilities.ts#L177)
+Defined in: [packages/site-api/src/SiteUtilities.ts:177](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteUtilities.ts#L177)
 
 Describes the site login control injection options contract.
 
@@ -23,7 +23,7 @@ Describes the site login control injection options contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:183](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteUtilities.ts#L183)
+Defined in: [packages/site-api/src/SiteUtilities.ts:183](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteUtilities.ts#L183)
 
 The action URL value.
 
@@ -33,7 +33,7 @@ The action URL value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:185](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteUtilities.ts#L185)
+Defined in: [packages/site-api/src/SiteUtilities.ts:185](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteUtilities.ts#L185)
 
 The fallback labels value.
 
@@ -45,7 +45,7 @@ The fallback labels value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:179](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteUtilities.ts#L179)
+Defined in: [packages/site-api/src/SiteUtilities.ts:179](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteUtilities.ts#L179)
 
 The marker value.
 
@@ -57,6 +57,6 @@ The marker value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:181](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteUtilities.ts#L181)
+Defined in: [packages/site-api/src/SiteUtilities.ts:181](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteUtilities.ts#L181)
 
 The selector value.

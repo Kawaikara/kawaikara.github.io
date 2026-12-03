@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Application-scoped manager composition container."
 displayPath: "Main/DependencyInjection/ManagerContainer"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/DependencyInjection/ManagerContainer/classes/ManagerContainer.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ManagerContainer.ts#L47)
+Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:47](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ManagerContainer.ts#L47)
 
 Application-scoped manager composition container.
 
@@ -41,7 +41,7 @@ should use it.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/InternalDeclarations/interfaces/SingletonRegistration/"><code>Map&lt;symbol, SingletonRegistration&lt;unknown&gt;&gt;</code></a></span>
 
-Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ManagerContainer.ts#L49)
+Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:49](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ManagerContainer.ts#L49)
 
 The registrations value.
 
@@ -51,7 +51,7 @@ The registrations value.
 
 > **has**(`token`): `boolean`
 
-Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:91](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ManagerContainer.ts#L91)
+Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:91](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ManagerContainer.ts#L91)
 
 Determines whether the unnamed declaration condition applies.
 
@@ -69,7 +69,7 @@ Determines whether the unnamed declaration condition applies.
 
 > **registerSingleton**\<`T`\>(`token`, `factory`): `this`
 
-Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:55](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ManagerContainer.ts#L55)
+Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:55](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ManagerContainer.ts#L55)
 
 Registers the singleton.
 
@@ -99,7 +99,7 @@ Registers the singleton.
 
 > **registerValue**\<`T`\>(`token`, `instance`): `this`
 
-Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:71](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ManagerContainer.ts#L71)
+Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:71](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ManagerContainer.ts#L71)
 
 Registers the value.
 
@@ -129,7 +129,7 @@ Registers the value.
 
 > **replaceSingleton**\<`T`\>(`token`, `factory`): `this`
 
-Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:76](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ManagerContainer.ts#L76)
+Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:76](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ManagerContainer.ts#L76)
 
 Replaces the singleton.
 
@@ -159,7 +159,7 @@ Replaces the singleton.
 
 > **resolve**\<`T`\>(`token`): `T`
 
-Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:96](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ManagerContainer.ts#L96)
+Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:96](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ManagerContainer.ts#L96)
 
 Resolves the operation.
 

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Loads a small, source-scoped cache and never turns presentation into authorization."
 displayPath: "Main/Functional/ExternalApps/Distribution/Repository"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/Repository/classes/DistributionRepository.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L41)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L41)
 
 Loads a small, source-scoped cache and never turns presentation into authorization.
 
@@ -21,7 +21,7 @@ Loads a small, source-scoped cache and never turns presentation into authorizati
 
 > **new DistributionRepository**(`directory`, `read?`, `testOrigin?`): `DistributionRepository`
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L47)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:47](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L47)
 
 #### Parameters
 
@@ -55,7 +55,7 @@ Optional explicit loopback fixture origin, with a separate cache directory.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L48)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:48](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L48)
 
 Private app-owned cache directory, independent of registration state.
 
@@ -65,7 +65,7 @@ Private app-owned cache directory, independent of registration state.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>(url, maxBytes, testOrigin?) =&gt; Promise&lt;Buffer&lt;ArrayBufferLike&gt;&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L49)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:49](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L49)
 
 Injectable bounded reader; production uses credential-free public HTTPS.
 
@@ -97,7 +97,7 @@ Downloads a bounded metadata/image buffer; large installer bytes use a separate 
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:51](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L51)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:51](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L51)
 
 Explicit process-local fixture origin; absent in normal runs.
 
@@ -107,7 +107,7 @@ Explicit process-local fixture origin; absent in normal runs.
 
 > **load**(`source`, `expectedId?`): `Promise`\<[`DistributionRecord`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Repository/interfaces/DistributionRecord/)\>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L54)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:54](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L54)
 
 Fetches a descriptor/icon; valid cached metadata remains usable when offline.
 

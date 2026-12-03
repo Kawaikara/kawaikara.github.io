@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the trim video library folders operation."
 displayPath: "Main/Functional/Video/VideoLibrary"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Video/VideoLibrary/functions/trimVideoLibraryFolders.md"
 symbolKind: "Function"
 ---
 > **trimVideoLibraryFolders**(`folders`): [`VideoLibraryFolder`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryFolder/)[]
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:102](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoLibrary.ts#L102)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:102](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoLibrary.ts#L102)
 
 Performs the trim video library folders operation.
 

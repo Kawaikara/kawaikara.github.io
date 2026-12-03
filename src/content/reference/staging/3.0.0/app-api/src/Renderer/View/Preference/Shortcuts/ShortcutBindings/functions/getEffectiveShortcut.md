@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Returns the effective shortcut."
 displayPath: "Renderer/View/Preference/Shortcuts/ShortcutBindings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/getEffectiveShortcut.md"
 symbolKind: "Function"
 ---
 > **getEffectiveShortcut**(`item`, `shortcuts`): `string`
 
-Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts#L10)
+Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts#L10)
 
 Returns the effective shortcut.
 

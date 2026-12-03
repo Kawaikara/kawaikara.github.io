@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/ExternalApps/ExternalAppDescriptor module."
 displayPath: "Main/Functional/ExternalApps/ExternalAppDescriptor"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppDescriptor/README.md"
 symbolKind: "Module"
 ---

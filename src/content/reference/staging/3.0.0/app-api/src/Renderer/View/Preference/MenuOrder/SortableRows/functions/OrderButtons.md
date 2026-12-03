@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the order buttons operation."
 displayPath: "Renderer/View/Preference/MenuOrder/SortableRows"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/MenuOrder/SortableRows/functions/OrderButtons.md"
 symbolKind: "Function"
 ---
 > **OrderButtons**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:140](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/MenuOrder/SortableRows.tsx#L140)
+Defined in: [src/Renderer/View/Preference/MenuOrder/SortableRows.tsx:140](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/MenuOrder/SortableRows.tsx#L140)
 
 Performs the order buttons operation.
 

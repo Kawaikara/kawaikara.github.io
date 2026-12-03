@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the video browser operation."
 displayPath: "Renderer/View/Video/VideoBrowser"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/VideoBrowser/functions/VideoBrowser.md"
 symbolKind: "Function"
 ---
 > **VideoBrowser**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Video/VideoBrowser.tsx:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/VideoBrowser.tsx#L11)
+Defined in: [src/Renderer/View/Video/VideoBrowser.tsx:11](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/VideoBrowser.tsx#L11)
 
 Performs the video browser operation.
 

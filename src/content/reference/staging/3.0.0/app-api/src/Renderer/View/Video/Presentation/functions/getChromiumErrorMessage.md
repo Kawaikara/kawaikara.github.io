@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Returns the chromium error message."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/getChromiumErrorMessage.md"
 symbolKind: "Function"
 ---
 > **getChromiumErrorMessage**(`reason`, `labels`): `string`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:72](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Presentation.ts#L72)
+Defined in: [src/Renderer/View/Video/Presentation.ts:72](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Presentation.ts#L72)
 
 Returns the chromium error message.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Selects a Provider or Plugin constructor from a trusted installed Bundle entry."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/loadConstructor.md"
 symbolKind: "Function"
 ---
 > **loadConstructor**\<`T`\>(`entryPath`, `namedExport`): `T`
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:458](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L458)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:458](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L458)
 
 Selects a Provider or Plugin constructor from a trusted installed Bundle entry.
 

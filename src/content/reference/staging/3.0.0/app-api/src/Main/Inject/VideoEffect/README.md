@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Inject/VideoEffect module."
 displayPath: "Main/Inject/VideoEffect"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Inject/VideoEffect/README.md"
 symbolKind: "Module"
 ---

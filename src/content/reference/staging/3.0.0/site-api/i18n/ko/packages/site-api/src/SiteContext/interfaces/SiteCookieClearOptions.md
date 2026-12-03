@@ -7,11 +7,11 @@ category: "Site API · SiteContext"
 description: "삭제 대상 쿠키의 호스트 범위와 선택적 이름 목록입니다."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/SiteContext/interfaces/SiteCookieClearOptions.md"
 symbolKind: "Interface"
 ---
-정의 위치: [packages/site-api/src/SiteContext.ts:106](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L106)
+정의 위치: [packages/site-api/src/SiteContext.ts:106](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteContext.ts#L106)
 
 삭제 대상 쿠키의 호스트 범위와 선택적 이름 목록입니다.
 
@@ -27,7 +27,7 @@ symbolKind: "Interface"
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-정의 위치: [packages/site-api/src/SiteContext.ts:102](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L102)
+정의 위치: [packages/site-api/src/SiteContext.ts:102](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteContext.ts#L102)
 
 HTTPS 호스트 목록입니다. 상위 호스트는 하위 도메인도 포함합니다.
 
@@ -41,6 +41,6 @@ HTTPS 호스트 목록입니다. 상위 호스트는 하위 도메인도 포함�
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-정의 위치: [packages/site-api/src/SiteContext.ts:108](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteContext.ts#L108)
+정의 위치: [packages/site-api/src/SiteContext.ts:108](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteContext.ts#L108)
 
 생략하면 지정한 도메인 범위의 모든 쿠키를 제거합니다.

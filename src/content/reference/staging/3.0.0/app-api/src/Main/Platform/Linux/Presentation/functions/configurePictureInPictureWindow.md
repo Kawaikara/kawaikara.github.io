@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Configure the native window level and fullscreen workspace membership."
 displayPath: "Main/Platform/Linux/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Presentation/functions/configurePictureInPictureWindow.md"
 symbolKind: "Function"
 ---
 > **configurePictureInPictureWindow**(`window`, `auxiliary?`): `void`
 
-Defined in: [src/Main/Platform/Linux/Presentation.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Presentation.ts#L23)
+Defined in: [src/Main/Platform/Linux/Presentation.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/Presentation.ts#L23)
 
 Configure the native window level and fullscreen workspace membership.
 

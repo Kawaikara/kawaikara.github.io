@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reparents a WebContentsView only after its target native window is visible, then gives Chromium time to submit frames for the new view hierarchy. Keeping this sequence platform-neutral avoids separate macOS and Windows PiP flows."
 displayPath: "Main/Functional/Window/WebContentsViewTransfer"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/WebContentsViewTransfer/functions/transferWebContentsView.md"
 symbolKind: "Function"
 ---
 > **transferWebContentsView**(`__namedParameters`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Window/WebContentsViewTransfer.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WebContentsViewTransfer.ts#L23)
+Defined in: [src/Main/Functional/Window/WebContentsViewTransfer.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WebContentsViewTransfer.ts#L23)
 
 Reparents a WebContentsView only after its target native window is visible,
 then gives Chromium time to submit frames for the new view hierarchy. Keeping

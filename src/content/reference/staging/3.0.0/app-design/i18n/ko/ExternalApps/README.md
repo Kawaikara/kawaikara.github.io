@@ -7,7 +7,7 @@ category: "APP Design · ExternalApps"
 description: "현재 dev 구현을 기준으로 합니다. 배포 manifest의 schemaVersion과 현재 연결 프로토콜 버전은 1을 유지합니다. 앱 자체 버전과 어댑터 revision은 별개입니다."
 displayPath: "ExternalApps"
 section: "app-design"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "i18n/ko/ExternalApps/README.md"
 symbolKind: "Guide"
 ---

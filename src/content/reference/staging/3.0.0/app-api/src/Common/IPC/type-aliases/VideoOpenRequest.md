@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Defines the video open request type."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/type-aliases/VideoOpenRequest.md"
 symbolKind: "Type Alias"
 ---
 > **VideoOpenRequest** = \{ `directory`: `string`; `displayName`: `string`; `kind`: `"local"`; `path`: `string`; `url`: `string`; \} \| \{ `displayName`: `string`; `kind`: `"folder"`; `path`: `string`; \}
 
-Defined in: [src/Common/IPC.ts:842](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L842)
+Defined in: [src/Common/IPC.ts:842](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L842)
 
 Defines the video open request type.
 

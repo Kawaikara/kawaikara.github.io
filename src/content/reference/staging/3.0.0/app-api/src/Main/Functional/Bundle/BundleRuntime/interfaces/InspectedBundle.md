@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Describes the inspected bundle contract."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedBundle.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:117](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L117)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:117](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L117)
 
 Describes the inspected bundle contract.
 
@@ -23,7 +23,7 @@ Describes the inspected bundle contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/BundleManifest/"><code>BundleManifest</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:121](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L121)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:121](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L121)
 
 The manifest value.
 
@@ -33,7 +33,7 @@ The manifest value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SitePermission/"><code>readonly SitePermission[]</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:127](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L127)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:127](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L127)
 
 The permissions value.
 
@@ -45,7 +45,7 @@ The permissions value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedPlugin/"><code>readonly InspectedPlugin[]</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:125](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L125)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:125](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L125)
 
 The plugins value.
 
@@ -57,7 +57,7 @@ The plugins value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/interfaces/InspectedProvider/"><code>readonly InspectedProvider[]</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:123](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L123)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:123](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L123)
 
 The providers value.
 
@@ -69,6 +69,6 @@ The providers value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:119](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L119)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:119](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L119)
 
 The root path value.

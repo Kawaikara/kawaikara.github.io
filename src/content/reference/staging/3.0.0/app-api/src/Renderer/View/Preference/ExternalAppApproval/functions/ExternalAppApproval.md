@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Settings-only consent UI with independent, initially unchecked resource grants."
 displayPath: "Renderer/View/Preference/ExternalAppApproval"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/ExternalAppApproval/functions/ExternalAppApproval.md"
 symbolKind: "Function"
 ---
 > **ExternalAppApproval**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/ExternalAppApproval.tsx:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/ExternalAppApproval.tsx#L13)
+Defined in: [src/Renderer/View/Preference/ExternalAppApproval.tsx:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/ExternalAppApproval.tsx#L13)
 
 Settings-only consent UI with independent, initially unchecked resource grants.
 

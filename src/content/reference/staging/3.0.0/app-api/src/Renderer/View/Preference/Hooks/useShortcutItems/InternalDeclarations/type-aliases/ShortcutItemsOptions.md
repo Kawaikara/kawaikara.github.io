@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Inputs used by useShortcutItems."
 displayPath: "Renderer/View/Preference/Hooks/useShortcutItems/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Hooks/useShortcutItems/InternalDeclarations/type-aliases/ShortcutItemsOptions.md"
 symbolKind: "Type Alias"
 ---
 > **ShortcutItemsOptions** = `Pick`\<`ReturnType`\<*typeof* [`usePreferenceState`](/api/staging/3.0.0/app/Renderer/View/Preference/Hooks/usePreferenceState/functions/usePreferenceState/)\>, `"messages"` \| `"draftPreferences"`\> & `Pick`\<[`PreferenceViewProps`](/api/staging/3.0.0/app/Renderer/View/Preference/Types/interfaces/PreferenceViewProps/), `"sites"`\>
 
-Defined in: [src/Renderer/View/Preference/Hooks/useShortcutItems.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Hooks/useShortcutItems.ts#L16)
+Defined in: [src/Renderer/View/Preference/Hooks/useShortcutItems.ts:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Hooks/useShortcutItems.ts#L16)
 
 Inputs used by useShortcutItems.

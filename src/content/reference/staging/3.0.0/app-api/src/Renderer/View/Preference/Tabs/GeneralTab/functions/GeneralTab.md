@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the general tab operation."
 displayPath: "Renderer/View/Preference/Tabs/GeneralTab"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Tabs/GeneralTab/functions/GeneralTab.md"
 symbolKind: "Function"
 ---
 > **GeneralTab**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L64)
+Defined in: [src/Renderer/View/Preference/Tabs/GeneralTab.tsx:64](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/GeneralTab.tsx#L64)
 
 Performs the general tab operation.
 

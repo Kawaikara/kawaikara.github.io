@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the Menu view's picture-in-picture button."
 displayPath: "Renderer/View/Menu/PictureInPictureButton"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/PictureInPictureButton/functions/PictureInPictureButton.md"
 symbolKind: "Function"
 ---
 > **PictureInPictureButton**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/PictureInPictureButton.tsx#L20)
+Defined in: [src/Renderer/View/Menu/PictureInPictureButton.tsx:20](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/PictureInPictureButton.tsx#L20)
 
 Renders the Menu view's picture-in-picture button.
 

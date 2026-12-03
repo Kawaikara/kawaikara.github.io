@@ -7,11 +7,11 @@ category: "Site API · Plugin"
 description: "Base class for an optional feature attached to an active Provider. Kawaikara constructs the Plugin with a scoped context, invokes activate(), and revokes its authority before cleanup on disable or Provider retirement."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/classes/AbstractPlugin.md"
 symbolKind: "Class"
 ---
-Defined in: [packages/site-api/src/Plugin.ts:146](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L146)
+Defined in: [packages/site-api/src/Plugin.ts:146](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L146)
 
 Base class for an optional feature attached to an active Provider. Kawaikara
 constructs the Plugin with a scoped context, invokes activate(), and revokes its
@@ -23,7 +23,7 @@ authority before cleanup on disable or Provider retirement.
 
 > **new AbstractPlugin**(`context`): `AbstractPlugin`
 
-Defined in: [packages/site-api/src/Plugin.ts:151](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L151)
+Defined in: [packages/site-api/src/Plugin.ts:151](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L151)
 
 Creates an instance of AbstractPlugin.
 
@@ -47,7 +47,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Plugin/interfaces/PluginContext/"><code>PluginContext</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:153](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L153)
+Defined in: [packages/site-api/src/Plugin.ts:153](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L153)
 
 The context value.
 
@@ -57,7 +57,7 @@ The context value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Disposable/classes/DisposableStore/"><code>DisposableStore</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:148](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L148)
+Defined in: [packages/site-api/src/Plugin.ts:148](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L148)
 
 The subscriptions value.
 
@@ -67,7 +67,7 @@ The subscriptions value.
 
 > `abstract` **activate**(): `void` \| `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/Plugin.ts:162](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L162)
+Defined in: [packages/site-api/src/Plugin.ts:162](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L162)
 
 Install this feature for the current activation. Read initial settings with
 context.settings.get(); onChanged only observes later saves. Track registrations
@@ -84,7 +84,7 @@ activation as failed; do not leave untracked listeners or timers behind.
 
 > **deactivate**(): `Promise`\<`void`\>
 
-Defined in: [packages/site-api/src/Plugin.ts:179](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L179)
+Defined in: [packages/site-api/src/Plugin.ts:179](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L179)
 
 Dispose registrations stored in subscriptions. Kawaikara has already revoked
 Plugin authority when cleanup begins, so do not initiate new privileged work
@@ -101,7 +101,7 @@ resources.
 
 > `protected` **requirePage**(): [`PluginPageAPI`](/api/staging/3.0.0/site-api/PluginAPI/type-aliases/PluginPageAPI/)
 
-Defined in: [packages/site-api/src/Plugin.ts:165](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L165)
+Defined in: [packages/site-api/src/Plugin.ts:165](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L165)
 
 Fail clearly when a Plugin requires a capability its Provider did not request.
 

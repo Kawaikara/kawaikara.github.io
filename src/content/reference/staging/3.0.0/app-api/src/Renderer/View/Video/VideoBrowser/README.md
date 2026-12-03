@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Video/VideoBrowser module."
 displayPath: "Renderer/View/Video/VideoBrowser"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/VideoBrowser/README.md"
 symbolKind: "Module"
 ---

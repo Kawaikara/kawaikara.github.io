@@ -7,7 +7,7 @@ category: "Site API · BundleUpdates"
 description: "Declarations and symbol index for the BundleUpdates module."
 displayPath: "BundleUpdates"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/BundleUpdates/README.md"
 symbolKind: "Module"
 ---

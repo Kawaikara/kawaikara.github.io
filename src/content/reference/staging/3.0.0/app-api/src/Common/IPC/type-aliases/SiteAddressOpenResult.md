@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Defines the site address open result type."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/type-aliases/SiteAddressOpenResult.md"
 symbolKind: "Type Alias"
 ---
 > **SiteAddressOpenResult** = \{ `siteId`: `string`; `status`: `"opened"`; \} \| \{ `status`: `"unsupported"`; \}
 
-Defined in: [src/Common/IPC.ts:819](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L819)
+Defined in: [src/Common/IPC.ts:819](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L819)
 
 Defines the site address open result type.
 

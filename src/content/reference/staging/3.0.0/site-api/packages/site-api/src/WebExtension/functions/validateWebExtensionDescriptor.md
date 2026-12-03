@@ -7,13 +7,13 @@ category: "Site API · WebExtension"
 description: "Shared validation at both ends of the connected adapter contract."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/WebExtension/functions/validateWebExtensionDescriptor.md"
 symbolKind: "Function"
 ---
 > **validateWebExtensionDescriptor**(`value`): `asserts value is WebExtensionDescriptor`
 
-Defined in: [packages/site-api/src/WebExtension.ts:275](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/WebExtension.ts#L275)
+Defined in: [packages/site-api/src/WebExtension.ts:275](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/WebExtension.ts#L275)
 
 Shared validation at both ends of the connected adapter contract.
 

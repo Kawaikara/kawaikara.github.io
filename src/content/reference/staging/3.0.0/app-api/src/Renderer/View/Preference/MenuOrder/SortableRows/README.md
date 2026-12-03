@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Preference/MenuOrder/SortableRows module."
 displayPath: "Renderer/View/Preference/MenuOrder/SortableRows"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/MenuOrder/SortableRows/README.md"
 symbolKind: "Module"
 ---

@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Defines the shared default picture in picture placement constant."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_PLACEMENT.md"
 symbolKind: "Variable"
 ---
 > `const` **DEFAULT\_PICTURE\_IN\_PICTURE\_PLACEMENT**: [`PictureInPicturePlacementPreference`](/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPicturePlacementPreference/)
 
-Defined in: [src/Common/PictureInPicture.ts:167](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L167)
+Defined in: [src/Common/PictureInPicture.ts:167](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/PictureInPicture.ts#L167)
 
 Defines the shared default picture in picture placement constant.

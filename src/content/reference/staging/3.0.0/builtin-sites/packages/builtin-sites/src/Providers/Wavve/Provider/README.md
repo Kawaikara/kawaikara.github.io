@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Wavve/Provider module."
 displayPath: "Providers/Wavve/Provider"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/Wavve/Provider/README.md"
 symbolKind: "Module"
 ---

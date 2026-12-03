@@ -7,12 +7,12 @@ category: "Site API · Plugin"
 description: "Defines the shared Kawaikara manifest version constant."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/variables/KAWAIKARA_MANIFEST_VERSION.md"
 symbolKind: "Variable"
 ---
 > `const` **KAWAIKARA\_MANIFEST\_VERSION**: `1`
 
-Defined in: [packages/site-api/src/Plugin.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L26)
+Defined in: [packages/site-api/src/Plugin.ts:26](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L26)
 
 Defines the shared Kawaikara manifest version constant.

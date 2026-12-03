@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Default-video-app registration is not implemented on this OS."
 displayPath: "Main/Platform/Darwin/DefaultVideoApp"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/DefaultVideoApp/functions/canConfigureDefaultVideoApp.md"
 symbolKind: "Function"
 ---
 > **canConfigureDefaultVideoApp**(): `boolean`
 
-Defined in: [src/Main/Platform/Darwin/DefaultVideoApp.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/DefaultVideoApp.ts#L2)
+Defined in: [src/Main/Platform/Darwin/DefaultVideoApp.ts:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/DefaultVideoApp.ts#L2)
 
 Default-video-app registration is not implemented on this OS.
 

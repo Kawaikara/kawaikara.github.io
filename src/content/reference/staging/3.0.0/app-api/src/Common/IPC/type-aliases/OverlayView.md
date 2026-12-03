@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Defines the overlay view type."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/type-aliases/OverlayView.md"
 symbolKind: "Type Alias"
 ---
 > **OverlayView** = `"menu"` \| `"preference"` \| `"update"` \| `"external-app"` \| `"external-app-permission"`
 
-Defined in: [src/Common/IPC.ts:217](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L217)
+Defined in: [src/Common/IPC.ts:217](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L217)
 
 Defines the overlay view type.

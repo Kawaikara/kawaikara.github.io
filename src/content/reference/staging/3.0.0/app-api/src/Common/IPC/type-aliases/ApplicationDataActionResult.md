@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Defines the application data action result type."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/type-aliases/ApplicationDataActionResult.md"
 symbolKind: "Type Alias"
 ---
 > **ApplicationDataActionResult** = \{ `status`: `"cancelled"`; \} \| \{ `status`: `"cleared"`; \} \| \{ `status`: `"restarting"`; \}
 
-Defined in: [src/Common/IPC.ts:539](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L539)
+Defined in: [src/Common/IPC.ts:539](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L539)
 
 Defines the application data action result type.
 

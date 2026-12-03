@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Kept for preference-file compatibility. The global app locale is authoritative."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/type-aliases/ScopedLocale.md"
 symbolKind: "Type Alias"
 ---
 > **ScopedLocale** = `"inherit"` \| [`AppLocale`](/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/) \| `string` & `object`
 
-Defined in: [src/Common/IPC.ts:721](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L721)
+Defined in: [src/Common/IPC.ts:721](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L721)
 
 Kept for preference-file compatibility. The global app locale is authoritative.

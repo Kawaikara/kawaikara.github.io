@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Bundle/BundleDevelopment module."
 displayPath: "Main/Functional/Bundle/BundleDevelopment"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleDevelopment/README.md"
 symbolKind: "Module"
 ---

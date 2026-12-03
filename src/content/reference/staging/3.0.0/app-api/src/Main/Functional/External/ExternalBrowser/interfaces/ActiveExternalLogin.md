@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Describes the active external login contract."
 displayPath: "Main/Functional/External/ExternalBrowser"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/External/ExternalBrowser/interfaces/ActiveExternalLogin.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/External/ExternalBrowser.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/External/ExternalBrowser.ts#L10)
+Defined in: [src/Main/Functional/External/ExternalBrowser.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/External/ExternalBrowser.ts#L10)
 
 Describes the active external login contract.
 
@@ -21,7 +21,7 @@ Describes the active external login contract.
 
 > **cancel**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/External/ExternalBrowser.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/External/ExternalBrowser.ts#L12)
+Defined in: [src/Main/Functional/External/ExternalBrowser.ts:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/External/ExternalBrowser.ts#L12)
 
 Determines whether the cel condition applies.
 

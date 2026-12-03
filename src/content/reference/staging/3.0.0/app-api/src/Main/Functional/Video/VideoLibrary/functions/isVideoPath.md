@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Determines whether the video path condition applies."
 displayPath: "Main/Functional/Video/VideoLibrary"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Video/VideoLibrary/functions/isVideoPath.md"
 symbolKind: "Function"
 ---
 > **isVideoPath**(`value`): `boolean`
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:134](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoLibrary.ts#L134)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:134](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoLibrary.ts#L134)
 
 Determines whether the video path condition applies.
 

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/External/ExternalBrowser module."
 displayPath: "Main/Functional/External/ExternalBrowser"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/External/ExternalBrowser/README.md"
 symbolKind: "Module"
 ---

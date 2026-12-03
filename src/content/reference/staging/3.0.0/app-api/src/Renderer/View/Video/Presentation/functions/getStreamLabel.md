@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Returns the stream label."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/getStreamLabel.md"
 symbolKind: "Function"
 ---
 > **getStreamLabel**(`value`): `string`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:61](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Presentation.ts#L61)
+Defined in: [src/Renderer/View/Video/Presentation.ts:61](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Presentation.ts#L61)
 
 Returns the stream label.
 

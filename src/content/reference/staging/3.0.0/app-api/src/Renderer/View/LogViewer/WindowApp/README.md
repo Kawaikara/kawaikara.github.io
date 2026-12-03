@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/LogViewer/WindowApp module."
 displayPath: "Renderer/View/LogViewer/WindowApp"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/WindowApp/README.md"
 symbolKind: "Module"
 ---

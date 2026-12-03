@@ -7,12 +7,12 @@ category: "Site API · Plugin"
 description: "manifest 형식 버전입니다. 현재 지원하는 schemaVersion은 1입니다."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/variables/KAWAIKARA_MANIFEST_VERSION.md"
 symbolKind: "Variable"
 ---
 > `const` **KAWAIKARA\_MANIFEST\_VERSION**: `1`
 
-정의 위치: [packages/site-api/src/Plugin.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L26)
+정의 위치: [packages/site-api/src/Plugin.ts:26](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L26)
 
 manifest 형식 버전입니다. 현재 지원하는 schemaVersion은 1입니다.

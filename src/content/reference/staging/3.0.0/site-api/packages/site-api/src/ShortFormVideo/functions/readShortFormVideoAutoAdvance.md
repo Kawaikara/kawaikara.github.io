@@ -7,13 +7,13 @@ category: "Site API · ShortFormVideo"
 description: "Read the standard auto-advance setting when it is boolean; otherwise return defaultValue, which defaults to true. Does not persist a preference or change playback."
 displayPath: "ShortFormVideo"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/ShortFormVideo/functions/readShortFormVideoAutoAdvance.md"
 symbolKind: "Function"
 ---
 > **readShortFormVideoAutoAdvance**(`settings`, `defaultValue?`): `boolean`
 
-Defined in: [packages/site-api/src/ShortFormVideo.ts:92](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ShortFormVideo.ts#L92)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:92](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/ShortFormVideo.ts#L92)
 
 Read the standard auto-advance setting when it is boolean; otherwise return
 defaultValue, which defaults to true. Does not persist a preference or change

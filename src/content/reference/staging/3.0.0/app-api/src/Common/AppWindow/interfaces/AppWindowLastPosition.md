@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Last normal-window position; stored separately from editable startup settings."
 displayPath: "Common/AppWindow"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/AppWindow/interfaces/AppWindowLastPosition.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/AppWindow.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L64)
+Defined in: [src/Common/AppWindow.ts:64](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/AppWindow.ts#L64)
 
 Last normal-window position; stored separately from editable startup settings.
 
@@ -23,7 +23,7 @@ Last normal-window position; stored separately from editable startup settings.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/AppWindow.ts:66](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L66)
+Defined in: [src/Common/AppWindow.ts:66](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/AppWindow.ts#L66)
 
 Display containing the normal window.
 
@@ -33,7 +33,7 @@ Display containing the normal window.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/AppWindow.ts:76](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L76)
+Defined in: [src/Common/AppWindow.ts:76](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/AppWindow.ts#L76)
 
 Refit the entire work area, including when the display has disappeared.
 
@@ -45,7 +45,7 @@ Refit the entire work area, including when the display has disappeared.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/AppWindow.ts:74](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L74)
+Defined in: [src/Common/AppWindow.ts:74](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/AppWindow.ts#L74)
 
 Last height.
 
@@ -57,7 +57,7 @@ Last height.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/AppWindow.ts:72](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L72)
+Defined in: [src/Common/AppWindow.ts:72](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/AppWindow.ts#L72)
 
 Last width, when recorded by a version supporting size memory.
 
@@ -69,7 +69,7 @@ Last width, when recorded by a version supporting size memory.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/AppWindow.ts:68](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L68)
+Defined in: [src/Common/AppWindow.ts:68](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/AppWindow.ts#L68)
 
 Horizontal desktop coordinate.
 
@@ -81,6 +81,6 @@ Horizontal desktop coordinate.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/AppWindow.ts:70](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/AppWindow.ts#L70)
+Defined in: [src/Common/AppWindow.ts:70](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/AppWindow.ts#L70)
 
 Vertical desktop coordinate.

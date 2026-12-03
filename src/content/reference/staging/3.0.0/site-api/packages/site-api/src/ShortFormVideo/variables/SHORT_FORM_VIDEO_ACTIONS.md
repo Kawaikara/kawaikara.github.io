@@ -7,13 +7,13 @@ category: "Site API · ShortFormVideo"
 description: "Provider action contract used by short-form video integrations."
 displayPath: "ShortFormVideo"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/ShortFormVideo/variables/SHORT_FORM_VIDEO_ACTIONS.md"
 symbolKind: "Variable"
 ---
 > `const` **SHORT\_FORM\_VIDEO\_ACTIONS**: `object`
 
-Defined in: [packages/site-api/src/ShortFormVideo.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/ShortFormVideo.ts#L10)
+Defined in: [packages/site-api/src/ShortFormVideo.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/ShortFormVideo.ts#L10)
 
 Provider action contract used by short-form video integrations.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Removes the temporary profile."
 displayPath: "Main/Functional/External/ExternalBrowser"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/External/ExternalBrowser/functions/removeTemporaryProfile.md"
 symbolKind: "Function"
 ---
 > **removeTemporaryProfile**(`profilePath`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/External/ExternalBrowser.ts:93](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/External/ExternalBrowser.ts#L93)
+Defined in: [src/Main/Functional/External/ExternalBrowser.ts:93](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/External/ExternalBrowser.ts#L93)
 
 Removes the temporary profile.
 

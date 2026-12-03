@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Preference/Logic/PreferenceActions module."
 displayPath: "Renderer/View/Preference/Logic/PreferenceActions"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Logic/PreferenceActions/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/Domain/VideoThumbnailLoader module."
 displayPath: "Renderer/Domain/VideoThumbnailLoader"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Domain/VideoThumbnailLoader/README.md"
 symbolKind: "Module"
 ---

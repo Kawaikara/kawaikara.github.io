@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Keep the standard filesystem root label unchanged."
 displayPath: "Main/Platform/Linux/Storage"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Storage/functions/getFileSystemRootLabel.md"
 symbolKind: "Function"
 ---
 > **getFileSystemRootLabel**(`root`): `string`
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L44)
+Defined in: [src/Main/Platform/StorageDefaults.ts:44](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/StorageDefaults.ts#L44)
 
 Keep the standard filesystem root label unchanged.
 

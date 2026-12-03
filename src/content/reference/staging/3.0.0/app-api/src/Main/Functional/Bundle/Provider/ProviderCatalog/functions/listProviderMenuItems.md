@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Projects registered Providers into menu entries and currently available panels."
 displayPath: "Main/Functional/Bundle/Provider/ProviderCatalog"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listProviderMenuItems.md"
 symbolKind: "Function"
 ---
 > **listProviderMenuItems**(`context`): [`SiteMenuItem`](/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/)[]
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:263](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L263)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:263](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L263)
 
 Projects registered Providers into menu entries and currently available panels.
 

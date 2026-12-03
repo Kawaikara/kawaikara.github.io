@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Determines whether the application link ID condition applies."
 displayPath: "Main/Functional/IPC/Validation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/Validation/functions/isApplicationLinkId.md"
 symbolKind: "Function"
 ---
 > **isApplicationLinkId**(`value`): `value is ApplicationLinkId`
 
-Defined in: [src/Main/Functional/IPC/Validation.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/Validation.ts#L23)
+Defined in: [src/Main/Functional/IPC/Validation.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/Validation.ts#L23)
 
 Determines whether the application link ID condition applies.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Publishes static browser descriptors for every registered Provider that declares them."
 displayPath: "Main/Functional/Bundle/Provider/ProviderCatalog"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderCatalog/functions/listProviderWebExtensions.md"
 symbolKind: "Function"
 ---
 > **listProviderWebExtensions**(`providers`): [`WebExtensionProvider`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/WebExtensionProvider/)[]
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:318](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L318)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderCatalog.ts:318](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderCatalog.ts#L318)
 
 Publishes static browser descriptors for every registered Provider that declares them.
 

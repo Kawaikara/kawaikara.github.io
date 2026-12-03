@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Recognizes the bounded identity used for Bundle resource declarations."
 displayPath: "Common/TextValidation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/TextValidation/functions/isResourceIdentifier.md"
 symbolKind: "Function"
 ---
 > **isResourceIdentifier**(`value`): `boolean`
 
-Defined in: [src/Common/TextValidation.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/TextValidation.ts#L29)
+Defined in: [src/Common/TextValidation.ts:29](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/TextValidation.ts#L29)
 
 Recognizes the bounded identity used for Bundle resource declarations.
 

@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/ExternalAppDistribution module."
 displayPath: "Common/ExternalAppDistribution"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/ExternalAppDistribution/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Checks array cardinality without inspecting or copying its elements."
 displayPath: "Common/Validation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/Validation/functions/isBoundedArray.md"
 symbolKind: "Function"
 ---
 > **isBoundedArray**(`value`, `maximumItems`, `minimumItems?`): `value is readonly unknown[]`
 
-Defined in: [src/Common/Validation.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/Validation.ts#L48)
+Defined in: [src/Common/Validation.ts:48](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/Validation.ts#L48)
 
 Checks array cardinality without inspecting or copying its elements.
 

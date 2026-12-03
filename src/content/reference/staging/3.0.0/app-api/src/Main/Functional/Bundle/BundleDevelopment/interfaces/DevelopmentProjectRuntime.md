@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Describes the development project runtime contract."
 displayPath: "Main/Functional/Bundle/BundleDevelopment"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleDevelopment/interfaces/DevelopmentProjectRuntime.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L31)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:31](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L31)
 
 Describes the development project runtime contract.
 
@@ -23,7 +23,7 @@ Describes the development project runtime contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:59](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L59)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:59](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L59)
 
 The build chain value.
 
@@ -33,7 +33,7 @@ The build chain value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L41)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L41)
 
 The bundle ID value.
 
@@ -45,7 +45,7 @@ The bundle ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Development/BundleProjectConfig/interfaces/ResolvedBundleProjectConfig/"><code>ResolvedBundleProjectConfig</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:53](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L53)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:53](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L53)
 
 The config value.
 
@@ -57,7 +57,7 @@ The config value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Timeout</code></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:57](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L57)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:57](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L57)
 
 The debounce timer value.
 
@@ -69,7 +69,7 @@ The debounce timer value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:51](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L51)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:51](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L51)
 
 The error value.
 
@@ -81,7 +81,7 @@ The error value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L39)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:39](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L39)
 
 Whether the hot reload option is enabled.
 
@@ -93,7 +93,7 @@ Whether the hot reload option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:33](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L33)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:33](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L33)
 
 The ID value.
 
@@ -105,7 +105,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L49)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:49](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L49)
 
 The last built at value.
 
@@ -117,7 +117,7 @@ The last built at value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L37)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:37](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L37)
 
 The name value.
 
@@ -129,7 +129,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L43)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L43)
 
 The output directory value.
 
@@ -141,7 +141,7 @@ The output directory value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L35)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:35](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L35)
 
 The project path value.
 
@@ -153,7 +153,7 @@ The project path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L47)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:47](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L47)
 
 The revision value.
 
@@ -165,7 +165,7 @@ The revision value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/DevelopmentBundleStatus/"><code>DevelopmentBundleStatus</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L45)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:45](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L45)
 
 The status value.
 
@@ -177,6 +177,6 @@ The status value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>FSWatcher[]</code></span>
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:55](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L55)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:55](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L55)
 
 The watchers value.

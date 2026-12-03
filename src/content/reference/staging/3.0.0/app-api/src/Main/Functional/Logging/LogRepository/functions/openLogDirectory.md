@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Opens one log repository or external group directory."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/openLogDirectory.md"
 symbolKind: "Function"
 ---
 > **openLogDirectory**(`state`, `repository`, `groupId?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:522](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L522)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:522](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogRepository.ts#L522)
 
 Opens one log repository or external group directory.
 

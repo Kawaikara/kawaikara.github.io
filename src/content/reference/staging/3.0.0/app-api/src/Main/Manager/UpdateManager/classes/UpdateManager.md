@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Coordinates update behavior."
 displayPath: "Main/Manager/UpdateManager"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/UpdateManager/classes/UpdateManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/UpdateManager.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L39)
+Defined in: [src/Main/Manager/UpdateManager.ts:39](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L39)
 
 Coordinates update behavior.
 
@@ -21,7 +21,7 @@ Coordinates update behavior.
 
 > **new UpdateManager**(`viewerRuntime`, `logging`): `UpdateManager`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:62](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L62)
+Defined in: [src/Main/Manager/UpdateManager.ts:62](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L62)
 
 Creates an instance of UpdateManager.
 
@@ -49,7 +49,7 @@ The Windows value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdateCheckResult/"><code>Promise&lt;ApplicationUpdateCheckResult&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L45)
+Defined in: [src/Main/Manager/UpdateManager.ts:45](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L45)
 
 The check request value.
 
@@ -59,7 +59,7 @@ The check request value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/"><code>ApplicationUpdatePanelState</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L49)
+Defined in: [src/Main/Manager/UpdateManager.ts:49](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L49)
 
 The current state value.
 
@@ -71,7 +71,7 @@ The current state value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/"><code>ApplicationUpdatePanelState</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:55](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L55)
+Defined in: [src/Main/Manager/UpdateManager.ts:55](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L55)
 
 Retains a verified download so a recoverable installation failure need not redownload it.
 
@@ -83,7 +83,7 @@ Retains a verified download so a recoverable installation failure need not redow
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/"><code>Promise&lt;ApplicationUpdatePanelState&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L47)
+Defined in: [src/Main/Manager/UpdateManager.ts:47](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L47)
 
 The download request value.
 
@@ -95,7 +95,7 @@ The download request value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:51](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L51)
+Defined in: [src/Main/Manager/UpdateManager.ts:51](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L51)
 
 The installing update value.
 
@@ -107,7 +107,7 @@ The installing update value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Update/UpdateInstallation/interfaces/UpdateInstallLifecycle/"><code>UpdateInstallLifecycle</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:59](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L59)
+Defined in: [src/Main/Manager/UpdateManager.ts:59](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L59)
 
 Reversible application-specific install preparation.
 
@@ -119,7 +119,7 @@ Reversible application-specific install preparation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:53](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L53)
+Defined in: [src/Main/Manager/UpdateManager.ts:53](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L53)
 
 The pending preparation request, distinct from a committed installer handoff.
 
@@ -131,7 +131,7 @@ The pending preparation request, distinct from a committed installer handoff.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:57](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L57)
+Defined in: [src/Main/Manager/UpdateManager.ts:57](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L57)
 
 Whether Squirrel has finished staging the current download.
 
@@ -143,7 +143,7 @@ Whether Squirrel has finished staging the current download.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceState/"><code>PreferenceState</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L43)
+Defined in: [src/Main/Manager/UpdateManager.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L43)
 
 The preferences value.
 
@@ -155,7 +155,7 @@ The preferences value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L41)
+Defined in: [src/Main/Manager/UpdateManager.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L41)
 
 The update log value.
 
@@ -167,7 +167,7 @@ The update log value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerRuntime/interfaces/ViewerRuntime/"><code>Pick&lt;ViewerRuntime, &quot;viewer&quot;&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L64)
+Defined in: [src/Main/Manager/UpdateManager.ts:64](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L64)
 
 The Windows value.
 
@@ -177,7 +177,7 @@ The Windows value.
 
 > `private` **applyBuildChannel**(): `void`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:94](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L94)
+Defined in: [src/Main/Manager/UpdateManager.ts:94](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L94)
 
 Applies the build channel.
 
@@ -191,7 +191,7 @@ Applies the build channel.
 
 > **checkAtStartup**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:126](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L126)
+Defined in: [src/Main/Manager/UpdateManager.ts:126](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L126)
 
 Performs the check at startup operation.
 
@@ -205,7 +205,7 @@ Performs the check at startup operation.
 
 > **checkForUpdates**(): `Promise`\<[`ApplicationUpdateCheckResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdateCheckResult/)\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:132](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L132)
+Defined in: [src/Main/Manager/UpdateManager.ts:132](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L132)
 
 Performs the check for updates operation.
 
@@ -219,7 +219,7 @@ Performs the check for updates operation.
 
 > `private` **checkForUpdatesInternal**(`origin`): `Promise`\<[`ApplicationUpdateCheckResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdateCheckResult/)\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:267](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L267)
+Defined in: [src/Main/Manager/UpdateManager.ts:267](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L267)
 
 Performs the check for updates internal operation.
 
@@ -239,7 +239,7 @@ Performs the check for updates internal operation.
 
 > `private` **completeDownload**(`downloaded`): `Promise`\<[`ApplicationUpdatePanelState`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/)\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:516](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L516)
+Defined in: [src/Main/Manager/UpdateManager.ts:516](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L516)
 
 Continues a verified download without asking for a second installation approval.
 
@@ -259,7 +259,7 @@ Continues a verified download without asking for a second installation approval.
 
 > **configure**(`preferences`): `void`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:88](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L88)
+Defined in: [src/Main/Manager/UpdateManager.ts:88](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L88)
 
 Performs the configure operation.
 
@@ -279,7 +279,7 @@ Performs the configure operation.
 
 > **downloadUpdate**(): `Promise`\<[`ApplicationUpdatePanelState`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/)\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:147](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L147)
+Defined in: [src/Main/Manager/UpdateManager.ts:147](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L147)
 
 Starts the user-approved download, installation and restart as one operation.
 
@@ -293,7 +293,7 @@ Starts the user-approved download, installation and restart as one operation.
 
 > `private` **finishCheckState**(`state`): `void`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:578](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L578)
+Defined in: [src/Main/Manager/UpdateManager.ts:578](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L578)
 
 Performs the finish check state operation.
 
@@ -313,7 +313,7 @@ Performs the finish check state operation.
 
 > **getState**(): [`ApplicationUpdatePanelState`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/) \| `undefined`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:137](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L137)
+Defined in: [src/Main/Manager/UpdateManager.ts:137](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L137)
 
 Returns the state.
 
@@ -327,7 +327,7 @@ Returns the state.
 
 > **installUpdate**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:170](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L170)
+Defined in: [src/Main/Manager/UpdateManager.ts:170](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L170)
 
 Installs the update.
 
@@ -341,7 +341,7 @@ Installs the update.
 
 > **isInstalling**(): `boolean`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:142](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L142)
+Defined in: [src/Main/Manager/UpdateManager.ts:142](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L142)
 
 Determines whether the installing condition applies.
 
@@ -355,7 +355,7 @@ Determines whether the installing condition applies.
 
 > `private` **performCheck**(`origin`): `Promise`\<[`ApplicationUpdateCheckResult`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdateCheckResult/)\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:297](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L297)
+Defined in: [src/Main/Manager/UpdateManager.ts:297](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L297)
 
 Performs the perform check operation.
 
@@ -375,7 +375,7 @@ Performs the perform check operation.
 
 > `private` **performDownload**(`available`, `presentAutomatically?`): `Promise`\<[`ApplicationUpdatePanelState`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdatePanelState/)\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:445](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L445)
+Defined in: [src/Main/Manager/UpdateManager.ts:445](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L445)
 
 Performs the perform download operation.
 
@@ -399,7 +399,7 @@ Performs the perform download operation.
 
 > `private` **performInstallation**(`downloaded`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:192](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L192)
+Defined in: [src/Main/Manager/UpdateManager.ts:192](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L192)
 
 Validates native staging before any application resources are released.
 
@@ -419,7 +419,7 @@ Validates native staging before any application resources are released.
 
 > `private` **presentState**(`state`): `void`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:541](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L541)
+Defined in: [src/Main/Manager/UpdateManager.ts:541](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L541)
 
 Performs the present state operation.
 
@@ -439,7 +439,7 @@ Performs the present state operation.
 
 > `private` **recordTestState**(`state`): `void`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:555](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L555)
+Defined in: [src/Main/Manager/UpdateManager.ts:555](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L555)
 
 Exposes test-only phase diagnostics without adding a production IPC/debug endpoint.
 
@@ -459,7 +459,7 @@ Exposes test-only phase diagnostics without adding a production IPC/debug endpoi
 
 > **setInstallLifecycle**(`lifecycle`): `void`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:83](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L83)
+Defined in: [src/Main/Manager/UpdateManager.ts:83](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L83)
 
 Connects reversible shutdown preparation after the other managers are initialized.
 
@@ -479,7 +479,7 @@ Connects reversible shutdown preparation after the other managers are initialize
 
 > `private` **updateState**(`state`): `void`
 
-Defined in: [src/Main/Manager/UpdateManager.ts:548](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L548)
+Defined in: [src/Main/Manager/UpdateManager.ts:548](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L548)
 
 Updates the state.
 
@@ -499,7 +499,7 @@ Updates the state.
 
 > `private` **waitForUpdateSignal**(): `Promise`\<[`ApplicationUpdateSignal`](/api/staging/3.0.0/app/Main/Functional/Update/ApplicationUpdates/interfaces/ApplicationUpdateSignal/)\>
 
-Defined in: [src/Main/Manager/UpdateManager.ts:384](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/UpdateManager.ts#L384)
+Defined in: [src/Main/Manager/UpdateManager.ts:384](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/UpdateManager.ts#L384)
 
 Waits for the for update signal.
 

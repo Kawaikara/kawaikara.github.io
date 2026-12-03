@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the Menu preference icon."
 displayPath: "Renderer/View/Menu/GearIcon"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/GearIcon/functions/GearIcon.md"
 symbolKind: "Function"
 ---
 > **GearIcon**(): `Element`
 
-Defined in: [src/Renderer/View/Menu/GearIcon.tsx:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/GearIcon.tsx#L2)
+Defined in: [src/Renderer/View/Menu/GearIcon.tsx:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/GearIcon.tsx#L2)
 
 Renders the Menu preference icon.
 

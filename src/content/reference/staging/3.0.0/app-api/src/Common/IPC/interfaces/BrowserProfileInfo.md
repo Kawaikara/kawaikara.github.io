@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the browser profile info contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/interfaces/BrowserProfileInfo.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:339](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L339)
+Defined in: [src/Common/IPC.ts:339](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L339)
 
 Describes the browser profile info contract.
 
@@ -23,7 +23,7 @@ Describes the browser profile info contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:345](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L345)
+Defined in: [src/Common/IPC.ts:345](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L345)
 
 The description value.
 
@@ -33,7 +33,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:341](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L341)
+Defined in: [src/Common/IPC.ts:341](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L341)
 
 Globally unique runtime id, such as plugin:<plugin-id>:<profile-id>.
 
@@ -45,7 +45,7 @@ Globally unique runtime id, such as plugin:<plugin-id>:<profile-id>.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:343](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L343)
+Defined in: [src/Common/IPC.ts:343](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L343)
 
 The name value.
 
@@ -57,7 +57,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:347](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L347)
+Defined in: [src/Common/IPC.ts:347](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L347)
 
 Whether the persistent option is enabled.
 
@@ -69,7 +69,7 @@ Whether the persistent option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:351](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L351)
+Defined in: [src/Common/IPC.ts:351](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L351)
 
 The plugin ID value.
 
@@ -81,7 +81,7 @@ The plugin ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:353](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L353)
+Defined in: [src/Common/IPC.ts:353](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L353)
 
 The plugin name value.
 
@@ -93,6 +93,6 @@ The plugin name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/BrowserProfileSource/"><code>BrowserProfileSource</code></a></span>
 
-Defined in: [src/Common/IPC.ts:349](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L349)
+Defined in: [src/Common/IPC.ts:349](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L349)
 
 The source value.

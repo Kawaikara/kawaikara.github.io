@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the PreferenceTabs section of this View."
 displayPath: "Renderer/View/Preference/PreferenceTabs"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/PreferenceTabs/functions/PreferenceTabs.md"
 symbolKind: "Function"
 ---
 > **PreferenceTabs**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/PreferenceTabs.tsx:111](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PreferenceTabs.tsx#L111)
+Defined in: [src/Renderer/View/Preference/PreferenceTabs.tsx:111](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/PreferenceTabs.tsx#L111)
 
 Renders the PreferenceTabs section of this View.
 

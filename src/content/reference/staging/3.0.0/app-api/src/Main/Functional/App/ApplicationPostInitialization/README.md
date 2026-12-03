@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/App/ApplicationPostInitialization module."
 displayPath: "Main/Functional/App/ApplicationPostInitialization"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/App/ApplicationPostInitialization/README.md"
 symbolKind: "Module"
 ---

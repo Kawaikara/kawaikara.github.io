@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Windows/UpdateSignature module."
 displayPath: "Main/Platform/Windows/UpdateSignature"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Windows/UpdateSignature/README.md"
 symbolKind: "Module"
 ---

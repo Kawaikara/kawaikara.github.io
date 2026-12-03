@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Defines the manager factory type."
 displayPath: "Main/DependencyInjection/ManagerContainer"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/DependencyInjection/ManagerContainer/type-aliases/ManagerFactory.md"
 symbolKind: "Type Alias"
 ---
 > **ManagerFactory**\<`T`\> = (`resolver`) => `T`
 
-Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ManagerContainer.ts#L18)
+Defined in: [src/Main/DependencyInjection/ManagerContainer.ts:18](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ManagerContainer.ts#L18)
 
 Defines the manager factory type.
 

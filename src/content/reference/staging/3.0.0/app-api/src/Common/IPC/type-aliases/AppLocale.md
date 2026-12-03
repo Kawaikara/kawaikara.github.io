@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Defines the app locale type."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/type-aliases/AppLocale.md"
 symbolKind: "Type Alias"
 ---
 > **AppLocale** = `"system"` \| `"ko-KR"` \| `"en-US"` \| `"ja-JP"`
 
-Defined in: [src/Common/IPC.ts:700](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L700)
+Defined in: [src/Common/IPC.ts:700](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L700)
 
 Defines the app locale type.

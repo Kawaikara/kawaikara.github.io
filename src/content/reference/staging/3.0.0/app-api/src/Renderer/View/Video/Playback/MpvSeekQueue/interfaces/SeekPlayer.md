@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Native operations used by the unmodified electron-mpv-video element."
 displayPath: "Renderer/View/Video/Playback/MpvSeekQueue"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/MpvSeekQueue/interfaces/SeekPlayer.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L2)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L2)
 
 Native operations used by the unmodified electron-mpv-video element.
 
@@ -25,7 +25,7 @@ Native operations used by the unmodified electron-mpv-video element.
 
 > **pause**(): `Promise`\<`void`\>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L6)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:6](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L6)
 
 Silences intermediate seek output.
 
@@ -37,7 +37,7 @@ Silences intermediate seek output.
 
 > **play**(): `Promise`\<`void`\>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L8)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L8)
 
 Restores the pre-seek playback intent after the final target settles.
 
@@ -51,7 +51,7 @@ Restores the pre-seek playback intent after the final target settles.
 
 > **seek**(`seconds`): `Promise`\<`void`\>
 
-Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L4)
+Defined in: [src/Renderer/View/Video/Playback/MpvSeekQueue.ts:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/MpvSeekQueue.ts#L4)
 
 Accepts a seek command, but does not wait for decoded output.
 

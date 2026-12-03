@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Loads a native thumbnail and falls back to libmpv on Windows."
 displayPath: "Renderer/Domain/VideoThumbnailLoader"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Domain/VideoThumbnailLoader/functions/loadVideoThumbnail.md"
 symbolKind: "Function"
 ---
 > **loadVideoThumbnail**(`path`, `loadNativeThumbnail`): `Promise`\<`string` \| `undefined`\>
 
-Defined in: [src/Renderer/Domain/VideoThumbnailLoader.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Domain/VideoThumbnailLoader.ts#L27)
+Defined in: [src/Renderer/Domain/VideoThumbnailLoader.ts:27](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/Domain/VideoThumbnailLoader.ts#L27)
 
 Loads a native thumbnail and falls back to libmpv on Windows.
 

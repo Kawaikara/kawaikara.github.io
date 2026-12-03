@@ -7,13 +7,13 @@ category: "Site API · SiteUtilities"
 description: "Recognize login navigation by HTTP(S) host and pathname. Hosts include subdomains and ignore a leading www.; each path matches exactly or followed by a slash. Invalid URLs and non-web schemes return false; query strings do not affect matching."
 displayPath: "SiteUtilities"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/SiteUtilities/functions/isSiteLoginNavigation.md"
 symbolKind: "Function"
 ---
 > **isSiteLoginNavigation**(`value`, `hosts`, `paths`): `boolean`
 
-Defined in: [packages/site-api/src/SiteUtilities.ts:68](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/SiteUtilities.ts#L68)
+Defined in: [packages/site-api/src/SiteUtilities.ts:68](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/SiteUtilities.ts#L68)
 
 Recognize login navigation by HTTP(S) host and pathname. Hosts include
 subdomains and ignore a leading www.; each path matches exactly or followed by a

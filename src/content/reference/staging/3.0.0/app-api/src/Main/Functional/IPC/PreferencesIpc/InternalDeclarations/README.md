@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/IPC/PreferencesIpc/InternalDeclarations module."
 displayPath: "Main/Functional/IPC/PreferencesIpc/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/PreferencesIpc/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

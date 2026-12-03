@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves the log level."
 displayPath: "Main/Functional/Logging/Logging"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/Logging/functions/resolveLogLevel.md"
 symbolKind: "Function"
 ---
 > **resolveLogLevel**(): `"info"` \| `"error"` \| `"warn"` \| `"verbose"` \| `"debug"` \| `"silly"`
 
-Defined in: [src/Main/Functional/Logging/Logging.ts:97](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/Logging.ts#L97)
+Defined in: [src/Main/Functional/Logging/Logging.ts:97](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/Logging.ts#L97)
 
 Resolves the log level.
 

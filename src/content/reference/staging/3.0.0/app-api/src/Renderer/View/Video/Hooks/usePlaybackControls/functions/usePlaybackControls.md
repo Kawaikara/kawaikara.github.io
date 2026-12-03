@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates playback controls behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/usePlaybackControls"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Hooks/usePlaybackControls/functions/usePlaybackControls.md"
 symbolKind: "Function"
 ---
 > **usePlaybackControls**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/usePlaybackControls.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/usePlaybackControls.ts#L42)
+Defined in: [src/Renderer/View/Video/Hooks/usePlaybackControls.ts:42](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Hooks/usePlaybackControls.ts#L42)
 
 Coordinates playback controls behavior for this View.
 

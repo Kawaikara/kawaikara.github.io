@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Chooses an effective language from an application's locale and a declaration."
 displayPath: "Main/Functional/Bundle/Provider/ProviderLocale"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderLocale/functions/resolveGlobalLocale.md"
 symbolKind: "Function"
 ---
 > **resolveGlobalLocale**(`appLocale`, `supportedLocales`, `defaultLocale`): `string`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderLocale.ts:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderLocale.ts#L31)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderLocale.ts:31](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderLocale.ts#L31)
 
 Chooses an effective language from an application's locale and a declaration.
 

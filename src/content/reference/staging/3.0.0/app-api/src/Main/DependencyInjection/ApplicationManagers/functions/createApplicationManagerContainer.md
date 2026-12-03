@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the application manager container."
 displayPath: "Main/DependencyInjection/ApplicationManagers"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/DependencyInjection/ApplicationManagers/functions/createApplicationManagerContainer.md"
 symbolKind: "Function"
 ---
 > **createApplicationManagerContainer**(`options`): [`ManagerContainer`](/api/staging/3.0.0/app/Main/DependencyInjection/ManagerContainer/classes/ManagerContainer/)
 
-Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:81](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ApplicationManagers.ts#L81)
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:81](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ApplicationManagers.ts#L81)
 
 Creates the application manager container.
 

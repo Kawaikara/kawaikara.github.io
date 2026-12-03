@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the video preferences type."
 displayPath: "Renderer/View/Video/Types"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Types/type-aliases/VideoPreferences.md"
 symbolKind: "Type Alias"
 ---
 > **VideoPreferences** = `Pick`\<[`PreferenceState`](/api/staging/3.0.0/app/Common/IPC/interfaces/PreferenceState/), `"appTheme"` \| `"shortcuts"` \| `"videoControlsLayout"` \| `"videoOverlayHideSeconds"` \| `"videoSeekSeconds"` \| `"videoVolume"`\>
 
-Defined in: [src/Renderer/View/Video/Types.ts:61](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Types.ts#L61)
+Defined in: [src/Renderer/View/Video/Types.ts:61](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Types.ts#L61)
 
 Defines the video preferences type.

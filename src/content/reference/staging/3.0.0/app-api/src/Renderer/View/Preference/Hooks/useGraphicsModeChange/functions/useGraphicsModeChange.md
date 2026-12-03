@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates graphics mode change behavior for this View."
 displayPath: "Renderer/View/Preference/Hooks/useGraphicsModeChange"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Hooks/useGraphicsModeChange/functions/useGraphicsModeChange.md"
 symbolKind: "Function"
 ---
 > **useGraphicsModeChange**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Preference/Hooks/useGraphicsModeChange.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Hooks/useGraphicsModeChange.ts#L19)
+Defined in: [src/Renderer/View/Preference/Hooks/useGraphicsModeChange.ts:19](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Hooks/useGraphicsModeChange.ts#L19)
 
 Coordinates graphics mode change behavior for this View.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns the install copy."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/getInstallCopy.md"
 symbolKind: "Function"
 ---
 > **getInstallCopy**(`locale`): `object`
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1125](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L1125)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1125](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L1125)
 
 Returns the install copy.
 

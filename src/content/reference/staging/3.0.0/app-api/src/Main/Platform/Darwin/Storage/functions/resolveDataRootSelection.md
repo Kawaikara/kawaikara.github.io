@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reject relocation when no native data-locator integration is available."
 displayPath: "Main/Platform/Darwin/Storage"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/Storage/functions/resolveDataRootSelection.md"
 symbolKind: "Function"
 ---
 > **resolveDataRootSelection**(`input`, `productName`, `executablePath`, `activeRoot`): `string`
 
-Defined in: [src/Main/Platform/StorageDefaults.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/StorageDefaults.ts#L13)
+Defined in: [src/Main/Platform/StorageDefaults.ts:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/StorageDefaults.ts#L13)
 
 Reject relocation when no native data-locator integration is available.
 

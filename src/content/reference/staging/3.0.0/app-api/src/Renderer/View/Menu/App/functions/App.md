@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the app operation."
 displayPath: "Renderer/View/Menu/App"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/App/functions/App.md"
 symbolKind: "Function"
 ---
 > **App**(): `Element` \| `null`
 
-Defined in: [src/Renderer/View/Menu/App.tsx:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/App.tsx#L27)
+Defined in: [src/Renderer/View/Menu/App.tsx:27](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/App.tsx#L27)
 
 Performs the app operation.
 

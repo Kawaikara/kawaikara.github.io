@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Normalizes the video path key."
 displayPath: "Main/Functional/Video/VideoLibrary"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Video/VideoLibrary/functions/normalizeVideoPathKey.md"
 symbolKind: "Function"
 ---
 > **normalizeVideoPathKey**(`value`): `string`
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:216](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoLibrary.ts#L216)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:216](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoLibrary.ts#L216)
 
 Normalizes the video path key.
 

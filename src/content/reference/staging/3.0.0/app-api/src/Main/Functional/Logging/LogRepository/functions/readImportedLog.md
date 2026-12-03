@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reads, decodes, and strips unsafe terminal controls from an imported log."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/readImportedLog.md"
 symbolKind: "Function"
 ---
 > **readImportedLog**(`filePath`): `Promise`\<`string`\>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:484](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L484)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:484](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogRepository.ts#L484)
 
 Reads, decodes, and strips unsafe terminal controls from an imported log.
 

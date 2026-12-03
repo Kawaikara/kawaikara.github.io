@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Constructs feature owners and connects their narrow capabilities for one application runtime."
 displayPath: "Main/Functional/Viewer/ViewerRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Viewer/ViewerRuntime/functions/createViewerRuntime.md"
 symbolKind: "Function"
 ---
 > **createViewerRuntime**(`externalBrowser`, `createPictureInPicture`, `logging`): [`ViewerRuntime`](/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerRuntime/interfaces/ViewerRuntime/)
 
-Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerRuntime.ts#L43)
+Defined in: [src/Main/Functional/Viewer/ViewerRuntime.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerRuntime.ts#L43)
 
 Constructs feature owners and connects their narrow capabilities for one application runtime.
 

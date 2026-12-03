@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the are shortcut records equal operation."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/areShortcutRecordsEqual.md"
 symbolKind: "Function"
 ---
 > **areShortcutRecordsEqual**(`current`, `next`): `boolean`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:141](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Presentation.ts#L141)
+Defined in: [src/Renderer/View/Video/Presentation.ts:141](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Presentation.ts#L141)
 
 Performs the are shortcut records equal operation.
 

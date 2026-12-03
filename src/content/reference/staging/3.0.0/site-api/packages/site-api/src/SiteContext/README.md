@@ -7,7 +7,7 @@ category: "Site API · SiteContext"
 description: "Declarations and symbol index for the SiteContext module."
 displayPath: "SiteContext"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/SiteContext/README.md"
 symbolKind: "Module"
 ---

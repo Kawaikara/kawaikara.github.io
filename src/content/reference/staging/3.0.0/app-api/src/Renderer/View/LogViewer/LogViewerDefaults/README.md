@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/LogViewer/LogViewerDefaults module."
 displayPath: "Renderer/View/LogViewer/LogViewerDefaults"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/LogViewerDefaults/README.md"
 symbolKind: "Module"
 ---

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "An action belongs to exactly one active Plugin."
 displayPath: "Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Plugin/PluginRuntime/InternalDeclarations/interfaces/PluginActionRegistration.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L28)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:28](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L28)
 
 An action belongs to exactly one active Plugin.
 
@@ -23,7 +23,7 @@ An action belongs to exactly one active Plugin.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L32)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:32](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L32)
 
 Revocable handler supplied by PluginScope.
 
@@ -37,6 +37,6 @@ Revocable handler supplied by PluginScope.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L30)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRuntime.ts:30](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Plugin/PluginRuntime.ts#L30)
 
 Owner used for failure isolation.

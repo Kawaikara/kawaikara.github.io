@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Normalizes the release notes."
 displayPath: "Main/Functional/Update/ApplicationUpdates"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Update/ApplicationUpdates/functions/normalizeReleaseNotes.md"
 symbolKind: "Function"
 ---
 > **normalizeReleaseNotes**(`value`): `string` \| `undefined`
 
-Defined in: [src/Main/Functional/Update/ApplicationUpdates.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Update/ApplicationUpdates.ts#L17)
+Defined in: [src/Main/Functional/Update/ApplicationUpdates.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Update/ApplicationUpdates.ts#L17)
 
 Normalizes the release notes.
 

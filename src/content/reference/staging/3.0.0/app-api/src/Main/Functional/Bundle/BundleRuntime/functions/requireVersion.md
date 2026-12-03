@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the require version operation."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/requireVersion.md"
 symbolKind: "Function"
 ---
 > **requireVersion**(`value`, `field`): `string`
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1005](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L1005)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1005](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L1005)
 
 Performs the require version operation.
 

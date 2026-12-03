@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the LogTable section of this View."
 displayPath: "Renderer/View/LogViewer/LogTable"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/LogTable/functions/LogTable.md"
 symbolKind: "Function"
 ---
 > **LogTable**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/LogViewer/LogTable.tsx:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/LogTable.tsx#L38)
+Defined in: [src/Renderer/View/LogViewer/LogTable.tsx:38](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/LogTable.tsx#L38)
 
 Renders the LogTable section of this View.
 

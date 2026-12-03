@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Re-exports PreferenceViewProps"
 displayPath: "Renderer/View/Preference/App"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/App/README.md"
 symbolKind: "Module"
 ---

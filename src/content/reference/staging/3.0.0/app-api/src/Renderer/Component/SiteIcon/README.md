@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/Component/SiteIcon module."
 displayPath: "Renderer/Component/SiteIcon"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Component/SiteIcon/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the confirm data reset operation."
 displayPath: "Main/Functional/App/ApplicationData"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/App/ApplicationData/functions/confirmDataReset.md"
 symbolKind: "Function"
 ---
 > **confirmDataReset**(`kind`, `locale`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/App/ApplicationData.ts:55](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/ApplicationData.ts#L55)
+Defined in: [src/Main/Functional/App/ApplicationData.ts:55](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/App/ApplicationData.ts#L55)
 
 Performs the confirm data reset operation.
 

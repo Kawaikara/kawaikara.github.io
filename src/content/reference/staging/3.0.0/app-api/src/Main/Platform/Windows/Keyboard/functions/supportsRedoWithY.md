@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Whether the native editing convention supports Control+Y for redo."
 displayPath: "Main/Platform/Windows/Keyboard"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Windows/Keyboard/functions/supportsRedoWithY.md"
 symbolKind: "Function"
 ---
 > **supportsRedoWithY**(): `boolean`
 
-Defined in: [src/Main/Platform/Windows/Keyboard.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/Keyboard.ts#L6)
+Defined in: [src/Main/Platform/Windows/Keyboard.ts:6](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Windows/Keyboard.ts#L6)
 
 Whether the native editing convention supports Control+Y for redo.
 

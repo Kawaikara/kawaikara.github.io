@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Launches a validated custom protocol through its native app or registered OS handler."
 displayPath: "Main/Platform/ExternalApplication"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/ExternalApplication/functions/launchExternalApplication.md"
 symbolKind: "Function"
 ---
 > **launchExternalApplication**(`url`, `appPath?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/ExternalApplication.ts:112](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/ExternalApplication.ts#L112)
+Defined in: [src/Main/Platform/ExternalApplication.ts:112](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/ExternalApplication.ts#L112)
 
 Launches a validated custom protocol through its native app or registered OS handler.
 

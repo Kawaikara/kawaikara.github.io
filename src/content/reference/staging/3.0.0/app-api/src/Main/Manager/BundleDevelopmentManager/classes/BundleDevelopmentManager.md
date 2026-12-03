@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Coordinates bundle development behavior."
 displayPath: "Main/Manager/BundleDevelopmentManager"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/BundleDevelopmentManager/classes/BundleDevelopmentManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:40](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L40)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:40](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L40)
 
 Coordinates bundle development behavior.
 
@@ -21,7 +21,7 @@ Coordinates bundle development behavior.
 
 > **new BundleDevelopmentManager**(`bundles`, `stateFilePath`, `logging`): `BundleDevelopmentManager`
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:57](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L57)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:57](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L57)
 
 Creates an instance of BundleDevelopmentManager.
 
@@ -55,7 +55,7 @@ The state file path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/BundleManager/classes/BundleManager/"><code>BundleManager</code></a></span>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:59](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L59)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:59](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L59)
 
 The bundles value.
 
@@ -65,7 +65,7 @@ The bundles value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Debug/MainProcessDebugger/classes/MainProcessDebugger/"><code>MainProcessDebugger</code></a></span>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:46](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L46)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:46](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L46)
 
 The debugger value.
 
@@ -77,7 +77,7 @@ The debugger value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L54)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:54](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L54)
 
 The disposed value.
 
@@ -89,7 +89,7 @@ The disposed value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L50)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:50](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L50)
 
 Whether the enabled option is enabled.
 
@@ -101,7 +101,7 @@ Whether the enabled option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L52)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:52](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L52)
 
 The initialized value.
 
@@ -113,7 +113,7 @@ The initialized value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;(state) =&gt; void&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L44)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:44](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L44)
 
 The listeners value.
 
@@ -125,7 +125,7 @@ The listeners value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L48)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:48](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L48)
 
 The logger value.
 
@@ -137,7 +137,7 @@ The logger value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/interfaces/DevelopmentProjectRuntime/"><code>Map&lt;string, DevelopmentProjectRuntime&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L42)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:42](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L42)
 
 The projects value.
 
@@ -149,7 +149,7 @@ The projects value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:61](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L61)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:61](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L61)
 
 The state file path value.
 
@@ -159,7 +159,7 @@ The state file path value.
 
 > `private` **assertEnabled**(): `void`
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:411](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L411)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:411](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L411)
 
 Asserts the enabled.
 
@@ -173,7 +173,7 @@ Asserts the enabled.
 
 > **attachFromDialog**(`locale`): `Promise`\<[`DevelopmentBundleAttachResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/DevelopmentBundleAttachResult/)\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:125](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L125)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:125](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L125)
 
 Attaches the from dialog.
 
@@ -193,7 +193,7 @@ Attaches the from dialog.
 
 > `private` **buildProject**(`project`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:274](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L274)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:274](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L274)
 
 Builds the project.
 
@@ -213,7 +213,7 @@ Builds the project.
 
 > **configure**(`preferences`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:84](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L84)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:84](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L84)
 
 Performs the configure operation.
 
@@ -233,7 +233,7 @@ Performs the configure operation.
 
 > **createVsCodeConfiguration**(): `string`
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:220](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L220)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:220](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L220)
 
 Creates the vs code configuration.
 
@@ -247,7 +247,7 @@ Creates the vs code configuration.
 
 > **detach**(`projectId`): `Promise`\<[`DevelopmentState`](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentState/)\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:196](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L196)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:196](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L196)
 
 Detaches the operation.
 
@@ -267,7 +267,7 @@ Detaches the operation.
 
 > **dispose**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:225](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L225)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:225](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L225)
 
 Releases the operation.
 
@@ -281,7 +281,7 @@ Releases the operation.
 
 > `private` **emitState**(): `void`
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:418](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L418)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:418](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L418)
 
 Performs the emit state operation.
 
@@ -295,7 +295,7 @@ Performs the emit state operation.
 
 > `private` **enqueueBuild**(`project`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:266](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L266)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:266](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L266)
 
 Performs the enqueue build operation.
 
@@ -315,7 +315,7 @@ Performs the enqueue build operation.
 
 > **getState**(): [`DevelopmentState`](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentState/)
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:107](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L107)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:107](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L107)
 
 Returns the state.
 
@@ -329,7 +329,7 @@ Returns the state.
 
 > **initialize**(`preferences`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:68](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L68)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:68](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L68)
 
 Initializes the operation.
 
@@ -349,7 +349,7 @@ Initializes the operation.
 
 > `private` **persist**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:470](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L470)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:470](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L470)
 
 Performs the persist operation.
 
@@ -363,7 +363,7 @@ Performs the persist operation.
 
 > `private` **prepareProject**(`project`, `buildImmediately`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:247](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L247)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:247](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L247)
 
 Prepares the project.
 
@@ -387,7 +387,7 @@ Prepares the project.
 
 > `private` **readStoredProjects**(): `Promise`\<[`StoredDevelopmentProject`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/interfaces/StoredDevelopmentProject/)[]\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:424](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L424)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:424](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L424)
 
 Reads the stored projects.
 
@@ -401,7 +401,7 @@ Reads the stored projects.
 
 > **rebuild**(`projectId`): `Promise`\<[`DevelopmentState`](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentState/)\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:172](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L172)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:172](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L172)
 
 Performs the rebuild operation.
 
@@ -421,7 +421,7 @@ Performs the rebuild operation.
 
 > `private` **requireProject**(`id`): [`DevelopmentProjectRuntime`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleDevelopment/interfaces/DevelopmentProjectRuntime/)
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:404](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L404)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:404](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L404)
 
 Performs the require project operation.
 
@@ -441,7 +441,7 @@ Performs the require project operation.
 
 > **setHotReload**(`projectId`, `enabled`): `Promise`\<[`DevelopmentState`](/api/staging/3.0.0/app/Common/IPC/interfaces/DevelopmentState/)\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:180](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L180)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:180](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L180)
 
 Sets the hot reload.
 
@@ -465,7 +465,7 @@ Sets the hot reload.
 
 > `private` **setProjectFailure**(`project`, `error`): `void`
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:389](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L389)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:389](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L389)
 
 Sets the project failure.
 
@@ -489,7 +489,7 @@ Sets the project failure.
 
 > `private` **shouldHandleWatchEvent**(`fileName`): `boolean`
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:381](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L381)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:381](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L381)
 
 Determines whether the handle watch event condition applies.
 
@@ -509,7 +509,7 @@ Determines whether the handle watch event condition applies.
 
 > `private` **startWatching**(`project`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:316](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L316)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:316](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L316)
 
 Starts the watching.
 
@@ -529,7 +529,7 @@ Starts the watching.
 
 > `private` **stopProject**(`project`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:364](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L364)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:364](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L364)
 
 Stops the project.
 
@@ -549,7 +549,7 @@ Stops the project.
 
 > `private` **stopWatching**(`project`): `void`
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:357](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L357)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:357](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L357)
 
 Stops the watching.
 
@@ -569,7 +569,7 @@ Stops the watching.
 
 > **subscribe**(`listener`): () => `void`
 
-Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:119](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/BundleDevelopmentManager.ts#L119)
+Defined in: [src/Main/Manager/BundleDevelopmentManager.ts:119](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/BundleDevelopmentManager.ts#L119)
 
 Subscribes to the operation.
 

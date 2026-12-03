@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Rejects local, special-use and mapped addresses before opening a public resource socket."
 displayPath: "Main/Functional/ExternalApps/Distribution/PublicResource"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/PublicResource/functions/isPublicAddress.md"
 symbolKind: "Function"
 ---
 > **isPublicAddress**(`address`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/PublicResource.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/PublicResource.ts#L18)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/PublicResource.ts:18](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/PublicResource.ts#L18)
 
 Rejects local, special-use and mapped addresses before opening a public resource socket.
 

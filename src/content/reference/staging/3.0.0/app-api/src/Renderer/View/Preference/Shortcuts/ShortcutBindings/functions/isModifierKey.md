@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Determines whether the modifier key condition applies."
 displayPath: "Renderer/View/Preference/Shortcuts/ShortcutBindings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/isModifierKey.md"
 symbolKind: "Function"
 ---
 > **isModifierKey**(`key`): `boolean`
 
-Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:139](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts#L139)
+Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:139](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts#L139)
 
 Determines whether the modifier key condition applies.
 

@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the shared video long scrub preview interval ms constant."
 displayPath: "Renderer/View/Video/Playback/PlayerDefaults"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/PlayerDefaults/variables/VIDEO_LONG_SCRUB_PREVIEW_INTERVAL_MS.md"
 symbolKind: "Variable"
 ---
 > `const` **VIDEO\_LONG\_SCRUB\_PREVIEW\_INTERVAL\_MS**: `180` = `180`
 
-Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L13)
+Defined in: [src/Renderer/View/Video/Playback/PlayerDefaults.ts:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/PlayerDefaults.ts#L13)
 
 Defines the shared video long scrub preview interval ms constant.

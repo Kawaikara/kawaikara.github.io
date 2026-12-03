@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns the bundle update definition."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/getBundleUpdateDefinition.md"
 symbolKind: "Function"
 ---
 > **getBundleUpdateDefinition**(`bundle`): [`BundleUpdateDefinition`](/api/staging/3.0.0/app/Main/Manager/BundleManager/InternalDeclarations/type-aliases/BundleUpdateDefinition/) \| `undefined`
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:373](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L373)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:373](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L373)
 
 Returns the bundle update definition.
 

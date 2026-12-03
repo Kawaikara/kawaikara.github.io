@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Dependencies used by video IPC only."
 displayPath: "Main/Functional/IPC/VideoIpc/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/VideoIpc/InternalDeclarations/interfaces/VideoIpcDependencies.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/IPC/VideoIpc.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/VideoIpc.ts#L11)
+Defined in: [src/Main/Functional/IPC/VideoIpc.ts:11](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/VideoIpc.ts#L11)
 
 Dependencies used by video IPC only.
 
@@ -23,7 +23,7 @@ Dependencies used by video IPC only.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/PreferenceManager/classes/PreferenceManager/"><code>PreferenceManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/VideoIpc.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/VideoIpc.ts#L19)
+Defined in: [src/Main/Functional/IPC/VideoIpc.ts:19](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/VideoIpc.ts#L19)
 
 Application-scoped preferences dependency.
 
@@ -33,7 +33,7 @@ Application-scoped preferences dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/ProviderManager/classes/ProviderManager/"><code>ProviderManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/VideoIpc.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/VideoIpc.ts#L15)
+Defined in: [src/Main/Functional/IPC/VideoIpc.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/VideoIpc.ts#L15)
 
 Application-scoped sites dependency.
 
@@ -45,7 +45,7 @@ Application-scoped sites dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/VideoLibraryManager/classes/VideoLibraryManager/"><code>VideoLibraryManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/VideoIpc.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/VideoIpc.ts#L17)
+Defined in: [src/Main/Functional/IPC/VideoIpc.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/VideoIpc.ts#L17)
 
 Application-scoped videoLibrary dependency.
 
@@ -57,6 +57,6 @@ Application-scoped videoLibrary dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Viewer/ViewerRuntime/interfaces/ViewerRuntime/"><code>Pick&lt;ViewerRuntime, &quot;video&quot; | &quot;viewer&quot;&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/VideoIpc.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/VideoIpc.ts#L13)
+Defined in: [src/Main/Functional/IPC/VideoIpc.ts:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/VideoIpc.ts#L13)
 
 Application-scoped viewerRuntime dependency.

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Video/VideoController module."
 displayPath: "Main/Functional/Video/VideoController"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Video/VideoController/README.md"
 symbolKind: "Module"
 ---

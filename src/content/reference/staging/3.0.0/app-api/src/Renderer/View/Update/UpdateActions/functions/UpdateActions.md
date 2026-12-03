@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Updates the actions."
 displayPath: "Renderer/View/Update/UpdateActions"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Update/UpdateActions/functions/UpdateActions.md"
 symbolKind: "Function"
 ---
 > **UpdateActions**(`__namedParameters`): `Element` \| `null`
 
-Defined in: [src/Renderer/View/Update/UpdateActions.tsx:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Update/UpdateActions.tsx#L6)
+Defined in: [src/Renderer/View/Update/UpdateActions.tsx:6](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Update/UpdateActions.tsx#L6)
 
 Updates the actions.
 

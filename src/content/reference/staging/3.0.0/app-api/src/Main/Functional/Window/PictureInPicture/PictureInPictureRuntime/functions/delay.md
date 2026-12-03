@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the delay operation."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime/functions/delay.md"
 symbolKind: "Function"
 ---
 > **delay**(`milliseconds`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:339](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L339)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts:339](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureRuntime.ts#L339)
 
 Performs the delay operation.
 

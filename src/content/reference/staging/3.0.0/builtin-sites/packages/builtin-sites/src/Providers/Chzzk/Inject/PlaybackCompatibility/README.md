@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Chzzk/Inject/PlaybackCompatibility module."
 displayPath: "Providers/Chzzk/Inject/PlaybackCompatibility"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Inject/PlaybackCompatibility/README.md"
 symbolKind: "Module"
 ---

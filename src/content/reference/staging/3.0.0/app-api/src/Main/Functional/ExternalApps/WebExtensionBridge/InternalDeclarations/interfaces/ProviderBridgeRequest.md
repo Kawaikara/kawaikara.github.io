@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Provider resolution belongs to the same catalog snapshot as its authority."
 displayPath: "Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/ProviderBridgeRequest.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1047](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1047)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1047](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1047)
 
 Provider resolution belongs to the same catalog snapshot as its authority.
 
@@ -27,7 +27,7 @@ Provider resolution belongs to the same catalog snapshot as its authority.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1042](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1042)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1042](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1042)
 
 Captured token; session rotation invalidates this operation.
 
@@ -41,7 +41,7 @@ Captured token; session rotation invalidates this operation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1031](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1031)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1031](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1031)
 
 Validated browser-extension origin.
 
@@ -57,7 +57,7 @@ Validated browser-extension origin.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1035](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1035)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1035](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1035)
 
 Bridge generation captured before asynchronous body and consent processing.
 
@@ -73,7 +73,7 @@ Bridge generation captured before asynchronous body and consent processing.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1033](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1033)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1033](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1033)
 
 Optional installation/profile identity supplied by the extension.
 
@@ -89,7 +89,7 @@ Optional installation/profile identity supplied by the extension.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/InternalDeclarations/interfaces/WebExtensionProvider/"><code>WebExtensionProvider</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1049](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1049)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1049](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1049)
 
 Provider descriptor from the captured catalog.
 
@@ -101,7 +101,7 @@ Provider descriptor from the captured catalog.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>ServerResponse</code></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1037](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1037)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1037](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1037)
 
 Response lifetime used to reject an abandoned consent operation.
 
@@ -117,7 +117,7 @@ Response lifetime used to reject an abandoned consent operation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/BrowserClient/"><code>BrowserClient</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1029](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1029)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1029](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1029)
 
 Mutable session whose identity must be rechecked after consent.
 
@@ -133,7 +133,7 @@ Mutable session whose identity must be rechecked after consent.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1044](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1044)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1044](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1044)
 
 Catalog and grants resolved together before provider dispatch.
 
@@ -251,7 +251,7 @@ Bridge snapshot protocol version.
 
 > **reply**(`status`, `body`): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1027](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1027)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1027](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1027)
 
 Sends the bounded protocol result through this request’s response.
 

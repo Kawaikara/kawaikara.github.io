@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Enumerate accessible Windows drive roots."
 displayPath: "Main/Platform/Windows/Storage"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Windows/Storage/functions/listFileSystemRoots.md"
 symbolKind: "Function"
 ---
 > **listFileSystemRoots**(): `Promise`\<`string`[]\>
 
-Defined in: [src/Main/Platform/Windows/Storage.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/Storage.ts#L26)
+Defined in: [src/Main/Platform/Windows/Storage.ts:26](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Windows/Storage.ts#L26)
 
 Enumerate accessible Windows drive roots.
 

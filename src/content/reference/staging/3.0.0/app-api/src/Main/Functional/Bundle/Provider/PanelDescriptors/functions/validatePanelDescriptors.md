@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates the panel descriptors."
 displayPath: "Main/Functional/Bundle/Provider/PanelDescriptors"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/PanelDescriptors/functions/validatePanelDescriptors.md"
 symbolKind: "Function"
 ---
 > **validatePanelDescriptors**(`panels`, `owner`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/PanelDescriptors.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/PanelDescriptors.ts#L6)
+Defined in: [src/Main/Functional/Bundle/Provider/PanelDescriptors.ts:6](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/PanelDescriptors.ts#L6)
 
 Validates the panel descriptors.
 

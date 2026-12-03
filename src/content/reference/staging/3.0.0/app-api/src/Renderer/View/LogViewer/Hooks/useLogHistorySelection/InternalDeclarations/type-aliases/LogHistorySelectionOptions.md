@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Inputs used by useLogHistorySelection."
 displayPath: "Renderer/View/LogViewer/Hooks/useLogHistorySelection/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/Hooks/useLogHistorySelection/InternalDeclarations/type-aliases/LogHistorySelectionOptions.md"
 symbolKind: "Type Alias"
 ---
 > **LogHistorySelectionOptions** = `Pick`\<`ReturnType`\<*typeof* [`useLogViewerState`](/api/staging/3.0.0/app/Renderer/View/LogViewer/Hooks/useLogViewerState/functions/useLogViewerState/)\>, `"repository"` \| `"listSequenceRef"` \| `"readSequenceRef"` \| `"setRepository"` \| `"setSelectedGroupId"` \| `"setFiles"` \| `"setActiveFile"` \| `"setSelectedFileNames"` \| `"setDocument"` \| `"setContextMenu"` \| `"setError"` \| `"selectionAnchorRef"` \| `"files"` \| `"selectedFileNames"`\>
 
-Defined in: [src/Renderer/View/LogViewer/Hooks/useLogHistorySelection.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/Hooks/useLogHistorySelection.ts#L12)
+Defined in: [src/Renderer/View/LogViewer/Hooks/useLogHistorySelection.ts:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/Hooks/useLogHistorySelection.ts#L12)
 
 Inputs used by useLogHistorySelection.

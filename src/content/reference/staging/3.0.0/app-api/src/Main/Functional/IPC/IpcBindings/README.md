@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/IPC/IpcBindings module."
 displayPath: "Main/Functional/IPC/IpcBindings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/IpcBindings/README.md"
 symbolKind: "Module"
 ---

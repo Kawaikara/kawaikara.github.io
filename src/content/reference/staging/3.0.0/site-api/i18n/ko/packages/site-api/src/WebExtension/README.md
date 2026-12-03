@@ -7,7 +7,7 @@ category: "Site API · WebExtension"
 description: "Declarations and symbol index for the WebExtension module."
 displayPath: "WebExtension"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/WebExtension/README.md"
 symbolKind: "Module"
 ---

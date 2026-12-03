@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/DragDropManager module."
 displayPath: "Main/Manager/DragDropManager"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/DragDropManager/README.md"
 symbolKind: "Module"
 ---

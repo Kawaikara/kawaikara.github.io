@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reads JSON without trusting its shape or suppressing filesystem/parse failures."
 displayPath: "Main/Functional/Files/JsonFile"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Files/JsonFile/functions/readJsonFile.md"
 symbolKind: "Function"
 ---
 > **readJsonFile**(`filePath`, `options?`): `Promise`\<`unknown`\>
 
-Defined in: [src/Main/Functional/Files/JsonFile.ts:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Files/JsonFile.ts#L9)
+Defined in: [src/Main/Functional/Files/JsonFile.ts:9](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Files/JsonFile.ts#L9)
 
 Reads JSON without trusting its shape or suppressing filesystem/parse failures.
 

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the MenuAddressBar section of this View."
 displayPath: "Renderer/View/Menu/MenuAddressBar"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/MenuAddressBar/functions/MenuAddressBar.md"
 symbolKind: "Function"
 ---
 > **MenuAddressBar**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Menu/MenuAddressBar.tsx:51](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/MenuAddressBar.tsx#L51)
+Defined in: [src/Renderer/View/Menu/MenuAddressBar.tsx:51](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/MenuAddressBar.tsx#L51)
 
 Renders the MenuAddressBar section of this View.
 

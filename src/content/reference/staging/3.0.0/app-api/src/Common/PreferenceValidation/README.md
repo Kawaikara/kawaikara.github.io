@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/PreferenceValidation module."
 displayPath: "Common/PreferenceValidation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/PreferenceValidation/README.md"
 symbolKind: "Module"
 ---

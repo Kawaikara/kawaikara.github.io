@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Defines the shared picture in picture portrait size limits constant."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/PictureInPicture/variables/PICTURE_IN_PICTURE_PORTRAIT_SIZE_LIMITS.md"
 symbolKind: "Variable"
 ---
 > `const` **PICTURE\_IN\_PICTURE\_PORTRAIT\_SIZE\_LIMITS**: `object`
 
-Defined in: [src/Common/PictureInPicture.ts:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L58)
+Defined in: [src/Common/PictureInPicture.ts:58](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/PictureInPicture.ts#L58)
 
 Defines the shared picture in picture portrait size limits constant.
 

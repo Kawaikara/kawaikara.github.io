@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the site menu button props contract."
 displayPath: "Renderer/View/Menu/SiteMenuButton"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/SiteMenuButton/interfaces/SiteMenuButtonProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/SiteMenuButton.tsx#L7)
+Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/SiteMenuButton.tsx#L7)
 
 Describes the site menu button props contract.
 
@@ -23,7 +23,7 @@ Describes the site menu button props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/SiteMenuButton.tsx#L11)
+Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:11](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/SiteMenuButton.tsx#L11)
 
 Whether the selected option is enabled.
 
@@ -33,7 +33,7 @@ Whether the selected option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/SiteMenuButton.tsx#L15)
+Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/SiteMenuButton.tsx#L15)
 
 Temporary Kawai Shortcut key within the active category.
 
@@ -45,7 +45,7 @@ Temporary Kawai Shortcut key within the active category.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(id) =&gt; void | Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/SiteMenuButton.tsx#L17)
+Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/SiteMenuButton.tsx#L17)
 
 Callback used to handle on open.
 
@@ -67,7 +67,7 @@ Callback used to handle on open.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/SiteMenuButton.tsx#L13)
+Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/SiteMenuButton.tsx#L13)
 
 The shortcut displayed at the trailing edge.
 
@@ -79,6 +79,6 @@ The shortcut displayed at the trailing edge.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/"><code>SiteMenuItem</code></a></span>
 
-Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/SiteMenuButton.tsx#L9)
+Defined in: [src/Renderer/View/Menu/SiteMenuButton.tsx:9](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/SiteMenuButton.tsx#L9)
 
 The site value.

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Stage Squirrel before irreversible shutdown; other updaters finish staging during download."
 displayPath: "Main/Platform/Darwin/Updates"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/Updates/functions/prepareNativeUpdate.md"
 symbolKind: "Function"
 ---
 > **prepareNativeUpdate**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Darwin/Updates.ts:19](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/Updates.ts#L19)
+Defined in: [src/Main/Platform/Darwin/Updates.ts:19](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/Updates.ts#L19)
 
 Stage Squirrel before irreversible shutdown; other updaters finish staging during download.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reads the JSON."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/readJson.md"
 symbolKind: "Function"
 ---
 > **readJson**(`filePath`, `label`): `Promise`\<`unknown`\>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:797](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L797)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:797](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L797)
 
 Reads the JSON.
 

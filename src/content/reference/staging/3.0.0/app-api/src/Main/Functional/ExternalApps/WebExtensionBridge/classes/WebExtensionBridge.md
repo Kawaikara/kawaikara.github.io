@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Authenticated loopback adapter; no Electron or OS-specific APIs are needed."
 displayPath: "Main/Functional/ExternalApps/WebExtensionBridge"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/WebExtensionBridge/classes/WebExtensionBridge.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:103](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L103)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:103](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L103)
 
 Authenticated loopback adapter; no Electron or OS-specific APIs are needed.
 
@@ -21,7 +21,7 @@ Authenticated loopback adapter; no Electron or OS-specific APIs are needed.
 
 > **new WebExtensionBridge**(`options`): `WebExtensionBridge`
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:140](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L140)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:140](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L140)
 
 Builds an inert bridge; start is explicit.
 
@@ -45,7 +45,7 @@ The options value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:132](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L132)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:132](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L132)
 
 Serializes consent dialogs and prevents duplicate operation submission.
 
@@ -55,7 +55,7 @@ Serializes consent dialogs and prevents duplicate operation submission.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Server&lt;*typeof* IncomingMessage, *typeof* ServerResponse&gt;</code></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:112](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L112)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:112](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L112)
 
 Stable discovery listener for code-free connection to running desktop profiles.
 
@@ -67,7 +67,7 @@ Stable discovery listener for code-free connection to running desktop profiles.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:134](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L134)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:134](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L134)
 
 Changes whenever setup or authorization is explicitly replaced.
 
@@ -79,7 +79,7 @@ Changes whenever setup or authorization is explicitly replaced.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:116](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L116)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:116](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L116)
 
 One-use app-initiated authorization, never published by discovery.
 
@@ -115,7 +115,7 @@ The token value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:114](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L114)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:114](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L114)
 
 Limits unauthenticated native consent prompts.
 
@@ -127,7 +127,7 @@ Limits unauthenticated native consent prompts.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionBridge/interfaces/WebExtensionBridgeOptions/"><code>WebExtensionBridgeOptions</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:142](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L142)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:142](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L142)
 
 The options value.
 
@@ -139,7 +139,7 @@ The options value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;string&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:138](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L138)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:138](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L138)
 
 Bounded deduplication set for side-effecting requests in this process.
 
@@ -151,7 +151,7 @@ Bounded deduplication set for side-effecting requests in this process.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>Server&lt;*typeof* IncomingMessage, *typeof* ServerResponse&gt;</code></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:110](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L110)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:110](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L110)
 
 Active listener.
 
@@ -163,7 +163,7 @@ Active listener.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:125](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L125)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:125](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L125)
 
 Short-lived, single-use setup credential.
 
@@ -191,7 +191,7 @@ The token value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/WebExtensionSession/interfaces/BridgeState/"><code>BridgeState</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:105](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L105)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:105](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L105)
 
 Current persistent authorization.
 
@@ -203,7 +203,7 @@ Current persistent authorization.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:136](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L136)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:136](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L136)
 
 Serializes credential writes without discarding newer revocations.
 
@@ -213,7 +213,7 @@ Serializes credential writes without discarding newer revocations.
 
 > `private` **completePairing**(`context`, `extension`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:981](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L981)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:981](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L981)
 
 Commits the shared pairing result after the selected consent flow has completed.
 
@@ -237,7 +237,7 @@ Commits the shared pairing result after the selected consent flow has completed.
 
 > `private` **configureProviders**(`context`, `data`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:738](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L738)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:738](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L738)
 
 Handles configure providers after transport authentication.
 
@@ -261,7 +261,7 @@ Handles configure providers after transport authentication.
 
 > `private` **connectClient**(`context`, `data`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:654](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L654)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:654](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L654)
 
 Handles connect client after transport authentication.
 
@@ -285,7 +285,7 @@ Handles connect client after transport authentication.
 
 > **connectionStatus**(): `object`
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:252](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L252)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:252](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L252)
 
 Public connection metadata never includes credentials.
 
@@ -389,7 +389,7 @@ The version value.
 
 > **createConnectionCode**(): `Promise`\<`string`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:223](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L223)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:223](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L223)
 
 Creates an expiring setup code without changing existing browser authorizations.
 
@@ -403,7 +403,7 @@ Creates an expiring setup code without changing existing browser authorizations.
 
 > **createConnectionUrl**(`development?`): `string`
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:239](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L239)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:239](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L239)
 
 Opens a two-minute connection window without revoking an existing pairing.
 
@@ -423,7 +423,7 @@ Opens a two-minute connection window without revoking an existing pairing.
 
 > `private` **dispatch**(`context`, `data`, `route`, `mode`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:579](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L579)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:579](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L579)
 
 Resolves provider operations against one authenticated catalog snapshot.
 
@@ -465,7 +465,7 @@ Explicit setup-token pairing bypasses established-session authentication.
 
 > **dispose**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:294](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L294)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:294](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L294)
 
 Closes connections before application shutdown.
 
@@ -479,7 +479,7 @@ Closes connections before application shutdown.
 
 > `private` **grantProvider**(`context`, `data`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:870](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L870)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:870](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L870)
 
 Handles grant provider after transport authentication.
 
@@ -503,7 +503,7 @@ Handles grant provider after transport authentication.
 
 > `private` **handle**(`request`, `response`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:357](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L357)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:357](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L357)
 
 Validates transport origin, authentication, payload size and current authorization.
 
@@ -527,7 +527,7 @@ Validates transport origin, authentication, payload size and current authorizati
 
 > **invalidateCatalog**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:314](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L314)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:314](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L314)
 
 Prunes grants immediately on Provider removal or a permission-scope change.
 
@@ -541,7 +541,7 @@ Prunes grants immediately on Provider removal or a permission-scope change.
 
 > `private` **invokeProvider**(`context`, `data`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:916](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L916)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:916](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L916)
 
 Handles invoke provider after transport authentication.
 
@@ -565,7 +565,7 @@ Handles invoke provider after transport authentication.
 
 > `private` **pairClient**(`context`, `data`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:711](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L711)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:711](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L711)
 
 Handles pair client after transport authentication.
 
@@ -589,7 +589,7 @@ Handles pair client after transport authentication.
 
 > `private` **persist**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1008](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1008)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:1008](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L1008)
 
 Atomically stores credentials with owner-only POSIX permissions.
 
@@ -603,7 +603,7 @@ Atomically stores credentials with owner-only POSIX permissions.
 
 > **revoke**(`id?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:281](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L281)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:281](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L281)
 
 Immediately invalidates both active and pending connections.
 
@@ -623,7 +623,7 @@ Immediately invalidates both active and pending connections.
 
 > `private` **serveConnectionPage**(`request`, `response`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:543](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L543)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:543](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L543)
 
 Serves fixed local assets after the listener/host boundary has accepted the request.
 
@@ -647,7 +647,7 @@ Serves fixed local assets after the listener/host boundary has accepted the requ
 
 > **setDevelopment**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:273](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L273)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:273](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L273)
 
 Persist the automatic extension selection independently of pairing.
 
@@ -667,7 +667,7 @@ Persist the automatic extension selection independently of pairing.
 
 > `private` **snapshot**(`session?`): `object`
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:321](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L321)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:321](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L321)
 
 Produces a content-addressed snapshot; unchanged polling transfers no catalog body.
 
@@ -765,7 +765,7 @@ Bridge snapshot protocol version.
 
 > **start**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:146](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L146)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:146](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L146)
 
 Restores pairing and binds only the IPv4 loopback interface.
 
@@ -779,7 +779,7 @@ Restores pairing and binds only the IPv4 loopback interface.
 
 > `private` **updateProviderSettings**(`context`, `data`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:848](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L848)
+Defined in: [src/Main/Functional/ExternalApps/WebExtensionBridge.ts:848](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/WebExtensionBridge.ts#L848)
 
 Handles update provider settings after transport authentication.
 

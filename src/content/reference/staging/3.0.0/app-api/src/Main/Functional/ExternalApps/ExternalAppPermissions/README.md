@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Re-exports externalAppFingerprint"
 displayPath: "Main/Functional/ExternalApps/ExternalAppPermissions"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppPermissions/README.md"
 symbolKind: "Module"
 ---

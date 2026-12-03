@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns the bundle action copy."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/getBundleActionCopy.md"
 symbolKind: "Function"
 ---
 > **getBundleActionCopy**(`locale`): `object`
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1147](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L1147)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1147](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L1147)
 
 Returns the bundle action copy.
 

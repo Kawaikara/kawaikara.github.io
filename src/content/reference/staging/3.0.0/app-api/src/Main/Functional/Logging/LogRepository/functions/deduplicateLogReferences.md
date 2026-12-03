@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Removes duplicate renderer-provided log references."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/deduplicateLogReferences.md"
 symbolKind: "Function"
 ---
 > **deduplicateLogReferences**(`references`): [`ApplicationLogFileReference`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileReference/)[]
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:393](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L393)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:393](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogRepository.ts#L393)
 
 Removes duplicate renderer-provided log references.
 

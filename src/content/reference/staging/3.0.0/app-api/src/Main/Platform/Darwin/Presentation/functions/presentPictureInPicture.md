@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Show PiP while respecting the platform's fullscreen activation policy."
 displayPath: "Main/Platform/Darwin/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/Presentation/functions/presentPictureInPicture.md"
 symbolKind: "Function"
 ---
 > **presentPictureInPicture**(`window`, `content?`, `raise?`): `void`
 
-Defined in: [src/Main/Platform/Darwin/Presentation.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/Presentation.ts#L54)
+Defined in: [src/Main/Platform/Darwin/Presentation.ts:54](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/Presentation.ts#L54)
 
 Show PiP while respecting the platform's fullscreen activation policy.
 

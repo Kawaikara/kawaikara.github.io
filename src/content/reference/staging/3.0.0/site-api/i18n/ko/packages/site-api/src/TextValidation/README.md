@@ -7,7 +7,7 @@ category: "Site API · TextValidation"
 description: "Declarations and symbol index for the TextValidation module."
 displayPath: "TextValidation"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/TextValidation/README.md"
 symbolKind: "Module"
 ---

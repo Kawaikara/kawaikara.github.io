@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the path exists operation."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/pathExists.md"
 symbolKind: "Function"
 ---
 > **pathExists**(`value`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1084](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L1084)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:1084](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L1084)
 
 Performs the path exists operation.
 

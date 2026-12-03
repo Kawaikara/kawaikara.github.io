@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/VideoLibraryManager module."
 displayPath: "Main/Manager/VideoLibraryManager"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/VideoLibraryManager/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Re-exports ApplicationLogSourceId"
 displayPath: "Main/Manager/LoggingManager"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/LoggingManager/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates the permissions."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/validatePermissions.md"
 symbolKind: "Function"
 ---
 > **validatePermissions**(`value`, `required?`): readonly [`SitePermission`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SitePermission/)[]
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:678](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L678)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:678](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L678)
 
 Validates the permissions.
 

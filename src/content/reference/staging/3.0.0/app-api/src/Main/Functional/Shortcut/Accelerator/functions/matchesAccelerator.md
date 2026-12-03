@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Compares a native keyboard event with an Electron accelerator."
 displayPath: "Main/Functional/Shortcut/Accelerator"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Shortcut/Accelerator/functions/matchesAccelerator.md"
 symbolKind: "Function"
 ---
 > **matchesAccelerator**(`input`, `accelerator`): `boolean`
 
-Defined in: [src/Main/Functional/Shortcut/Accelerator.ts:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Shortcut/Accelerator.ts#L14)
+Defined in: [src/Main/Functional/Shortcut/Accelerator.ts:14](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Shortcut/Accelerator.ts#L14)
 
 Compares a native keyboard event with an Electron accelerator.
 

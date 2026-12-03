@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the highlighted text props contract."
 displayPath: "Renderer/View/LogViewer/HighlightedText"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/HighlightedText/interfaces/HighlightedTextProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/HighlightedText.tsx#L4)
+Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/HighlightedText.tsx#L4)
 
 Describes the highlighted text props contract.
 
@@ -35,7 +35,7 @@ Describes the highlighted text props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/HighlightedText.tsx#L10)
+Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/HighlightedText.tsx#L10)
 
 The locale used for case-insensitive matching.
 
@@ -45,7 +45,7 @@ The locale used for case-insensitive matching.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/HighlightedText.tsx#L8)
+Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/HighlightedText.tsx#L8)
 
 The search query value.
 
@@ -57,6 +57,6 @@ The search query value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/HighlightedText.tsx#L6)
+Defined in: [src/Renderer/View/LogViewer/HighlightedText.tsx:6](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/HighlightedText.tsx#L6)
 
 The full visible value.

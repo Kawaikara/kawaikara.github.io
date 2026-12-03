@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the write shortcut override operation."
 displayPath: "Renderer/View/Preference/Shortcuts/ShortcutBindings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Shortcuts/ShortcutBindings/functions/writeShortcutOverride.md"
 symbolKind: "Function"
 ---
 > **writeShortcutOverride**(`current`, `item`, `accelerator`): `Record`\<`string`, `string`\>
 
-Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts#L20)
+Defined in: [src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts:20](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Shortcuts/ShortcutBindings.ts#L20)
 
 Performs the write shortcut override operation.
 

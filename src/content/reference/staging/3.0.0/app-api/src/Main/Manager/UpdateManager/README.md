@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/UpdateManager module."
 displayPath: "Main/Manager/UpdateManager"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/UpdateManager/README.md"
 symbolKind: "Module"
 ---

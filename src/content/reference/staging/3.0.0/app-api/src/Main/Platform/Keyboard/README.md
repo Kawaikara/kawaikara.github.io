@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Platform/Keyboard module."
 displayPath: "Main/Platform/Keyboard"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Keyboard/README.md"
 symbolKind: "Module"
 ---

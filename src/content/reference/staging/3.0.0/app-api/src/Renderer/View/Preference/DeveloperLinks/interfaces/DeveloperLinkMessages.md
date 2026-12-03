@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the developer link messages contract."
 displayPath: "Renderer/View/Preference/DeveloperLinks"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/DeveloperLinks/interfaces/DeveloperLinkMessages.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L8)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L8)
 
 Describes the developer link messages contract.
 
@@ -23,7 +23,7 @@ Describes the developer link messages contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L28)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:28](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L28)
 
 The checking live value.
 
@@ -33,7 +33,7 @@ The checking live value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:20](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L20)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:20](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L20)
 
 The developer you tube value.
 
@@ -45,7 +45,7 @@ The developer you tube value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L18)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:18](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L18)
 
 The discord value.
 
@@ -57,7 +57,7 @@ The discord value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L16)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L16)
 
 The github value.
 
@@ -69,7 +69,7 @@ The github value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L10)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L10)
 
 Compact homepage button caption, separate from its full accessible name.
 
@@ -81,7 +81,7 @@ Compact homepage button caption, separate from its full accessible name.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:22](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L22)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:22](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L22)
 
 The live now value.
 
@@ -93,7 +93,7 @@ The live now value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L26)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:26](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L26)
 
 The live status unavailable value.
 
@@ -105,7 +105,7 @@ The live status unavailable value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L24)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:24](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L24)
 
 The offline value.
 
@@ -117,7 +117,7 @@ The offline value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L14)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:14](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L14)
 
 The website value.
 
@@ -129,6 +129,6 @@ The website value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DeveloperLinks.tsx#L12)
+Defined in: [src/Renderer/View/Preference/DeveloperLinks.tsx:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DeveloperLinks.tsx#L12)
 
 Localized brand label from the app catalog.

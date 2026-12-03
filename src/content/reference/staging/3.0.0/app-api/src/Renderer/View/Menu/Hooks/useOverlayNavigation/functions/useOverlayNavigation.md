@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates overlay navigation behavior for this View."
 displayPath: "Renderer/View/Menu/Hooks/useOverlayNavigation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/Hooks/useOverlayNavigation/functions/useOverlayNavigation.md"
 symbolKind: "Function"
 ---
 > **useOverlayNavigation**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Menu/Hooks/useOverlayNavigation.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/Hooks/useOverlayNavigation.ts#L17)
+Defined in: [src/Renderer/View/Menu/Hooks/useOverlayNavigation.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/Hooks/useOverlayNavigation.ts#L17)
 
 Coordinates overlay navigation behavior for this View.
 

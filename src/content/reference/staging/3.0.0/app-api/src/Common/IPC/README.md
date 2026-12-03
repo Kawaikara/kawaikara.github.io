@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Re-exports AppMessages"
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/README.md"
 symbolKind: "Module"
 ---

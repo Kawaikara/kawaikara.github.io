@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Logging/LogValidation module."
 displayPath: "Main/Functional/Logging/LogValidation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogValidation/README.md"
 symbolKind: "Module"
 ---

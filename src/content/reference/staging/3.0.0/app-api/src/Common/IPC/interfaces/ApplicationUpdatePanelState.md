@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the application update panel state contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/interfaces/ApplicationUpdatePanelState.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:674](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L674)
+Defined in: [src/Common/IPC.ts:674](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L674)
 
 Describes the application update panel state contract.
 
@@ -23,7 +23,7 @@ Describes the application update panel state contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Common/IPC.ts:696](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L696)
+Defined in: [src/Common/IPC.ts:696](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L696)
 
 Whether the existing download can be handed to the installer again without redownloading.
 
@@ -33,7 +33,7 @@ Whether the existing download can be handed to the installer again without redow
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/BuildConfig/type-aliases/ReleaseChannel/"><code>ReleaseChannel</code></a></span>
 
-Defined in: [src/Common/IPC.ts:680](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L680)
+Defined in: [src/Common/IPC.ts:680](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L680)
 
 The channel value.
 
@@ -45,7 +45,7 @@ The channel value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:682](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L682)
+Defined in: [src/Common/IPC.ts:682](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L682)
 
 The current version value.
 
@@ -57,7 +57,7 @@ The current version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:690](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L690)
+Defined in: [src/Common/IPC.ts:690](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L690)
 
 The error value.
 
@@ -69,7 +69,7 @@ The error value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:694](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L694)
+Defined in: [src/Common/IPC.ts:694](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L694)
 
 A machine-readable updater error code, when provided.
 
@@ -81,7 +81,7 @@ A machine-readable updater error code, when provided.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;install&quot; | &quot;download&quot; | &quot;check&quot;</code></span>
 
-Defined in: [src/Common/IPC.ts:692](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L692)
+Defined in: [src/Common/IPC.ts:692](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L692)
 
 The update step that failed.
 
@@ -93,7 +93,7 @@ The update step that failed.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:684](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L684)
+Defined in: [src/Common/IPC.ts:684](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L684)
 
 The latest version value.
 
@@ -105,7 +105,7 @@ The latest version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>&quot;manual&quot; | &quot;automatic&quot;</code></span>
 
-Defined in: [src/Common/IPC.ts:678](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L678)
+Defined in: [src/Common/IPC.ts:678](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L678)
 
 The origin value.
 
@@ -117,7 +117,7 @@ The origin value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationUpdatePhase/"><code>ApplicationUpdatePhase</code></a></span>
 
-Defined in: [src/Common/IPC.ts:676](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L676)
+Defined in: [src/Common/IPC.ts:676](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L676)
 
 The phase value.
 
@@ -129,7 +129,7 @@ The phase value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationUpdateProgress/"><code>ApplicationUpdateProgress</code></a></span>
 
-Defined in: [src/Common/IPC.ts:688](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L688)
+Defined in: [src/Common/IPC.ts:688](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L688)
 
 The progress value.
 
@@ -141,6 +141,6 @@ The progress value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Common/IPC.ts:686](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L686)
+Defined in: [src/Common/IPC.ts:686](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L686)
 
 The release notes value.

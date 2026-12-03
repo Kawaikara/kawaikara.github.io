@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the video view operation."
 displayPath: "Renderer/View/Video/App"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/App/functions/VideoView.md"
 symbolKind: "Function"
 ---
 > **VideoView**(): `Element` \| `null`
 
-Defined in: [src/Renderer/View/Video/App.tsx:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/App.tsx#L44)
+Defined in: [src/Renderer/View/Video/App.tsx:44](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/App.tsx#L44)
 
 Performs the video view operation.
 

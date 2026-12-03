@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Linux downloads are saved as non-executable files and are never launched automatically."
 displayPath: "Main/Platform/Linux/DistributionInstaller"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/DistributionInstaller/functions/markDownloadedFile.md"
 symbolKind: "Function"
 ---
 > **markDownloadedFile**(`_file`, `_source`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Linux/DistributionInstaller.ts:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/DistributionInstaller.ts#L2)
+Defined in: [src/Main/Platform/Linux/DistributionInstaller.ts:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/DistributionInstaller.ts#L2)
 
 Linux downloads are saved as non-executable files and are never launched automatically.
 

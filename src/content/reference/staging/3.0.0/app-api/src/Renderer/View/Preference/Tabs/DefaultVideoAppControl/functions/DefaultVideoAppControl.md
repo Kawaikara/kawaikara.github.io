@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "A platform capability-driven row; association ownership and consent stay outside Renderer."
 displayPath: "Renderer/View/Preference/Tabs/DefaultVideoAppControl"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Tabs/DefaultVideoAppControl/functions/DefaultVideoAppControl.md"
 symbolKind: "Function"
 ---
 > **DefaultVideoAppControl**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx#L6)
+Defined in: [src/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx:6](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Tabs/DefaultVideoAppControl.tsx#L6)
 
 A platform capability-driven row; association ownership and consent stay outside Renderer.
 

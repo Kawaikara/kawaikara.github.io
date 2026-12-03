@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Routes OS requests through the same retained video surface used by the library."
 displayPath: "Main/Functional/App/ApplicationPostInitialization"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/App/ApplicationPostInitialization/functions/openExternalRequest.md"
 symbolKind: "Function"
 ---
 > **openExternalRequest**(`application`, `request`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/App/ApplicationPostInitialization.ts:9](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/ApplicationPostInitialization.ts#L9)
+Defined in: [src/Main/Functional/App/ApplicationPostInitialization.ts:9](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/App/ApplicationPostInitialization.ts#L9)
 
 Routes OS requests through the same retained video surface used by the library.
 

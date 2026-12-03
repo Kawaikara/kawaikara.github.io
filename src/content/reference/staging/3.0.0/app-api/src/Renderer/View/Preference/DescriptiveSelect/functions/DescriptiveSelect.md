@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the Preference view's descriptive select."
 displayPath: "Renderer/View/Preference/DescriptiveSelect"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/DescriptiveSelect/functions/DescriptiveSelect.md"
 symbolKind: "Function"
 ---
 > **DescriptiveSelect**(`__namedParameters`): `Element` \| `null`
 
-Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/DescriptiveSelect.tsx#L37)
+Defined in: [src/Renderer/View/Preference/DescriptiveSelect.tsx:37](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/DescriptiveSelect.tsx#L37)
 
 Renders the Preference view's descriptive select.
 

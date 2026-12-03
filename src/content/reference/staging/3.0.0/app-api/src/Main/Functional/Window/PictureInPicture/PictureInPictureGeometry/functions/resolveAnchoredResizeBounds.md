@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves resized PiP bounds while retaining the nearest screen edges."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureGeometry"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry/functions/resolveAnchoredResizeBounds.md"
 symbolKind: "Function"
 ---
 > **resolveAnchoredResizeBounds**(`current`, `workArea`, `width`, `height`): `Rectangle`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts#L5)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts:5](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureGeometry.ts#L5)
 
 Resolves resized PiP bounds while retaining the nearest screen edges.
 

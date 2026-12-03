@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Viewer/ViewerPictureInPicture module."
 displayPath: "Main/Functional/Viewer/ViewerPictureInPicture"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Viewer/ViewerPictureInPicture/README.md"
 symbolKind: "Module"
 ---

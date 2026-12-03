@@ -7,7 +7,7 @@ category: "Site API · Provider"
 description: "Declarations and symbol index for the Provider module."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Provider/README.md"
 symbolKind: "Module"
 ---

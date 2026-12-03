@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Owns site state and lifecycle independently of application composition."
 displayPath: "Main/Functional/Bundle/Provider/ProviderSiteHost"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ProviderSiteHost/classes/ProviderSiteHost.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:144](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L144)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:144](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L144)
 
 Owns site state and lifecycle independently of application composition.
 
@@ -21,7 +21,7 @@ Owns site state and lifecycle independently of application composition.
 
 > **new ProviderSiteHost**(`host`, `logging`, `externalBrowser`): `ProviderSiteHost`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:148](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L148)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:148](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L148)
 
 Connects only the capabilities used by this owner.
 
@@ -55,7 +55,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakSet"><code>WeakSet&lt;Session&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:173](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L173)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:173](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L173)
 
 The configured site sessions value.
 
@@ -65,7 +65,7 @@ The configured site sessions value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/ExternalBrowserManager/classes/ExternalBrowserManager/"><code>ExternalBrowserManager</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:158](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L158)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:158](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L158)
 
 The external browser value.
 
@@ -77,7 +77,7 @@ The external browser value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:179](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L179)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:179](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L179)
 
 The external login generation value.
 
@@ -89,7 +89,7 @@ The external login generation value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ProviderSiteHost/interfaces/ProviderSiteHostHost/"><code>ProviderSiteHostHost</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:149](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L149)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:149](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L149)
 
 Cross-feature capabilities.
 
@@ -101,7 +101,7 @@ Cross-feature capabilities.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>LogFunctions</code></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:146](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L146)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:146](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L146)
 
 Feature logger.
 
@@ -113,7 +113,7 @@ Feature logger.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:150](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L150)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:150](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L150)
 
 Renderer logging service.
 
@@ -125,7 +125,7 @@ Renderer logging service.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>(url) =&gt; boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:188](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L188)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:188](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L188)
 
 Callback used to handle navigation guard.
 
@@ -147,7 +147,7 @@ Callback used to handle navigation guard.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/NewWindowPolicy/"><code>(url) =&gt; NewWindowPolicy</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:182](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L182)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:182](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L182)
 
 Callback used to handle new window policy resolver.
 
@@ -169,7 +169,7 @@ Callback used to handle new window policy resolver.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/SiteRequestHeaders/"><code>(details) =&gt; SiteRequestHeaders | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:191](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L191)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:191](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L191)
 
 Callback used to handle request headers transformer.
 
@@ -191,7 +191,7 @@ Callback used to handle request headers transformer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteRequestRedirect/"><code>(details) =&gt; SiteRequestRedirect | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:196](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L196)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:196](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L196)
 
 Callback used to handle request transformer.
 
@@ -213,7 +213,7 @@ Callback used to handle request transformer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;number&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:176](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L176)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:176](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L176)
 
 Reject late requests from retired views without excluding a popup's first request.
 
@@ -225,7 +225,7 @@ Reject late requests from retired views without excluding a popup's first reques
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>(action) =&gt; Promise&lt;boolean&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:185](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L185)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:185](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L185)
 
 Callback used to handle site action handler.
 
@@ -247,7 +247,7 @@ Callback used to handle site action handler.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:201](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L201)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:201](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L201)
 
 The site browser identity value.
 
@@ -291,7 +291,7 @@ The user agent value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;BrowserWindow&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:161](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L161)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:161](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L161)
 
 The site popup Windows value.
 
@@ -303,7 +303,7 @@ The site popup Windows value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebContentsView</code></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:164](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L164)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:164](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L164)
 
 The site view value.
 
@@ -315,7 +315,7 @@ The site view value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:170](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L170)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:170](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L170)
 
 The site view attached value.
 
@@ -327,7 +327,7 @@ The site view attached value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:167](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L167)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:167](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L167)
 
 Provider identity associated with the currently attached native view.
 
@@ -337,7 +337,7 @@ Provider identity associated with the currently attached native view.
 
 > **activateSiteView**(`runtime`): `Promise`\<\{ `siteSession`: `Session`; `webContents`: `WebContents`; \}\>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:415](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L415)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:415](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L415)
 
 Performs the activate site view operation.
 
@@ -357,7 +357,7 @@ Performs the activate site view operation.
 
 > **attachSiteWebContents**(`webContents`, `siteSession`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:487](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L487)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:487](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L487)
 
 Attaches the site web contents.
 
@@ -381,7 +381,7 @@ Attaches the site web contents.
 
 > **cancelExternalLogin**(`waitForCleanup?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:920](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L920)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:920](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L920)
 
 Determines whether the cel external login condition applies.
 
@@ -401,7 +401,7 @@ Determines whether the cel external login condition applies.
 
 > **canNavigateHistory**(`offset`): `boolean`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:401](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L401)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:401](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L401)
 
 Determines whether a history offset remains inside the active site.
 
@@ -421,7 +421,7 @@ Determines whether a history offset remains inside the active site.
 
 > **closeSitePopups**(): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:941](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L941)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:941](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L941)
 
 Closes the site popups.
 
@@ -435,7 +435,7 @@ Closes the site popups.
 
 > **configureSiteSession**(`siteSession`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:582](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L582)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:582](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L582)
 
 Performs the configure site session operation.
 
@@ -455,7 +455,7 @@ Performs the configure site session operation.
 
 > **createSiteContext**(`runtime`, `permissions`): `Promise`\<[`SiteContext`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteContext/)\>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:289](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L289)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:289](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L289)
 
 Creates the site context.
 
@@ -479,7 +479,7 @@ Creates the site context.
 
 > **createSiteViewer**(`webContents`, `permissions`): [`SiteViewer`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteViewer/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:735](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L735)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:735](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L735)
 
 Creates the site viewer.
 
@@ -503,7 +503,7 @@ Creates the site viewer.
 
 > **destroySiteView**(): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:681](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L681)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:681](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L681)
 
 Performs the destroy site view operation.
 
@@ -517,7 +517,7 @@ Performs the destroy site view operation.
 
 > **dispatchSiteAction**(`action`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:266](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L266)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:266](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L266)
 
 Performs the dispatch site action operation.
 
@@ -537,7 +537,7 @@ Performs the dispatch site action operation.
 
 > **getCurrentSiteAddress**(): `string`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:254](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L254)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:254](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L254)
 
 Returns the current site address.
 
@@ -551,7 +551,7 @@ Returns the current site address.
 
 > **getNavigationState**(): [`SiteNavigationState`](/api/staging/3.0.0/app/Common/IPC/interfaces/SiteNavigationState/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:391](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L391)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:391](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L391)
 
 Returns the active site's bounded navigation state.
 
@@ -565,7 +565,7 @@ Returns the active site's bounded navigation state.
 
 > **goBack**(): `boolean`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:373](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L373)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:373](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L373)
 
 Performs the go back operation.
 
@@ -579,7 +579,7 @@ Performs the go back operation.
 
 > **goForward**(): `boolean`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:382](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L382)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:382](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L382)
 
 Performs the go forward operation.
 
@@ -593,7 +593,7 @@ Performs the go forward operation.
 
 > **installRemoteThemeBridge**(`webContents`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:569](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L569)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:569](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L569)
 
 Installs the remote theme bridge.
 
@@ -613,7 +613,7 @@ Installs the remote theme bridge.
 
 > **isActiveSiteRequest**(`siteSession`, `webContentsId`): `boolean`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:659](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L659)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:659](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L659)
 
 Retired views/profiles cannot inherit the successor's request policy or UA.
 
@@ -637,7 +637,7 @@ Retired views/profiles cannot inherit the successor's request policy or UA.
 
 > **parseSiteAction**(`url`): `string` \| `undefined`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:951](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L951)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:951](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L951)
 
 Parses the site action.
 
@@ -657,7 +657,7 @@ Parses the site action.
 
 > **prepareViewerTransition**(`webContents`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:850](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L850)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:850](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L850)
 
 Prepares the viewer transition.
 
@@ -677,7 +677,7 @@ Prepares the viewer transition.
 
 > **requireCurrentSiteContext**(`webContents`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:724](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L724)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:724](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L724)
 
 A captured outgoing capability must never operate on successor-owned state.
 
@@ -697,7 +697,7 @@ A captured outgoing capability must never operate on successor-owned state.
 
 > **requireSiteView**(): `WebContentsView`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:975](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L975)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:975](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L975)
 
 Performs the require site view operation.
 
@@ -711,7 +711,7 @@ Performs the require site view operation.
 
 > **requireSiteWebContents**(): `WebContents`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:970](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L970)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:970](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L970)
 
 Performs the require site web contents operation.
 
@@ -725,7 +725,7 @@ Performs the require site web contents operation.
 
 > **runExternalLogin**(`options`, `webContents`, `targetSession`, `viewer`): `Promise`\<[`ExternalLoginResult`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/ExternalLoginResult/)\>
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:859](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L859)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:859](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L859)
 
 Runs the external login.
 
@@ -757,7 +757,7 @@ Runs the external login.
 
 > **setSiteHandlers**(`handlers`): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:213](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L213)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:213](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L213)
 
 Sets the site handlers.
 
@@ -791,7 +791,7 @@ Sets the site handlers.
 
 > **syncSiteViewBounds**(): `void`
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:927](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L927)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:927](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L927)
 
 Performs the sync site view bounds operation.
 
@@ -805,7 +805,7 @@ Performs the sync site view bounds operation.
 
 > **useSiteBrowserIdentity**(`webContents`, `options`): [`Disposable`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/Disposable/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:780](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L780)
+Defined in: [src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts:780](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ProviderSiteHost.ts#L780)
 
 Performs the use site browser identity operation.
 

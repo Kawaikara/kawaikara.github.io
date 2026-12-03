@@ -7,13 +7,13 @@ category: "Site API · Locale"
 description: "Defines a typed Provider locale resource loaded from locale.json."
 displayPath: "Locale"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Locale/functions/defineProviderLocale.md"
 symbolKind: "Function"
 ---
 > **defineProviderLocale**\<`Resource`\>(`resource`): [`ProviderLocale`](/api/staging/3.0.0/site-api/Locale/interfaces/ProviderLocale/)\<`Resource`\>
 
-Defined in: [packages/site-api/src/Locale.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Locale.ts#L29)
+Defined in: [packages/site-api/src/Locale.ts:29](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Locale.ts#L29)
 
 Defines a typed Provider locale resource loaded from locale.json.
 

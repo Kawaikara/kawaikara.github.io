@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Isolated installation-test root; omitted from Stable artifacts."
 displayPath: "Common/BuildConstants"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/BuildConstants/variables/KAWAIKARA_EXTERNAL_APP_INSTALL_TEST_ROOT.md"
 symbolKind: "Variable"
 ---
 > `const` **\_\_KAWAIKARA\_EXTERNAL\_APP\_INSTALL\_TEST\_ROOT\_\_**: `string` \| `null`
 
-Defined in: [src/Common/BuildConstants.d.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/BuildConstants.d.ts#L13)
+Defined in: [src/Common/BuildConstants.d.ts:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/BuildConstants.d.ts#L13)
 
 Isolated installation-test root; omitted from Stable artifacts.

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Applies quarantine to a newly downloaded file without disabling Gatekeeper."
 displayPath: "Main/Platform/Darwin/DistributionInstaller"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/DistributionInstaller/functions/markDownloadedFile.md"
 symbolKind: "Function"
 ---
 > **markDownloadedFile**(`file`, `_source`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Darwin/DistributionInstaller.ts:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/DistributionInstaller.ts#L5)
+Defined in: [src/Main/Platform/Darwin/DistributionInstaller.ts:5](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/DistributionInstaller.ts#L5)
 
 Applies quarantine to a newly downloaded file without disabling Gatekeeper.
 

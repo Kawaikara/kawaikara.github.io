@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the external login status panel props contract."
 displayPath: "Renderer/View/ExternalLogin/ExternalLoginStatusPanel"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel/interfaces/ExternalLoginStatusPanelProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L6)
+Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:6](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L6)
 
 Describes the external login status panel props contract.
 
@@ -23,7 +23,7 @@ Describes the external login status panel props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L12)
+Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L12)
 
 The description value.
 
@@ -33,7 +33,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L16)
+Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L16)
 
 The secure label value.
 
@@ -45,7 +45,7 @@ The secure label value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L8)
+Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L8)
 
 The site title value.
 
@@ -57,7 +57,7 @@ The site title value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L10)
+Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L10)
 
 The title value.
 
@@ -69,6 +69,6 @@ The title value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L14)
+Defined in: [src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx:14](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/ExternalLogin/ExternalLoginStatusPanel.tsx#L14)
 
 The waiting label value.

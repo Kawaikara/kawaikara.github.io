@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Registration scope that keeps cleanup alongside the resource it owns."
 displayPath: "Main/Functional/IPC/IpcBindings"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/IpcBindings/interfaces/IpcBindings.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/IPC/IpcBindings.ts:8](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/IpcBindings.ts#L8)
+Defined in: [src/Main/Functional/IPC/IpcBindings.ts:8](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/IpcBindings.ts#L8)
 
 Registration scope that keeps cleanup alongside the resource it owns.
 
@@ -21,7 +21,7 @@ Registration scope that keeps cleanup alongside the resource it owns.
 
 > **addCleanup**(`dispose`): `void`
 
-Defined in: [src/Main/Functional/IPC/IpcBindings.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/IpcBindings.ts#L17)
+Defined in: [src/Main/Functional/IPC/IpcBindings.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/IpcBindings.ts#L17)
 
 Owns another subscription or timer created by this group.
 
@@ -39,7 +39,7 @@ Owns another subscription or timer created by this group.
 
 > **handle**(`channel`, `listener`): `void`
 
-Defined in: [src/Main/Functional/IPC/IpcBindings.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/IpcBindings.ts#L10)
+Defined in: [src/Main/Functional/IPC/IpcBindings.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/IpcBindings.ts#L10)
 
 Registers a request handler and records its matching removal.
 
@@ -63,7 +63,7 @@ Registers a request handler and records its matching removal.
 
 > **on**(`channel`, `listener`): `void`
 
-Defined in: [src/Main/Functional/IPC/IpcBindings.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/IpcBindings.ts#L15)
+Defined in: [src/Main/Functional/IPC/IpcBindings.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/IpcBindings.ts#L15)
 
 Registers an event listener and records that exact listener for removal.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Prevents late outgoing cleanup from navigating, authenticating, or mutating a successor."
 displayPath: "Main/Functional/Bundle/Provider/ScopedSiteContext"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/ScopedSiteContext/functions/createScopedSiteContext.md"
 symbolKind: "Function"
 ---
 > **createScopedSiteContext**(`source`): [`ScopedSiteContext`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/ScopedSiteContext/interfaces/ScopedSiteContext/)
 
-Defined in: [src/Main/Functional/Bundle/Provider/ScopedSiteContext.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/ScopedSiteContext.ts#L12)
+Defined in: [src/Main/Functional/Bundle/Provider/ScopedSiteContext.ts:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/ScopedSiteContext.ts#L12)
 
 Prevents late outgoing cleanup from navigating, authenticating, or mutating a successor.
 

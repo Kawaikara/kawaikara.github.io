@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Bounds individual source lines while preserving surrounding error messages and stack frames. Plain diagnostic text is retained. Source excerpts are explicitly labelled, never promoted to runtime errors; no raw source sidecar is written by default."
 displayPath: "Main/Functional/Logging/LogMessageSummary"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogMessageSummary/functions/summarizeLogText.md"
 symbolKind: "Function"
 ---
 > **summarizeLogText**(`value`): `string`
 
-Defined in: [src/Main/Functional/Logging/LogMessageSummary.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogMessageSummary.ts#L15)
+Defined in: [src/Main/Functional/Logging/LogMessageSummary.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogMessageSummary.ts#L15)
 
 Bounds individual source lines while preserving surrounding error messages and stack frames.
 Plain diagnostic text is retained. Source excerpts are explicitly labelled, never

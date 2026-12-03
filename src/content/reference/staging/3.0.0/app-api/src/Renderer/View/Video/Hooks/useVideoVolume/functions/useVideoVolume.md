@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates video volume behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/useVideoVolume"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoVolume/functions/useVideoVolume.md"
 symbolKind: "Function"
 ---
 > **useVideoVolume**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/useVideoVolume.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/useVideoVolume.ts#L23)
+Defined in: [src/Renderer/View/Video/Hooks/useVideoVolume.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Hooks/useVideoVolume.ts#L23)
 
 Coordinates video volume behavior for this View.
 

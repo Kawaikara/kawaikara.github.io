@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Builds localized activity using the same canonical URLs as the app's links."
 displayPath: "Main/Functional/Social/DiscordPresence"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Social/DiscordPresence/functions/createDiscordActivity.md"
 symbolKind: "Function"
 ---
 > **createDiscordActivity**(`locale`, `startedAt`): `Presence`
 
-Defined in: [src/Main/Functional/Social/DiscordPresence.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Social/DiscordPresence.ts#L16)
+Defined in: [src/Main/Functional/Social/DiscordPresence.ts:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Social/DiscordPresence.ts#L16)
 
 Builds localized activity using the same canonical URLs as the app's links.
 

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Omit the settings capability on unsupported desktops."
 displayPath: "Main/Platform/Darwin/DefaultVideoApp"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/DefaultVideoApp/functions/getDefaultVideoAppCapability.md"
 symbolKind: "Function"
 ---
 > **getDefaultVideoAppCapability**(): `boolean` \| `undefined`
 
-Defined in: [src/Main/Platform/Darwin/DefaultVideoApp.ts:10](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/DefaultVideoApp.ts#L10)
+Defined in: [src/Main/Platform/Darwin/DefaultVideoApp.ts:10](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/DefaultVideoApp.ts#L10)
 
 Omit the settings capability on unsupported desktops.
 

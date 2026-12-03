@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Update/LocalUpdateFeed module."
 displayPath: "Main/Functional/Update/LocalUpdateFeed"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Update/LocalUpdateFeed/README.md"
 symbolKind: "Module"
 ---

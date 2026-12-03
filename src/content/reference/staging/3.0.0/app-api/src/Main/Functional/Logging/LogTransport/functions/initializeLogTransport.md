@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Configures electron-log once for this process and creates the exclusive session file."
 displayPath: "Main/Functional/Logging/LogTransport"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogTransport/functions/initializeLogTransport.md"
 symbolKind: "Function"
 ---
 > **initializeLogTransport**(`logFilePath`, `logFileName`, `metadata`, `isSourceEnabled`): `void`
 
-Defined in: [src/Main/Functional/Logging/LogTransport.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogTransport.ts#L27)
+Defined in: [src/Main/Functional/Logging/LogTransport.ts:27](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogTransport.ts#L27)
 
 Configures electron-log once for this process and creates the exclusive session file.
 

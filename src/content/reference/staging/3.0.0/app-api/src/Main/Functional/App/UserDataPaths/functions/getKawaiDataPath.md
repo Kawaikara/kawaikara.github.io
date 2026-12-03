@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns the kawai data path."
 displayPath: "Main/Functional/App/UserDataPaths"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/App/UserDataPaths/functions/getKawaiDataPath.md"
 symbolKind: "Function"
 ---
 > **getKawaiDataPath**(...`segments`): `string`
 
-Defined in: [src/Main/Functional/App/UserDataPaths.ts:179](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/UserDataPaths.ts#L179)
+Defined in: [src/Main/Functional/App/UserDataPaths.ts:179](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/App/UserDataPaths.ts#L179)
 
 Returns the kawai data path.
 

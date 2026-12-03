@@ -7,7 +7,7 @@ category: "Source API · Renderer"
 description: "Declarations and symbol index for the Renderer/View/Preference/Tabs/AdvancedTab module."
 displayPath: "Renderer/View/Preference/Tabs/AdvancedTab"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Tabs/AdvancedTab/README.md"
 symbolKind: "Module"
 ---

@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the application update progress contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/interfaces/ApplicationUpdateProgress.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:662](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L662)
+Defined in: [src/Common/IPC.ts:662](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L662)
 
 Describes the application update progress contract.
 
@@ -23,7 +23,7 @@ Describes the application update progress contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:666](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L666)
+Defined in: [src/Common/IPC.ts:666](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L666)
 
 The bytes per second value.
 
@@ -33,7 +33,7 @@ The bytes per second value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:664](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L664)
+Defined in: [src/Common/IPC.ts:664](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L664)
 
 The percent value.
 
@@ -45,7 +45,7 @@ The percent value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:670](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L670)
+Defined in: [src/Common/IPC.ts:670](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L670)
 
 The total value.
 
@@ -57,6 +57,6 @@ The total value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/IPC.ts:668](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L668)
+Defined in: [src/Common/IPC.ts:668](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L668)
 
 The transferred value.

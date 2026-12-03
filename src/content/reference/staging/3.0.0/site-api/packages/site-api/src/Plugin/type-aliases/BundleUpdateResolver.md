@@ -7,13 +7,13 @@ category: "Site API · Plugin"
 description: "Defines the bundle update resolver type."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/type-aliases/BundleUpdateResolver.md"
 symbolKind: "Type Alias"
 ---
 > **BundleUpdateResolver** = (`context`) => `string` \| `Promise`\<`string`\>
 
-Defined in: [packages/site-api/src/Plugin.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L64)
+Defined in: [packages/site-api/src/Plugin.ts:64](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L64)
 
 Defines the bundle update resolver type.
 

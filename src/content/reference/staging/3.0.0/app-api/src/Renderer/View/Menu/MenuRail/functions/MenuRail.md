@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the MenuRail section of this View."
 displayPath: "Renderer/View/Menu/MenuRail"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/MenuRail/functions/MenuRail.md"
 symbolKind: "Function"
 ---
 > **MenuRail**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Menu/MenuRail.tsx:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/MenuRail.tsx#L54)
+Defined in: [src/Renderer/View/Menu/MenuRail.tsx:54](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/MenuRail.tsx#L54)
 
 Renders the MenuRail section of this View.
 

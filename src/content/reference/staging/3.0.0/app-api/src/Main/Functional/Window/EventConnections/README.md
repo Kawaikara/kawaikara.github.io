@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Window/EventConnections module."
 displayPath: "Main/Functional/Window/EventConnections"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/EventConnections/README.md"
 symbolKind: "Module"
 ---

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Coordinates video library behavior."
 displayPath: "Main/Manager/VideoLibraryManager"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/VideoLibraryManager/classes/VideoLibraryManager.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L48)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:48](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L48)
 
 Coordinates video library behavior.
 
@@ -21,7 +21,7 @@ Coordinates video library behavior.
 
 > **new VideoLibraryManager**(`filePath`, `standardLocations`, `getLocale?`): `VideoLibraryManager`
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:55](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L55)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:55](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L55)
 
 Creates an instance of VideoLibraryManager.
 
@@ -57,7 +57,7 @@ Reads current preferences so folder labels follow locale changes.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:57](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L57)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:57](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L57)
 
 The file path value.
 
@@ -67,7 +67,7 @@ The file path value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/AppLocale/"><code>() =&gt; AppLocale</code></a></span>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:61](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L61)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:61](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L61)
 
 Reads current preferences so folder labels follow locale changes.
 
@@ -83,7 +83,7 @@ Reads current preferences so folder labels follow locale changes.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/interfaces/StandardVideoLocation/"><code>readonly StandardVideoLocation[]</code></a></span>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:59](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L59)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:59](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L59)
 
 The standard locations value.
 
@@ -95,7 +95,7 @@ The standard locations value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Video/VideoLibrary/interfaces/StoredVideoLibraryState/"><code>StoredVideoLibraryState</code></a></span>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L50)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:50](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L50)
 
 The state value.
 
@@ -107,7 +107,7 @@ The state value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code>Map&lt;string, string | undefined&gt;</code></a></span>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L52)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:52](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L52)
 
 The thumbnail cache value.
 
@@ -117,7 +117,7 @@ The thumbnail cache value.
 
 > `private` **collectLocations**(): `Promise`\<[`VideoLibraryLocation`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibraryLocation/)[]\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:386](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L386)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:386](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L386)
 
 Collects the locations.
 
@@ -131,7 +131,7 @@ Collects the locations.
 
 > `private` **createDirectoryEntry**(`directory`, `entry`): `Promise`\<[`VideoDirectoryEntry`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryEntry/)\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:345](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L345)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:345](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L345)
 
 Creates the directory entry.
 
@@ -155,7 +155,7 @@ Creates the directory entry.
 
 > **createFolderRequest**(`value`): `object`
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:318](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L318)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:318](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L318)
 
 Creates the folder request.
 
@@ -191,7 +191,7 @@ The path value.
 
 > **createLocalRequest**(`value`): `object`
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:334](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L334)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:334](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L334)
 
 Creates the local request.
 
@@ -239,7 +239,7 @@ The URL value.
 
 > **getSnapshot**(): `Promise`\<[`VideoLibrarySnapshot`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibrarySnapshot/)\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:79](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L79)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:79](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L79)
 
 Returns the snapshot.
 
@@ -253,7 +253,7 @@ Returns the snapshot.
 
 > **getThumbnail**(`value`): `Promise`\<`string` \| `undefined`\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:285](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L285)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:285](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L285)
 
 Returns the thumbnail.
 
@@ -273,7 +273,7 @@ Returns the thumbnail.
 
 > **listDirectory**(`value`): `Promise`\<[`VideoDirectoryListing`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryListing/)\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:98](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L98)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:98](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L98)
 
 Lists the directory.
 
@@ -293,7 +293,7 @@ Lists the directory.
 
 > **load**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L65)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:65](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L65)
 
 Loads the operation.
 
@@ -307,7 +307,7 @@ Loads the operation.
 
 > **openPath**(`value`): `Promise`\<[`VideoPathOpenResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/VideoPathOpenResult/)\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:123](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L123)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:123](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L123)
 
 Opens the path.
 
@@ -327,7 +327,7 @@ Opens the path.
 
 > `private` **persist**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:410](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L410)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:410](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L410)
 
 Performs the persist operation.
 
@@ -341,7 +341,7 @@ Performs the persist operation.
 
 > `private` **recordDirectory**(`directory`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:361](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L361)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:361](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L361)
 
 Performs the record directory operation.
 
@@ -361,7 +361,7 @@ Performs the record directory operation.
 
 > **recordVideo**(`request`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:201](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L201)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:201](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L201)
 
 Performs the record video operation.
 
@@ -409,7 +409,7 @@ The URL value.
 
 > **removeFolder**(`value`): `Promise`\<[`VideoLibrarySnapshot`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibrarySnapshot/)\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:266](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L266)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:266](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L266)
 
 Removes the folder.
 
@@ -429,7 +429,7 @@ Removes the folder.
 
 > **searchDirectory**(`directoryValue`, `queryValue`): `Promise`\<[`VideoDirectoryEntry`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoDirectoryEntry/)[]\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:146](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L146)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:146](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L146)
 
 Performs the search directory operation.
 
@@ -453,7 +453,7 @@ Performs the search directory operation.
 
 > **setFolderPinned**(`value`, `pinned`): `Promise`\<[`VideoLibrarySnapshot`](/api/staging/3.0.0/app/Common/IPC/interfaces/VideoLibrarySnapshot/)\>
 
-Defined in: [src/Main/Manager/VideoLibraryManager.ts:234](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Manager/VideoLibraryManager.ts#L234)
+Defined in: [src/Main/Manager/VideoLibraryManager.ts:234](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Manager/VideoLibraryManager.ts#L234)
 
 Sets the folder pinned.
 

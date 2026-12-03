@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the site cookie store."
 displayPath: "Main/Functional/Window/WindowOperations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/WindowOperations/functions/createSiteCookieStore.md"
 symbolKind: "Function"
 ---
 > **createSiteCookieStore**(`siteSession`, `requireActive?`): [`SiteCookieStore`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/SiteCookieStore/)
 
-Defined in: [src/Main/Functional/Window/WindowOperations.ts:228](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/WindowOperations.ts#L228)
+Defined in: [src/Main/Functional/Window/WindowOperations.ts:228](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/WindowOperations.ts#L228)
 
 Creates the site cookie store.
 

@@ -7,12 +7,12 @@ category: "Site API · Provider"
 description: "Defines the site permission type."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Provider/type-aliases/SitePermission.md"
 symbolKind: "Type Alias"
 ---
 > **SitePermission** = `"navigation"` \| `"internal-view"` \| `"plugin-view"` \| `"script-injection"` \| `"cookies"` \| `"network-interception"` \| `"external-browser"` \| `"web-extension"`
 
-Defined in: [packages/site-api/src/Provider.ts:29](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L29)
+Defined in: [packages/site-api/src/Provider.ts:29](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L29)
 
 Defines the site permission type.

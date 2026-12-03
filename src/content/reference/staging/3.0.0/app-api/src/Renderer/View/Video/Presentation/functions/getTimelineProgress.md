@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Keeps live-edge behavior distinct from finite seek-range progress."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/getTimelineProgress.md"
 symbolKind: "Function"
 ---
 > **getTimelineProgress**(`range`, `time`, `isHls`, `followingLive`): `number`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:216](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Presentation.ts#L216)
+Defined in: [src/Renderer/View/Video/Presentation.ts:216](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Presentation.ts#L216)
 
 Keeps live-edge behavior distinct from finite seek-range progress.
 

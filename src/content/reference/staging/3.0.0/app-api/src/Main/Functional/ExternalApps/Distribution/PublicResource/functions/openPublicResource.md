@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Opens a bounded public HTTPS request without Electron cookies, credentials, or private network access. DNS results are checked and pinned to the socket; every redirect repeats validation."
 displayPath: "Main/Functional/ExternalApps/Distribution/PublicResource"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/PublicResource/functions/openPublicResource.md"
 symbolKind: "Function"
 ---
 > **openPublicResource**(`value`, `signal`, `redirects?`, `testOrigin?`): `Promise`\<`IncomingMessage`\>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/PublicResource.ts:44](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/PublicResource.ts#L44)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/PublicResource.ts:44](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/PublicResource.ts#L44)
 
 Opens a bounded public HTTPS request without Electron cookies, credentials, or private network access.
 DNS results are checked and pinned to the socket; every redirect repeats validation.

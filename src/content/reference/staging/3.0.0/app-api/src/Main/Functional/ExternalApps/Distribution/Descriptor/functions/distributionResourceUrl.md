@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves resources under an explicit process-local test origin, otherwise requiring public HTTPS."
 displayPath: "Main/Functional/ExternalApps/Distribution/Descriptor"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/Descriptor/functions/distributionResourceUrl.md"
 symbolKind: "Function"
 ---
 > **distributionResourceUrl**(`value`, `base?`, `testOrigin?`): `string`
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Descriptor.ts:48](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Descriptor.ts#L48)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Descriptor.ts:48](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Descriptor.ts#L48)
 
 Resolves resources under an explicit process-local test origin, otherwise requiring public HTTPS.
 

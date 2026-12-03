@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Performs the to development error message operation."
 displayPath: "Main/Functional/Bundle/BundleDevelopment"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleDevelopment/functions/toDevelopmentErrorMessage.md"
 symbolKind: "Function"
 ---
 > **toDevelopmentErrorMessage**(`error`): `string`
 
-Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:87](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleDevelopment.ts#L87)
+Defined in: [src/Main/Functional/Bundle/BundleDevelopment.ts:87](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleDevelopment.ts#L87)
 
 Performs the to development error message operation.
 

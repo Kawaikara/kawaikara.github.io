@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Imports raw logs and verified archives into a newly allocated external group."
 displayPath: "Main/Functional/Logging/LogTransfer"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogTransfer/functions/importFiles.md"
 symbolKind: "Function"
 ---
 > **importFiles**(`state`, `filePaths`, `alias`): `Promise`\<[`ApplicationLogImportResult`](/api/staging/3.0.0/app/Common/IPC/type-aliases/ApplicationLogImportResult/)\>
 
-Defined in: [src/Main/Functional/Logging/LogTransfer.ts:148](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogTransfer.ts#L148)
+Defined in: [src/Main/Functional/Logging/LogTransfer.ts:148](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogTransfer.ts#L148)
 
 Imports raw logs and verified archives into a newly allocated external group.
 

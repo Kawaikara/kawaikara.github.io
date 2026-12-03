@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Recognizes the bridge's inline PNG base64 syntax; decoding and size limits are separate."
 displayPath: "Main/Functional/ExternalApps/ConnectionValidation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ConnectionValidation/functions/isInlinePngIcon.md"
 symbolKind: "Function"
 ---
 > **isInlinePngIcon**(`value`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ConnectionValidation.ts#L31)
+Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:31](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ConnectionValidation.ts#L31)
 
 Recognizes the bridge's inline PNG base64 syntax; decoding and size limits are separate.
 

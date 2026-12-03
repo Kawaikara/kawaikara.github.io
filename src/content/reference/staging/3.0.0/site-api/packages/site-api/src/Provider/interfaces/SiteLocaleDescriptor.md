@@ -7,11 +7,11 @@ category: "Site API · Provider"
 description: "Describes the site locale descriptor contract."
 displayPath: "Provider"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Provider/interfaces/SiteLocaleDescriptor.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Provider.ts:190](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L190)
+Defined in: [packages/site-api/src/Provider.ts:190](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L190)
 
 Describes the site locale descriptor contract.
 
@@ -23,7 +23,7 @@ Describes the site locale descriptor contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:196](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L196)
+Defined in: [packages/site-api/src/Provider.ts:196](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L196)
 
 Falls back to the containing plugin locale when omitted or set to inherit.
 
@@ -33,7 +33,7 @@ Falls back to the containing plugin locale when omitted or set to inherit.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:192](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L192)
+Defined in: [packages/site-api/src/Provider.ts:192](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L192)
 
 Provider-relative JSON resource containing locale -> message key -> text.
 
@@ -45,6 +45,6 @@ Provider-relative JSON resource containing locale -> message key -> text.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/Provider.ts:194](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Provider.ts#L194)
+Defined in: [packages/site-api/src/Provider.ts:194](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Provider.ts#L194)
 
 Locales the site integration can receive through SiteContext.locale.

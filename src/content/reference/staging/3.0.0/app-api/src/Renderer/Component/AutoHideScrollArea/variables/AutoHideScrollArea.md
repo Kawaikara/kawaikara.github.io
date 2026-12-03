@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Stores the auto hide scroll area value."
 displayPath: "Renderer/Component/AutoHideScrollArea"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Component/AutoHideScrollArea/variables/AutoHideScrollArea.md"
 symbolKind: "Variable"
 ---
 > `const` **AutoHideScrollArea**: `ForwardRefExoticComponent`\<`Omit`\<[`AutoHideScrollAreaProps`](/api/staging/3.0.0/app/Renderer/Component/AutoHideScrollArea/InternalDeclarations/interfaces/AutoHideScrollAreaProps/), `"ref"`\> & `RefAttributes`\<`HTMLDivElement`\>\>
 
-Defined in: [src/Renderer/Component/AutoHideScrollArea.tsx:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Component/AutoHideScrollArea.tsx#L21)
+Defined in: [src/Renderer/Component/AutoHideScrollArea.tsx:21](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/Component/AutoHideScrollArea.tsx#L21)
 
 Stores the auto hide scroll area value.

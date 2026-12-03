@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Inject/Serialize module."
 displayPath: "Main/Inject/Serialize"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Inject/Serialize/README.md"
 symbolKind: "Module"
 ---

@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the profile options operation."
 displayPath: "Renderer/View/Preference/Logic/BrowserProfiles"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Logic/BrowserProfiles/functions/profileOptions.md"
 symbolKind: "Function"
 ---
 > **profileOptions**(`messages`, `profiles`): `object`[]
 
-Defined in: [src/Renderer/View/Preference/Logic/BrowserProfiles.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/BrowserProfiles.ts#L4)
+Defined in: [src/Renderer/View/Preference/Logic/BrowserProfiles.ts:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Logic/BrowserProfiles.ts#L4)
 
 Performs the profile options operation.
 

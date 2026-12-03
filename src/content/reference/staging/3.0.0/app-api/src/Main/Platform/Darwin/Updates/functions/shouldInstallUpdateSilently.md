@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "In-app consent replaces the NSIS wizard; other updaters retain their native behavior."
 displayPath: "Main/Platform/Darwin/Updates"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/Updates/functions/shouldInstallUpdateSilently.md"
 symbolKind: "Function"
 ---
 > **shouldInstallUpdateSilently**(): `boolean`
 
-Defined in: [src/Main/Platform/Darwin/Updates.ts:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/Updates.ts#L14)
+Defined in: [src/Main/Platform/Darwin/Updates.ts:14](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/Updates.ts#L14)
 
 In-app consent replaces the NSIS wizard; other updaters retain their native behavior.
 

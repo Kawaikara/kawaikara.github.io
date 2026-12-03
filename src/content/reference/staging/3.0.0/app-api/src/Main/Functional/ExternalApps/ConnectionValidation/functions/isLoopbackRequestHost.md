@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Requires an exact loopback authority, rejecting aliases and alternate ports."
 displayPath: "Main/Functional/ExternalApps/ConnectionValidation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ConnectionValidation/functions/isLoopbackRequestHost.md"
 symbolKind: "Function"
 ---
 > **isLoopbackRequestHost**(`host`, `port`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ConnectionValidation.ts#L41)
+Defined in: [src/Main/Functional/ExternalApps/ConnectionValidation.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ConnectionValidation.ts#L41)
 
 Requires an exact loopback authority, rejecting aliases and alternate ports.
 

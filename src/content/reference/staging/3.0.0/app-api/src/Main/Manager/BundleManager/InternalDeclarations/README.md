@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Manager/BundleManager/InternalDeclarations module."
 displayPath: "Main/Manager/BundleManager/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Manager/BundleManager/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

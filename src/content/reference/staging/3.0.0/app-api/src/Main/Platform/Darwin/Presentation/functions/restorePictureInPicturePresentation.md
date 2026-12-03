@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Undo PiP's native workspace membership before returning to the viewer."
 displayPath: "Main/Platform/Darwin/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/Presentation/functions/restorePictureInPicturePresentation.md"
 symbolKind: "Function"
 ---
 > **restorePictureInPicturePresentation**(`window?`, `resetWorkspaces?`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Darwin/Presentation.ts:67](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/Presentation.ts#L67)
+Defined in: [src/Main/Platform/Darwin/Presentation.ts:67](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/Presentation.ts#L67)
 
 Undo PiP's native workspace membership before returning to the viewer.
 

@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the right arrow icon props contract."
 displayPath: "Renderer/Component/RightArrowIcon"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Component/RightArrowIcon/interfaces/RightArrowIconProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/Component/RightArrowIcon.tsx:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Component/RightArrowIcon.tsx#L2)
+Defined in: [src/Renderer/Component/RightArrowIcon.tsx:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/Component/RightArrowIcon.tsx#L2)
 
 Describes the right arrow icon props contract.
 
@@ -23,6 +23,6 @@ Describes the right arrow icon props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Renderer/Component/RightArrowIcon.tsx:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Component/RightArrowIcon.tsx#L4)
+Defined in: [src/Renderer/Component/RightArrowIcon.tsx:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/Component/RightArrowIcon.tsx#L4)
 
 The class name value.

@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the shared max recent videos constant."
 displayPath: "Main/Functional/Video/VideoLibrary"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Video/VideoLibrary/variables/MAX_RECENT_VIDEOS.md"
 symbolKind: "Variable"
 ---
 > `const` **MAX\_RECENT\_VIDEOS**: `12` = `12`
 
-Defined in: [src/Main/Functional/Video/VideoLibrary.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Video/VideoLibrary.ts#L24)
+Defined in: [src/Main/Functional/Video/VideoLibrary.ts:24](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Video/VideoLibrary.ts#L24)
 
 Defines the shared max recent videos constant.

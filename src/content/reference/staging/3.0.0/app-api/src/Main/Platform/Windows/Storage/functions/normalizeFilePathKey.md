@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Compare file paths using the platform's existing path-key policy."
 displayPath: "Main/Platform/Windows/Storage"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Windows/Storage/functions/normalizeFilePathKey.md"
 symbolKind: "Function"
 ---
 > **normalizeFilePathKey**(`value`): `string`
 
-Defined in: [src/Main/Platform/Windows/Storage.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Windows/Storage.ts#L15)
+Defined in: [src/Main/Platform/Windows/Storage.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Windows/Storage.ts#L15)
 
 Compare file paths using the platform's existing path-key policy.
 

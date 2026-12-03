@@ -7,11 +7,11 @@ category: "Site API · Plugin"
 description: "Filesystem metadata owned by one Provider directory."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/interfaces/ProviderManifest.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Plugin.ts:217](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L217)
+Defined in: [packages/site-api/src/Plugin.ts:217](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L217)
 
 Filesystem metadata owned by one Provider directory.
 
@@ -23,7 +23,7 @@ Filesystem metadata owned by one Provider directory.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>1</code></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:229](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L229)
+Defined in: [packages/site-api/src/Plugin.ts:229](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L229)
 
 The API version value.
 
@@ -33,7 +33,7 @@ The API version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:225](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L225)
+Defined in: [packages/site-api/src/Plugin.ts:225](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L225)
 
 The description value.
 
@@ -45,7 +45,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Plugin/type-aliases/ProviderManifestDescriptors/"><code>ProviderManifestDescriptors</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:235](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L235)
+Defined in: [packages/site-api/src/Plugin.ts:235](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L235)
 
 Static Provider metadata kept out of the executable class.
 
@@ -57,7 +57,7 @@ Static Provider metadata kept out of the executable class.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:221](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L221)
+Defined in: [packages/site-api/src/Plugin.ts:221](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L221)
 
 The ID value.
 
@@ -69,7 +69,7 @@ The ID value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:231](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L231)
+Defined in: [packages/site-api/src/Plugin.ts:231](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L231)
 
 Compiled JavaScript entry relative to the Provider directory.
 
@@ -81,7 +81,7 @@ Compiled JavaScript entry relative to the Provider directory.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:223](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L223)
+Defined in: [packages/site-api/src/Plugin.ts:223](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L223)
 
 The name value.
 
@@ -93,7 +93,7 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/site-api/Provider/type-aliases/SitePermission/"><code>readonly SitePermission[]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:233](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L233)
+Defined in: [packages/site-api/src/Plugin.ts:233](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L233)
 
 Provider capabilities; each entry must also be granted by the Bundle.
 
@@ -105,7 +105,7 @@ Provider capabilities; each entry must also be granted by the Bundle.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>readonly string[]</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:237](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L237)
+Defined in: [packages/site-api/src/Plugin.ts:237](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L237)
 
 Plugin directories relative to this Provider directory.
 
@@ -117,7 +117,7 @@ Plugin directories relative to this Provider directory.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>1</code></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:219](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L219)
+Defined in: [packages/site-api/src/Plugin.ts:219](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L219)
 
 The schema version value.
 
@@ -129,6 +129,6 @@ The schema version value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:227](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L227)
+Defined in: [packages/site-api/src/Plugin.ts:227](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L227)
 
 The version value.

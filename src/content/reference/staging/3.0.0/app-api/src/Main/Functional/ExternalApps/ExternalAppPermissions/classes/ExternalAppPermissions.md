@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Owns serialized consent and durable grants. Closing/canceling a prompt never registers an app."
 displayPath: "Main/Functional/ExternalApps/ExternalAppPermissions"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppPermissions/classes/ExternalAppPermissions.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:35](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L35)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:35](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L35)
 
 Owns serialized consent and durable grants. Closing/canceling a prompt never registers an app.
 
@@ -21,7 +21,7 @@ Owns serialized consent and durable grants. Closing/canceling a prompt never reg
 
 > **new ExternalAppPermissions**(`statePath?`, `showApproval?`): `ExternalAppPermissions`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:79](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L79)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:79](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L79)
 
 #### Parameters
 
@@ -49,7 +49,7 @@ Focuses the trusted settings UI after a prompt has been queued.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code>Map&lt;string, number&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L50)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:50](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L50)
 
 Revocation generations prevent reapproval from resurrecting old host handles.
 
@@ -59,7 +59,7 @@ Revocation generations prevent reapproval from resurrecting old host handles.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppRegistration/"><code>WeakMap&lt;ExternalAppRegistration, readonly string[]&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L37)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:37](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L37)
 
 Invocation grants are attached only to the exact result, never global registration state.
 
@@ -71,7 +71,7 @@ Invocation grants are attached only to the exact result, never global registrati
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:68](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L68)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:68](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L68)
 
 Current single-use approval request and its completion callback.
 
@@ -109,7 +109,7 @@ Completes the prompt with selected grant IDs; undefined means cancellation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;unknown&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:64](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L64)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:64](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L64)
 
 Serializes registration prompts so the UI reviews one app at a time.
 
@@ -121,7 +121,7 @@ Serializes registration prompts so the UI reviews one app at a time.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:62](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L62)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:62](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L62)
 
 Initial persisted-state read; failures prevent registration rather than granting defaults.
 
@@ -133,7 +133,7 @@ Initial persisted-state read; failures prevent registration rather than granting
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppRegistration/"><code>Map&lt;string, ExternalAppRegistration&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:60](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L60)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:60](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L60)
 
 Finalized grants indexed by app identity; candidates are excluded.
 
@@ -145,7 +145,7 @@ Finalized grants indexed by app identity; candidates are excluded.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:81](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L81)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:81](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L81)
 
 Focuses the trusted settings UI after a prompt has been queued.
 
@@ -161,7 +161,7 @@ Focuses the trusted settings UI after a prompt has been queued.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:80](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L80)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:80](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L80)
 
 Private local JSON store; omit for ephemeral tests.
 
@@ -173,7 +173,7 @@ Private local JSON store; omit for ephemeral tests.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:66](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L66)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:66](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L66)
 
 Serializes atomic state-file replacements without persisting any resource values.
 
@@ -183,7 +183,7 @@ Serializes atomic state-file replacements without persisting any resource values
 
 > **allows**(`descriptor`, `permissionId`, `providerId?`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:167](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L167)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:167](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L167)
 
 Checks live, declaration-bound authority for one Provider, without reading any data.
 
@@ -211,7 +211,7 @@ Checks live, declaration-bound authority for one Provider, without reading any d
 
 > **allowsOnce**(`descriptor`, `permissionId`, `providerId?`): `boolean`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:148](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L148)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:148](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L148)
 
 Checks whether an invocation-only grant still belongs to the live declaration and Provider policy.
 
@@ -239,7 +239,7 @@ Checks whether an invocation-only grant still belongs to the live declaration an
 
 > **configureProvider**(`descriptor`, `grant`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:302](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L302)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:302](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L302)
 
 Replaces one Provider's policy from trusted settings and invalidates outstanding resource handles.
 
@@ -271,7 +271,7 @@ Invalid policy, unregistered app, or a persistence failure. Never grants new hos
 
 > **decide**(`id`, `grants`, `remember?`): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:531](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L531)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:531](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L531)
 
 Resolves the currently displayed single-use registration prompt.
 
@@ -309,7 +309,7 @@ Expired identities or undeclared permission IDs without changing pending state.
 
 > **decideChoices**(`id`, `value`): `void`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:489](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L489)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:489](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L489)
 
 Validates per-permission choices before resolving a registration prompt.
 
@@ -333,7 +333,7 @@ Validates per-permission choices before resolving a registration prompt.
 
 > **epoch**(`appId`): `number`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L52)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:52](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L52)
 
 Current revocation generation, invalidating previously issued host facades.
 
@@ -353,7 +353,7 @@ Current revocation generation, invalidating previously issued host facades.
 
 > **get**(`descriptor`): `Promise`\<[`ExternalAppRegistration`](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppRegistration/) \| `undefined`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:138](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L138)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:138](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L138)
 
 Returns only grants matching this exact declaration; changed adapters are unregistered.
 
@@ -373,7 +373,7 @@ Returns only grants matching this exact declaration; changed adapters are unregi
 
 > `private` **load**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:86](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L86)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:86](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L86)
 
 Loads only structural grant records; malformed data never grants access.
 
@@ -387,7 +387,7 @@ Loads only structural grant records; malformed data never grants access.
 
 > `private` **prompt**(`approval`): `Promise`\<[`ExternalAppDecision`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppPermissions/InternalDeclarations/interfaces/ExternalAppDecision/) \| `undefined`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:194](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L194)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:194](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L194)
 
 Shows one bounded consent prompt; callers must hold the serialized decision queue.
 
@@ -407,7 +407,7 @@ Shows one bounded consent prompt; callers must hold the serialized decision queu
 
 > **register**(`descriptor`, `provider?`): `Promise`\<[`ExternalAppRegistration`](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppRegistration/) \| `undefined`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:346](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L346)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:346](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L346)
 
 Requests individual grants and finalizes registration only after explicit approval.
 
@@ -441,7 +441,7 @@ Concurrent requests for an unchanged app share the first persisted decision.
 
 > **requestCookies**(`descriptor`, `provider`, `permissionId`): `Promise`\<`boolean`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:229](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L229)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:229](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L229)
 
 Authorizes one cookie read, asking again unless this Provider has a remembered decision.
 
@@ -481,7 +481,7 @@ Contains no cookie values. The host must recheck the resource after this await.
 
 > **resourceEpoch**(`appId`, `providerId?`): `string`
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L56)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:56](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L56)
 
 Combines app revocation and Provider-policy generations without revoking other Providers.
 
@@ -505,7 +505,7 @@ Combines app revocation and Provider-policy generations without revoking other P
 
 > **revoke**(`appId`): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:565](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L565)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:565](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L565)
 
 Revokes saved/pending authority and all previously issued host handles.
 
@@ -533,7 +533,7 @@ Storage errors; in-memory authority remains revoked even if persistence fails.
 
 > `private` **save**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:122](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L122)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:122](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L122)
 
 Persists a captured snapshot atomically and serializes mutations across apps.
 
@@ -547,7 +547,7 @@ Persists a captured snapshot atomically and serializes mutations across apps.
 
 > **status**(): `Promise`\<[`ExternalAppSettingsState`](/api/staging/3.0.0/app/Common/ExternalApps/interfaces/ExternalAppSettingsState/)\>
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:574](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L574)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:574](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L574)
 
 Returns a clone safe for the settings Renderer; never includes cookie data.
 
@@ -561,7 +561,7 @@ Returns a clone safe for the settings Renderer; never includes cookie data.
 
 > **takeInvocationGrants**(`registration`): readonly `string`[]
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:42](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L42)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppPermissions.ts:42](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppPermissions.ts#L42)
 
 Consumes one registration result's temporary authority; callers bind it to their resource.
 

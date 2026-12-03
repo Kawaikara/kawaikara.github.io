@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Converts a file summary to the bounded Main-process reference shape."
 displayPath: "Renderer/View/LogViewer/LogFormatting"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/LogViewer/LogFormatting/functions/toLogFileReference.md"
 symbolKind: "Function"
 ---
 > **toLogFileReference**(`file`): [`ApplicationLogFileReference`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogFileReference/)
 
-Defined in: [src/Renderer/View/LogViewer/LogFormatting.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/LogViewer/LogFormatting.ts#L11)
+Defined in: [src/Renderer/View/LogViewer/LogFormatting.ts:11](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/LogViewer/LogFormatting.ts#L11)
 
 Converts a file summary to the bounded Main-process reference shape.
 

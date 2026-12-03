@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the HlsSourcePanel section of this View."
 displayPath: "Renderer/View/Video/HlsSourcePanel"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/HlsSourcePanel/functions/HlsSourcePanel.md"
 symbolKind: "Function"
 ---
 > **HlsSourcePanel**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Video/HlsSourcePanel.tsx:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/HlsSourcePanel.tsx#L26)
+Defined in: [src/Renderer/View/Video/HlsSourcePanel.tsx:26](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/HlsSourcePanel.tsx#L26)
 
 Renders the HlsSourcePanel section of this View.
 

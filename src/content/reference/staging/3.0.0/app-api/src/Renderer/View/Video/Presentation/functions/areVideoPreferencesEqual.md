@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the are video preferences equal operation."
 displayPath: "Renderer/View/Video/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Presentation/functions/areVideoPreferencesEqual.md"
 symbolKind: "Function"
 ---
 > **areVideoPreferencesEqual**(`current`, `next`): `boolean`
 
-Defined in: [src/Renderer/View/Video/Presentation.ts:126](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Presentation.ts#L126)
+Defined in: [src/Renderer/View/Video/Presentation.ts:126](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Presentation.ts#L126)
 
 Performs the are video preferences equal operation.
 

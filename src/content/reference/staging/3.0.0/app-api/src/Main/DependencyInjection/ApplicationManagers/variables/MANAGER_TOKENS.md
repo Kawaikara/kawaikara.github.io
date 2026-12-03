@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Defines the shared manager tokens constant."
 displayPath: "Main/DependencyInjection/ApplicationManagers"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/DependencyInjection/ApplicationManagers/variables/MANAGER_TOKENS.md"
 symbolKind: "Variable"
 ---
 > `const` **MANAGER\_TOKENS**: `object`
 
-Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/DependencyInjection/ApplicationManagers.ts#L32)
+Defined in: [src/Main/DependencyInjection/ApplicationManagers.ts:32](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/DependencyInjection/ApplicationManagers.ts#L32)
 
 Defines the shared manager tokens constant.
 

@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Chzzk/Plugins/Contracts module."
 displayPath: "Providers/Chzzk/Plugins/Contracts"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Plugins/Contracts/README.md"
 symbolKind: "Module"
 ---

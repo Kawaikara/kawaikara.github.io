@@ -7,13 +7,13 @@ category: "Site API · Decorators"
 description: "Mark a Plugin constructor with immutable metadata and copied providerIds/panels arrays. Throws for a blank Plugin id. Returns the same constructor without activating it; the id must match the owning Plugin manifest."
 displayPath: "Decorators"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Decorators/functions/plugin.md"
 symbolKind: "Function"
 ---
 > **plugin**(`metadata`): \<`T`\>(`target`) => `T`
 
-Defined in: [packages/site-api/src/Decorators.ts:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Decorators.ts#L49)
+Defined in: [packages/site-api/src/Decorators.ts:49](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Decorators.ts#L49)
 
 Mark a Plugin constructor with immutable metadata and copied providerIds/panels
 arrays. Throws for a blank Plugin id. Returns the same constructor without

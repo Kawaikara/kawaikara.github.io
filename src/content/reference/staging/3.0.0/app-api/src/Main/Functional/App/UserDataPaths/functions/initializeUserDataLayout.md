@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Initializes the user data layout."
 displayPath: "Main/Functional/App/UserDataPaths"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/App/UserDataPaths/functions/initializeUserDataLayout.md"
 symbolKind: "Function"
 ---
 > **initializeUserDataLayout**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Functional/App/UserDataPaths.ts:200](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/UserDataPaths.ts#L200)
+Defined in: [src/Main/Functional/App/UserDataPaths.ts:200](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/App/UserDataPaths.ts#L200)
 
 Initializes the user data layout.
 

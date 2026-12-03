@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the maximum visible size of one joined log message."
 displayPath: "Main/Functional/Logging/LogConstants"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogConstants/variables/LOG_VIEWER_MESSAGE_MAX_LENGTH.md"
 symbolKind: "Variable"
 ---
 > `const` **LOG\_VIEWER\_MESSAGE\_MAX\_LENGTH**: `number`
 
-Defined in: [src/Main/Functional/Logging/LogConstants.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogConstants.ts#L26)
+Defined in: [src/Main/Functional/Logging/LogConstants.ts:26](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogConstants.ts#L26)
 
 Defines the maximum visible size of one joined log message.

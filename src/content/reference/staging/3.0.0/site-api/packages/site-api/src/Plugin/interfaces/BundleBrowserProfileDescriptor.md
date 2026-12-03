@@ -7,11 +7,11 @@ category: "Site API · Plugin"
 description: "A persistent browser profile declared by one Bundle."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/interfaces/BundleBrowserProfileDescriptor.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/Plugin.ts:37](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L37)
+Defined in: [packages/site-api/src/Plugin.ts:37](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L37)
 
 A persistent browser profile declared by one Bundle.
 
@@ -23,7 +23,7 @@ A persistent browser profile declared by one Bundle.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L43)
+Defined in: [packages/site-api/src/Plugin.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L43)
 
 The description value.
 
@@ -33,7 +33,7 @@ The description value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L39)
+Defined in: [packages/site-api/src/Plugin.ts:39](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L39)
 
 Profile id scoped to the containing Bundle.
 
@@ -45,7 +45,7 @@ Profile id scoped to the containing Bundle.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L41)
+Defined in: [packages/site-api/src/Plugin.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L41)
 
 The name value.
 
@@ -57,6 +57,6 @@ The name value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [packages/site-api/src/Plugin.ts:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L45)
+Defined in: [packages/site-api/src/Plugin.ts:45](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L45)
 
 Persistent profiles retain login state across app restarts. Defaults to true.

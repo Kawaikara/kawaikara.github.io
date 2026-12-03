@@ -7,13 +7,13 @@ category: "Site API · Plugin"
 description: "Validated runtime form of Bundle update metadata."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/type-aliases/BundleUpdateDefinition.md"
 symbolKind: "Type Alias"
 ---
 > **BundleUpdateDefinition** = \{ `type`: `"archive"`; `url`: `string`; \} \| \{ `resolve`: [`BundleUpdateResolver`](/api/staging/3.0.0/site-api/Plugin/type-aliases/BundleUpdateResolver/); `type`: `"resolver"`; \}
 
-Defined in: [packages/site-api/src/Plugin.ts:84](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L84)
+Defined in: [packages/site-api/src/Plugin.ts:84](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L84)
 
 Validated runtime form of Bundle update metadata.
 

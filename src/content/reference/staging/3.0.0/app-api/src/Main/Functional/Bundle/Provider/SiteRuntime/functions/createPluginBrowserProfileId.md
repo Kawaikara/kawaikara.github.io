@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the plugin browser profile ID."
 displayPath: "Main/Functional/Bundle/Provider/SiteRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Provider/SiteRuntime/functions/createPluginBrowserProfileId.md"
 symbolKind: "Function"
 ---
 > **createPluginBrowserProfileId**(`pluginId`, `profileId`): `string`
 
-Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:139](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L139)
+Defined in: [src/Main/Functional/Bundle/Provider/SiteRuntime.ts:139](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Provider/SiteRuntime.ts#L139)
 
 Creates the plugin browser profile ID.
 

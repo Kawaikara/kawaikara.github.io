@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the profile assignment description operation."
 displayPath: "Renderer/View/Preference/Logic/BrowserProfiles"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/Logic/BrowserProfiles/functions/profileAssignmentDescription.md"
 symbolKind: "Function"
 ---
 > **profileAssignmentDescription**(`messages`, `profileId`, `profiles`): `string`
 
-Defined in: [src/Renderer/View/Preference/Logic/BrowserProfiles.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/Logic/BrowserProfiles.ts#L25)
+Defined in: [src/Renderer/View/Preference/Logic/BrowserProfiles.ts:25](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/Logic/BrowserProfiles.ts#L25)
 
 Performs the profile assignment description operation.
 

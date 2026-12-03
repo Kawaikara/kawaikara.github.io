@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/CoupangPlay/Provider module."
 displayPath: "Providers/CoupangPlay/Provider"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/CoupangPlay/Provider/README.md"
 symbolKind: "Module"
 ---

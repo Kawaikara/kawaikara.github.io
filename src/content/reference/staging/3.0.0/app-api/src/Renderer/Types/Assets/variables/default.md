@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Stores the source value."
 displayPath: "Renderer/Types/Assets"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Types/Assets/variables/default.md"
 symbolKind: "Variable"
 ---
 > `const` **default**: `string`
 
-Defined in: [src/Renderer/Types/Assets.d.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Types/Assets.d.ts#L4)
+Defined in: [src/Renderer/Types/Assets.d.ts:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/Types/Assets.d.ts#L4)
 
 Stores the source value.

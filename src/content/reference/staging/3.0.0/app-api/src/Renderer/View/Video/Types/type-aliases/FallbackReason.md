@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the fallback reason type."
 displayPath: "Renderer/View/Video/Types"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Types/type-aliases/FallbackReason.md"
 symbolKind: "Type Alias"
 ---
 > **FallbackReason** = `"intel-mac"` \| `"unavailable"` \| `"native-error"`
 
-Defined in: [src/Renderer/View/Video/Types.ts:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Types.ts#L58)
+Defined in: [src/Renderer/View/Video/Types.ts:58](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Types.ts#L58)
 
 Defines the fallback reason type.

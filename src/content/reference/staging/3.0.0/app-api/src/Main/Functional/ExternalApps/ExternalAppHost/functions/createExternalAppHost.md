@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Builds a host facade bound to one registration generation and one Provider resource."
 displayPath: "Main/Functional/ExternalApps/ExternalAppHost"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/ExternalAppHost/functions/createExternalAppHost.md"
 symbolKind: "Function"
 ---
 > **createExternalAppHost**(`descriptor`, `permissions`, `resource?`, `once?`): [`ExternalAppHost`](/api/staging/3.0.0/app/Main/Functional/ExternalApps/ExternalAppAdapter/interfaces/ExternalAppHost/)
 
-Defined in: [src/Main/Functional/ExternalApps/ExternalAppHost.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/ExternalAppHost.ts#L16)
+Defined in: [src/Main/Functional/ExternalApps/ExternalAppHost.ts:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/ExternalAppHost.ts#L16)
 
 Builds a host facade bound to one registration generation and one Provider resource.
 

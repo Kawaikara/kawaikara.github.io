@@ -7,11 +7,11 @@ category: "Source API · Renderer"
 description: "Describes the picture in picture size control props contract."
 displayPath: "Renderer/View/Preference/PictureInPictureSizeControl"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/PictureInPictureSizeControl/interfaces/PictureInPictureSizeControlProps.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L34)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:34](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L34)
 
 Describes the picture in picture size control props contract.
 
@@ -23,7 +23,7 @@ Describes the picture in picture size control props contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L36)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:36](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L36)
 
 Whether the disabled option is enabled.
 
@@ -33,7 +33,7 @@ Whether the disabled option is enabled.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#object"><code>object</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:38](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L38)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:38](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L38)
 
 The limits value.
 
@@ -77,7 +77,7 @@ The min width value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Renderer/View/Preference/PictureInPictureSizeControl/interfaces/PictureInPictureSizeControlMessages/"><code>PictureInPictureSizeControlMessages</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:49](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L49)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:49](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L49)
 
 The messages value.
 
@@ -89,7 +89,7 @@ The messages value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(value) =&gt; void</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L65)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:65](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L65)
 
 Callback used to handle on change.
 
@@ -111,7 +111,7 @@ Callback used to handle on change.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>Readonly&lt;Record&lt;&quot;compact&quot; | &quot;medium&quot; | &quot;large&quot;, { height: number; width: number; }&gt;&gt;</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:51](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L51)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:51](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L51)
 
 The presets value.
 
@@ -123,6 +123,6 @@ The presets value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/PictureInPicture/interfaces/PictureInPictureSizePreference/"><code>PictureInPictureSizePreference</code></a></span>
 
-Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:63](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L63)
+Defined in: [src/Renderer/View/Preference/PictureInPictureSizeControl.tsx:63](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/PictureInPictureSizeControl.tsx#L63)
 
 The value value.

@@ -7,13 +7,13 @@ category: "Site API · Plugin"
 description: "Shallow discriminator for programmatic Bundle definitions. Checks kind and providers/plugins arrays with at least one entry between them. Does not validate nested manifests, permissions, versions or executable entries; never use it as an installation security check."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/functions/isBundleDefinition.md"
 symbolKind: "Function"
 ---
 > **isBundleDefinition**(`value`): `value is BundleDefinition`
 
-Defined in: [packages/site-api/src/Plugin.ts:450](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Plugin.ts#L450)
+Defined in: [packages/site-api/src/Plugin.ts:450](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Plugin.ts#L450)
 
 Shallow discriminator for programmatic Bundle definitions. Checks kind and
 providers/plugins arrays with at least one entry between them. Does not validate

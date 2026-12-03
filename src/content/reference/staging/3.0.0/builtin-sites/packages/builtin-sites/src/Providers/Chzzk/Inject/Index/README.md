@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Re-exports CHZZKADRESPONSEBLOCKERSCRIPT"
 displayPath: "Providers/Chzzk/Inject/Index"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Inject/Index/README.md"
 symbolKind: "Module"
 ---

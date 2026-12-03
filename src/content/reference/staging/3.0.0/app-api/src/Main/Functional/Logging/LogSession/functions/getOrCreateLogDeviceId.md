@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Returns the persistent human-readable installation identity for logs."
 displayPath: "Main/Functional/Logging/LogSession"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogSession/functions/getOrCreateLogDeviceId.md"
 symbolKind: "Function"
 ---
 > **getOrCreateLogDeviceId**(): `string`
 
-Defined in: [src/Main/Functional/Logging/LogSession.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogSession.ts#L16)
+Defined in: [src/Main/Functional/Logging/LogSession.ts:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogSession.ts#L16)
 
 Returns the persistent human-readable installation identity for logs.
 

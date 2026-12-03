@@ -7,7 +7,7 @@ category: "Built-in Sites · Update"
 description: "Renames and re-exports resolveBundleUpdate"
 displayPath: "Update"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Update/README.md"
 symbolKind: "Module"
 ---

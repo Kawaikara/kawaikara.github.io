@@ -7,13 +7,13 @@ category: "Site API · Decorators"
 description: "@provider가 생성자에 저장한 메타데이터를 읽습니다. 표시가 없으면 undefined를 반환합니다. 반환값은 저장된 객체이며 수정용 복사본이나 manifest와 병합한 정의가 아닙니다."
 displayPath: "Decorators"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Decorators/functions/getProviderMetadata.md"
 symbolKind: "Function"
 ---
 > **getProviderMetadata**(`target`): [`ProviderDecoratorMetadata`](/api/staging/3.0.0/site-api/i18n/ko/Provider/type-aliases/ProviderDecoratorMetadata/) \| `undefined`
 
-정의 위치: [packages/site-api/src/Decorators.ts:36](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/Decorators.ts#L36)
+정의 위치: [packages/site-api/src/Decorators.ts:36](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/Decorators.ts#L36)
 
 @provider가 생성자에 저장한 메타데이터를 읽습니다. 표시가 없으면 undefined를 반환합니다. 반환값은 저장된 객체이며 수정용 복사본이나 manifest와 병합한 정의가 아닙니다.
 

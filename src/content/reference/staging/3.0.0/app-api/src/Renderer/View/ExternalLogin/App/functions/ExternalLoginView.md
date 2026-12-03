@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the external login view operation."
 displayPath: "Renderer/View/ExternalLogin/App"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/ExternalLogin/App/functions/ExternalLoginView.md"
 symbolKind: "Function"
 ---
 > **ExternalLoginView**(): `Element`
 
-Defined in: [src/Renderer/View/ExternalLogin/App.tsx:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/ExternalLogin/App.tsx#L23)
+Defined in: [src/Renderer/View/ExternalLogin/App.tsx:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/ExternalLogin/App.tsx#L23)
 
 Performs the external login view operation.
 

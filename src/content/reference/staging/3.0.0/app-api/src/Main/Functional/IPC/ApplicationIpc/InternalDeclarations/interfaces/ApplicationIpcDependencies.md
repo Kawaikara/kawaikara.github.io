@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Dependencies used by application IPC only."
 displayPath: "Main/Functional/IPC/ApplicationIpc/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/ApplicationIpc/InternalDeclarations/interfaces/ApplicationIpcDependencies.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/IPC/ApplicationIpc.ts:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/ApplicationIpc.ts#L21)
+Defined in: [src/Main/Functional/IPC/ApplicationIpc.ts:21](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/ApplicationIpc.ts#L21)
 
 Dependencies used by application IPC only.
 
@@ -23,7 +23,7 @@ Dependencies used by application IPC only.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/ApplicationDataManager/classes/ApplicationDataManager/"><code>ApplicationDataManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/ApplicationIpc.ts:25](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/ApplicationIpc.ts#L25)
+Defined in: [src/Main/Functional/IPC/ApplicationIpc.ts:25](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/ApplicationIpc.ts#L25)
 
 Application-scoped data dependency.
 
@@ -33,7 +33,7 @@ Application-scoped data dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/LoggingManager/classes/LoggingManager/"><code>LoggingManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/ApplicationIpc.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/ApplicationIpc.ts#L23)
+Defined in: [src/Main/Functional/IPC/ApplicationIpc.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/ApplicationIpc.ts#L23)
 
 Application-scoped logging dependency.
 
@@ -45,6 +45,6 @@ Application-scoped logging dependency.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Manager/PreferenceManager/classes/PreferenceManager/"><code>PreferenceManager</code></a></span>
 
-Defined in: [src/Main/Functional/IPC/ApplicationIpc.ts:27](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/IPC/ApplicationIpc.ts#L27)
+Defined in: [src/Main/Functional/IPC/ApplicationIpc.ts:27](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/IPC/ApplicationIpc.ts#L27)
 
 Application-scoped preferences dependency.

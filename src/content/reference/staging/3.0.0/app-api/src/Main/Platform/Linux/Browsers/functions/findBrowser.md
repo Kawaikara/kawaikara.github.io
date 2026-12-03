@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Resolves supported executable names through the user's application search path."
 displayPath: "Main/Platform/Linux/Browsers"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Browsers/functions/findBrowser.md"
 symbolKind: "Function"
 ---
 > **findBrowser**(`id`): `Promise`\<`string` \| `undefined`\>
 
-Defined in: [src/Main/Platform/Linux/Browsers.ts:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Browsers.ts#L7)
+Defined in: [src/Main/Platform/Linux/Browsers.ts:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/Browsers.ts#L7)
 
 Resolves supported executable names through the user's application search path.
 

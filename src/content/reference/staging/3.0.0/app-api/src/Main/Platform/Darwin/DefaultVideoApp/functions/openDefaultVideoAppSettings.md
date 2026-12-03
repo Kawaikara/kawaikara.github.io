@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Reject unavailable settings without opening another application."
 displayPath: "Main/Platform/Darwin/DefaultVideoApp"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Darwin/DefaultVideoApp/functions/openDefaultVideoAppSettings.md"
 symbolKind: "Function"
 ---
 > **openDefaultVideoAppSettings**(): `Promise`\<`void`\>
 
-Defined in: [src/Main/Platform/Darwin/DefaultVideoApp.ts:6](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Darwin/DefaultVideoApp.ts#L6)
+Defined in: [src/Main/Platform/Darwin/DefaultVideoApp.ts:6](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Darwin/DefaultVideoApp.ts#L6)
 
 Reject unavailable settings without opening another application.
 

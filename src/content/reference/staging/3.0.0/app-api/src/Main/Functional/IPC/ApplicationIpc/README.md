@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/IPC/ApplicationIpc module."
 displayPath: "Main/Functional/IPC/ApplicationIpc"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/IPC/ApplicationIpc/README.md"
 symbolKind: "Module"
 ---

@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Capabilities used by ViewerController; values are resolved from their owner at dispatch time."
 displayPath: "Main/Functional/Viewer/ViewerController"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Viewer/ViewerController/interfaces/ViewerControllerHost.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L43)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L43)
 
 Capabilities used by ViewerController; values are resolved from their owner at dispatch time.
 
@@ -23,7 +23,7 @@ Capabilities used by ViewerController; values are resolved from their owner at d
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(contents, surface) =&gt; () =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:82](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L82)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:82](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L82)
 
 Requests connectWindowInput from its owner.
 
@@ -47,7 +47,7 @@ Requests connectWindowInput from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>(title, backgroundColor) =&gt; BrowserWindow</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:47](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L47)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:47](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L47)
 
 Requests createNativeWindow from its owner.
 
@@ -73,7 +73,7 @@ Requests createNativeWindow from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L52)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:52](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L52)
 
 Reads disposing from its owner.
 
@@ -85,7 +85,7 @@ Reads disposing from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set&lt;number&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:87](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L87)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:87](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L87)
 
 Reads editingWebContentsIds from its owner.
 
@@ -97,7 +97,7 @@ Reads editingWebContentsIds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>(notify?) =&gt; Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:101](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L101)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:101](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L101)
 
 Requests exitPictureInPictureForTransition from its owner.
 
@@ -119,7 +119,7 @@ Requests exitPictureInPictureForTransition from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:69](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L69)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:69](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L69)
 
 Requests focusInternalVideoView from its owner.
 
@@ -135,7 +135,7 @@ Requests focusInternalVideoView from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(viewerWindow, overlaySurface) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:77](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L77)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:77](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L77)
 
 Requests handleViewerClosed from its owner.
 
@@ -161,7 +161,7 @@ Requests handleViewerClosed from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/WindowRuntime/interfaces/InternalVideoPictureInPictureState/"><code>InternalVideoPictureInPictureState | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:97](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L97)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:97](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L97)
 
 Reads internalVideoPictureInPicture from its owner.
 
@@ -173,7 +173,7 @@ Reads internalVideoPictureInPicture from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/interfaces/VideoPresentationState/"><code>VideoPresentationState</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:105](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L105)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:105](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L105)
 
 Reads internalVideoPresentation from its owner.
 
@@ -185,7 +185,7 @@ Reads internalVideoPresentation from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/Window/DetachableWindowSurface/classes/DetachableWindowSurface/"><code>DetachableWindowSurface</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:67](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L67)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:67](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L67)
 
 Reads logViewer from its owner.
 
@@ -197,7 +197,7 @@ Reads logViewer from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(direction) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:71](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L71)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:71](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L71)
 
 Requests navigateVideoDirectory from its owner.
 
@@ -219,7 +219,7 @@ Requests navigateVideoDirectory from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>(viewer) =&gt; Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:75](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L75)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:75](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L75)
 
 Requests prepareViewerWindowClose from its owner.
 
@@ -241,7 +241,7 @@ Requests prepareViewerWindowClose from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(reassertPresentation?, deferRestoration?) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:60](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L60)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:60](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L60)
 
 Requests refreshExternalFullscreenState from its owner.
 
@@ -267,7 +267,7 @@ Requests refreshExternalFullscreenState from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>() =&gt; BrowserWindow</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:89](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L89)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:89](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L89)
 
 Requests requireViewerWindow from its owner.
 
@@ -283,7 +283,7 @@ Requests requireViewerWindow from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>(video, visible) =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:107](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L107)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:107](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L107)
 
 Requests setInternalVideoSiteVisibility from its owner.
 
@@ -309,7 +309,7 @@ Requests setInternalVideoSiteVisibility from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebContentsView | undefined</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:91](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L91)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:91](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L91)
 
 Reads siteView from its owner.
 
@@ -321,7 +321,7 @@ Reads siteView from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:93](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L93)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:93](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L93)
 
 Reads siteViewAttached from its owner.
 
@@ -333,7 +333,7 @@ Reads siteViewAttached from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:95](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L95)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:95](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L95)
 
 Reads siteViewSiteId from its owner.
 
@@ -345,7 +345,7 @@ Reads siteViewSiteId from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:56](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L56)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:56](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L56)
 
 Requests syncSiteViewBounds from its owner.
 
@@ -361,7 +361,7 @@ Requests syncSiteViewBounds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/functions.html#void"><code>() =&gt; void</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:58](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L58)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:58](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L58)
 
 Requests syncVideoViewBounds from its owner.
 
@@ -377,7 +377,7 @@ Requests syncVideoViewBounds from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>WebContentsView | undefined</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:65](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L65)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:65](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L65)
 
 Reads videoView from its owner.
 
@@ -389,7 +389,7 @@ Reads videoView from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>Promise&lt;void&gt; | undefined</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:73](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L73)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:73](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L73)
 
 Reads viewerClosePreparation from its owner.
 
@@ -401,7 +401,7 @@ Reads viewerClosePreparation from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L54)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:54](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L54)
 
 Reads viewerClosePrepared from its owner.
 
@@ -413,6 +413,6 @@ Reads viewerClosePrepared from its owner.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE</span><code>BrowserWindow | undefined</code></span>
 
-Defined in: [src/Main/Functional/Viewer/ViewerController.ts:45](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Viewer/ViewerController.ts#L45)
+Defined in: [src/Main/Functional/Viewer/ViewerController.ts:45](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Viewer/ViewerController.ts#L45)
 
 Reads viewerWindow from its owner.

@@ -7,11 +7,11 @@ category: "Site API · PluginAPI"
 description: "App-managed request hooks. Higher priority runs first; cancellation always wins."
 displayPath: "PluginAPI"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/PluginAPI/interfaces/PluginNetworkAPI.md"
 symbolKind: "Interface"
 ---
-Defined in: [packages/site-api/src/PluginAPI.ts:52](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PluginAPI.ts#L52)
+Defined in: [packages/site-api/src/PluginAPI.ts:52](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/PluginAPI.ts#L52)
 
 App-managed request hooks. Higher priority runs first; cancellation always wins.
 
@@ -21,7 +21,7 @@ App-managed request hooks. Higher priority runs first; cancellation always wins.
 
 > **onBeforeRequest**(`handler`, `priority?`): [`Disposable`](/api/staging/3.0.0/site-api/Disposable/interfaces/Disposable/)
 
-Defined in: [packages/site-api/src/PluginAPI.ts:54](https://github.com/fabyday/kawaikara/blob/e8b28d4/packages/site-api/src/PluginAPI.ts#L54)
+Defined in: [packages/site-api/src/PluginAPI.ts:54](https://github.com/fabyday/kawaikara/blob/549a353/packages/site-api/src/PluginAPI.ts#L54)
 
 Hooks observe the original request; the first redirect wins.
 

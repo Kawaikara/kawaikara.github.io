@@ -7,7 +7,7 @@ category: "APP Design · ExternalApps"
 description: "This guide documents the current dev implementation. Distribution schema and connection protocol versions remain 1; an app's product version and adapter revision are independent values."
 displayPath: "ExternalApps"
 section: "app-design"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "ExternalApps/README.md"
 symbolKind: "Guide"
 ---

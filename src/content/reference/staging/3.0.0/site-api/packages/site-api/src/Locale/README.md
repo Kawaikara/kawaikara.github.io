@@ -7,7 +7,7 @@ category: "Site API · Locale"
 description: "Declarations and symbol index for the Locale module."
 displayPath: "Locale"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Locale/README.md"
 symbolKind: "Module"
 ---

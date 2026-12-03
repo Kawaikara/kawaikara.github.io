@@ -7,7 +7,7 @@ category: "Source API · Main"
 description: "Declarations and symbol index for the Main/Functional/Logging/LogArchive module."
 displayPath: "Main/Functional/Logging/LogArchive"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogArchive/README.md"
 symbolKind: "Module"
 ---

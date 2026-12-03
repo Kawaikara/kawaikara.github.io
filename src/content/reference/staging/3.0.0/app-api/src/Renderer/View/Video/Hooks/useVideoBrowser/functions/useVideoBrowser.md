@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Coordinates video browser behavior for this View."
 displayPath: "Renderer/View/Video/Hooks/useVideoBrowser"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Hooks/useVideoBrowser/functions/useVideoBrowser.md"
 symbolKind: "Function"
 ---
 > **useVideoBrowser**(`__namedParameters`): `object`
 
-Defined in: [src/Renderer/View/Video/Hooks/useVideoBrowser.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Hooks/useVideoBrowser.ts#L26)
+Defined in: [src/Renderer/View/Video/Hooks/useVideoBrowser.ts:26](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Hooks/useVideoBrowser.ts#L26)
 
 Coordinates video browser behavior for this View.
 

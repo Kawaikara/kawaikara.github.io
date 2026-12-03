@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the preference view operation."
 displayPath: "Renderer/View/Preference/App"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Preference/App/functions/PreferenceView.md"
 symbolKind: "Function"
 ---
 > **PreferenceView**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Preference/App.tsx:21](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Preference/App.tsx#L21)
+Defined in: [src/Renderer/View/Preference/App.tsx:21](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Preference/App.tsx#L21)
 
 Performs the preference view operation.
 

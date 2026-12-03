@@ -7,11 +7,11 @@ category: "Source API · Main"
 description: "Immutable source selections ensure a later click cannot silently switch the artifact or destination."
 displayPath: "Main/Functional/ExternalApps/Distribution/Catalog"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/Catalog/classes/DistributionCatalog.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:14](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L14)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:14](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L14)
 
 Immutable source selections ensure a later click cannot silently switch the artifact or destination.
 
@@ -21,7 +21,7 @@ Immutable source selections ensure a later click cannot silently switch the arti
 
 > **new DistributionCatalog**(`repository`, `openPage`, `prepare`, `platform?`, `arch?`, `testOrigin?`): `DistributionCatalog`
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:28](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L28)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:28](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L28)
 
 Creates a catalog with injected OS operations; no app registration authority is held here.
 
@@ -75,7 +75,7 @@ Explicit local test server selected by the native process, never by Renderer.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:41](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L41)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:41](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L41)
 
 Host process CPU architecture used for exact/universal matching.
 
@@ -85,7 +85,7 @@ Host process CPU architecture used for exact/universal matching.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>boolean</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L26)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:26](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L26)
 
 Prevents overlapping OS installer/save dialogs from repeated clicks.
 
@@ -97,7 +97,7 @@ Prevents overlapping OS installer/save dialogs from repeated clicks.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · JavaScript</span><a class="type-reference-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code>(url) =&gt; Promise&lt;void&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:32](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L32)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:32](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L32)
 
 OS handoff for an explicitly selected HTTPS guide.
 
@@ -119,7 +119,7 @@ OS handoff for an explicitly selected HTTPS guide.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:39](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L39)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:39](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L39)
 
 Host OS used for target selection.
 
@@ -131,7 +131,7 @@ Host OS used for target selection.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalAppDistribution/type-aliases/DistributionActionResult/"><code>(preview, install) =&gt; Promise&lt;DistributionActionResult&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L34)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:34](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L34)
 
 Native download/installer service with its own confirmation.
 
@@ -157,7 +157,7 @@ Native download/installer service with its own confirmation.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionPreview/"><code>Map&lt;string, { expires: number; preview: DistributionPreview; }&gt;</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:16](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L16)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:16](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L16)
 
 Bounded, short-lived capabilities for the trusted application UI.
 
@@ -169,7 +169,7 @@ Bounded, short-lived capabilities for the trusted application UI.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Main/Functional/ExternalApps/Distribution/Repository/classes/DistributionRepository/"><code>DistributionRepository</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:30](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L30)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:30](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L30)
 
 Public presentation cache, separate from app registrations.
 
@@ -181,7 +181,7 @@ Public presentation cache, separate from app registrations.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>string</code></a></span>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:43](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L43)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:43](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L43)
 
 Explicit local test server selected by the native process, never by Renderer.
 
@@ -191,7 +191,7 @@ Explicit local test server selected by the native process, never by Renderer.
 
 > **act**(`token`, `action`): `Promise`\<[`DistributionActionResult`](/api/staging/3.0.0/app/Common/ExternalAppDistribution/type-aliases/DistributionActionResult/)\>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:79](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L79)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:79](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L79)
 
 Uses only a previously previewed descriptor; Renderer never supplies execution paths or URLs.
 
@@ -215,7 +215,7 @@ Uses only a previously previewed descriptor; Renderer never supplies execution p
 
 > **preview**(`url`, `expectedId?`): `Promise`\<[`DistributionPreview`](/api/staging/3.0.0/app/Common/ExternalAppDistribution/interfaces/DistributionPreview/)\>
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:46](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L46)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Catalog.ts:46](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Catalog.ts#L46)
 
 Fetches public metadata and selects a host-compatible artifact without executing it.
 

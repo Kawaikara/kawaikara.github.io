@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Describes the picture in picture result contract."
 displayPath: "Common/IPC"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/IPC/interfaces/PictureInPictureResult.md"
 symbolKind: "Interface"
 ---
-Defined in: [src/Common/IPC.ts:238](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L238)
+Defined in: [src/Common/IPC.ts:238](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L238)
 
 Describes the picture in picture result contract.
 
@@ -23,7 +23,7 @@ Describes the picture in picture result contract.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/PictureInPictureMode/"><code>PictureInPictureMode</code></a></span>
 
-Defined in: [src/Common/IPC.ts:240](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L240)
+Defined in: [src/Common/IPC.ts:240](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L240)
 
 The mode value.
 
@@ -33,6 +33,6 @@ The mode value.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · Kawaikara</span><a class="type-reference-link" href="/api/staging/3.0.0/app/Common/IPC/type-aliases/PictureInPictureStatus/"><code>PictureInPictureStatus</code></a></span>
 
-Defined in: [src/Common/IPC.ts:242](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/IPC.ts#L242)
+Defined in: [src/Common/IPC.ts:242](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/IPC.ts#L242)
 
 The status value.

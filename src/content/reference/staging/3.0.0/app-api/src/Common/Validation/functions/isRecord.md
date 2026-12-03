@@ -7,13 +7,13 @@ category: "Source API · Common"
 description: "Accepts non-null objects other than arrays; does not require a plain prototype."
 displayPath: "Common/Validation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/Validation/functions/isRecord.md"
 symbolKind: "Function"
 ---
 > **isRecord**(`value`): `value is Record<string, unknown>`
 
-Defined in: [src/Common/Validation.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/Validation.ts#L23)
+Defined in: [src/Common/Validation.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/Validation.ts#L23)
 
 Accepts non-null objects other than arrays; does not require a plain prototype.
 

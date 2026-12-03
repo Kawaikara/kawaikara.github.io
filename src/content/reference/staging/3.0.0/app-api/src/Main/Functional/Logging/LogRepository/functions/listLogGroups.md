@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Lists the safely readable external log groups."
 displayPath: "Main/Functional/Logging/LogRepository"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogRepository/functions/listLogGroups.md"
 symbolKind: "Function"
 ---
 > **listLogGroups**(`state`): `Promise`\<[`ApplicationLogGroupSummary`](/api/staging/3.0.0/app/Common/IPC/interfaces/ApplicationLogGroupSummary/)[]\>
 
-Defined in: [src/Main/Functional/Logging/LogRepository.ts:71](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogRepository.ts#L71)
+Defined in: [src/Main/Functional/Logging/LogRepository.ts:71](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogRepository.ts#L71)
 
 Lists the safely readable external log groups.
 

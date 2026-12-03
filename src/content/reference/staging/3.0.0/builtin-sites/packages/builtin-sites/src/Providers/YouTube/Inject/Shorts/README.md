@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/YouTube/Inject/Shorts module."
 displayPath: "Providers/YouTube/Inject/Shorts"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/YouTube/Inject/Shorts/README.md"
 symbolKind: "Module"
 ---

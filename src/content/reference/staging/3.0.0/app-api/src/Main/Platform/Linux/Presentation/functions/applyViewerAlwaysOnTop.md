@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Apply always-on-top and repair a platform-level loss without stealing keyboard focus."
 displayPath: "Main/Platform/Linux/Presentation"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Linux/Presentation/functions/applyViewerAlwaysOnTop.md"
 symbolKind: "Function"
 ---
 > **applyViewerAlwaysOnTop**(`window`, `enabled`, `platformReported`, `reassert?`): `boolean`
 
-Defined in: [src/Main/Platform/Linux/Presentation.ts:50](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Linux/Presentation.ts#L50)
+Defined in: [src/Main/Platform/Linux/Presentation.ts:50](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Linux/Presentation.ts#L50)
 
 Apply always-on-top and repair a platform-level loss without stealing keyboard focus.
 

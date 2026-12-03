@@ -7,7 +7,7 @@ category: "Site API · Plugin"
 description: "Declarations and symbol index for the Plugin module."
 displayPath: "Plugin"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/Plugin/README.md"
 symbolKind: "Module"
 ---

@@ -7,7 +7,7 @@ category: "Site API · DragDrop"
 description: "Declarations and symbol index for the DragDrop module."
 displayPath: "DragDrop"
 section: "site-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/site-api/src/DragDrop/README.md"
 symbolKind: "Module"
 ---

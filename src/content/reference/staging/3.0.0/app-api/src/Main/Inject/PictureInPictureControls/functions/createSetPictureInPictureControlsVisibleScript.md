@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Creates the set picture in picture controls visible script."
 displayPath: "Main/Inject/PictureInPictureControls"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Inject/PictureInPictureControls/functions/createSetPictureInPictureControlsVisibleScript.md"
 symbolKind: "Function"
 ---
 > **createSetPictureInPictureControlsVisibleScript**(`visible`): `string`
 
-Defined in: [src/Main/Inject/PictureInPictureControls.ts:211](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Inject/PictureInPictureControls.ts#L211)
+Defined in: [src/Main/Inject/PictureInPictureControls.ts:211](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Inject/PictureInPictureControls.ts#L211)
 
 Creates the set picture in picture controls visible script.
 

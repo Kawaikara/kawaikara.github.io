@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/KeyboardInput/InternalDeclarations module."
 displayPath: "Common/KeyboardInput/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/KeyboardInput/InternalDeclarations/README.md"
 symbolKind: "Module"
 ---

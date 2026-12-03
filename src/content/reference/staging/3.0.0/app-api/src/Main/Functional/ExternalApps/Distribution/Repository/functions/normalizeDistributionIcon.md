@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Decodes raster images and removes metadata before returning a renderer-safe PNG."
 displayPath: "Main/Functional/ExternalApps/Distribution/Repository"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/ExternalApps/Distribution/Repository/functions/normalizeDistributionIcon.md"
 symbolKind: "Function"
 ---
 > **normalizeDistributionIcon**(`bytes`): `string`
 
-Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:23](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L23)
+Defined in: [src/Main/Functional/ExternalApps/Distribution/Repository.ts:23](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/ExternalApps/Distribution/Repository.ts#L23)
 
 Decodes raster images and removes metadata before returning a renderer-safe PNG.
 

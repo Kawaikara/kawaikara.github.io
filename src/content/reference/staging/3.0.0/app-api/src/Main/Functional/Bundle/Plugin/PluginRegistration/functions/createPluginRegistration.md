@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates Plugin metadata against its manifest and resolves its registration scope."
 displayPath: "Main/Functional/Bundle/Plugin/PluginRegistration"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/Plugin/PluginRegistration/functions/createPluginRegistration.md"
 symbolKind: "Function"
 ---
 > **createPluginRegistration**(`bundleId`, `definition`, `permissions`, `scopedProviderId?`): [`RegisteredRuntimePlugin`](/api/staging/3.0.0/app/Main/Functional/Bundle/Provider/SiteRuntime/interfaces/RegisteredRuntimePlugin/)
 
-Defined in: [src/Main/Functional/Bundle/Plugin/PluginRegistration.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/Plugin/PluginRegistration.ts#L24)
+Defined in: [src/Main/Functional/Bundle/Plugin/PluginRegistration.ts:24](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/Plugin/PluginRegistration.ts#L24)
 
 Validates Plugin metadata against its manifest and resolves its registration scope.
 

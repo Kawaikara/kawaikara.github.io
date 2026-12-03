@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Whether native default-video-app settings are available."
 displayPath: "Main/Platform/DefaultVideoApp"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/DefaultVideoApp/variables/canConfigureDefaultVideoApp.md"
 symbolKind: "Variable"
 ---
 > `const` **canConfigureDefaultVideoApp**: () => `boolean` = `implementation.canConfigureDefaultVideoApp`
 
-Defined in: [src/Main/Platform/DefaultVideoApp.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/DefaultVideoApp.ts#L17)
+Defined in: [src/Main/Platform/DefaultVideoApp.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/DefaultVideoApp.ts#L17)
 
 Whether native default-video-app settings are available.
 

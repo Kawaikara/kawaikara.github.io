@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Inputs for the VideoHeader section."
 displayPath: "Renderer/View/Video/VideoHeader/InternalDeclarations"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/VideoHeader/InternalDeclarations/type-aliases/VideoHeaderProps.md"
 symbolKind: "Type Alias"
 ---
 > **VideoHeaderProps** = `Pick`\<`ReturnType`\<*typeof* [`useVideoChrome`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoChrome/functions/useVideoChrome/)\>, `"revealVideoChrome"`\> & `Pick`\<`ReturnType`\<*typeof* [`useVideoState`](/api/staging/3.0.0/app/Renderer/View/Video/Hooks/useVideoState/functions/useVideoState/)\>, `"playerState"` \| `"backend"` \| `"setRequestedDirectory"` \| `"lastBrowseDirectory"` \| `"setSourcePanelOpen"` \| `"setHlsPanelOpen"`\> & `object`
 
-Defined in: [src/Renderer/View/Video/VideoHeader.tsx:7](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/VideoHeader.tsx#L7)
+Defined in: [src/Renderer/View/Video/VideoHeader.tsx:7](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/VideoHeader.tsx#L7)
 
 Inputs for the VideoHeader section.
 

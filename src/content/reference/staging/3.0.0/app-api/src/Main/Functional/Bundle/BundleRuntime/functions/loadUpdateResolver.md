@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Loads the update resolver."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/loadUpdateResolver.md"
 symbolKind: "Function"
 ---
 > **loadUpdateResolver**(`entryPath`): [`BundleUpdateResolver`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/type-aliases/BundleUpdateResolver/)
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:385](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L385)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:385](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L385)
 
 Loads the update resolver.
 

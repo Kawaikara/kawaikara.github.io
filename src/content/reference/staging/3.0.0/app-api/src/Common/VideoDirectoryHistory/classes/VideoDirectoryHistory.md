@@ -7,11 +7,11 @@ category: "Source API · Common"
 description: "Keeps successful folder visits and advances only after a destination loads."
 displayPath: "Common/VideoDirectoryHistory"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/VideoDirectoryHistory/classes/VideoDirectoryHistory.md"
 symbolKind: "Class"
 ---
-Defined in: [src/Common/VideoDirectoryHistory.ts:11](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/VideoDirectoryHistory.ts#L11)
+Defined in: [src/Common/VideoDirectoryHistory.ts:11](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/VideoDirectoryHistory.ts#L11)
 
 Keeps successful folder visits and advances only after a destination loads.
 
@@ -33,7 +33,7 @@ Keeps successful folder visits and advances only after a destination loads.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>(string | undefined)[]</code></a></span>
 
-Defined in: [src/Common/VideoDirectoryHistory.ts:13](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/VideoDirectoryHistory.ts#L13)
+Defined in: [src/Common/VideoDirectoryHistory.ts:13](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/VideoDirectoryHistory.ts#L13)
 
 Visited locations, including the initial Computer page.
 
@@ -43,7 +43,7 @@ Visited locations, including the initial Computer page.
 >
 > <span class="type-reference"><span class="type-reference-label">TYPE · TypeScript</span><a class="type-reference-link" href="https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"><code>number</code></a></span>
 
-Defined in: [src/Common/VideoDirectoryHistory.ts:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/VideoDirectoryHistory.ts#L15)
+Defined in: [src/Common/VideoDirectoryHistory.ts:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/VideoDirectoryHistory.ts#L15)
 
 The current successful visit.
 
@@ -53,7 +53,7 @@ The current successful visit.
 
 > **commit**(`directory`, `offset?`): `void`
 
-Defined in: [src/Common/VideoDirectoryHistory.ts:34](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/VideoDirectoryHistory.ts#L34)
+Defined in: [src/Common/VideoDirectoryHistory.ts:34](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/VideoDirectoryHistory.ts#L34)
 
 Commits a successful visit; new navigation discards the forward branch.
 
@@ -77,7 +77,7 @@ Commits a successful visit; new navigation discards the forward branch.
 
 > **reset**(`directory`): `void`
 
-Defined in: [src/Common/VideoDirectoryHistory.ts:18](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/VideoDirectoryHistory.ts#L18)
+Defined in: [src/Common/VideoDirectoryHistory.ts:18](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/VideoDirectoryHistory.ts#L18)
 
 Starts a browser session at its restored initial location.
 
@@ -97,7 +97,7 @@ Starts a browser session at its restored initial location.
 
 > **target**(`offset`): [`DirectoryHistoryTarget`](/api/staging/3.0.0/app/Common/VideoDirectoryHistory/interfaces/DirectoryHistoryTarget/) \| `undefined`
 
-Defined in: [src/Common/VideoDirectoryHistory.ts:24](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/VideoDirectoryHistory.ts#L24)
+Defined in: [src/Common/VideoDirectoryHistory.ts:24](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/VideoDirectoryHistory.ts#L24)
 
 Looks up a bounded history destination without changing the cursor.
 

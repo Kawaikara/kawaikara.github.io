@@ -7,12 +7,12 @@ category: "Source API · Common"
 description: "Common subtitle multiplier; original site typography is preserved at 100%."
 displayPath: "Common/PictureInPicture"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/PictureInPicture/variables/DEFAULT_PICTURE_IN_PICTURE_SUBTITLE_SCALE.md"
 symbolKind: "Variable"
 ---
 > `const` **DEFAULT\_PICTURE\_IN\_PICTURE\_SUBTITLE\_SCALE**: `1` = `1`
 
-Defined in: [src/Common/PictureInPicture.ts:4](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Common/PictureInPicture.ts#L4)
+Defined in: [src/Common/PictureInPicture.ts:4](https://github.com/fabyday/kawaikara/blob/549a353/src/Common/PictureInPicture.ts#L4)
 
 Common subtitle multiplier; original site typography is preserved at 100%.

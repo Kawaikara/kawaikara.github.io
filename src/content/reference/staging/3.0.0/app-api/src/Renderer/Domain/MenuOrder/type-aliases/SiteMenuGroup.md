@@ -7,12 +7,12 @@ category: "Source API · Renderer"
 description: "Defines the site menu group type."
 displayPath: "Renderer/Domain/MenuOrder"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/Domain/MenuOrder/type-aliases/SiteMenuGroup.md"
 symbolKind: "Type Alias"
 ---
 > **SiteMenuGroup** = readonly \[`string`, [`SiteMenuItem`](/api/staging/3.0.0/app/Common/IPC/interfaces/SiteMenuItem/)[]\]
 
-Defined in: [src/Renderer/Domain/MenuOrder.ts:5](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/Domain/MenuOrder.ts#L5)
+Defined in: [src/Renderer/Domain/MenuOrder.ts:5](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/Domain/MenuOrder.ts#L5)
 
 Defines the site menu group type.

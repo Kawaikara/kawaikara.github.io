@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Normalizes a user-assigned external group alias."
 displayPath: "Main/Functional/Logging/LogParsing"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Logging/LogParsing/functions/normalizeGroupAlias.md"
 symbolKind: "Function"
 ---
 > **normalizeGroupAlias**(`value`): `string`
 
-Defined in: [src/Main/Functional/Logging/LogParsing.ts:338](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Logging/LogParsing.ts#L338)
+Defined in: [src/Main/Functional/Logging/LogParsing.ts:338](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Logging/LogParsing.ts#L338)
 
 Normalizes a user-assigned external group alias.
 

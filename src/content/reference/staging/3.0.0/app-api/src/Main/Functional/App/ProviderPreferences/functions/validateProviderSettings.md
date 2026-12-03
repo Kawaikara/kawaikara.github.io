@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Restores bounded Provider settings, discarding invalid values and empty providers."
 displayPath: "Main/Functional/App/ProviderPreferences"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/App/ProviderPreferences/functions/validateProviderSettings.md"
 symbolKind: "Function"
 ---
 > **validateProviderSettings**(`value`): `Readonly`\<`Record`\<`string`, `Readonly`\<`Record`\<`string`, [`ProviderSettingValue`](/api/staging/3.0.0/app/Main/Functional/App/ProviderPreferences/InternalDeclarations/type-aliases/ProviderSettingValue/)\>\>\>\>
 
-Defined in: [src/Main/Functional/App/ProviderPreferences.ts:12](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/App/ProviderPreferences.ts#L12)
+Defined in: [src/Main/Functional/App/ProviderPreferences.ts:12](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/App/ProviderPreferences.ts#L12)
 
 Restores bounded Provider settings, discarding invalid values and empty providers.
 

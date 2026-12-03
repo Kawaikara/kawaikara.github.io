@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Renders the VideoHeader section of this View."
 displayPath: "Renderer/View/Video/VideoHeader"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/VideoHeader/functions/VideoHeader.md"
 symbolKind: "Function"
 ---
 > **VideoHeader**(`__namedParameters`): `Element`
 
-Defined in: [src/Renderer/View/Video/VideoHeader.tsx:31](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/VideoHeader.tsx#L31)
+Defined in: [src/Renderer/View/Video/VideoHeader.tsx:31](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/VideoHeader.tsx#L31)
 
 Renders the VideoHeader section of this View.
 

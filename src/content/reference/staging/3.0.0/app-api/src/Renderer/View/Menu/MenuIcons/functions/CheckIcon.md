@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the check icon operation."
 displayPath: "Renderer/View/Menu/MenuIcons"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/MenuIcons/functions/CheckIcon.md"
 symbolKind: "Function"
 ---
 > **CheckIcon**(): `Element`
 
-Defined in: [src/Renderer/View/Menu/MenuIcons.tsx:15](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/MenuIcons.tsx#L15)
+Defined in: [src/Renderer/View/Menu/MenuIcons.tsx:15](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/MenuIcons.tsx#L15)
 
 Performs the check icon operation.
 

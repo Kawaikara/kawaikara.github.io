@@ -7,7 +7,7 @@ category: "Source API · Common"
 description: "Declarations and symbol index for the Common/Logging module."
 displayPath: "Common/Logging"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Common/Logging/README.md"
 symbolKind: "Module"
 ---

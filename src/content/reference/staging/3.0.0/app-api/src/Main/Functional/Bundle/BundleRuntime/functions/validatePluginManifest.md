@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Validates the plugin manifest."
 displayPath: "Main/Functional/Bundle/BundleRuntime"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Bundle/BundleRuntime/functions/validatePluginManifest.md"
 symbolKind: "Function"
 ---
 > **validatePluginManifest**(`value`): [`PluginManifest`](/api/staging/3.0.0/app/Main/Functional/Bundle/BundleRuntime/InternalDeclarations/interfaces/PluginManifest/)
 
-Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:601](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Bundle/BundleRuntime.ts#L601)
+Defined in: [src/Main/Functional/Bundle/BundleRuntime.ts:601](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Bundle/BundleRuntime.ts#L601)
 
 Validates the plugin manifest.
 

@@ -7,7 +7,7 @@ category: "Built-in Sites · Providers"
 description: "Declarations and symbol index for the Providers/Chzzk/Inject/VideoContent module."
 displayPath: "Providers/Chzzk/Inject/VideoContent"
 section: "builtin-sites"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "packages/builtin-sites/src/Providers/Chzzk/Inject/VideoContent/README.md"
 symbolKind: "Module"
 ---

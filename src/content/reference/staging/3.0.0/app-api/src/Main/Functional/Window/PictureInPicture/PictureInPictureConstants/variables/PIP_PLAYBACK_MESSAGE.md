@@ -7,12 +7,12 @@ category: "Source API · Main"
 description: "Defines the shared PiP playback message constant."
 displayPath: "Main/Functional/Window/PictureInPicture/PictureInPictureConstants"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants/variables/PIP_PLAYBACK_MESSAGE.md"
 symbolKind: "Variable"
 ---
 > `const` **PIP\_PLAYBACK\_MESSAGE**: `string`
 
-Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:17](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts#L17)
+Defined in: [src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts:17](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Functional/Window/PictureInPicture/PictureInPictureConstants.ts#L17)
 
 Defines the shared PiP playback message constant.

@@ -7,13 +7,13 @@ category: "Source API · Main"
 description: "Wait for native staging before application shutdown."
 displayPath: "Main/Platform/Updates"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Main/Platform/Updates/variables/prepareNativeUpdate.md"
 symbolKind: "Variable"
 ---
 > `const` **prepareNativeUpdate**: () => `Promise`\<`void`\> = `implementation.prepareNativeUpdate`
 
-Defined in: [src/Main/Platform/Updates.ts:26](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Main/Platform/Updates.ts#L26)
+Defined in: [src/Main/Platform/Updates.ts:26](https://github.com/fabyday/kawaikara/blob/549a353/src/Main/Platform/Updates.ts#L26)
 
 Wait for native staging before application shutdown.
 

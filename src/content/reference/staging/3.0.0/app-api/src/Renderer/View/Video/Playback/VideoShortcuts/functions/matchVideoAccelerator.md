@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Performs the match video accelerator operation."
 displayPath: "Renderer/View/Video/Playback/VideoShortcuts"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Video/Playback/VideoShortcuts/functions/matchVideoAccelerator.md"
 symbolKind: "Function"
 ---
 > **matchVideoAccelerator**(`event`, `accelerator`, `allowPrecisionModifiers`): `object`
 
-Defined in: [src/Renderer/View/Video/Playback/VideoShortcuts.ts:55](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Video/Playback/VideoShortcuts.ts#L55)
+Defined in: [src/Renderer/View/Video/Playback/VideoShortcuts.ts:55](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Video/Playback/VideoShortcuts.ts#L55)
 
 Performs the match video accelerator operation.
 

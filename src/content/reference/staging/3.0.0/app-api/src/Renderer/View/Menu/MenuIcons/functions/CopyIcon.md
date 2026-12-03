@@ -7,13 +7,13 @@ category: "Source API · Renderer"
 description: "Copies the icon."
 displayPath: "Renderer/View/Menu/MenuIcons"
 section: "app-api"
-sourceRef: "e8b28d4"
+sourceRef: "549a353"
 sourcePath: "src/Renderer/View/Menu/MenuIcons/functions/CopyIcon.md"
 symbolKind: "Function"
 ---
 > **CopyIcon**(): `Element`
 
-Defined in: [src/Renderer/View/Menu/MenuIcons.tsx:2](https://github.com/fabyday/kawaikara/blob/e8b28d4/src/Renderer/View/Menu/MenuIcons.tsx#L2)
+Defined in: [src/Renderer/View/Menu/MenuIcons.tsx:2](https://github.com/fabyday/kawaikara/blob/549a353/src/Renderer/View/Menu/MenuIcons.tsx#L2)
 
 Copies the icon.
 
